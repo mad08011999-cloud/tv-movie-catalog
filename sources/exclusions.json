@@ -1,270 +1,4545 @@
 {
- "description": "Curated removals applied by scripts/sync.py (apply_exclusions) on every run, so the daily muse.ai re-scrape cannot bring them back. Each entry names a card by normalized title + first year of any of its records; the card's ID is retired and no other ID shifts. Mind-manipulation cleanup, Oct 25 2026: cards that are only ordinary psychological manipulation (gaslighting, coercion, cult or con-artist influence, brainwashing by pressure) with no hypnosis, trance, mesmerism, drug, spell, device, tech or mind-control mechanism. Full copies of the removed records: sources/removed-mind-manipulation-oct25.json.",
- "exclude": [
-  {
-   "title": "Gaslight",
-   "year": "1944",
-   "reason": "Husband gaslights wife to make her doubt her sanity; purely psychological manipulation, no hypnosis, trance, drug, spell or device"
-  },
-  {
-   "title": "Él",
-   "year": "1953",
-   "reason": "Jealous husband isolates and psychologically dominates wife; ordinary psychological domination only"
-  },
-  {
-   "title": "Flower of Evil",
-   "year": "2020",
-   "reason": "Husband deceives wife about his stolen identity; deception only, no hypnosis or mind control"
-  },
-  {
-   "title": "Ayna 'Aqli",
-   "year": "1974",
-   "reason": "Husband tries to convince wife she is insane (gaslighting); no hypnosis or mind control"
-  },
-  {
-   "title": "To Have & to Hold",
-   "year": "1996",
-   "reason": "Husband confines wife and forces her to remake herself as his dead wife; coercive control by confinement, no hypnosis"
-  },
-  {
-   "title": "EastEnders",
-   "year": "1997–98",
-   "reason": "Cult leader indoctrinates a woman (\"under his spell\" is figurative); cult influence only"
-  },
-  {
-   "title": "Longlegs",
-   "year": "2024",
-   "reason": "Mother becomes killer's accomplice under extreme duress/threat to daughter; record itself says coercion, not hypnosis or possession"
-  },
-  {
-   "title": "Control",
-   "year": "2022",
-   "reason": "Mother confined and forced through challenges; physical coercion/leverage, not control of her mind"
-  },
-  {
-   "title": "Immaculate",
-   "year": "2024",
-   "reason": "Convent conspiracy forces pregnancy by coercion and imprisonment; record says coercive control, no hypnosis/spell/drug mechanism"
-  },
-  {
-   "title": "Beverly Hills, 90210",
-   "year": "1995",
-   "reason": "Woman is brainwashed into joining a campus cult; cult indoctrination only, no hypnosis/drug/device"
-  },
-  {
-   "title": "One Life to Live",
-   "year": "2008",
-   "reason": "Husband isolates and deceives amnesiac wife until \"brainwashed\"; deception/isolation only"
-  },
-  {
-   "title": "Save Me",
-   "year": "2017",
-   "reason": "Cult psychologically breaks down and brainwashes a family; ordinary cult indoctrination only"
-  },
-  {
-   "title": "Vish Ya Amrit: Sitara",
-   "year": "2018–19",
-   "reason": "Deception-based \"brainwashing\": mother lied to her; record says not literal supernatural control; no hypnosis, drug, spell or device"
-  },
-  {
-   "title": "Pan's Labyrinth / El laberinto del fauno",
-   "year": "2006",
-   "reason": "Stepfather military/patriarchal control; record states \"no hypnosis\""
-  },
-  {
-   "title": "Birth",
-   "year": "2022",
-   "reason": "Cult coercion during pregnancy; record says no hypnosis, trance or mind-control term verified"
-  },
-  {
-   "title": "Keep Sweet: Pray and Obey",
-   "year": "2022",
-   "reason": "FLDS docuseries on coercive indoctrination; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "Prophet's Prey",
-   "year": "2015",
-   "reason": "FLDS documentary on brainwashing/obedience training; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "Daughters of the Cult",
-   "year": "2024",
-   "reason": "Cult docuseries on indoctrination; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "The Other Lamb",
-   "year": "2019",
-   "reason": "Cult drama of gaslighting and brainwashing of wives; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "Waco",
-   "year": "2018",
-   "reason": "Series on Koresh's coercive indoctrination; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "Outlaw Prophet: Warren Jeffs",
-   "year": "2014",
-   "reason": "Documentary on a cult leader's dictatorial control of followers; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "Escaping Polygamy",
-   "year": "2014–2019",
-   "reason": "Docudrama series on escaping polygamist cults and brainwashing; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "The Thirteenth Wife: Escaping Polygamy",
-   "year": "2025",
-   "reason": "Cult grooming/indoctrination; explicit brainwashing unverified; record flag \"NOT literal hypnosis\""
-  },
-  {
-   "title": "Surviving My Father: The Rachel Jeffs Story",
-   "year": "2025",
-   "reason": "Sect leader's manipulation, purity tests and psychological games; no hypnosis; victim is his daughter"
-  },
-  {
-   "title": "El Extraño Retorno de Diana Salazar",
-   "year": "1988",
-   "reason": "Psychiatrist manipulates a woman psychologically for revenge; record says psychological manipulation, not formal trance hypnosis"
-  },
-  {
-   "title": "The Young and the Restless — Mariah Copeland",
-   "year": "2021 storyline; brainwashing arc 2025–26",
-   "reason": "Surrogacy card; later \"brainwashing\" is manipulation via hallucinations/cult leader; record says not hypnosis or clearly external control"
-  },
-  {
-   "title": "Toni, männlich, Hebamme — Episode 10 'Das Glück der Anderen'",
-   "year": "2022",
-   "reason": "Surrogacy card; overbearing domestic coercion; record says not hypnosis, only coercive psychological control"
-  },
-  {
-   "title": "The Last Empress",
-   "year": "2018-19",
-   "reason": "Palace drama tagged only for brainwashing/gaslighting themes; no hypnosis, drug, spell or device"
-  },
-  {
-   "title": "Secrets of the Sisterhood",
-   "year": "2019",
-   "reason": "Cult indoctrination, pledge ritual and blackmail; record says cult coercion, not hypnosis"
-  },
-  {
-   "title": "Catatan Hati — Eps 37",
-   "year": "2026",
-   "reason": "Mother falls under a cult leader's sway; record says cult influence, not hypnosis"
-  },
-  {
-   "title": "The Liberation",
-   "year": "2026",
-   "reason": "Mother joins an all-female commune \"entranced\" by its leader; record says cult entrancement, not literal hypnosis"
-  },
-  {
-   "title": "Papás Por Siempre",
-   "year": "2026",
-   "reason": "Surrogate forced by a man for money; record says coercion, not hypnosis"
-  },
-  {
-   "title": "Becoming the Wife of a Dark Cult Overlord (사이비 교주의 아내가 되었습니다)",
-   "year": "2025",
-   "reason": "Cult that brainwashes members into believing the outside world is evil; ordinary cult indoctrination"
-  },
-  {
-   "title": "Mother's Baby",
-   "year": "2025",
-   "reason": "Fertility-clinic paranoia/gaslighting-style plot; record says no hypnosis"
-  },
-  {
-   "title": "A Prism of Truths",
-   "year": "2026",
-   "reason": "Boyfriend's emotional manipulation and brainwashing over eight years; record says not hypnosis"
-  },
-  {
-   "title": "The Amazing Mr. X (The Spiritualist)",
-   "year": "1948",
-   "reason": "Fake spiritualist stages phenomena to defraud a widow; fraud, not hypnosis"
-  },
-  {
-   "title": "Unchosen",
-   "year": "2026",
-   "reason": "Sect leader abuse, husband violence and a convict who coerces his way into the community; coercion and abuse, no mind control"
-  },
-  {
-   "title": "Lies Hidden in My Garden (마당이 있는 집)",
-   "year": "2023",
-   "reason": "Husband gaslights wife about a buried body; record says psychological gaslighting, not hypnosis"
-  },
-  {
-   "title": "The Babymaker: The Dr. Cecil Jacobson Story (Seeds of Deception)",
-   "year": "1994",
-   "reason": "Fertility doctor secretly uses own sperm; fraud/deception, not hypnosis"
-  },
-  {
-   "title": "Poongatru Thirumbuma",
-   "year": "2025",
-   "reason": "Escape from controlling, abusive husband; record says abusive control, no hypnosis"
-  },
-  {
-   "title": "Broken Heaven (Bidaah)",
-   "year": "2025",
-   "reason": "Cult leader manipulates followers; ordinary cult influence, nothing about hypnosis or mind control"
-  },
-  {
-   "title": "The Healing",
-   "year": "2025",
-   "reason": "Healing community that turns cult-like; cult influence only, no control mechanism stated"
-  },
-  {
-   "title": "Of Dust and Stars",
-   "year": "2026",
-   "reason": "Heiress abused and controlled by adoptive family; record says family abuse, no hypnosis"
-  },
-  {
-   "title": "Bad Behaviour",
-   "year": "2024",
-   "reason": "Retreat run by a guru in a cult-like way; cult influence only"
-  },
-  {
-   "title": "The Kerala Story",
-   "year": "2023",
-   "reason": "Woman \"brainwashed\" into converting and becoming a terrorist; ordinary indoctrination, no hypnosis, drug, spell or device"
-  },
-  {
-   "title": "Lilli Marlene",
-   "year": "1950",
-   "reason": "Interrogation and repeated claims she was tortured/\"brainwashed\"; ordinary psychological pressure"
-  },
-  {
-   "title": "Rogue Agent",
-   "year": "2022",
-   "reason": "Cult brainwashing of a young woman (parents' remark); ordinary cult influence"
-  },
-  {
-   "title": "1BR",
-   "year": "2019",
-   "reason": "Woman slowly brainwashed into a cult by psychological conditioning; no hypnosis, drug or device"
-  },
-  {
-   "title": "Ripper Street",
-   "year": "2012",
-   "reason": "Woman dies after being \"brainwashed\" by a cult; ordinary cult influence"
-  },
-  {
-   "title": "Abduction",
-   "year": "1975",
-   "reason": "Captors brutalise and \"convert\" a woman to their cause; coercive captivity indoctrination"
-  },
-  {
-   "title": "Ushijima the Loan Shark (Season 3)",
-   "year": "2016",
-   "reason": "Con man and fake fortune teller dominate a woman and drain her money; con-artist influence"
-  },
-  {
-   "title": "Charlie Says",
-   "year": "2018",
-   "reason": "Manson cult brainwashing; ordinary cult influence"
-  },
-  {
-   "title": "Love Exposure",
-   "year": "2008",
-   "reason": "Cult camp indoctrination (Zero Church); ordinary cult influence"
-  }
- ]
+  "description": "Curated removals applied by scripts/sync.py (apply_exclusions) on every run, so the daily muse.ai re-scrape cannot bring them back. Each entry names a card by normalized title + first year of any of its records; the card's ID is retired and no other ID shifts. Mind-manipulation cleanup, Oct 25 2026: cards that are only ordinary psychological manipulation (gaslighting, coercion, cult or con-artist influence, brainwashing by pressure) with no hypnosis, trance, mesmerism, drug, spell, device, tech or mind-control mechanism. Full copies of the removed records: sources/removed-mind-manipulation-oct25.json. 30 Nov 2026 hypnosis-audit: cards that are not actual hypnosis or trance induction (psychological manipulation, gaslighting, ghost/spirit/demonic possession, pure magical or technological control without hypnosis or trance, non-video works, and live/raw YouTube recordings of stage hypnosis or magic shows) are excluded from the main catalog, kept on the Deleted page with stable IDs and a short removal reason, and stay excluded on later syncs so they cannot reappear.",
+  "exclude": [
+    {
+      "title": "Gaslight",
+      "year": "1944",
+      "reason": "Husband gaslights wife to make her doubt her sanity; purely psychological manipulation, no hypnosis, trance, drug, spell or device"
+    },
+    {
+      "title": "Él",
+      "year": "1953",
+      "reason": "Jealous husband isolates and psychologically dominates wife; ordinary psychological domination only"
+    },
+    {
+      "title": "Flower of Evil",
+      "year": "2020",
+      "reason": "Husband deceives wife about his stolen identity; deception only, no hypnosis or mind control"
+    },
+    {
+      "title": "Ayna 'Aqli",
+      "year": "1974",
+      "reason": "Husband tries to convince wife she is insane (gaslighting); no hypnosis or mind control"
+    },
+    {
+      "title": "To Have & to Hold",
+      "year": "1996",
+      "reason": "Husband confines wife and forces her to remake herself as his dead wife; coercive control by confinement, no hypnosis"
+    },
+    {
+      "title": "EastEnders",
+      "year": "1997–98",
+      "reason": "Cult leader indoctrinates a woman (\"under his spell\" is figurative); cult influence only"
+    },
+    {
+      "title": "Longlegs",
+      "year": "2024",
+      "reason": "Mother becomes killer's accomplice under extreme duress/threat to daughter; record itself says coercion, not hypnosis or possession"
+    },
+    {
+      "title": "Control",
+      "year": "2022",
+      "reason": "Mother confined and forced through challenges; physical coercion/leverage, not control of her mind"
+    },
+    {
+      "title": "Immaculate",
+      "year": "2024",
+      "reason": "Convent conspiracy forces pregnancy by coercion and imprisonment; record says coercive control, no hypnosis/spell/drug mechanism"
+    },
+    {
+      "title": "Beverly Hills, 90210",
+      "year": "1995",
+      "reason": "Woman is brainwashed into joining a campus cult; cult indoctrination only, no hypnosis/drug/device"
+    },
+    {
+      "title": "One Life to Live",
+      "year": "2008",
+      "reason": "Husband isolates and deceives amnesiac wife until \"brainwashed\"; deception/isolation only"
+    },
+    {
+      "title": "Save Me",
+      "year": "2017",
+      "reason": "Cult psychologically breaks down and brainwashes a family; ordinary cult indoctrination only"
+    },
+    {
+      "title": "Vish Ya Amrit: Sitara",
+      "year": "2018–19",
+      "reason": "Deception-based \"brainwashing\": mother lied to her; record says not literal supernatural control; no hypnosis, drug, spell or device"
+    },
+    {
+      "title": "Pan's Labyrinth / El laberinto del fauno",
+      "year": "2006",
+      "reason": "Stepfather military/patriarchal control; record states \"no hypnosis\""
+    },
+    {
+      "title": "Birth",
+      "year": "2022",
+      "reason": "Cult coercion during pregnancy; record says no hypnosis, trance or mind-control term verified"
+    },
+    {
+      "title": "Keep Sweet: Pray and Obey",
+      "year": "2022",
+      "reason": "FLDS docuseries on coercive indoctrination; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "Prophet's Prey",
+      "year": "2015",
+      "reason": "FLDS documentary on brainwashing/obedience training; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "Daughters of the Cult",
+      "year": "2024",
+      "reason": "Cult docuseries on indoctrination; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "The Other Lamb",
+      "year": "2019",
+      "reason": "Cult drama of gaslighting and brainwashing of wives; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "Waco",
+      "year": "2018",
+      "reason": "Series on Koresh's coercive indoctrination; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "Outlaw Prophet: Warren Jeffs",
+      "year": "2014",
+      "reason": "Documentary on a cult leader's dictatorial control of followers; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "Escaping Polygamy",
+      "year": "2014–2019",
+      "reason": "Docudrama series on escaping polygamist cults and brainwashing; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "The Thirteenth Wife: Escaping Polygamy",
+      "year": "2025",
+      "reason": "Cult grooming/indoctrination; explicit brainwashing unverified; record flag \"NOT literal hypnosis\""
+    },
+    {
+      "title": "Surviving My Father: The Rachel Jeffs Story",
+      "year": "2025",
+      "reason": "Sect leader's manipulation, purity tests and psychological games; no hypnosis; victim is his daughter"
+    },
+    {
+      "title": "El Extraño Retorno de Diana Salazar",
+      "year": "1988",
+      "reason": "Psychiatrist manipulates a woman psychologically for revenge; record says psychological manipulation, not formal trance hypnosis"
+    },
+    {
+      "title": "The Young and the Restless — Mariah Copeland",
+      "year": "2021 storyline; brainwashing arc 2025–26",
+      "reason": "Surrogacy card; later \"brainwashing\" is manipulation via hallucinations/cult leader; record says not hypnosis or clearly external control"
+    },
+    {
+      "title": "Toni, männlich, Hebamme — Episode 10 'Das Glück der Anderen'",
+      "year": "2022",
+      "reason": "Surrogacy card; overbearing domestic coercion; record says not hypnosis, only coercive psychological control"
+    },
+    {
+      "title": "The Last Empress",
+      "year": "2018-19",
+      "reason": "Palace drama tagged only for brainwashing/gaslighting themes; no hypnosis, drug, spell or device"
+    },
+    {
+      "title": "Secrets of the Sisterhood",
+      "year": "2019",
+      "reason": "Cult indoctrination, pledge ritual and blackmail; record says cult coercion, not hypnosis"
+    },
+    {
+      "title": "Catatan Hati — Eps 37",
+      "year": "2026",
+      "reason": "Mother falls under a cult leader's sway; record says cult influence, not hypnosis"
+    },
+    {
+      "title": "The Liberation",
+      "year": "2026",
+      "reason": "Mother joins an all-female commune \"entranced\" by its leader; record says cult entrancement, not literal hypnosis"
+    },
+    {
+      "title": "Papás Por Siempre",
+      "year": "2026",
+      "reason": "Surrogate forced by a man for money; record says coercion, not hypnosis"
+    },
+    {
+      "title": "Becoming the Wife of a Dark Cult Overlord (사이비 교주의 아내가 되었습니다)",
+      "year": "2025",
+      "reason": "Cult that brainwashes members into believing the outside world is evil; ordinary cult indoctrination"
+    },
+    {
+      "title": "Mother's Baby",
+      "year": "2025",
+      "reason": "Fertility-clinic paranoia/gaslighting-style plot; record says no hypnosis"
+    },
+    {
+      "title": "A Prism of Truths",
+      "year": "2026",
+      "reason": "Boyfriend's emotional manipulation and brainwashing over eight years; record says not hypnosis"
+    },
+    {
+      "title": "The Amazing Mr. X (The Spiritualist)",
+      "year": "1948",
+      "reason": "Fake spiritualist stages phenomena to defraud a widow; fraud, not hypnosis"
+    },
+    {
+      "title": "Unchosen",
+      "year": "2026",
+      "reason": "Sect leader abuse, husband violence and a convict who coerces his way into the community; coercion and abuse, no mind control"
+    },
+    {
+      "title": "Lies Hidden in My Garden (마당이 있는 집)",
+      "year": "2023",
+      "reason": "Husband gaslights wife about a buried body; record says psychological gaslighting, not hypnosis"
+    },
+    {
+      "title": "The Babymaker: The Dr. Cecil Jacobson Story (Seeds of Deception)",
+      "year": "1994",
+      "reason": "Fertility doctor secretly uses own sperm; fraud/deception, not hypnosis"
+    },
+    {
+      "title": "Poongatru Thirumbuma",
+      "year": "2025",
+      "reason": "Escape from controlling, abusive husband; record says abusive control, no hypnosis"
+    },
+    {
+      "title": "Broken Heaven (Bidaah)",
+      "year": "2025",
+      "reason": "Cult leader manipulates followers; ordinary cult influence, nothing about hypnosis or mind control"
+    },
+    {
+      "title": "The Healing",
+      "year": "2025",
+      "reason": "Healing community that turns cult-like; cult influence only, no control mechanism stated"
+    },
+    {
+      "title": "Of Dust and Stars",
+      "year": "2026",
+      "reason": "Heiress abused and controlled by adoptive family; record says family abuse, no hypnosis"
+    },
+    {
+      "title": "Bad Behaviour",
+      "year": "2024",
+      "reason": "Retreat run by a guru in a cult-like way; cult influence only"
+    },
+    {
+      "title": "The Kerala Story",
+      "year": "2023",
+      "reason": "Woman \"brainwashed\" into converting and becoming a terrorist; ordinary indoctrination, no hypnosis, drug, spell or device"
+    },
+    {
+      "title": "Lilli Marlene",
+      "year": "1950",
+      "reason": "Interrogation and repeated claims she was tortured/\"brainwashed\"; ordinary psychological pressure"
+    },
+    {
+      "title": "Rogue Agent",
+      "year": "2022",
+      "reason": "Cult brainwashing of a young woman (parents' remark); ordinary cult influence"
+    },
+    {
+      "title": "1BR",
+      "year": "2019",
+      "reason": "Woman slowly brainwashed into a cult by psychological conditioning; no hypnosis, drug or device"
+    },
+    {
+      "title": "Ripper Street",
+      "year": "2012",
+      "reason": "Woman dies after being \"brainwashed\" by a cult; ordinary cult influence"
+    },
+    {
+      "title": "Abduction",
+      "year": "1975",
+      "reason": "Captors brutalise and \"convert\" a woman to their cause; coercive captivity indoctrination"
+    },
+    {
+      "title": "Ushijima the Loan Shark (Season 3)",
+      "year": "2016",
+      "reason": "Con man and fake fortune teller dominate a woman and drain her money; con-artist influence"
+    },
+    {
+      "title": "Charlie Says",
+      "year": "2018",
+      "reason": "Manson cult brainwashing; ordinary cult influence"
+    },
+    {
+      "title": "Love Exposure",
+      "year": "2008",
+      "reason": "Cult camp indoctrination (Zero Church); ordinary cult influence"
+    },
+    {
+      "title": "Our Man Flint",
+      "year": "1966",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "American Dad!",
+      "year": "2007",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Legend of Zelda",
+      "year": "1989",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Magiranger the Movie: Bride of Infershia",
+      "year": "2005",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Last: Naruto the Movie",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Vampire Hunter D",
+      "year": "1985",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Jack and the Beanstalk",
+      "year": "1974",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Magical★Taruruto-kun",
+      "year": "1992",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Adventures of Mini-Goddess",
+      "year": "1998",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "King Arthur’s Disasters",
+      "year": "2005",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Castle of Cagliostro",
+      "year": "1979",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Jewelpet",
+      "year": "2009",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Your Highness",
+      "year": "2011",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Mighty Morphin Power Rangers",
+      "year": "1994",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Thief of Bagdad",
+      "year": "1940",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Stepford Wives",
+      "year": "1975",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Stepford Children",
+      "year": "1987",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Batman: The Animated Series",
+      "year": "1992",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Days of Our Lives",
+      "year": "1998–99 / 2019–20",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Stepford Wives",
+      "year": "2004",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Dollhouse",
+      "year": "2009–10",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Scott Pilgrim vs. the World",
+      "year": "2010",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Don't Worry Darling",
+      "year": "2022",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "El maleficio",
+      "year": "1983–84",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Desejos de Mulher",
+      "year": "2002",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Thunderbolt: Magun",
+      "year": "2001",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Recalled",
+      "year": "2021",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Conjuring",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Evil Dead Rise",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Oculus",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Hereditary",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Taking of Deborah Logan",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Devil Inside",
+      "year": "2012",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Forgotten",
+      "year": "2004",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Buffy the Vampire Slayer",
+      "year": "1999",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The 100",
+      "year": "2016",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Haunting of Hill House",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Household Demons",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "When Evil Lurks",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Siccîn",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Sijjin",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Rosemary’s Baby",
+      "year": "1968",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Incantation",
+      "year": "2022",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Beldham",
+      "year": "2024",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Beyond the Door",
+      "year": "1974",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Inseminoid",
+      "year": "1981",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Devil Fetus",
+      "year": "1983",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Baby Blood",
+      "year": "1990",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Born",
+      "year": "2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Last Exorcism",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Help",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Lapachhapi",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Chhorii",
+      "year": "2021",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Sasural Simar Ka",
+      "year": "2011–18",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Devil Incarnate",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Iblis dalam Kandungan",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Malignant",
+      "year": "2021",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Exorcism in Utero",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Abyzou: Taker of Children",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Prevenge",
+      "year": "2016–17",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Rosemary's Baby",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The First Omen",
+      "year": "2024",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Devil's Due",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Huesera: The Bone Woman",
+      "year": "2022",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Kuntilanak 3",
+      "year": "2022",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "False Positive",
+      "year": "2021",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Deliver Us",
+      "year": "2023",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Astronaut's Wife",
+      "year": "1999",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Tal",
+      "year": "Year unverified",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kabala",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Anak ng Lagim",
+      "year": "1988",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Guna-Guna Isteri Muda",
+      "year": "1977",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Sewu Dino",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Guna-Guna Istri Muda",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Kitab Sijjin & Illiyyin",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Kavach… Kaali Shaktiyon Se",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "1920",
+      "year": "2008",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "1920: Evil Returns",
+      "year": "2012",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Raaz",
+      "year": "2002",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Raaz Reboot",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Alone",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Arundhati",
+      "year": "2009",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Mayamohini",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Qayamat Ki Raat",
+      "year": "2018–2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Uttaran",
+      "year": "2008–2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Tantra",
+      "year": "2018–2019",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Vashikaranam",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Chandramukhi",
+      "year": "2005",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Manichitrathazhu",
+      "year": "1993",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Apthamitra",
+      "year": "2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Rajmohol",
+      "year": "2005",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Bhool Bhulaiyaa",
+      "year": "2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Nagavalli",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "CTRL",
+      "year": "2024",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Bhaagamathie",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Pilgrim Lovers / Gayuma",
+      "year": "2011",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Wish Ko Lang: \"Gayuma\"",
+      "year": "2021",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "A Midsummer Night's Dream",
+      "year": "1999",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Apocalipse",
+      "year": "2017–18",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Jessica Jones",
+      "year": "2015",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Blood on Satan's Claw",
+      "year": "1971",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Exorcist",
+      "year": "1973",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Lorna the Exorcist",
+      "year": "1974",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "To the Devil a Daughter",
+      "year": "1976",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Suspiria",
+      "year": "1977",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Suspiria",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Craft",
+      "year": "1996",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Gorgon",
+      "year": "1964",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Entity",
+      "year": "1982",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Babadook",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Skeleton Key",
+      "year": "2005",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "American Horror Story: Asylum",
+      "year": "2012",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Penny Dreadful",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Chilling Adventures of Sabrina",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Passions",
+      "year": "2000",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Stranger Things — \"Dear Billy\"",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Fringe — \"Unearthed\"",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ashes of Love",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Lisa",
+      "year": "1978",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Veendum Lisa",
+      "year": "1987",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aakasha Ganga",
+      "year": "1999",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Raat / Raatri",
+      "year": "1992",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Phoonk",
+      "year": "2008",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Raksha",
+      "year": "2008",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Bhoot",
+      "year": "2003",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aatma",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ragini MMS 2",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Mantra 2",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aranmanai 2",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dhilluku Dhuddu",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aval / Gruham",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Masooda",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Roohi",
+      "year": "2021",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Divya Drishti",
+      "year": "2019–20",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Yehh Jadu Hai Jinn Ka",
+      "year": "2019–20",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kaal Bhairav Rahasya",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Daayan",
+      "year": "2018–19",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Priests",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Revenant",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Oh My Ghostess",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Guest",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "49 Days",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Master's Sun",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Memento Mori",
+      "year": "1999",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Medium",
+      "year": "2021",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Buppah Rahtree",
+      "year": "2003",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Shutter",
+      "year": "2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Killer Bride",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kambal, Karibal",
+      "year": "2017–18",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Hanggang sa Dulo ng Buhay Ko",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Clarita",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Encantadia",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Long Khong",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Semum",
+      "year": "2008",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dabbe 4: Cin Çarpması",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Büyü",
+      "year": "2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Muhteşem Yüzyıl / Magnificent Century",
+      "year": "2011–14",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Blue Elephant 2 / El Feel El Azraq 2",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Warda",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "La Chacala",
+      "year": "1997",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "El Habitante",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Karishika",
+      "year": "1996 / 1998 (sources vary)",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Veerana",
+      "year": "1988",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Raaz 3",
+      "year": "2012",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Tantra",
+      "year": "2024",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Kataka",
+      "year": "2017",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Invaders from Mars",
+      "year": "1953",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Invasion of the Body Snatchers",
+      "year": "1956",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Invasion of the Body Snatchers",
+      "year": "1978",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Quatermass and the Pit",
+      "year": "1967",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Outer Limits — \"Corpus Earthling\"",
+      "year": "1963",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Star Trek — \"Plato's Stepchildren\"",
+      "year": "1968",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Doctor Who — \"Kinda\"",
+      "year": "1982",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Star Trek V: The Final Frontier",
+      "year": "1989",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Star Trek: The Next Generation — \"The Game\"",
+      "year": "1991",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The X-Files",
+      "year": "1993–2000",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Torchwood — \"Day One\"",
+      "year": "2006",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Tommyknockers",
+      "year": "1993",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Days of Our Lives",
+      "year": "1999–2000; 2019–20",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Battlestar Galactica",
+      "year": "2004",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The 100",
+      "year": "2014",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Westworld",
+      "year": "2016",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Orphan Black",
+      "year": "2013",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Black Mirror",
+      "year": "2011–",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Inception",
+      "year": "2010",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "year": "2004",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "eXistenZ",
+      "year": "1999",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Ex Machina",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Firestarter",
+      "year": "1984",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Dreamscape",
+      "year": "1984",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Cell",
+      "year": "2000",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Neon Genesis Evangelion",
+      "year": "1995–96",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Midsommar",
+      "year": "2019",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Stand",
+      "year": "1994",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Charmed — \"Wicca Envy\"",
+      "year": "1999",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Vampire Diaries — \"After School Special\"",
+      "year": "2013",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Once Upon a Time — \"Shattered Sight\"",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Melrose Place",
+      "year": "1994",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "My Favorite Martian — \"Humbug, Mrs. Brown\"",
+      "year": "1965",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Bewitched — \"The Corsican Cousins\"",
+      "year": "1970",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Legend",
+      "year": "1985",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Witches of Eastwick",
+      "year": "1987",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Aranmanai",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Anamika",
+      "year": "2012–13",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ankahee Dastaan – Nazar special episode",
+      "year": "2021",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Shock",
+      "year": "2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Bhoot – Part One: The Haunted Ship",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Bhool Bhulaiyaa 3",
+      "year": "2024",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Chandramukhi 2",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aptharakshaka",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dybbuk",
+      "year": "2021",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Devi / Abhinetri / Tutak Tutak Tutiya",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Vish",
+      "year": "2019",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Pishachini",
+      "year": "2022",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Yeh Vaada Raha",
+      "year": "2015–17",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Yeh Hai Mohabbatein",
+      "year": "2017",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Back from the Dead",
+      "year": "1957",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Tomb of Ligeia",
+      "year": "1964",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Tomb",
+      "year": "2009 (some sources: 2008)",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "She Waits",
+      "year": "1972",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Second Show",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "What Lies Beneath",
+      "year": "2000",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Matrimony",
+      "year": "2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aayiram Jenmangal",
+      "year": "1978",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Bandish",
+      "year": "2019",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Maléfices",
+      "year": "1962",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Segunda Mano",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dalaw",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Khurafat: Perjanjian Syaitan",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Why the Cuckoo Cries",
+      "year": "1967",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "El espejo de la bruja",
+      "year": "1960 (some sources: 1962)",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Jao Ban Jao Ruean",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Yakshagaanam",
+      "year": "1976",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Devude Gelichadu",
+      "year": "1976",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Innocents / De uskyldige",
+      "year": "2021",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Village of the Damned",
+      "year": "1995",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Children of the Damned",
+      "year": "1964",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Darkest Minds",
+      "year": "2018",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Twilight Zone / Twilight Zone: The Movie",
+      "year": "1961 / 1983 / 2003",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Midwich Cuckoos",
+      "year": "2022",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Mortel",
+      "year": "2019–2021",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Eerie, Indiana",
+      "year": "1991",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Doctor Who",
+      "year": "2006",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Abigail",
+      "year": "2024",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "The Faculty",
+      "year": "1998",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Doctor Who",
+      "year": "2011",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Whispers",
+      "year": "2015",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Ssshhhh...Phir Koi Hai",
+      "year": "2009",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Naane Varuvean",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Munjya",
+      "year": "2024",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "One Missed Call",
+      "year": "2003",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Cathy’s Curse",
+      "year": "1977",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Tag-Along 2",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ring 0: Birthday",
+      "year": "2000",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Phone",
+      "year": "2002",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Bunshinsaba / Ouija Board",
+      "year": "2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "El libro de piedra / The Book of Stone",
+      "year": "1969",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Tag-Along",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Les Revenants / The Returned",
+      "year": "2012–2015",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Hasta el viento tiene miedo / Even the Wind Is Afraid",
+      "year": "1968",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "American Horror Story: Coven",
+      "year": "2014",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "year": "2002",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The X-Files",
+      "year": "1998",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Twilight Zone",
+      "year": "1985",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Veneno para las hadas / Poison for the Fairies",
+      "year": "1984",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Yu-Gi-Oh! Duel Monsters",
+      "year": "2000",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Naruto",
+      "year": "2002",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Avatar: The Last Airbender",
+      "year": "2007",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "My Hero Academia",
+      "year": "2021",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Danganronpa 3: The End of Hope’s Peak High School",
+      "year": "2016",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Death Note",
+      "year": "2006",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Charlotte",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "One Piece",
+      "year": "2014–2015",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Unborn",
+      "year": "1991",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Your Name / Kimi no Na wa",
+      "year": "2016",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Supernatural",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Charmed",
+      "year": "2002",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Angel",
+      "year": "2000",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Shelley",
+      "year": "2016",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Unborn but Forgotten",
+      "year": "2002",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Womb Ghosts",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ju-on: The Grudge 2",
+      "year": "2003",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ju-on: The Beginning of the End",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Mononoke",
+      "year": "2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Snow White: A Tale of Terror",
+      "year": "1997",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Wishing Box",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The StepMother",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Disenchanted",
+      "year": "2022",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Handmaid’s Tale",
+      "year": "2018",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Subliminal Seduction",
+      "year": "1996",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Black Magic",
+      "year": "1975",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Black Magic Part 2",
+      "year": "1976",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Evil Black Magic",
+      "year": "1992",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Eternal Evil of Asia",
+      "year": "1995",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Spell / Nam Man Prai",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Blood Spattered Bride",
+      "year": "1972",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Baba Yaga",
+      "year": "1973",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Intermezzo",
+      "year": "Year unverified",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Amor en custodia",
+      "year": "2005 onward",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Stargate SG-1",
+      "year": "1998",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Devil's Doorway",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "降魔的 / The Exorcist's Meter",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "種鬼 / Seeding of a Ghost",
+      "year": "1983",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kavach… Mahashivratri / Kavach 2",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dabbetü'l-Arz: Kıyamet",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Gece Gelen: Cin Bebek",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "地獄少女 二籠 / Hell Girl: Two Mirrors",
+      "year": "2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "蟲師 / Mushishi",
+      "year": "2006",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Alem-i Cin 4",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Anything for Jackson",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her",
+      "year": "c. 2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Petite Mort",
+      "year": "2014",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Maalaala Mo Kaya",
+      "year": "2012",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Genkaku Cool na Sensei ga Aheboteochi!",
+      "year": "2015",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Night Shift Nurses",
+      "year": "2000–06",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Anveshitha",
+      "year": "1997–99",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Aathma",
+      "year": "2019",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "12/12/12",
+      "year": "2012",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aakasha Ganga 2",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Adventures of Rocky and Bullwinkle",
+      "year": "2000",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Agents of S.H.I.E.L.D",
+      "year": "2013–2020",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Ali Baba: Ek Andaaz Andekha",
+      "year": "2022",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Amar en tiempos revueltos",
+      "year": "2010",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Angel o Demonio",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Baalveer Returns / Baalveer 3",
+      "year": "2019–",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Batman: Bad Blood",
+      "year": "2016",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Ben 10: Alien Swarm",
+      "year": "2009",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Bit",
+      "year": "2019",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Black Panther: Wakanda Forever",
+      "year": "2022",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Blood Drinkers",
+      "year": "1964",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Blood Vessel",
+      "year": "2019",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Chandralekha",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Chandrika",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Darinda",
+      "year": "1977",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Dark Asset",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dhilluku Dhuddu 2",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Divergent",
+      "year": "2014",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Dracula",
+      "year": "2006",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "El Señor de La Querencia",
+      "year": "2008",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Eureka",
+      "year": "2006–2012",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Flesh & Chips",
+      "year": "None",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Gate Of Hell",
+      "year": "None",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Geethanjali",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ghostbusters",
+      "year": "1986",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Guess What Happened to Count Dracula?",
+      "year": "1971",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Hero – Gayab Mode On",
+      "year": "2020–21",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "In Like Flint",
+      "year": "1967",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Kanchana 2",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Karvva",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kenneyville",
+      "year": "2011",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Loli's Luck",
+      "year": "2021",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Master Of Space And Time",
+      "year": "None",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Mind Benders",
+      "year": "1987",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Miss Muerte",
+      "year": "1966",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Mohini",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Olho No Olho",
+      "year": "1993–1994",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Possessed",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Power Rangers Ninja Steel",
+      "year": "None",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Prema Katha Chitram",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Pretty Little Liars",
+      "year": "2016–2017",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Rasathi Varum Naal",
+      "year": "1991",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Remote Control",
+      "year": "1988",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Rome Against Rome",
+      "year": "1964",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Shivalinga",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Sitter",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Sivalinga",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Special Train",
+      "year": "None",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Spies Strike Silently",
+      "year": "1966",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Tahalka",
+      "year": "1992",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Tales From The Crypt",
+      "year": "1989–1996",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "TekWar",
+      "year": "1994–1996",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Tesla Note",
+      "year": "2021",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Thirsting",
+      "year": "2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ultraman Dyna",
+      "year": "1997",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Ultraman Orb",
+      "year": "2018",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Virupaksha",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Wagas (Perfect)",
+      "year": "None",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Warriors of the Lost World",
+      "year": "1983",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Weaponized",
+      "year": "2016",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "A Lover's Trap",
+      "year": "Year unconfirmed",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Don't Turn Around, or You'll Be Sorry",
+      "year": "2000",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "ساحرة الجنوب / Saherat El Ganoub",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Creation of the Gods I: Kingdom of Storms",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Genji Monogatari: Sennen no Nazo",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Emmanuelle 2000: Emmanuelle's Intimate Encounters",
+      "year": "2000",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Emmanuelle Pie",
+      "year": "2003",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Emmanuelle in Paradise",
+      "year": "2000",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Vayanadan Thamban",
+      "year": "1978",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Moon Embracing the Sun",
+      "year": "2012",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Djinn",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Flash",
+      "year": "2021",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "What We Do in the Shadows",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Charmed",
+      "year": "2001",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Young and the Restless",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Eterna Magia",
+      "year": "2007",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Mr. Queen",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Creepy",
+      "year": "2016",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Go Princess Go",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Queen of Black Magic",
+      "year": "2019",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Banned from Broadcast: The Movie — Brainwashed",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "El Maddah 2",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Neel Kamal",
+      "year": "1968",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Paranormal Activity 2",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Burnt Offerings",
+      "year": "1976",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Supernatural",
+      "year": "2010–11",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Passions",
+      "year": "2007",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Nosferatu",
+      "year": "2024",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Plague of the Zombies",
+      "year": "1966",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "A Nightmare on Elm Street",
+      "year": "1984",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Exorcism of Emily Rose",
+      "year": "2005",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Suicide Squad",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Black Widow",
+      "year": "2021",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Blink Twice",
+      "year": "2024",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Puppet Masters",
+      "year": "1994",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Dark City",
+      "year": "1998",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Invasion",
+      "year": "2007",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Ella Enchanted",
+      "year": "2004",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Smile",
+      "year": "2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Days of Our Lives",
+      "year": "2021-2022",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Buffy the Vampire Slayer",
+      "year": "2001",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Buffy the Vampire Slayer",
+      "year": "2002",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Buffy the Vampire Slayer",
+      "year": "1998",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Vampire Diaries",
+      "year": "2009",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "True Blood",
+      "year": "2010",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "True Blood",
+      "year": "2013",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Geethanjali Malli Vachindi",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aaptharakshaka",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ratris Khel Chale 3",
+      "year": "2021",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Os Mutantes — Samira arc",
+      "year": "2008",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "SPEC",
+      "year": "2010",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Sailor Moon",
+      "year": "1996-1997 / 2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Chainsaw Man",
+      "year": "2022",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Suzzanna: Malam Jumat Kliwon",
+      "year": "1986 (remake 2023)",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Vampyr",
+      "year": "1932",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Blood and Roses",
+      "year": "1960",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "The Shiver of the Vampires",
+      "year": "1971",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Black Sunday",
+      "year": "1960",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Wurdulak",
+      "year": "1963",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Medium",
+      "year": "1985",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Dabbe 5: Zehr-i Cin",
+      "year": "2014",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Bride",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Al-Beit Al-Mal'oun",
+      "year": "1987",
+      "reason": "gaslighting, no hypnosis"
+    },
+    {
+      "title": "Al-Huroub min Al-Khanka",
+      "year": "1986",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Nneka the Pretty Serpent",
+      "year": "1994",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Mass Destruction",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Touq Al Banat",
+      "year": "2014",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Bible Black",
+      "year": "2001-2007",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Marnie",
+      "year": "1964",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Huwad",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Twisted Love",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Sosok Ketiga: Lintrik",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "A Midsummer Night's Dream",
+      "year": "1935",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Days of Our Lives — Marlena Evans (surrogate for Rex & Cassie; Stefano captivity + Andre DiMera brainwashing)",
+      "year": "1987–1991 storyline (revealed 2003); brainwashing arc 2003–04",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Art of the Devil / Khon len khong",
+      "year": "2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aashram",
+      "year": "2020–",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Jarann",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Nikita Roy",
+      "year": "2025",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Shaitani Ilaaka",
+      "year": "1990",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "NBC Dracula",
+      "year": "2013",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Blithe Spirit",
+      "year": "",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ezra",
+      "year": "2017",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Santo vs. las mujeres vampiro",
+      "year": "1962",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "The Princess Bride — miracle pill",
+      "year": "",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Enchanted",
+      "year": "2007",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Durgamati",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Le Déclic / The Click",
+      "year": "1985",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Patrick Still Lives / Patrick vive ancora",
+      "year": "1980",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Shrek 2",
+      "year": "2004",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Merlin",
+      "year": "2008–12",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Anastasia",
+      "year": "1997",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Captain Thunder",
+      "year": "2011",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "I Married a Witch",
+      "year": "1942",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Love Potion No. 9",
+      "year": "1992",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Satin Girl",
+      "year": "1923",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Ghost and Mrs. Muir",
+      "year": "1947",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Days of Our Lives — \"The Dragon\" storyline (Emma Donovan)",
+      "year": "1985",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Mom, don't sign! Dad is not dead!",
+      "year": "Date unverified",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Bird Box Barcelona",
+      "year": "2023",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Choujin Sentai Jetman",
+      "year": "1991",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Choujuu Sentai Liveman",
+      "year": "1988",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Choushinsei Flashman",
+      "year": "1986",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Don't Listen",
+      "year": "2020",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Eerie, Indiana: The Other Dimension",
+      "year": "1998",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Engine Sentai Go-Onger",
+      "year": "2008",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Faust",
+      "year": "2000",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Gray Matter (2018)",
+      "year": "2018",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Hikari Sentai Maskman",
+      "year": "1987",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Invasion of the Bee Girls",
+      "year": "1973",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Journey To The Unknown",
+      "year": "1968",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Juken Sentai Gekiranger",
+      "year": "2006",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kagaku Sentai Dynaman",
+      "year": "1983",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Kamen Rider Stronger",
+      "year": "1975",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Lightning Force",
+      "year": "1991–1992",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Mech-X4",
+      "year": "2016",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Mutant X",
+      "year": "2001–2004",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Re-Animator",
+      "year": "1985",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "SeaQuest DSV",
+      "year": "1993–1996",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Shuriken Sentai Ninninger",
+      "year": "2015",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Champions",
+      "year": "1968–1969",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Fuller Report",
+      "year": "1968",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Secret Adventures of Jules Verne (2000)",
+      "year": "2000",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Xena: Warrior Princess",
+      "year": "1995",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Zyuden Sentai Kyoryuger: Gaburincho of Music",
+      "year": "2013",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Kaunri Kanya",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Panchakshari",
+      "year": "2010",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Ekkadiki Pothavu Chinnavada",
+      "year": "2016",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Mummy's Kiss: 2nd Dynasty",
+      "year": "2006",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Neethane Enthan Ponvasantham",
+      "year": "2020–2022",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Mohi",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Kiranmala",
+      "year": "2014–2016",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Ave Kallu",
+      "year": "2023",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Divya Drishti",
+      "year": "2023 (YouTube upload; series 2019–20)",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Fear Files",
+      "year": "2014",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Nazar",
+      "year": "2023 (YouTube upload; series 2018–2020)",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Noyontara",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Raazz Mahal – Dakini Ka Rahasya",
+      "year": "2022–23",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Nagin",
+      "year": "2012",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Saubhagyavati Bhava: Niyam Aur Shartein Laagu",
+      "year": "2024",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Naagarjuna – Ek Yoddha",
+      "year": "2025 (YouTube upload)",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Jaadu Teri Nazar – Dayan Ka Mausam",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Tikuli – Suhagin Ya Abhagin",
+      "year": "2023",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Naagin 4",
+      "year": "2019–20",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Yehh Jadu Hai Jinn Ka",
+      "year": "2024 (YouTube upload; series 2019–20)",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Dark Realm — \"She's the One\"",
+      "year": "2000",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Avengers — \"Pandora\"",
+      "year": "1969",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Naagini",
+      "year": "2016–2020",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Pemikat Jiwa",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Pelet",
+      "year": "1987",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Cin “Aşk Büyüsü”",
+      "year": "2019",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Dr. Obsessive: Fall for Him or Lose Your Mind",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Wanita Perindu Surga 2 — Eps 43",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Sana Bir Sır Vereceğim",
+      "year": "2023",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Son of Sara",
+      "year": "2025",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Kısır Döngü",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Sihir Isteri",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Surrogate to Soulmate",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Surrogate",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "My Husband Made Me Carry His Mistress's Baby",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Pregnant by My Enemy's Dad",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Goody Goody",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Fetus",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Made for Love",
+      "year": "2021–2022",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Positively Yours (I Have a Baby)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Dukun Tampan Penjaga Hati",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Boshikoron (বশীকরণ)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Dracula (Dracula: A Love Tale)",
+      "year": "2025",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "The Vampire Prince's Bride",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Sheng Chong (盛宠)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Constable Kanakam",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Vampire Thrall's Revenge",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Nightborn",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Devil's Daughter (The Sect / La setta)",
+      "year": "1991",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Kiss of a Vampire",
+      "year": "2025",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Singardaan",
+      "year": "2019",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Implanted",
+      "year": "2021",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Mask of Love (ผีตาโขน)",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Xiangsi Cheng Gu (相思成蛊)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Voices of Our Mother",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Dragon King and His Unwanted Virgin Bride",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Lily's Ritual (El ritual de Lily)",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Recollection",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "My Royal Nemesis",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Possessed (ผีเข้า)",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Possession: Kerasukan",
+      "year": "2024",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Love Is the Monster",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Devil's Child",
+      "year": "1997",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Devil's Bride (Pengantin Setan)",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "That Alien, Sound",
+      "year": "2025",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Pauline",
+      "year": "2024",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Companion",
+      "year": "2025",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Fugue",
+      "year": "2011",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "A Woman Called Mother (Dia Bukan Ibu)",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Obsession",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Witchboard",
+      "year": "2025",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Hoba (The Vile)",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Ritual Black Nun",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Street Fighter",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Josie and the Pussycats",
+      "year": "2001",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Anatol",
+      "year": "1893",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Jane Annie",
+      "year": "1893",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Remothered: Broken Porcelain",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "StarCraft II: Nova Covert Ops",
+      "year": "2016",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Gifted: Graduation",
+      "year": "2020",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Torture Room",
+      "year": "2010",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Chōjin Sentai Jetman",
+      "year": "1991",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Blackwell Deception",
+      "year": "2011",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Love in the Time of Hydra",
+      "year": "2015",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "World of Warcraft: Warlords of Draenor",
+      "year": "2014",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Words Worth",
+      "year": "1993",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Yu-no",
+      "year": "1996",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Shinobi: Art of Vengeance",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Gravity Rush 2",
+      "year": "2017",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "StarCraft: Brood War",
+      "year": "1998",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Bride with White Hair 2",
+      "year": "1993",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Agents of Mayhem",
+      "year": "2017",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Trickster",
+      "year": "2016",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Push",
+      "year": "2009",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Throne of Elves",
+      "year": "2016",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Institute",
+      "year": "2017",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Aayirathil Oruvan",
+      "year": "2010",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Madlax",
+      "year": "2004",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Resident Evil 5",
+      "year": "2009",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Legend of Lemnear",
+      "year": "1987",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "RoboGeisha",
+      "year": "2009",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Nocturne",
+      "year": "1999",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Cat O'Nine Tails",
+      "year": "1927",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Alice: Madness Returns",
+      "year": "2011",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Leisure Suit Larry Goes Looking for Love",
+      "year": "1988",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Sam & Max Save the World",
+      "year": "2006",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Over Night",
+      "year": "1910",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Torment",
+      "year": "2013",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Killing Mary Sue",
+      "year": "2025",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Carmilla",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Tenchi Muyo! Ryo-Ohki",
+      "year": "1992",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Final Fantasy VI",
+      "year": "1994",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Of Human Action",
+      "year": "2009",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Keeper of Traken",
+      "year": "1981",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Combat Mecha Xabungle",
+      "year": "1982",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Tekken 2: Kazuya's Revenge",
+      "year": "2014",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Virtua Fighter 4",
+      "year": "2001",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Rumble Roses",
+      "year": "2004",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Zeta One",
+      "year": "1970",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The King of Fighters 2003",
+      "year": "2003",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Cat Shows Her Claws",
+      "year": "1960",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Street Fighter EX",
+      "year": "1996",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Vigilante 8",
+      "year": "1998",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Splatoon 2",
+      "year": "2017",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Mortal Kombat (2011 video game)",
+      "year": "2011",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Outlanders",
+      "year": "1986",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "It Conquered the World",
+      "year": "1956",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Battle Arena Toshinden",
+      "year": "1995",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Aux frontières du possible",
+      "year": "1971",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Argylle",
+      "year": "2024",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Fringe",
+      "year": "2008",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "King of the Lost World",
+      "year": "2005",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Alias",
+      "year": "2001",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Street Fighter: The Animated Series",
+      "year": "1995",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Tokusou Robo Janperson",
+      "year": "1993",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Kangoku Senkan: Hidou no Sennou Kaizou Koukai",
+      "year": "2007",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Kangoku Senkan 2: Yousai Toshi no Sennou Kaizou",
+      "year": "2010",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Kangoku Senkan 3: Nessa no Sennou Kouro",
+      "year": "2013",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Elite Onna Joushi o Saimin de Haramase Onaho ni Shita Erosugiru Kaisha Seikatsu",
+      "year": "2017",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Joushiki Kaihen! Bakunyuu Bosei Tomo Mama to Kozukuri Homestay!",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Ane Ane Double Saimin: Saimin Souchi de Kyonyuu Ane Futari o Netoru",
+      "year": "2016",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Ane Ane Double Saimin 2: Kyonyuu Onna Joushi Chikan, Kyonyuu Hitozuma Netori",
+      "year": "2017",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Saimin Datsujo 3: Subete ga Boku no Jiyuu ni Naru Hodo",
+      "year": "2022",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Saimin Eye Drops",
+      "year": "2016",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "In'en no Yu: Sandai no Okami-tachi to no Mikkou",
+      "year": "2014",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Daisaimin",
+      "year": "2013",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Kyonyuu Gunjin Shihai Saimin",
+      "year": "2021",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Kyonyuu Elf Oyako Saimin",
+      "year": "2018",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "VenusBlood -HYPNO-",
+      "year": "2014",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Kyuukon Saimin: Watashi, Zettai ni Uwaki Nante Shinai",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Torchwood: Sleeper",
+      "year": "2008",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Dark Phoenix Saga",
+      "year": "1980",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Fire Emblem: Genealogy of the Holy War",
+      "year": "1996",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Mother and Daughter Hypnotized — Comedy Hypnosis (Marc Savard)",
+      "year": "2011",
+      "reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series"
+    },
+    {
+      "title": "2 Teens and Mom Experience Hypnosis (Grounded Hypnosis)",
+      "year": "2018",
+      "reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series"
+    },
+    {
+      "title": "Mother Daughter Hypnotized on live TV — Rapid Induction Demonstration (Cara Institute)",
+      "year": "2014",
+      "reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series"
+    },
+    {
+      "title": "Mãe e filha hipnotizadas (Arilton Hipnose)",
+      "year": "2018",
+      "reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series"
+    },
+    {
+      "title": "Hipnotis anak dan ibu jadi joget (Andika Jerman)",
+      "year": "2022",
+      "reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series"
+    },
+    {
+      "title": "HIPNOSE: A mãe que esquece o filho! (Capota Hipnose)",
+      "year": "2016",
+      "reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series"
+    },
+    {
+      "title": "Hitozuma Saimin Counseling",
+      "year": "2018",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Difficult Bride",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "I Killed Him in My Sleep",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Twisted Yoga",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Al Amma",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "M3GAN 2.0",
+      "year": "2025",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "DreamQuil",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Big Girls Wanted: Escaping Pearadise",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Succubus to Hajimeru Koukando Kaihen (サキュバスと始める好感度改変)",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "To Catch a Stepfather",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Fever Cage",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Pregnant with the Devil's Child",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Heart That Lost Its Way",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Forced Vow: Prey of the Vampire King",
+      "year": "2026",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "A Widow Seduced",
+      "year": "2024",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "In the Lost Lands",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Mutter: The Diary of a Mother",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "人妻催眠 (Sinister)",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The 13th Wife: Escaping Polygamy",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Raptures",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Cyberpunk Romance",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Dumb Billionaire Heiress in Love: Part II",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Honey Bunch",
+      "year": "2025",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Cult Behind the Killer: The Andrea Yates Story",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Beyond Mamushi",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Sisters x Lovers",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "My Child Has My Doctor's Face",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Undercover Agent Sylviana's Pretend to Be Hypnotized is About to Be Discovered",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Latency",
+      "year": "2024",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Sirens",
+      "year": "2025",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Red Hourglass",
+      "year": "2024",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Black Ritual (Ritual Gaib: Nyai Randasura)",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Aniyome Saimin Appli Ochi (Aniyome 3D Anime Hybrid)",
+      "year": "2018 / 2026 remake",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Ochiru Yoru, Kowareru Hanayome ~Rinjin NTR Saimin~",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "To Corrupt a Wife ~Through the Power of Hypnosis…~ (Hitozuma Kairou)",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Black Mirror — \"Common People\" (S7E1)",
+      "year": "2025",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Sister Wives",
+      "year": "2024",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Self-Help",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Stay Within Me",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Deadly Marriage (致命婚姻)",
+      "year": "2025",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Mum, I'm Alien Pregnant",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Destroy My Cheating Billionaire Husband",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Where the Hell Is Anna?",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Birthrite",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Hypnosis Knight-Princess",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Surrogate Mother",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Deadly Surrogate",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Doctor Shin (닥터신)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Pendulum",
+      "year": "2027",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "催眠で妻を寝取らせたかっただけなのに (De Wo Rasetakattadakenanoni)",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "A Pregnant Widow",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "My Hypnotized Family",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "No Escape from the Vampire",
+      "year": "2026",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "La mala madre (Dreadful Mother)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Implant",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Implanted Desires",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "His Virgin Bride Carries a Vampire Baby",
+      "year": "2026",
+      "reason": "vampire thrall or mental domination, no hypnosis or trance"
+    },
+    {
+      "title": "Gondhal: Sacred Obsession",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "My XXL Wife Is a Mafia Boss (뚱보 아내는 조폭 마누라)",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Affection",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Take My Memory, Keep My Heart",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "A Doctor to Die For: The Sarah Harris Story",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Craving",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Guna Guna Istri Muda (Huyết ngải ái tình)",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Rose Hunter (玫瑰猎手)",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Lutrum Putrum (Siyah)",
+      "year": "2023",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Stealing the Princess's Skin: My Sorcerer Husband's Dark Revenge",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Fixation",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Soy tu mensaje",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Yiwa Datang (The Heart of Yiwha: Of Love & Vengeance)",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "My Boss Controls My Dreams: Use Me, Master",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Ma Xó (Maxo: Forbidden Ritual)",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "危险关系 (Dangerous Relationship)",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "结婚三个月，老公要和我分房睡 (Three Months into Our Marriage, My Husband Wants to Sleep in a Separate Room)",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Si tu penses bien",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Like at Home (Feels Like Home)",
+      "year": "2025",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Karma",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "El vientre del diablo",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Ghost Marriage",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "阴阳路惊魂",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Madu atau Racun",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Married to a Deity",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "The Scandal",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Kadhal Countdown",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Lali",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Heiress Awakens No Mercy Left",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Don's Wife Never Looks Back",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Shades",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Mi marido me robó la memoria",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "The Uninvited (Son-eomneun Nal)",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "The Leader",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Empress of Revenge: Marrying the Imperial Advisor as My Queen (复仇女帝：拐个国师做皇后)",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Rebrand",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Shackled",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Trago Seu Amor",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Nightborne",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "落魄魔女的二胎计划 (The Fallen Witch's Second-Child Plan)",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Al Diablo con mi Suegra (To Hell with My Mother-in-Law)",
+      "year": "",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Pati ki Chhichhori Girlfriend",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Red River (Sora wa Akai Kawa no Hotori) — Episode 18 \"Proof of Innocence\" (Gyuzel)",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Vasheekaran (PrimePlay)",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Jamai Raja",
+      "year": "2014",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Amita Ka Amit",
+      "year": "2013",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Vashikaran: Pyaar Ka Shraap",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Vashikaran – The Spell That Almost Ruined Her Life",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Bhabhi Aur Vashikaran",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Bhabhi Par Karwaya Pyaar Ka Vashikaran",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Vashikaran (ViVeK comedy short)",
+      "year": "2024",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Jhaad Phoonk (झाड़-फूंक)",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "ご近所の奥さん166人全員に催眠アプリみせてみた",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "両穴から白濁液…洗脳催眠で堕ちる人妻ヒルダ",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "I Can Hear My Fake Wife's Thoughts",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Star Trek: Voyager — \"Workforce\"",
+      "year": "2001",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "The Avengers — \"Return of the Cybernauts\"",
+      "year": "1967",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Doctor Who — \"The Armageddon Factor\"",
+      "year": "1979",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Blake's 7 — \"Animals\"",
+      "year": "1981",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Mass Effect",
+      "year": "2007",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Mass Effect 2: Arrival",
+      "year": "2011",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Gurren Lagann",
+      "year": "2007",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "Double Dragon Neon",
+      "year": "2012",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Abduction",
+      "year": "1975",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "Nashville — Season 6 (Darius cult arc)",
+      "year": "2018",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "The Avengers #200 (Marvel comic)",
+      "year": "1980",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Dewi Siluman Ular",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Fruit (Buah)",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Forbidden Fruits",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Gravidarum",
+      "year": "2026",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "CBS Radio Mystery Theater — \"The Dominant Personality\"",
+      "year": "1979",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "CBS Radio Mystery Theater — \"The Breaking Point\"",
+      "year": "1974",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Witchblade Annual #1 — \"If Looks Could Kill\"",
+      "year": "2009",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "被老公催眠99次后，他悔疯了 (After My Husband Hypnotized Me 99 Times, He Regretted It)",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "愛する妻を催眠術で強制的に寝取らせる (Hypnotizing My Beloved Wife Into Being Taken by Other Men)",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "愛する夫が催眠術で私に「貴方を愛することはありません」と言わせようとしている (My Beloved Husband Is Trying to Hypnotize Me Into Saying 'I Will Never Love You')",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Heart Burn (The 1st Freak House Trilogy, book 3)",
+      "year": "2013",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
+      "year": "2026",
+      "reason": "mind manipulation, no hypnosis"
+    },
+    {
+      "title": "隣の奥さんハ、もう催眠済ミ",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! (どうも、好きな人に惚れ薬を依頼された魔女です。) — Episode 6 \"The Witch and the Promised Love Potion\" (Rose)",
+      "year": "2026",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "妻の幸せの為にやれること",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "スマホ催眠アプリで、社内のカーストが逆転した件。",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "巨乳人妻寝取られ催眠 ～シェアハウスで管理人と妻が…… ～",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催眠マッサージ種付けおじさん～何も知らずに孕まされる清楚人妻～",
+      "year": "2022",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Revenge of the Zombies",
+      "year": "1943",
+      "reason": "ghost/spirit/demonic possession, no hypnosis"
+    },
+    {
+      "title": "Executive Assistant: Iris",
+      "year": "2009",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Sea Change (Karen White novel)",
+      "year": "2012",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催眠妊活ランドへようこそ ☆ ―知らない内に我が家が妊活オヤジたちの托卵テーマパークになっていた件―",
+      "year": "2022",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "ベビーカー産後処女ママ催●NTR キモ弱者男性専用肉便器化大成功！二人目托卵で離婚確定！?全部ノットリ上書きしちゃいましたSP",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "ヨガ教室の人妻ボインストラクターを催〇寝取り-気づかぬうちに托卵されてました-",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "「こんなん浮気になるわけないし」※ヤンママ天海姫子は催○中!",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "【催○不妊治療】100%妊娠デキる産婦人科",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "不妊に悩む美人若妻、催○種付け孕ませ治療",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "妊活人妻悪徳催○療法でご懐妊",
+      "year": "2022",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催○ 子作り代行サービス",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催●マッサージおじさん ～清楚人妻に種付け施術～",
+      "year": "2022",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "【NTR】中出し大好きキモおじ占い師に洗脳されて寝取られ孕まされた俺の美人妻",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催○術で新婚人妻マナカさんとエッチしよう",
+      "year": "2017",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "隣の新婚ホヤホヤの若妻を催○で夫と思わせ種付けする話",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "隣の爆乳若妻サイミン寝取りー子なし夫婦に種付け托卵する俺ー",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "【催○】となりに引っ越してきた清楚な新妻に、托卵志願させるまで",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "兄の結婚式を催○ジャック～兄嫁が妊娠したのは俺の子でした～",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "出張中に息子の嫁を催○アプリでワシの女にしちゃった件",
+      "year": "2022",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "区長に催○かけられて妊娠しちゃいました",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "孕ませレンタルワイフ種付け催○",
+      "year": "2023",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催●支配！妊娠した隣の人妻が再び支配されるまでの話",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催●支配！引っ越してきた隣の人妻がラブドールにされた話",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催●支配！巨乳保育士と上流階級の人妻を孕ませるまでの話",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "タワマンの勝ち組妻たちを催●アプリで書き換えて、全員オレの女にした話",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "【常識改変特化】学生時代に俺をいじめてたアイツがタワマン生活してたから、アイツの妻に俺の子を孕みたくなるよう書き換えて人生奪い取った話【寝取り無責任孕ませ】",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "夏の海で堕ちゆく人妻 ―白石結菜28歳、催○に溺れる休日―",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "突然ですがオレ好みのエロい人妻が歩いていたので催○かけてみた。",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "近所の人妻を催○寝取り",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "堅物な人妻に催○かけてエロ漫画風孕まセックス",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "会社のムカつく先輩(人妻)に催●をかけて無責任中出ししまくって孕ませた話",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "ムカつく女上司を催●で寝取って托卵した件",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催●支配された人妻すみれさん〜寝取られ妊娠記録〜",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "母性スイッチ-妻から女に変わる瞬間-",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "人妻改牢 〜旦那想いの人妻は催○で淫らな風俗嬢へ変わり果てる〜",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "即おち!〜\"city girls\"〜脈なし女子を即堕ち催○→新妻なっちゃん妊活中♪精子競争まけませんっ♪防衛失敗!敗北妊娠!完堕ち人妻NTR托卵♪",
+      "year": "2021",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "僕の犯した過ち～元人気アイドルの新妻に催○を掛けて寝取られプレイを楽しんだ結果の最悪の結末～",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "催○で寝取られる貞淑で淑女な人妻のNTRおまんこ",
+      "year": "2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "爆乳エルフ嫁と早漏くん ～催○寝取られ盗み見録～",
+      "year": "2019",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "สะกดจิต สะกิดชู้ (Hypnosis, Tempting an Affair)",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "親戚のおばさんが嫁を探せとうるさいので俺の嫁にした",
+      "year": "2020",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "シュタイン教授の催○調教研究室 (Professor Stein's Hypnosis Training Lab)",
+      "year": "2023–2024",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "The Perfect AI Wife",
+      "year": "2026",
+      "reason": "psychological manipulation or brainwashing, no hypnosis"
+    },
+    {
+      "title": "Gods Don't Give Gifts",
+      "year": "2026",
+      "reason": "technological or scientific mind control without hypnosis or trance"
+    },
+    {
+      "title": "FALLENMAGE Received: Hypnosis's Curse",
+      "year": "2026",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Mind-Control Talisman ~Strong and Beautiful Adventurers Meet Their End~",
+      "year": "2025",
+      "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)"
+    },
+    {
+      "title": "Love Spell",
+      "year": "2021",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Jaran Goyang",
+      "year": "2018",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "حين ينقلب السحر على الساحر",
+      "year": "2025",
+      "reason": "magical or spell control without hypnosis or trance"
+    },
+    {
+      "title": "Magpakailanman: \"Mag-asawa, Ginayuma\"",
+      "year": "2023",
+      "reason": "magical or spell control without hypnosis or trance"
+    }
+  ]
 }

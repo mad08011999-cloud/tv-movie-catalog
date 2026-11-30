@@ -1076,6 +1076,7 @@ def apply_exclusions(groups, exclusions):
             print(f"[sync] WARNING exclusion not applied: {entry}", file=sys.stderr)
         else:
             hit[0]["_excluded"] = True
+            hit[0]["_exclusion_reason"] = ex.get("reason", "")
             entry |= {"status": "applied", "_g": hit[0]}
         log.append(entry)
     return log
@@ -1234,7 +1235,7 @@ def build(parsed):
     groups = dedupe(records)
     # deterministic ordering: groups with full-catalog records by their first full record, then index-only
     groups.sort(key=lambda g: min((m["source_rank"], m["order"]) for m in g["members"]))
-    entries, rid_to_id, n_full = [], {}, 0
+    entries, deleted_entries, rid_to_id, n_full = [], [], {}, 0
     for g in groups:
         g["_has_full"] = any(m["kind"] == "full" for m in g["members"])
     merge_log = apply_merge_rules(groups, load_merge_rules())
@@ -1252,8 +1253,13 @@ def build(parsed):
         else:
             next_idx += 1; new_id = next_idx
         g["_id"] = new_id
-        if g.get("_absorbed_into") or g.get("_excluded"):
-            continue      # retired ID: this card was merged into another one by a merge rule, or excluded
+        if g.get("_absorbed_into"):
+            continue      # retired ID: this card was merged into another one by a merge rule
+        if g.get("_excluded"):
+            rec, primary = merge_group(g, new_id)
+            rec["removal_reason"] = g.get("_exclusion_reason") or ""
+            deleted_entries.append(rec)
+            continue      # left out of the main catalog and filters; ID is retired and does not shift
         rec, primary = merge_group(g, new_id)
         for rule in g.get("_rules", []):
             for k in ("title", "subtitle"):
@@ -1274,7 +1280,7 @@ def build(parsed):
                              "year": m["year"], **({"matched_by": g["via"][m["rid"]]} if m["rid"] in g["via"] else {})}
                             for m in sorted(g["members"], key=lambda m: (m["source_rank"], m["order"]))]})
     entries.sort(key=lambda e: e["id"])
-    by_id = {e["id"]: e for e in entries}
+    by_id = {e["id"]: e for e in entries + deleted_entries}
     for x in merge_log:
         if "_a" in x:
             kept = by_id[x["_a"]["_id"]]
@@ -1418,7 +1424,8 @@ def build(parsed):
     report["cross_source_groups"] = sum(1 for g in report["merged_groups"] if g["scope"] == "cross-source")
     report["index_only_records"] = sum(1 for e in entries if e["index_only"])
     report["local_only_records"] = sum(1 for e in entries if e["local_only"])
-    return data, report, full["css"]
+    report["deleted_count"] = len(deleted_entries)
+    return data, report, full["css"], deleted_entries
 
 
 # --------------------------------------------------------------------------- output
@@ -1463,6 +1470,126 @@ def dumps(obj):
 
 WATCH_LINKS = "sources/watch-links.json"
 WATCH_FIELDS = ("service", "url", "region", "channel", "note", "verified_via", "checked")
+
+
+
+DELETED_REASON_CATS = {
+    "ghost/spirit/demonic possession, no hypnosis": "possession-no-hypnosis",
+    "psychological manipulation or brainwashing, no hypnosis": "psych-no-hypnosis",
+    "gaslighting, no hypnosis": "gaslighting-no-hypnosis",
+    "magical or spell control without hypnosis or trance": "magic-no-hypnosis",
+    "technological or scientific mind control without hypnosis or trance": "tech-no-hypnosis",
+    "mind manipulation, no hypnosis": "mind-manipulation-no-hypnosis",
+    "vampire thrall or mental domination, no hypnosis or trance": "vampire-no-hypnosis",
+    "not a video work (game, manga, novel, comic, audio, play, or similar)": "not-video-work",
+    "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series": "live-stage-recording",
+}
+
+DELETED_REASON_LABELS = {
+    "possession-no-hypnosis": "Possession, no hypnosis",
+    "psych-no-hypnosis": "Psychological manipulation / brainwashing, no hypnosis",
+    "gaslighting-no-hypnosis": "Gaslighting, no hypnosis",
+    "magic-no-hypnosis": "Magical or spell control, no hypnosis or trance",
+    "tech-no-hypnosis": "Technological or scientific mind control, no hypnosis or trance",
+    "mind-manipulation-no-hypnosis": "Mind manipulation, no hypnosis",
+    "vampire-no-hypnosis": "Vampire thrall, no hypnosis or trance",
+    "not-video-work": "Not a video work",
+    "live-stage-recording": "Live / raw stage-show recording",
+    "other-removed": "Other removal",
+}
+
+
+def write_deleted_catalog(deleted_entries, out):
+    """Write deleted/data.json and deleted/catalog.js so the Deleted page lists excluded cards
+    (stable IDs, sources, and a short removal reason) without putting them in the main catalog."""
+    import datetime, collections
+    entries = sorted(deleted_entries, key=lambda e: e.get("id") or 0)
+    for e in entries:
+        reason = (e.get("removal_reason") or "").strip()
+        key = DELETED_REASON_CATS.get(reason)
+        if not key:
+            r = reason.lower()
+            if "gaslight" in r:
+                key = "gaslighting-no-hypnosis"
+            elif any(w in r for w in ("possess", "ghost", "spirit", "demon", "djinn", "exorc")):
+                key = "possession-no-hypnosis"
+            elif any(w in r for w in ("not a video", "game", "manga", "novel", "comic", "audio", "play")):
+                key = "not-video-work"
+            elif any(w in r for w in ("live/raw", "stage hypnosis", "magic show", "youtube recording")):
+                key = "live-stage-recording"
+            elif any(w in r for w in ("spell", "potion", "magic", "enchant", "charm")):
+                key = "magic-no-hypnosis"
+            elif any(w in r for w in ("chip", "implant", "technolog", "device", "scientific")):
+                key = "tech-no-hypnosis"
+            elif any(w in r for w in ("vampire", "thrall", "mesmerism")):
+                key = "vampire-no-hypnosis"
+            elif any(w in r for w in ("brainwash", "psycholog", "coerc", "cult", "deceiv", "manipulat")):
+                key = "psych-no-hypnosis"
+            elif any(w in r for w in ("mind manipulation", "no hypnosis")):
+                key = "mind-manipulation-no-hypnosis"
+            else:
+                key = "other-removed"
+        orig = list(e.get("categories") or [])
+        e["original_categories"] = orig
+        e["categories"] = [key] + [c for c in orig if c != key]
+    cc = collections.Counter(c for e in entries for c in e.get("categories") or [])
+    cats = []
+    for key, label in DELETED_REASON_LABELS.items():
+        if cc.get(key):
+            cats.append({"key": key, "label": label, "legend_label": label, "entry_count": cc[key]})
+    seen = {c["key"] for c in cats}
+    for key, n in cc.most_common():
+        if key not in seen:
+            cats.append({"key": key, "label": key, "legend_label": key, "entry_count": n})
+    fmt = collections.Counter(e.get("format") or "unknown" for e in entries)
+    FMT_KEY = lambda f: f if f else "unknown"
+    data = {
+        "generated": datetime.date.today().isoformat(),
+        "description": "Cards removed from the main hypnosis catalog because they are not actual hypnosis. IDs are kept and do not shift. These records are excluded on every sync so they do not return in the main list, counts, or filters.",
+        "entry_count": len(entries),
+        "categories": cats,
+        "formats": [{"key": FMT_KEY(f), "label": f"{f} ({n})"} for f, n in sorted(fmt.items(), key=lambda x: (-x[1], x[0]))],
+        "entries": entries,
+    }
+    dest = os.path.join(out, "deleted")
+    os.makedirs(dest, exist_ok=True)
+    write(os.path.join(dest, "data.json"), dumps(data))
+    def esc_html(s):
+        return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    sections = [dict(title=c["label"], category=c["key"], description="", notes=[], from_sources=["deleted"],
+                     groups=[dict(title="", notes=[], items=[dict(id=e["id"]) for e in entries if c["key"] in e["categories"]])])
+                for c in cats]
+    C = dict(
+        source=dict(
+            kicker="DELETED FROM THE HYPNOSIS CATALOG",
+            description=data["description"],
+            snapshot_label="Deleted-list snapshot: " + data["generated"],
+            snapshot_breakdowns=[dict(html=f"<b>{n}</b> {esc_html(f)}") for f, n in fmt.most_common()],
+            research_notes_html=(
+                "<details><summary>What this list is</summary><div class=\"note-body\">"
+                "<p>These cards were in the main hypnosis catalog but were removed because the plot is not actual "
+                "hypnosis or trance induction (for example: psychological manipulation, gaslighting, ghost or demonic "
+                "possession, a non-video work, or a live/raw recording of a stage hypnosis or magic show). "
+                "Each card keeps its original catalog ID and sources, and shows a short removal reason. "
+                "They are omitted from the main catalog, its counts and its filters, and they stay excluded on later syncs.</p>"
+                "</div></details>"
+            ),
+        ),
+        sources=[dict(id="deleted", label="Removed from the main catalog", kind="local",
+                      share_url="data.json", check=dict(raw_count=len(entries)), status="live")],
+        entry_count=len(entries),
+        categories=cats,
+        formats=data["formats"],
+        entries=entries,
+        sections=sections,
+        unplaced_entry_ids=[],
+    )
+    open(os.path.join(dest, "catalog.js"), "w", encoding="utf-8").write(
+        "window.CATALOG = " + dumps(C).rstrip("\n") + ";\n"
+        "window.CATALOG_UI = {episodes: \"Episodes\", married: \"Married\", kids_status: \"Had kids before\", "
+        "summary: \"Plot\"};\n"
+    )
+    log(f"wrote deleted/data.json ({len(entries)} excluded cards)")
 
 
 def apply_watch_links(data, out):
@@ -1583,8 +1710,9 @@ def main():
     for p in problems:
         log("WARNING", p)
 
-    data, report, css = build(parsed)
+    data, report, css, deleted_entries = build(parsed)
     apply_watch_links(data, out)
+    write_deleted_catalog(deleted_entries, out)
     log(f"raw_counts={data['raw_counts']} after_dedupe={data['entry_count']} "
         f"merged_groups={len(report['merged_groups'])} (within={report['within_source_groups']}, "
         f"cross={report['cross_source_groups']}) index_only={report['index_only_records']} "

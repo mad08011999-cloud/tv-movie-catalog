@@ -1,0 +1,1013 @@
+# Hypnosis catalog audit — 30 Nov 2026
+
+Reviewed every card in the main hypnosis catalog (4,047 cards). Cards that are not actual hypnosis or trance induction were moved to the Deleted list. IDs were kept and did not shift. Earlier curated exclusions (53 cards already out of the main list) are also shown on the Deleted page, for a Deleted-page total of 908.
+
+## Counts
+
+- Cards reviewed: 4,047
+- Moved to Deleted in this audit: 855
+- Borderline, kept in the main catalog: 124
+- New main catalog entry_count: 3192
+- Deleted page total (this audit + earlier exclusions): 908
+- Deleted page: https://mad08011999-cloud.github.io/tv-movie-catalog/deleted/
+
+## Moved to Deleted, by reason
+
+- 284: ghost/spirit/demonic possession, no hypnosis
+- 124: psychological manipulation or brainwashing, no hypnosis
+- 116: not a video work (game, manga, novel, comic, audio, play, or similar)
+- 108: mind manipulation, no hypnosis
+- 106: magical or spell control without hypnosis or trance
+- 93: technological or scientific mind control without hypnosis or trance
+- 17: vampire thrall or mental domination, no hypnosis or trance
+- 6: live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- 1: gaslighting, no hypnosis
+
+## Full list of cards moved in this audit (ID, title, year, reason)
+
+- #2 Our Man Flint (1966) — technological or scientific mind control without hypnosis or trance
+- #8 American Dad! (2007) — psychological manipulation or brainwashing, no hypnosis
+- #10 The Legend of Zelda (1989) — mind manipulation, no hypnosis
+- #12 Magiranger the Movie: Bride of Infershia (2005) — psychological manipulation or brainwashing, no hypnosis
+- #13 The Last: Naruto the Movie (2014) — psychological manipulation or brainwashing, no hypnosis
+- #14 Vampire Hunter D (1985) — vampire thrall or mental domination, no hypnosis or trance
+- #15 Jack and the Beanstalk (1974) — magical or spell control without hypnosis or trance
+- #16 Magical★Taruruto-kun (1992) — magical or spell control without hypnosis or trance
+- #17 The Adventures of Mini-Goddess (1998) — magical or spell control without hypnosis or trance
+- #22 King Arthur’s Disasters (2005) — magical or spell control without hypnosis or trance
+- #24 The Castle of Cagliostro (1979) — technological or scientific mind control without hypnosis or trance
+- #25 Jewelpet (2009) — magical or spell control without hypnosis or trance
+- #26 Your Highness (2011) — magical or spell control without hypnosis or trance
+- #27 Mighty Morphin Power Rangers (1994) — magical or spell control without hypnosis or trance
+- #33 The Thief of Bagdad (1940) — magical or spell control without hypnosis or trance
+- #40 The Stepford Wives (1975) — technological or scientific mind control without hypnosis or trance
+- #45 The Stepford Children (1987) — technological or scientific mind control without hypnosis or trance
+- #46 Batman: The Animated Series (1992) — technological or scientific mind control without hypnosis or trance
+- #48 Days of Our Lives (1998–99 / 2019–20) — technological or scientific mind control without hypnosis or trance
+- #50 The Stepford Wives (2004) — technological or scientific mind control without hypnosis or trance
+- #51 Dollhouse (2009–10) — mind manipulation, no hypnosis
+- #54 Scott Pilgrim vs. the World (2010) — technological or scientific mind control without hypnosis or trance
+- #57 Don't Worry Darling (2022) — technological or scientific mind control without hypnosis or trance
+- #62 El maleficio (1983–84) — magical or spell control without hypnosis or trance
+- #64 Desejos de Mulher (2002) — mind manipulation, no hypnosis
+- #65 Thunderbolt: Magun (2001) — psychological manipulation or brainwashing, no hypnosis
+- #68 Recalled (2021) — psychological manipulation or brainwashing, no hypnosis
+- #86 The Conjuring (2013) — ghost/spirit/demonic possession, no hypnosis
+- #87 Evil Dead Rise (2023) — ghost/spirit/demonic possession, no hypnosis
+- #89 Oculus (2013) — ghost/spirit/demonic possession, no hypnosis
+- #90 Hereditary (2018) — ghost/spirit/demonic possession, no hypnosis
+- #91 The Taking of Deborah Logan (2014) — ghost/spirit/demonic possession, no hypnosis
+- #92 The Devil Inside (2012) — ghost/spirit/demonic possession, no hypnosis
+- #93 The Forgotten (2004) — technological or scientific mind control without hypnosis or trance
+- #95 Buffy the Vampire Slayer (1999) — ghost/spirit/demonic possession, no hypnosis
+- #96 The 100 (2016) — technological or scientific mind control without hypnosis or trance
+- #97 The Haunting of Hill House (2018) — ghost/spirit/demonic possession, no hypnosis
+- #100 Household Demons (2020) — ghost/spirit/demonic possession, no hypnosis
+- #102 When Evil Lurks (2023) — ghost/spirit/demonic possession, no hypnosis
+- #103 Siccîn (2014) — ghost/spirit/demonic possession, no hypnosis
+- #104 Sijjin (2023) — ghost/spirit/demonic possession, no hypnosis
+- #105 Rosemary’s Baby (1968) — psychological manipulation or brainwashing, no hypnosis
+- #106 Incantation (2022) — magical or spell control without hypnosis or trance
+- #111 The Beldham (2024) — mind manipulation, no hypnosis
+- #143 Beyond the Door (1974) — psychological manipulation or brainwashing, no hypnosis
+- #145 Inseminoid (1981) — technological or scientific mind control without hypnosis or trance
+- #146 Devil Fetus (1983) — ghost/spirit/demonic possession, no hypnosis
+- #147 Baby Blood (1990) — psychological manipulation or brainwashing, no hypnosis
+- #149 Born (2007) — ghost/spirit/demonic possession, no hypnosis
+- #150 The Last Exorcism (2010) — ghost/spirit/demonic possession, no hypnosis
+- #152 Help (2010) — ghost/spirit/demonic possession, no hypnosis
+- #153 Lapachhapi (2017) — ghost/spirit/demonic possession, no hypnosis
+- #154 Chhorii (2021) — ghost/spirit/demonic possession, no hypnosis
+- #155 Sasural Simar Ka (2011–18) — ghost/spirit/demonic possession, no hypnosis
+- #156 The Devil Incarnate (2013) — ghost/spirit/demonic possession, no hypnosis
+- #159 Iblis dalam Kandungan (2022) — ghost/spirit/demonic possession, no hypnosis
+- #160 Malignant (2021) — mind manipulation, no hypnosis
+- #161 Exorcism in Utero (2023) — ghost/spirit/demonic possession, no hypnosis
+- #162 Abyzou: Taker of Children (2023) — ghost/spirit/demonic possession, no hypnosis
+- #163 Prevenge (2016–17) — mind manipulation, no hypnosis
+- #164 Rosemary's Baby (2014) — psychological manipulation or brainwashing, no hypnosis
+- #165 The First Omen (2024) — ghost/spirit/demonic possession, no hypnosis
+- #166 Devil's Due (2014) — ghost/spirit/demonic possession, no hypnosis
+- #167 Huesera: The Bone Woman (2022) — magical or spell control without hypnosis or trance
+- #169 Kuntilanak 3 (2022) — mind manipulation, no hypnosis
+- #171 False Positive (2021) — psychological manipulation or brainwashing, no hypnosis
+- #172 Deliver Us (2023) — mind manipulation, no hypnosis
+- #173 The Astronaut's Wife (1999) — ghost/spirit/demonic possession, no hypnosis
+- #174 The Tal (Year unverified) — ghost/spirit/demonic possession, no hypnosis
+- #175 Kabala (2025) — ghost/spirit/demonic possession, no hypnosis
+- #176 Anak ng Lagim (1988) — ghost/spirit/demonic possession, no hypnosis
+- #188 Guna-Guna Isteri Muda (1977) — magical or spell control without hypnosis or trance
+- #189 Sewu Dino (2023) — ghost/spirit/demonic possession, no hypnosis
+- #190 Guna-Guna Istri Muda (2024) — magical or spell control without hypnosis or trance
+- #191 Kitab Sijjin & Illiyyin (2025) — magical or spell control without hypnosis or trance
+- #192 Kavach… Kaali Shaktiyon Se (2016) — ghost/spirit/demonic possession, no hypnosis
+- #193 1920 (2008) — ghost/spirit/demonic possession, no hypnosis
+- #194 1920: Evil Returns (2012) — ghost/spirit/demonic possession, no hypnosis
+- #195 Raaz (2002) — ghost/spirit/demonic possession, no hypnosis
+- #196 Raaz Reboot (2016) — ghost/spirit/demonic possession, no hypnosis
+- #197 Alone (2015) — ghost/spirit/demonic possession, no hypnosis
+- #198 Arundhati (2009) — ghost/spirit/demonic possession, no hypnosis
+- #199 Mayamohini (2016) — ghost/spirit/demonic possession, no hypnosis
+- #200 Qayamat Ki Raat (2018–2019) — ghost/spirit/demonic possession, no hypnosis
+- #202 Uttaran (2008–2015) — ghost/spirit/demonic possession, no hypnosis
+- #203 Tantra (2018–2019) — magical or spell control without hypnosis or trance
+- #204 Vashikaranam (2026) — ghost/spirit/demonic possession, no hypnosis
+- #205 Chandramukhi (2005) — ghost/spirit/demonic possession, no hypnosis
+- #206 Manichitrathazhu (1993) — ghost/spirit/demonic possession, no hypnosis
+- #207 Apthamitra (2004) — ghost/spirit/demonic possession, no hypnosis
+- #208 Rajmohol (2005) — ghost/spirit/demonic possession, no hypnosis
+- #209 Bhool Bhulaiyaa (2007) — ghost/spirit/demonic possession, no hypnosis
+- #210 Nagavalli (2010) — ghost/spirit/demonic possession, no hypnosis
+- #213 CTRL (2024) — technological or scientific mind control without hypnosis or trance
+- #219 Bhaagamathie (2018) — ghost/spirit/demonic possession, no hypnosis
+- #222 Pilgrim Lovers / Gayuma (2011) — magical or spell control without hypnosis or trance
+- #223 Wish Ko Lang: "Gayuma" (2021) — magical or spell control without hypnosis or trance
+- #224 A Midsummer Night's Dream (1999) — magical or spell control without hypnosis or trance
+- #225 Apocalipse (2017–18) — ghost/spirit/demonic possession, no hypnosis
+- #245 Jessica Jones (2015) — mind manipulation, no hypnosis
+- #272 The Blood on Satan's Claw (1971) — ghost/spirit/demonic possession, no hypnosis
+- #274 The Exorcist (1973) — ghost/spirit/demonic possession, no hypnosis
+- #275 Lorna the Exorcist (1974) — ghost/spirit/demonic possession, no hypnosis
+- #276 To the Devil a Daughter (1976) — ghost/spirit/demonic possession, no hypnosis
+- #277 Suspiria (1977) — ghost/spirit/demonic possession, no hypnosis
+- #278 Suspiria (2018) — ghost/spirit/demonic possession, no hypnosis
+- #279 The Craft (1996) — ghost/spirit/demonic possession, no hypnosis
+- #281 The Gorgon (1964) — ghost/spirit/demonic possession, no hypnosis
+- #282 The Entity (1982) — ghost/spirit/demonic possession, no hypnosis
+- #283 The Babadook (2014) — ghost/spirit/demonic possession, no hypnosis
+- #284 The Skeleton Key (2005) — ghost/spirit/demonic possession, no hypnosis
+- #285 American Horror Story: Asylum (2012) — ghost/spirit/demonic possession, no hypnosis
+- #286 Penny Dreadful (2014) — ghost/spirit/demonic possession, no hypnosis
+- #287 Chilling Adventures of Sabrina (2018) — ghost/spirit/demonic possession, no hypnosis
+- #288 Passions (2000) — ghost/spirit/demonic possession, no hypnosis
+- #290 Stranger Things — "Dear Billy" (2022) — ghost/spirit/demonic possession, no hypnosis
+- #291 Fringe — "Unearthed" (2010) — ghost/spirit/demonic possession, no hypnosis
+- #293 Ashes of Love (2018) — ghost/spirit/demonic possession, no hypnosis
+- #294 Lisa (1978) — ghost/spirit/demonic possession, no hypnosis
+- #295 Veendum Lisa (1987) — ghost/spirit/demonic possession, no hypnosis
+- #296 Aakasha Ganga (1999) — ghost/spirit/demonic possession, no hypnosis
+- #297 Raat / Raatri (1992) — ghost/spirit/demonic possession, no hypnosis
+- #298 Phoonk (2008) — magical or spell control without hypnosis or trance
+- #299 Raksha (2008) — ghost/spirit/demonic possession, no hypnosis
+- #300 Bhoot (2003) — ghost/spirit/demonic possession, no hypnosis
+- #301 Aatma (2013) — ghost/spirit/demonic possession, no hypnosis
+- #302 Ragini MMS 2 (2014) — ghost/spirit/demonic possession, no hypnosis
+- #303 Mantra 2 (2015) — ghost/spirit/demonic possession, no hypnosis
+- #304 Aranmanai 2 (2016) — ghost/spirit/demonic possession, no hypnosis
+- #305 Dhilluku Dhuddu (2016) — ghost/spirit/demonic possession, no hypnosis
+- #306 Aval / Gruham (2017) — ghost/spirit/demonic possession, no hypnosis
+- #307 Masooda (2022) — ghost/spirit/demonic possession, no hypnosis
+- #308 Roohi (2021) — ghost/spirit/demonic possession, no hypnosis
+- #310 Divya Drishti (2019–20) — ghost/spirit/demonic possession, no hypnosis
+- #311 Yehh Jadu Hai Jinn Ka (2019–20) — ghost/spirit/demonic possession, no hypnosis
+- #312 Kaal Bhairav Rahasya (2019) — ghost/spirit/demonic possession, no hypnosis
+- #313 Daayan (2018–19) — ghost/spirit/demonic possession, no hypnosis
+- #315 The Priests (2015) — ghost/spirit/demonic possession, no hypnosis
+- #316 Revenant (2023) — ghost/spirit/demonic possession, no hypnosis
+- #317 Oh My Ghostess (2015) — ghost/spirit/demonic possession, no hypnosis
+- #318 The Guest (2018) — ghost/spirit/demonic possession, no hypnosis
+- #319 49 Days (2011) — ghost/spirit/demonic possession, no hypnosis
+- #320 Master's Sun (2013) — ghost/spirit/demonic possession, no hypnosis
+- #321 Memento Mori (1999) — ghost/spirit/demonic possession, no hypnosis
+- #322 The Medium (2021) — ghost/spirit/demonic possession, no hypnosis
+- #323 Buppah Rahtree (2003) — ghost/spirit/demonic possession, no hypnosis
+- #324 Shutter (2004) — ghost/spirit/demonic possession, no hypnosis
+- #325 The Killer Bride (2019) — ghost/spirit/demonic possession, no hypnosis
+- #326 Kambal, Karibal (2017–18) — ghost/spirit/demonic possession, no hypnosis
+- #327 Hanggang sa Dulo ng Buhay Ko (2019) — ghost/spirit/demonic possession, no hypnosis
+- #328 Clarita (2019) — ghost/spirit/demonic possession, no hypnosis
+- #330 Encantadia (2016) — ghost/spirit/demonic possession, no hypnosis
+- #331 Long Khong (2020) — ghost/spirit/demonic possession, no hypnosis
+- #332 Semum (2008) — ghost/spirit/demonic possession, no hypnosis
+- #333 Dabbe 4: Cin Çarpması (2013) — ghost/spirit/demonic possession, no hypnosis
+- #334 Büyü (2004) — ghost/spirit/demonic possession, no hypnosis
+- #335 Muhteşem Yüzyıl / Magnificent Century (2011–14) — ghost/spirit/demonic possession, no hypnosis
+- #336 The Blue Elephant 2 / El Feel El Azraq 2 (2019) — ghost/spirit/demonic possession, no hypnosis
+- #337 Warda (2014) — ghost/spirit/demonic possession, no hypnosis
+- #338 La Chacala (1997) — ghost/spirit/demonic possession, no hypnosis
+- #339 El Habitante (2017) — ghost/spirit/demonic possession, no hypnosis
+- #340 Karishika (1996 / 1998 (sources vary)) — ghost/spirit/demonic possession, no hypnosis
+- #341 Veerana (1988) — ghost/spirit/demonic possession, no hypnosis
+- #342 Raaz 3 (2012) — psychological manipulation or brainwashing, no hypnosis
+- #344 Tantra (2024) — psychological manipulation or brainwashing, no hypnosis
+- #345 Kataka (2017) — magical or spell control without hypnosis or trance
+- #347 Invaders from Mars (1953) — technological or scientific mind control without hypnosis or trance
+- #348 Invasion of the Body Snatchers (1956) — technological or scientific mind control without hypnosis or trance
+- #349 Invasion of the Body Snatchers (1978) — technological or scientific mind control without hypnosis or trance
+- #351 Quatermass and the Pit (1967) — technological or scientific mind control without hypnosis or trance
+- #352 The Outer Limits — "Corpus Earthling" (1963) — ghost/spirit/demonic possession, no hypnosis
+- #353 Star Trek — "Plato's Stepchildren" (1968) — psychological manipulation or brainwashing, no hypnosis
+- #358 Doctor Who — "Kinda" (1982) — ghost/spirit/demonic possession, no hypnosis
+- #359 Star Trek V: The Final Frontier (1989) — technological or scientific mind control without hypnosis or trance
+- #360 Star Trek: The Next Generation — "The Game" (1991) — technological or scientific mind control without hypnosis or trance
+- #361 The X-Files (1993–2000) — technological or scientific mind control without hypnosis or trance
+- #363 Torchwood — "Day One" (2006) — technological or scientific mind control without hypnosis or trance
+- #364 The Tommyknockers (1993) — technological or scientific mind control without hypnosis or trance
+- #365 Days of Our Lives (1999–2000; 2019–20) — technological or scientific mind control without hypnosis or trance
+- #366 Battlestar Galactica (2004) — technological or scientific mind control without hypnosis or trance
+- #367 The 100 (2014) — technological or scientific mind control without hypnosis or trance
+- #368 Westworld (2016) — technological or scientific mind control without hypnosis or trance
+- #369 Orphan Black (2013) — psychological manipulation or brainwashing, no hypnosis
+- #370 Black Mirror (2011–) — mind manipulation, no hypnosis
+- #371 Inception (2010) — technological or scientific mind control without hypnosis or trance
+- #372 Eternal Sunshine of the Spotless Mind (2004) — technological or scientific mind control without hypnosis or trance
+- #373 eXistenZ (1999) — technological or scientific mind control without hypnosis or trance
+- #374 Ex Machina (2014) — psychological manipulation or brainwashing, no hypnosis
+- #375 Firestarter (1984) — psychological manipulation or brainwashing, no hypnosis
+- #376 Dreamscape (1984) — technological or scientific mind control without hypnosis or trance
+- #377 The Cell (2000) — technological or scientific mind control without hypnosis or trance
+- #378 Neon Genesis Evangelion (1995–96) — technological or scientific mind control without hypnosis or trance
+- #380 Midsommar (2019) — psychological manipulation or brainwashing, no hypnosis
+- #381 The Stand (1994) — technological or scientific mind control without hypnosis or trance
+- #382 Charmed — "Wicca Envy" (1999) — psychological manipulation or brainwashing, no hypnosis
+- #383 The Vampire Diaries — "After School Special" (2013) — psychological manipulation or brainwashing, no hypnosis
+- #384 Once Upon a Time — "Shattered Sight" (2014) — psychological manipulation or brainwashing, no hypnosis
+- #386 Melrose Place (1994) — psychological manipulation or brainwashing, no hypnosis
+- #395 My Favorite Martian — "Humbug, Mrs. Brown" (1965) — magical or spell control without hypnosis or trance
+- #397 Bewitched — "The Corsican Cousins" (1970) — magical or spell control without hypnosis or trance
+- #398 Legend (1985) — magical or spell control without hypnosis or trance
+- #400 The Witches of Eastwick (1987) — magical or spell control without hypnosis or trance
+- #403 Aranmanai (2014) — ghost/spirit/demonic possession, no hypnosis
+- #404 Anamika (2012–13) — ghost/spirit/demonic possession, no hypnosis
+- #409 Ankahee Dastaan – Nazar special episode (2021) — mind manipulation, no hypnosis
+- #410 Shock (2004) — ghost/spirit/demonic possession, no hypnosis
+- #411 Bhoot – Part One: The Haunted Ship (2020) — ghost/spirit/demonic possession, no hypnosis
+- #412 Bhool Bhulaiyaa 3 (2024) — ghost/spirit/demonic possession, no hypnosis
+- #413 Chandramukhi 2 (2023) — ghost/spirit/demonic possession, no hypnosis
+- #414 Aptharakshaka (2010) — ghost/spirit/demonic possession, no hypnosis
+- #415 Dybbuk (2021) — ghost/spirit/demonic possession, no hypnosis
+- #416 Devi / Abhinetri / Tutak Tutak Tutiya (2016) — ghost/spirit/demonic possession, no hypnosis
+- #418 Vish (2019) — mind manipulation, no hypnosis
+- #419 Pishachini (2022) — mind manipulation, no hypnosis
+- #420 Yeh Vaada Raha (2015–17) — technological or scientific mind control without hypnosis or trance
+- #450 Yeh Hai Mohabbatein (2017) — mind manipulation, no hypnosis
+- #480 Back from the Dead (1957) — ghost/spirit/demonic possession, no hypnosis
+- #481 The Tomb of Ligeia (1964) — ghost/spirit/demonic possession, no hypnosis
+- #482 The Tomb (2009 (some sources: 2008)) — ghost/spirit/demonic possession, no hypnosis
+- #483 She Waits (1972) — ghost/spirit/demonic possession, no hypnosis
+- #484 Second Show (2022) — ghost/spirit/demonic possession, no hypnosis
+- #485 What Lies Beneath (2000) — ghost/spirit/demonic possession, no hypnosis
+- #486 The Matrimony (2007) — ghost/spirit/demonic possession, no hypnosis
+- #487 Aayiram Jenmangal (1978) — ghost/spirit/demonic possession, no hypnosis
+- #489 Bandish (2019) — magical or spell control without hypnosis or trance
+- #490 Maléfices (1962) — ghost/spirit/demonic possession, no hypnosis
+- #491 Segunda Mano (2011) — ghost/spirit/demonic possession, no hypnosis
+- #493 Dalaw (2010) — ghost/spirit/demonic possession, no hypnosis
+- #494 Khurafat: Perjanjian Syaitan (2011) — ghost/spirit/demonic possession, no hypnosis
+- #495 Why the Cuckoo Cries (1967) — ghost/spirit/demonic possession, no hypnosis
+- #496 El espejo de la bruja (1960 (some sources: 1962)) — ghost/spirit/demonic possession, no hypnosis
+- #497 Jao Ban Jao Ruean (2016) — ghost/spirit/demonic possession, no hypnosis
+- #498 Yakshagaanam (1976) — ghost/spirit/demonic possession, no hypnosis
+- #499 Devude Gelichadu (1976) — ghost/spirit/demonic possession, no hypnosis
+- #502 The Innocents / De uskyldige (2021) — ghost/spirit/demonic possession, no hypnosis
+- #503 Village of the Damned (1995) — technological or scientific mind control without hypnosis or trance
+- #504 Children of the Damned (1964) — psychological manipulation or brainwashing, no hypnosis
+- #505 The Darkest Minds (2018) — technological or scientific mind control without hypnosis or trance
+- #506 The Twilight Zone / Twilight Zone: The Movie (1961 / 1983 / 2003) — psychological manipulation or brainwashing, no hypnosis
+- #507 The Midwich Cuckoos (2022) — technological or scientific mind control without hypnosis or trance
+- #508 Mortel (2019–2021) — psychological manipulation or brainwashing, no hypnosis
+- #509 Eerie, Indiana (1991) — technological or scientific mind control without hypnosis or trance
+- #510 Doctor Who (2006) — ghost/spirit/demonic possession, no hypnosis
+- #511 Abigail (2024) — vampire thrall or mental domination, no hypnosis or trance
+- #512 The Faculty (1998) — psychological manipulation or brainwashing, no hypnosis
+- #513 Doctor Who (2011) — technological or scientific mind control without hypnosis or trance
+- #514 The Whispers (2015) — psychological manipulation or brainwashing, no hypnosis
+- #515 Ssshhhh...Phir Koi Hai (2009) — ghost/spirit/demonic possession, no hypnosis
+- #516 Naane Varuvean (2022) — ghost/spirit/demonic possession, no hypnosis
+- #517 Munjya (2024) — ghost/spirit/demonic possession, no hypnosis
+- #518 One Missed Call (2003) — ghost/spirit/demonic possession, no hypnosis
+- #519 Cathy’s Curse (1977) — ghost/spirit/demonic possession, no hypnosis
+- #520 The Tag-Along 2 (2017) — ghost/spirit/demonic possession, no hypnosis
+- #521 Ring 0: Birthday (2000) — ghost/spirit/demonic possession, no hypnosis
+- #522 Phone (2002) — ghost/spirit/demonic possession, no hypnosis
+- #523 Bunshinsaba / Ouija Board (2004) — ghost/spirit/demonic possession, no hypnosis
+- #524 El libro de piedra / The Book of Stone (1969) — psychological manipulation or brainwashing, no hypnosis
+- #525 The Tag-Along (2015) — ghost/spirit/demonic possession, no hypnosis
+- #526 Les Revenants / The Returned (2012–2015) — technological or scientific mind control without hypnosis or trance
+- #527 Hasta el viento tiene miedo / Even the Wind Is Afraid (1968) — ghost/spirit/demonic possession, no hypnosis
+- #528 American Horror Story: Coven (2014) — magical or spell control without hypnosis or trance
+- #529 Harry Potter and the Chamber of Secrets (2002) — ghost/spirit/demonic possession, no hypnosis
+- #530 The X-Files (1998) — ghost/spirit/demonic possession, no hypnosis
+- #531 The Twilight Zone (1985) — magical or spell control without hypnosis or trance
+- #532 Veneno para las hadas / Poison for the Fairies (1984) — psychological manipulation or brainwashing, no hypnosis
+- #533 Yu-Gi-Oh! Duel Monsters (2000) — mind manipulation, no hypnosis
+- #534 Naruto (2002) — ghost/spirit/demonic possession, no hypnosis
+- #535 Avatar: The Last Airbender (2007) — mind manipulation, no hypnosis
+- #536 My Hero Academia (2021) — psychological manipulation or brainwashing, no hypnosis
+- #537 Danganronpa 3: The End of Hope’s Peak High School (2016) — psychological manipulation or brainwashing, no hypnosis
+- #538 Death Note (2006) — mind manipulation, no hypnosis
+- #539 Charlotte (2015) — ghost/spirit/demonic possession, no hypnosis
+- #540 One Piece (2014–2015) — mind manipulation, no hypnosis
+- #541 The Unborn (1991) — mind manipulation, no hypnosis
+- #542 Your Name / Kimi no Na wa (2016) — mind manipulation, no hypnosis
+- #545 Supernatural (2013) — ghost/spirit/demonic possession, no hypnosis
+- #546 Charmed (2002) — ghost/spirit/demonic possession, no hypnosis
+- #547 Angel (2000) — ghost/spirit/demonic possession, no hypnosis
+- #548 Shelley (2016) — mind manipulation, no hypnosis
+- #549 Unborn but Forgotten (2002) — ghost/spirit/demonic possession, no hypnosis
+- #550 Womb Ghosts (2010) — ghost/spirit/demonic possession, no hypnosis
+- #551 Ju-on: The Grudge 2 (2003) — ghost/spirit/demonic possession, no hypnosis
+- #552 Ju-on: The Beginning of the End (2014) — ghost/spirit/demonic possession, no hypnosis
+- #553 Mononoke (2007) — ghost/spirit/demonic possession, no hypnosis
+- #568 Snow White: A Tale of Terror (1997) — ghost/spirit/demonic possession, no hypnosis
+- #569 The Wishing Box (2011) — ghost/spirit/demonic possession, no hypnosis
+- #570 The StepMother (2011) — ghost/spirit/demonic possession, no hypnosis
+- #571 Disenchanted (2022) — magical or spell control without hypnosis or trance
+- #580 The Handmaid’s Tale (2018) — mind manipulation, no hypnosis
+- #727 Subliminal Seduction (1996) — technological or scientific mind control without hypnosis or trance
+- #736 Black Magic (1975) — magical or spell control without hypnosis or trance
+- #737 Black Magic Part 2 (1976) — magical or spell control without hypnosis or trance
+- #738 Evil Black Magic (1992) — magical or spell control without hypnosis or trance
+- #739 The Eternal Evil of Asia (1995) — psychological manipulation or brainwashing, no hypnosis
+- #740 Spell / Nam Man Prai (2014) — ghost/spirit/demonic possession, no hypnosis
+- #747 The Blood Spattered Bride (1972) — magical or spell control without hypnosis or trance
+- #749 Baba Yaga (1973) — magical or spell control without hypnosis or trance
+- #764 Intermezzo (Year unverified) — psychological manipulation or brainwashing, no hypnosis
+- #795 Amor en custodia (2005 onward) — mind manipulation, no hypnosis
+- #798 Stargate SG-1 (1998) — ghost/spirit/demonic possession, no hypnosis
+- #800 The Devil's Doorway (2018) — ghost/spirit/demonic possession, no hypnosis
+- #801 降魔的 / The Exorcist's Meter (2017) — ghost/spirit/demonic possession, no hypnosis
+- #802 種鬼 / Seeding of a Ghost (1983) — ghost/spirit/demonic possession, no hypnosis
+- #803 Kavach… Mahashivratri / Kavach 2 (2019) — ghost/spirit/demonic possession, no hypnosis
+- #804 Dabbetü'l-Arz: Kıyamet (2023) — ghost/spirit/demonic possession, no hypnosis
+- #805 Gece Gelen: Cin Bebek (2020) — ghost/spirit/demonic possession, no hypnosis
+- #806 地獄少女 二籠 / Hell Girl: Two Mirrors (2007) — ghost/spirit/demonic possession, no hypnosis
+- #807 蟲師 / Mushishi (2006) — mind manipulation, no hypnosis
+- #809 Alem-i Cin 4 (2023) — ghost/spirit/demonic possession, no hypnosis
+- #810 Anything for Jackson (2020) — ghost/spirit/demonic possession, no hypnosis
+- #813 She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her (c. 2026) — ghost/spirit/demonic possession, no hypnosis
+- #814 Petite Mort (2014) — mind manipulation, no hypnosis
+- #815 Maalaala Mo Kaya (2012) — magical or spell control without hypnosis or trance
+- #848 Genkaku Cool na Sensei ga Aheboteochi! (2015) — psychological manipulation or brainwashing, no hypnosis
+- #849 Night Shift Nurses (2000–06) — technological or scientific mind control without hypnosis or trance
+- #850 Anveshitha (1997–99) — psychological manipulation or brainwashing, no hypnosis
+- #851 Aathma (2019) — mind manipulation, no hypnosis
+- #855 12/12/12 (2012) — ghost/spirit/demonic possession, no hypnosis
+- #867 Aakasha Ganga 2 (2019) — ghost/spirit/demonic possession, no hypnosis
+- #875 The Adventures of Rocky and Bullwinkle (2000) — technological or scientific mind control without hypnosis or trance
+- #883 Agents of S.H.I.E.L.D (2013–2020) — magical or spell control without hypnosis or trance
+- #891 Ali Baba: Ek Andaaz Andekha (2022) — magical or spell control without hypnosis or trance
+- #904 Amar en tiempos revueltos (2010) — mind manipulation, no hypnosis
+- #915 Angel o Demonio (2011) — ghost/spirit/demonic possession, no hypnosis
+- #942 Baalveer Returns / Baalveer 3 (2019–) — magical or spell control without hypnosis or trance
+- #954 Batman: Bad Blood (2016) — mind manipulation, no hypnosis
+- #965 Ben 10: Alien Swarm (2009) — mind manipulation, no hypnosis
+- #982 Bit (2019) — vampire thrall or mental domination, no hypnosis or trance
+- #984 Black Panther: Wakanda Forever (2022) — mind manipulation, no hypnosis
+- #989 The Blood Drinkers (1964) — technological or scientific mind control without hypnosis or trance
+- #996 Blood Vessel (2019) — vampire thrall or mental domination, no hypnosis or trance
+- #1035 Chandralekha (2014) — ghost/spirit/demonic possession, no hypnosis
+- #1036 Chandrika (2015) — ghost/spirit/demonic possession, no hypnosis
+- #1096 Darinda (1977) — magical or spell control without hypnosis or trance
+- #1098 Dark Asset (2023) — ghost/spirit/demonic possession, no hypnosis
+- #1130 Dhilluku Dhuddu 2 (2019) — ghost/spirit/demonic possession, no hypnosis
+- #1140 Divergent (2014) — mind manipulation, no hypnosis
+- #1156 Dracula (2006) — technological or scientific mind control without hypnosis or trance
+- #1193 El Señor de La Querencia (2008) — mind manipulation, no hypnosis
+- #1208 Eureka (2006–2012) — technological or scientific mind control without hypnosis or trance
+- #1234 Flesh & Chips (None) — technological or scientific mind control without hypnosis or trance
+- #1267 The Gate Of Hell (None) — technological or scientific mind control without hypnosis or trance
+- #1268 Geethanjali (2015) — ghost/spirit/demonic possession, no hypnosis
+- #1279 Ghostbusters (1986) — ghost/spirit/demonic possession, no hypnosis
+- #1300 Guess What Happened to Count Dracula? (1971) — vampire thrall or mental domination, no hypnosis or trance
+- #1326 Hero – Gayab Mode On (2020–21) — technological or scientific mind control without hypnosis or trance
+- #1361 In Like Flint (1967) — mind manipulation, no hypnosis
+- #1411 Kanchana 2 (2015) — ghost/spirit/demonic possession, no hypnosis
+- #1413 Karvva (2016) — ghost/spirit/demonic possession, no hypnosis
+- #1417 Kenneyville (2011) — technological or scientific mind control without hypnosis or trance
+- #1478 Loli's Luck (2021) — mind manipulation, no hypnosis
+- #1523 The Master Of Space And Time (None) — technological or scientific mind control without hypnosis or trance
+- #1539 Mind Benders (1987) — technological or scientific mind control without hypnosis or trance
+- #1547 Miss Muerte (1966) — mind manipulation, no hypnosis
+- #1551 Mohini (2018) — ghost/spirit/demonic possession, no hypnosis
+- #1621 Olho No Olho (1993–1994) — psychological manipulation or brainwashing, no hypnosis
+- #1663 The Possessed (2015) — ghost/spirit/demonic possession, no hypnosis
+- #1666 Power Rangers Ninja Steel (None) — mind manipulation, no hypnosis
+- #1668 Prema Katha Chitram (2013) — ghost/spirit/demonic possession, no hypnosis
+- #1670 Pretty Little Liars (2016–2017) — psychological manipulation or brainwashing, no hypnosis
+- #1689 Rasathi Varum Naal (1991) — ghost/spirit/demonic possession, no hypnosis
+- #1701 Remote Control (1988) — mind manipulation, no hypnosis
+- #1711 Rome Against Rome (1964) — magical or spell control without hypnosis or trance
+- #1762 Shivalinga (2016) — ghost/spirit/demonic possession, no hypnosis
+- #1783 The Sitter (2017) — ghost/spirit/demonic possession, no hypnosis
+- #1784 Sivalinga (2017) — ghost/spirit/demonic possession, no hypnosis
+- #1803 Special Train (None) — mind manipulation, no hypnosis
+- #1804 Spies Strike Silently (1966) — mind manipulation, no hypnosis
+- #1841 Tahalka (1992) — technological or scientific mind control without hypnosis or trance
+- #1843 Tales From The Crypt (1989–1996) — magical or spell control without hypnosis or trance
+- #1853 TekWar (1994–1996) — technological or scientific mind control without hypnosis or trance
+- #1861 Tesla Note (2021) — mind manipulation, no hypnosis
+- #1867 The Thirsting (2007) — ghost/spirit/demonic possession, no hypnosis
+- #1891 Ultraman Dyna (1997) — mind manipulation, no hypnosis
+- #1892 Ultraman Orb (2018) — mind manipulation, no hypnosis
+- #1925 Virupaksha (2023) — ghost/spirit/demonic possession, no hypnosis
+- #1928 Wagas (Perfect) (None) — magical or spell control without hypnosis or trance
+- #1933 Warriors of the Lost World (1983) — mind manipulation, no hypnosis
+- #1937 Weaponized (2016) — mind manipulation, no hypnosis
+- #1972 A Lover's Trap (Year unconfirmed) — mind manipulation, no hypnosis
+- #2017 Don't Turn Around, or You'll Be Sorry (2000) — ghost/spirit/demonic possession, no hypnosis
+- #2022 ساحرة الجنوب / Saherat El Ganoub (2015) — ghost/spirit/demonic possession, no hypnosis
+- #2023 Creation of the Gods I: Kingdom of Storms (2023) — ghost/spirit/demonic possession, no hypnosis
+- #2024 Genji Monogatari: Sennen no Nazo (2011) — ghost/spirit/demonic possession, no hypnosis
+- #2026 Emmanuelle 2000: Emmanuelle's Intimate Encounters (2000) — technological or scientific mind control without hypnosis or trance
+- #2035 Emmanuelle Pie (2003) — mind manipulation, no hypnosis
+- #2036 Emmanuelle in Paradise (2000) — technological or scientific mind control without hypnosis or trance
+- #2037 Vayanadan Thamban (1978) — psychological manipulation or brainwashing, no hypnosis
+- #2038 Dune: Part Two (2024) — mind manipulation, no hypnosis
+- #2039 Moon Embracing the Sun (2012) — magical or spell control without hypnosis or trance
+- #2133 Djinn (2013) — ghost/spirit/demonic possession, no hypnosis
+- #2151 The Flash (2021) — mind manipulation, no hypnosis
+- #2152 What We Do in the Shadows (2022) — ghost/spirit/demonic possession, no hypnosis
+- #2155 Charmed (2001) — psychological manipulation or brainwashing, no hypnosis
+- #2156 The Young and the Restless (2014) — psychological manipulation or brainwashing, no hypnosis
+- #2157 Eterna Magia (2007) — magical or spell control without hypnosis or trance
+- #2163 Mr. Queen (2020) — ghost/spirit/demonic possession, no hypnosis
+- #2164 Creepy (2016) — psychological manipulation or brainwashing, no hypnosis
+- #2165 Go Princess Go (2015) — ghost/spirit/demonic possession, no hypnosis
+- #2166 The Queen of Black Magic (2019) — ghost/spirit/demonic possession, no hypnosis
+- #2167 Banned from Broadcast: The Movie — Brainwashed (2014) — psychological manipulation or brainwashing, no hypnosis
+- #2169 El Maddah 2 (2022) — ghost/spirit/demonic possession, no hypnosis
+- #2170 Neel Kamal (1968) — ghost/spirit/demonic possession, no hypnosis
+- #2171 Paranormal Activity 2 (2010) — ghost/spirit/demonic possession, no hypnosis
+- #2172 Burnt Offerings (1976) — ghost/spirit/demonic possession, no hypnosis
+- #2173 Supernatural (2010–11) — ghost/spirit/demonic possession, no hypnosis
+- #2174 Passions (2007) — technological or scientific mind control without hypnosis or trance
+- #2176 Nosferatu (2024) — technological or scientific mind control without hypnosis or trance
+- #2177 The Plague of the Zombies (1966) — mind manipulation, no hypnosis
+- #2178 A Nightmare on Elm Street (1984) — technological or scientific mind control without hypnosis or trance
+- #2179 The Exorcism of Emily Rose (2005) — ghost/spirit/demonic possession, no hypnosis
+- #2180 Suicide Squad (2016) — ghost/spirit/demonic possession, no hypnosis
+- #2181 Black Widow (2021) — technological or scientific mind control without hypnosis or trance
+- #2182 Blink Twice (2024) — technological or scientific mind control without hypnosis or trance
+- #2183 The Puppet Masters (1994) — technological or scientific mind control without hypnosis or trance
+- #2184 Dark City (1998) — technological or scientific mind control without hypnosis or trance
+- #2185 The Invasion (2007) — technological or scientific mind control without hypnosis or trance
+- #2186 Ella Enchanted (2004) — magical or spell control without hypnosis or trance
+- #2187 Smile (2022) — ghost/spirit/demonic possession, no hypnosis
+- #2188 Days of Our Lives (2021-2022) — ghost/spirit/demonic possession, no hypnosis
+- #2193 Buffy the Vampire Slayer (2001) — psychological manipulation or brainwashing, no hypnosis
+- #2194 Buffy the Vampire Slayer (2002) — magical or spell control without hypnosis or trance
+- #2195 Buffy the Vampire Slayer (1998) — magical or spell control without hypnosis or trance
+- #2196 The Vampire Diaries (2009) — vampire thrall or mental domination, no hypnosis or trance
+- #2197 True Blood (2010) — vampire thrall or mental domination, no hypnosis or trance
+- #2198 True Blood (2013) — psychological manipulation or brainwashing, no hypnosis
+- #2201 Geethanjali Malli Vachindi (2023) — ghost/spirit/demonic possession, no hypnosis
+- #2202 Aaptharakshaka (2010) — ghost/spirit/demonic possession, no hypnosis
+- #2204 Ratris Khel Chale 3 (2021) — ghost/spirit/demonic possession, no hypnosis
+- #2207 Os Mutantes — Samira arc (2008) — technological or scientific mind control without hypnosis or trance
+- #2209 SPEC (2010) — psychological manipulation or brainwashing, no hypnosis
+- #2210 Sailor Moon (1996-1997 / 2023) — ghost/spirit/demonic possession, no hypnosis
+- #2211 Chainsaw Man (2022) — psychological manipulation or brainwashing, no hypnosis
+- #2214 Suzzanna: Malam Jumat Kliwon (1986 (remake 2023)) — magical or spell control without hypnosis or trance
+- #2217 Vampyr (1932) — vampire thrall or mental domination, no hypnosis or trance
+- #2219 Blood and Roses (1960) — vampire thrall or mental domination, no hypnosis or trance
+- #2220 The Shiver of the Vampires (1971) — vampire thrall or mental domination, no hypnosis or trance
+- #2222 Black Sunday (1960) — ghost/spirit/demonic possession, no hypnosis
+- #2223 The Wurdulak (1963) — magical or spell control without hypnosis or trance
+- #2225 Medium (1985) — psychological manipulation or brainwashing, no hypnosis
+- #2226 Dabbe 5: Zehr-i Cin (2014) — ghost/spirit/demonic possession, no hypnosis
+- #2227 The Bride (2017) — ghost/spirit/demonic possession, no hypnosis
+- #2228 Al-Beit Al-Mal'oun (1987) — gaslighting, no hypnosis
+- #2229 Al-Huroub min Al-Khanka (1986) — psychological manipulation or brainwashing, no hypnosis
+- #2230 Nneka the Pretty Serpent (1994) — ghost/spirit/demonic possession, no hypnosis
+- #2231 Mass Destruction (2011) — ghost/spirit/demonic possession, no hypnosis
+- #2232 Touq Al Banat (2014) — magical or spell control without hypnosis or trance
+- #2234 Bible Black (2001-2007) — ghost/spirit/demonic possession, no hypnosis
+- #2242 Marnie (1964) — psychological manipulation or brainwashing, no hypnosis
+- #2248 Huwad (2024) — magical or spell control without hypnosis or trance
+- #2251 Twisted Love (2026) — magical or spell control without hypnosis or trance
+- #2252 Hello, I am a Witch and my Crush Wants me to Make a Love Potion! (2026) — magical or spell control without hypnosis or trance
+- #2253 Sosok Ketiga: Lintrik (2025) — magical or spell control without hypnosis or trance
+- #2254 A Midsummer Night's Dream (1935) — magical or spell control without hypnosis or trance
+- #2256 Days of Our Lives — Marlena Evans (surrogate for Rex & Cassie; Stefano captivity + Andre DiMera brainwashing) (1987–1991 storyline (revealed 2003); brainwashing arc 2003–04) — ghost/spirit/demonic possession, no hypnosis
+- #2259 Art of the Devil / Khon len khong (2004) — ghost/spirit/demonic possession, no hypnosis
+- #2261 Aashram (2020–) — psychological manipulation or brainwashing, no hypnosis
+- #2264 Jarann (2025) — magical or spell control without hypnosis or trance
+- #2265 Nikita Roy (2025) — psychological manipulation or brainwashing, no hypnosis
+- #2266 Shaitani Ilaaka (1990) — ghost/spirit/demonic possession, no hypnosis
+- #2277 NBC Dracula (2013) — vampire thrall or mental domination, no hypnosis or trance
+- #2286 Blithe Spirit — ghost/spirit/demonic possession, no hypnosis
+- #2292 Ezra (2017) — ghost/spirit/demonic possession, no hypnosis
+- #2294 Santo vs. las mujeres vampiro (1962) — vampire thrall or mental domination, no hypnosis or trance
+- #2297 The Princess Bride — miracle pill — technological or scientific mind control without hypnosis or trance
+- #2298 Enchanted (2007) — magical or spell control without hypnosis or trance
+- #2305 Durgamati (2020) — ghost/spirit/demonic possession, no hypnosis
+- #2477 Le Déclic / The Click (1985) — technological or scientific mind control without hypnosis or trance
+- #2482 Patrick Still Lives / Patrick vive ancora (1980) — technological or scientific mind control without hypnosis or trance
+- #2567 Shrek 2 (2004) — magical or spell control without hypnosis or trance
+- #2568 Merlin (2008–12) — psychological manipulation or brainwashing, no hypnosis
+- #2569 Anastasia (1997) — ghost/spirit/demonic possession, no hypnosis
+- #2570 Captain Thunder (2011) — psychological manipulation or brainwashing, no hypnosis
+- #2703 I Married a Witch (1942) — magical or spell control without hypnosis or trance
+- #2704 Love Potion No. 9 (1992) — magical or spell control without hypnosis or trance
+- #2710 The Satin Girl (1923) — psychological manipulation or brainwashing, no hypnosis
+- #2726 The Ghost and Mrs. Muir (1947) — ghost/spirit/demonic possession, no hypnosis
+- #2727 Days of Our Lives — "The Dragon" storyline (Emma Donovan) (1985) — psychological manipulation or brainwashing, no hypnosis
+- #2748 Mom, don't sign! Dad is not dead! (Date unverified) — mind manipulation, no hypnosis
+- #2787 Bird Box Barcelona (2023) — psychological manipulation or brainwashing, no hypnosis
+- #2797 Choujin Sentai Jetman (1991) — ghost/spirit/demonic possession, no hypnosis
+- #2798 Choujuu Sentai Liveman (1988) — ghost/spirit/demonic possession, no hypnosis
+- #2799 Choushinsei Flashman (1986) — ghost/spirit/demonic possession, no hypnosis
+- #2815 Don't Listen (2020) — ghost/spirit/demonic possession, no hypnosis
+- #2819 Eerie, Indiana: The Other Dimension (1998) — psychological manipulation or brainwashing, no hypnosis
+- #2822 Engine Sentai Go-Onger (2008) — psychological manipulation or brainwashing, no hypnosis
+- #2826 Faust (2000) — psychological manipulation or brainwashing, no hypnosis
+- #2838 Gray Matter (2018) (2018) — ghost/spirit/demonic possession, no hypnosis
+- #2845 Hikari Sentai Maskman (1987) — ghost/spirit/demonic possession, no hypnosis
+- #2851 Invasion of the Bee Girls (1973) — psychological manipulation or brainwashing, no hypnosis
+- #2853 Journey To The Unknown (1968) — psychological manipulation or brainwashing, no hypnosis
+- #2854 Juken Sentai Gekiranger (2006) — ghost/spirit/demonic possession, no hypnosis
+- #2855 Kagaku Sentai Dynaman (1983) — ghost/spirit/demonic possession, no hypnosis
+- #2858 Kamen Rider Stronger (1975) — psychological manipulation or brainwashing, no hypnosis
+- #2870 Lightning Force (1991–1992) — psychological manipulation or brainwashing, no hypnosis
+- #2876 Mech-X4 (2016) — psychological manipulation or brainwashing, no hypnosis
+- #2878 Mutant X (2001–2004) — ghost/spirit/demonic possession, no hypnosis
+- #2890 Re-Animator (1985) — technological or scientific mind control without hypnosis or trance
+- #2899 SeaQuest DSV (1993–1996) — ghost/spirit/demonic possession, no hypnosis
+- #2901 Shuriken Sentai Ninninger (2015) — ghost/spirit/demonic possession, no hypnosis
+- #2915 The Champions (1968–1969) — psychological manipulation or brainwashing, no hypnosis
+- #2920 The Fuller Report (1968) — psychological manipulation or brainwashing, no hypnosis
+- #2932 The Secret Adventures of Jules Verne (2000) (2000) — ghost/spirit/demonic possession, no hypnosis
+- #2948 Xena: Warrior Princess (1995) — ghost/spirit/demonic possession, no hypnosis
+- #2951 Zyuden Sentai Kyoryuger: Gaburincho of Music (2013) — psychological manipulation or brainwashing, no hypnosis
+- #2952 Kaunri Kanya (2013) — ghost/spirit/demonic possession, no hypnosis
+- #2962 Panchakshari (2010) — ghost/spirit/demonic possession, no hypnosis
+- #2963 Ekkadiki Pothavu Chinnavada (2016) — ghost/spirit/demonic possession, no hypnosis
+- #2970 The Mummy's Kiss: 2nd Dynasty (2006) — magical or spell control without hypnosis or trance
+- #2973 Neethane Enthan Ponvasantham (2020–2022) — magical or spell control without hypnosis or trance
+- #2979 Mohi (2024) — magical or spell control without hypnosis or trance
+- #2980 Kiranmala (2014–2016) — magical or spell control without hypnosis or trance
+- #2984 Ave Kallu (2023) — magical or spell control without hypnosis or trance
+- #2987 Divya Drishti (2023 (YouTube upload; series 2019–20)) — magical or spell control without hypnosis or trance
+- #2990 Fear Files (2014) — magical or spell control without hypnosis or trance
+- #2992 Nazar (2023 (YouTube upload; series 2018–2020)) — magical or spell control without hypnosis or trance
+- #2993 Noyontara (2025) — ghost/spirit/demonic possession, no hypnosis
+- #2995 Raazz Mahal – Dakini Ka Rahasya (2022–23) — magical or spell control without hypnosis or trance
+- #2997 Nagin (2012) — mind manipulation, no hypnosis
+- #3001 Saubhagyavati Bhava: Niyam Aur Shartein Laagu (2024) — mind manipulation, no hypnosis
+- #3002 Naagarjuna – Ek Yoddha (2025 (YouTube upload)) — mind manipulation, no hypnosis
+- #3003 Jaadu Teri Nazar – Dayan Ka Mausam (2025) — magical or spell control without hypnosis or trance
+- #3005 Tikuli – Suhagin Ya Abhagin (2023) — magical or spell control without hypnosis or trance
+- #3006 Naagin 4 (2019–20) — magical or spell control without hypnosis or trance
+- #3009 Yehh Jadu Hai Jinn Ka (2024 (YouTube upload; series 2019–20)) — ghost/spirit/demonic possession, no hypnosis
+- #3039 Dark Realm — "She's the One" (2000) — psychological manipulation or brainwashing, no hypnosis
+- #3047 The Avengers — "Pandora" (1969) — psychological manipulation or brainwashing, no hypnosis
+- #3067 Naagini (2016–2020) — magical or spell control without hypnosis or trance
+- #3072 Pemikat Jiwa (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3079 Pelet (1987) — magical or spell control without hypnosis or trance
+- #3084 Cin “Aşk Büyüsü” (2019) — magical or spell control without hypnosis or trance
+- #3111 Dr. Obsessive: Fall for Him or Lose Your Mind (2026) — technological or scientific mind control without hypnosis or trance
+- #3239 Wanita Perindu Surga 2 — Eps 43 (2024) — magical or spell control without hypnosis or trance
+- #3240 Sana Bir Sır Vereceğim (2023) — vampire thrall or mental domination, no hypnosis or trance
+- #3260 Son of Sara (2025) — psychological manipulation or brainwashing, no hypnosis
+- #3262 Kısır Döngü (2025) — magical or spell control without hypnosis or trance
+- #3264 Sihir Isteri (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3269 Surrogate to Soulmate (2026) — mind manipulation, no hypnosis
+- #3270 The Surrogate (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3271 My Husband Made Me Carry His Mistress's Baby (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3272 Pregnant by My Enemy's Dad (2026) — mind manipulation, no hypnosis
+- #3273 Goody Goody (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3274 The Fetus (2025) — mind manipulation, no hypnosis
+- #3280 Made for Love (2021–2022) — technological or scientific mind control without hypnosis or trance
+- #3281 Positively Yours (I Have a Baby) (2026) — mind manipulation, no hypnosis
+- #3282 Dukun Tampan Penjaga Hati (2026) — magical or spell control without hypnosis or trance
+- #3286 Boshikoron (বশীকরণ) (2026) — mind manipulation, no hypnosis
+- #3288 Dracula (Dracula: A Love Tale) (2025) — vampire thrall or mental domination, no hypnosis or trance
+- #3289 The Vampire Prince's Bride (2026) — mind manipulation, no hypnosis
+- #3290 Sheng Chong (盛宠) (2026) — mind manipulation, no hypnosis
+- #3294 Constable Kanakam (2025) — magical or spell control without hypnosis or trance
+- #3299 The Vampire Thrall's Revenge (2026) — mind manipulation, no hypnosis
+- #3300 Nightborn (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3303 The Devil's Daughter (The Sect / La setta) (1991) — mind manipulation, no hypnosis
+- #3304 The Kiss of a Vampire (2025) — psychological manipulation or brainwashing, no hypnosis
+- #3306 Singardaan (2019) — mind manipulation, no hypnosis
+- #3310 Implanted (2021) — technological or scientific mind control without hypnosis or trance
+- #3311 The Mask of Love (ผีตาโขน) (2025) — ghost/spirit/demonic possession, no hypnosis
+- #3312 Xiangsi Cheng Gu (相思成蛊) (2026) — mind manipulation, no hypnosis
+- #3315 The Voices of Our Mother (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3319 The Dragon King and His Unwanted Virgin Bride (2026) — magical or spell control without hypnosis or trance
+- #3320 Lily's Ritual (El ritual de Lily) (2025) — ghost/spirit/demonic possession, no hypnosis
+- #3324 Recollection (2025) — mind manipulation, no hypnosis
+- #3326 My Royal Nemesis (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3330 Possessed (ผีเข้า) (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3331 Possession: Kerasukan (2024) — ghost/spirit/demonic possession, no hypnosis
+- #3334 Love Is the Monster (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3335 The Devil's Child (1997) — mind manipulation, no hypnosis
+- #3338 The Devil's Bride (Pengantin Setan) (2025) — ghost/spirit/demonic possession, no hypnosis
+- #3339 That Alien, Sound (2025) — technological or scientific mind control without hypnosis or trance
+- #3340 Pauline (2024) — ghost/spirit/demonic possession, no hypnosis
+- #3341 Companion (2025) — technological or scientific mind control without hypnosis or trance
+- #3343 Fugue (2011) — ghost/spirit/demonic possession, no hypnosis
+- #3344 A Woman Called Mother (Dia Bukan Ibu) (2025) — ghost/spirit/demonic possession, no hypnosis
+- #3348 Obsession (2025) — ghost/spirit/demonic possession, no hypnosis
+- #3349 Witchboard (2025) — ghost/spirit/demonic possession, no hypnosis
+- #3350 Hoba (The Vile) (2025) — magical or spell control without hypnosis or trance
+- #3351 The Ritual Black Nun (2025) — magical or spell control without hypnosis or trance
+- #3353 Street Fighter (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3419 Josie and the Pussycats (2001) — psychological manipulation or brainwashing, no hypnosis
+- #3424 Anatol (1893) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3427 Jane Annie (1893) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3435 Remothered: Broken Porcelain (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3436 StarCraft II: Nova Covert Ops (2016) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3440 The Gifted: Graduation (2020) — psychological manipulation or brainwashing, no hypnosis
+- #3442 Torture Room (2010) — psychological manipulation or brainwashing, no hypnosis
+- #3443 Chōjin Sentai Jetman (1991) — psychological manipulation or brainwashing, no hypnosis
+- #3444 The Blackwell Deception (2011) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3455 Love in the Time of Hydra (2015) — psychological manipulation or brainwashing, no hypnosis
+- #3456 World of Warcraft: Warlords of Draenor (2014) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3457 Words Worth (1993) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3458 Yu-no (1996) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3459 Shinobi: Art of Vengeance (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3460 Gravity Rush 2 (2017) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3461 StarCraft: Brood War (1998) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3462 The Bride with White Hair 2 (1993) — psychological manipulation or brainwashing, no hypnosis
+- #3463 Agents of Mayhem (2017) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3474 Trickster (2016) — psychological manipulation or brainwashing, no hypnosis
+- #3479 Push (2009) — psychological manipulation or brainwashing, no hypnosis
+- #3481 Throne of Elves (2016) — mind manipulation, no hypnosis
+- #3482 The Institute (2017) — psychological manipulation or brainwashing, no hypnosis
+- #3484 Aayirathil Oruvan (2010) — magical or spell control without hypnosis or trance
+- #3485 Madlax (2004) — mind manipulation, no hypnosis
+- #3488 Resident Evil 5 (2009) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3489 Legend of Lemnear (1987) — psychological manipulation or brainwashing, no hypnosis
+- #3490 RoboGeisha (2009) — mind manipulation, no hypnosis
+- #3491 Nocturne (1999) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3492 Cat O'Nine Tails (1927) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3493 Alice: Madness Returns (2011) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3504 Leisure Suit Larry Goes Looking for Love (1988) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3506 Sam & Max Save the World (2006) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3507 Over Night (1910) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3526 Torment (2013) — psychological manipulation or brainwashing, no hypnosis
+- #3529 Killing Mary Sue (2025) — psychological manipulation or brainwashing, no hypnosis
+- #3530 Carmilla (2014) — psychological manipulation or brainwashing, no hypnosis
+- #3532 Tenchi Muyo! Ryo-Ohki (1992) — psychological manipulation or brainwashing, no hypnosis
+- #3533 Final Fantasy VI (1994) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3534 Of Human Action (2009) — mind manipulation, no hypnosis
+- #3536 The Keeper of Traken (1981) — mind manipulation, no hypnosis
+- #3537 Combat Mecha Xabungle (1982) — psychological manipulation or brainwashing, no hypnosis
+- #3538 Tekken 2: Kazuya's Revenge (2014) — psychological manipulation or brainwashing, no hypnosis
+- #3540 Virtua Fighter 4 (2001) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3541 Rumble Roses (2004) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3542 Zeta One (1970) — psychological manipulation or brainwashing, no hypnosis
+- #3543 The King of Fighters 2003 (2003) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3544 The Cat Shows Her Claws (1960) — psychological manipulation or brainwashing, no hypnosis
+- #3545 Street Fighter EX (1996) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3546 Vigilante 8 (1998) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3547 Splatoon 2 (2017) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3548 Mortal Kombat (2011 video game) (2011) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3550 Outlanders (1986) — mind manipulation, no hypnosis
+- #3555 It Conquered the World (1956) — technological or scientific mind control without hypnosis or trance
+- #3558 Battle Arena Toshinden (1995) — psychological manipulation or brainwashing, no hypnosis
+- #3563 Aux frontières du possible (1971) — psychological manipulation or brainwashing, no hypnosis
+- #3572 Argylle (2024) — psychological manipulation or brainwashing, no hypnosis
+- #3579 Fringe (2008) — psychological manipulation or brainwashing, no hypnosis
+- #3580 King of the Lost World (2005) — psychological manipulation or brainwashing, no hypnosis
+- #3582 Alias (2001) — psychological manipulation or brainwashing, no hypnosis
+- #3584 Street Fighter: The Animated Series (1995) — psychological manipulation or brainwashing, no hypnosis
+- #3587 Tokusou Robo Janperson (1993) — psychological manipulation or brainwashing, no hypnosis
+- #3610 Kangoku Senkan: Hidou no Sennou Kaizou Koukai (2007) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3611 Kangoku Senkan 2: Yousai Toshi no Sennou Kaizou (2010) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3612 Kangoku Senkan 3: Nessa no Sennou Kouro (2013) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3613 Elite Onna Joushi o Saimin de Haramase Onaho ni Shita Erosugiru Kaisha Seikatsu (2017) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3614 Joushiki Kaihen! Bakunyuu Bosei Tomo Mama to Kozukuri Homestay! (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3615 Ane Ane Double Saimin: Saimin Souchi de Kyonyuu Ane Futari o Netoru (2016) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3616 Ane Ane Double Saimin 2: Kyonyuu Onna Joushi Chikan, Kyonyuu Hitozuma Netori (2017) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3617 Saimin Datsujo 3: Subete ga Boku no Jiyuu ni Naru Hodo (2022) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3618 Saimin Eye Drops (2016) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3619 In'en no Yu: Sandai no Okami-tachi to no Mikkou (2014) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3620 Daisaimin (2013) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3621 Kyonyuu Gunjin Shihai Saimin (2021) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3622 Kyonyuu Elf Oyako Saimin (2018) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3623 VenusBlood -HYPNO- (2014) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3624 Kyuukon Saimin: Watashi, Zettai ni Uwaki Nante Shinai (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3625 Torchwood: Sleeper (2008) — technological or scientific mind control without hypnosis or trance
+- #3626 The Dark Phoenix Saga (1980) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3627 Fire Emblem: Genealogy of the Holy War (1996) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3631 Mother and Daughter Hypnotized — Comedy Hypnosis (Marc Savard) (2011) — live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- #3632 2 Teens and Mom Experience Hypnosis (Grounded Hypnosis) (2018) — live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- #3633 Mother Daughter Hypnotized on live TV — Rapid Induction Demonstration (Cara Institute) (2014) — live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- #3634 Mãe e filha hipnotizadas (Arilton Hipnose) (2018) — live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- #3648 Hipnotis anak dan ibu jadi joget (Andika Jerman) (2022) — live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- #3649 HIPNOSE: A mãe que esquece o filho! (Capota Hipnose) (2016) — live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series
+- #3762 Hitozuma Saimin Counseling (2018) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3765 The Difficult Bride (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3766 I Killed Him in My Sleep (2026) — mind manipulation, no hypnosis
+- #3767 Twisted Yoga (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3768 Al Amma (2026) — magical or spell control without hypnosis or trance
+- #3769 M3GAN 2.0 (2025) — technological or scientific mind control without hypnosis or trance
+- #3770 DreamQuil (2026) — mind manipulation, no hypnosis
+- #3773 Big Girls Wanted: Escaping Pearadise (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3774 Succubus to Hajimeru Koukando Kaihen (サキュバスと始める好感度改変) (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3775 To Catch a Stepfather (2026) — mind manipulation, no hypnosis
+- #3777 Fever Cage (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3778 Pregnant with the Devil's Child (2026) — mind manipulation, no hypnosis
+- #3779 The Heart That Lost Its Way (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3780 Forced Vow: Prey of the Vampire King (2026) — vampire thrall or mental domination, no hypnosis or trance
+- #3781 A Widow Seduced (2024) — mind manipulation, no hypnosis
+- #3782 In the Lost Lands (2025) — magical or spell control without hypnosis or trance
+- #3783 Mutter: The Diary of a Mother (2026) — mind manipulation, no hypnosis
+- #3784 人妻催眠 (Sinister) (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3785 The 13th Wife: Escaping Polygamy (2025) — mind manipulation, no hypnosis
+- #3790 Raptures (2025) — mind manipulation, no hypnosis
+- #3791 Cyberpunk Romance (2025) — mind manipulation, no hypnosis
+- #3792 The Dumb Billionaire Heiress in Love: Part II (2025) — mind manipulation, no hypnosis
+- #3794 Honey Bunch (2025) — technological or scientific mind control without hypnosis or trance
+- #3795 The Cult Behind the Killer: The Andrea Yates Story (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3799 Beyond Mamushi (2026) — mind manipulation, no hypnosis
+- #3800 Sisters x Lovers (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3801 My Child Has My Doctor's Face (2026) — mind manipulation, no hypnosis
+- #3802 Undercover Agent Sylviana's Pretend to Be Hypnotized is About to Be Discovered (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3803 Latency (2024) — mind manipulation, no hypnosis
+- #3804 Sirens (2025) — psychological manipulation or brainwashing, no hypnosis
+- #3805 The Red Hourglass (2024) — psychological manipulation or brainwashing, no hypnosis
+- #3807 The Black Ritual (Ritual Gaib: Nyai Randasura) (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3808 Aniyome Saimin Appli Ochi (Aniyome 3D Anime Hybrid) (2018 / 2026 remake) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3809 Ochiru Yoru, Kowareru Hanayome ~Rinjin NTR Saimin~ (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3810 To Corrupt a Wife ~Through the Power of Hypnosis…~ (Hitozuma Kairou) (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3811 Black Mirror — "Common People" (S7E1) (2025) — technological or scientific mind control without hypnosis or trance
+- #3812 Sister Wives (2024) — mind manipulation, no hypnosis
+- #3813 Self-Help (2025) — mind manipulation, no hypnosis
+- #3816 Stay Within Me (2025) — mind manipulation, no hypnosis
+- #3819 Deadly Marriage (致命婚姻) (2025) — psychological manipulation or brainwashing, no hypnosis
+- #3820 Mum, I'm Alien Pregnant (2026) — technological or scientific mind control without hypnosis or trance
+- #3821 Destroy My Cheating Billionaire Husband (2026) — technological or scientific mind control without hypnosis or trance
+- #3823 Where the Hell Is Anna? (2026) — mind manipulation, no hypnosis
+- #3824 Birthrite (2025) — magical or spell control without hypnosis or trance
+- #3825 Hypnosis Knight-Princess (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3827 The Surrogate Mother (2026) — mind manipulation, no hypnosis
+- #3828 Deadly Surrogate (2026) — mind manipulation, no hypnosis
+- #3830 Doctor Shin (닥터신) (2026) — mind manipulation, no hypnosis
+- #3833 Pendulum (2027) — psychological manipulation or brainwashing, no hypnosis
+- #3834 催眠で妻を寝取らせたかっただけなのに (De Wo Rasetakattadakenanoni) (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3836 A Pregnant Widow (2025) — mind manipulation, no hypnosis
+- #3837 My Hypnotized Family (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3839 No Escape from the Vampire (2026) — vampire thrall or mental domination, no hypnosis or trance
+- #3840 La mala madre (Dreadful Mother) (2026) — mind manipulation, no hypnosis
+- #3841 Implant (2026) — technological or scientific mind control without hypnosis or trance
+- #3842 Implanted Desires (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3843 His Virgin Bride Carries a Vampire Baby (2026) — vampire thrall or mental domination, no hypnosis or trance
+- #3844 Gondhal: Sacred Obsession (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3845 My XXL Wife Is a Mafia Boss (뚱보 아내는 조폭 마누라) (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3847 Affection (2026) — mind manipulation, no hypnosis
+- #3848 Take My Memory, Keep My Heart (2026) — technological or scientific mind control without hypnosis or trance
+- #3849 A Doctor to Die For: The Sarah Harris Story (2026) — technological or scientific mind control without hypnosis or trance
+- #3850 The Craving (2026) — mind manipulation, no hypnosis
+- #3851 Guna Guna Istri Muda (Huyết ngải ái tình) (2026) — magical or spell control without hypnosis or trance
+- #3852 Rose Hunter (玫瑰猎手) (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3854 Lutrum Putrum (Siyah) (2023) — ghost/spirit/demonic possession, no hypnosis
+- #3857 Stealing the Princess's Skin: My Sorcerer Husband's Dark Revenge (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3858 Fixation (2026) — mind manipulation, no hypnosis
+- #3859 Soy tu mensaje (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3860 Yiwa Datang (The Heart of Yiwha: Of Love & Vengeance) (2026) — magical or spell control without hypnosis or trance
+- #3861 My Boss Controls My Dreams: Use Me, Master (2026) — mind manipulation, no hypnosis
+- #3862 Ma Xó (Maxo: Forbidden Ritual) (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3863 危险关系 (Dangerous Relationship) (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3864 结婚三个月，老公要和我分房睡 (Three Months into Our Marriage, My Husband Wants to Sleep in a Separate Room) (2026) — mind manipulation, no hypnosis
+- #3865 Si tu penses bien (2026) — mind manipulation, no hypnosis
+- #3866 Like at Home (Feels Like Home) (2025) — mind manipulation, no hypnosis
+- #3868 Karma (2026) — mind manipulation, no hypnosis
+- #3869 El vientre del diablo (2026) — magical or spell control without hypnosis or trance
+- #3870 The Ghost Marriage (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3871 阴阳路惊魂 (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3872 Madu atau Racun (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3873 Married to a Deity (2026) — magical or spell control without hypnosis or trance
+- #3874 The Scandal (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3875 Kadhal Countdown (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3877 Lali (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3878 The Heiress Awakens No Mercy Left (2026) — technological or scientific mind control without hypnosis or trance
+- #3879 The Don's Wife Never Looks Back (2026) — mind manipulation, no hypnosis
+- #3881 Shades (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3882 Mi marido me robó la memoria (2026) — mind manipulation, no hypnosis
+- #3883 The Uninvited (Son-eomneun Nal) (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3884 The Leader (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3885 Empress of Revenge: Marrying the Imperial Advisor as My Queen (复仇女帝：拐个国师做皇后) (2026) — technological or scientific mind control without hypnosis or trance
+- #3886 The Rebrand (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3887 Shackled (2026) — technological or scientific mind control without hypnosis or trance
+- #3890 Trago Seu Amor (2026) — magical or spell control without hypnosis or trance
+- #3928 Nightborne (2026) — ghost/spirit/demonic possession, no hypnosis
+- #3956 落魄魔女的二胎计划 (The Fallen Witch's Second-Child Plan) (2024) — magical or spell control without hypnosis or trance
+- #3957 Al Diablo con mi Suegra (To Hell with My Mother-in-Law) — mind manipulation, no hypnosis
+- #3958 Pati ki Chhichhori Girlfriend (2026) — mind manipulation, no hypnosis
+- #3968 Red River (Sora wa Akai Kawa no Hotori) — Episode 18 "Proof of Innocence" (Gyuzel) (2026) — psychological manipulation or brainwashing, no hypnosis
+- #3969 Vasheekaran (PrimePlay) (2024) — magical or spell control without hypnosis or trance
+- #3970 Jamai Raja (2014) — magical or spell control without hypnosis or trance
+- #3971 Amita Ka Amit (2013) — ghost/spirit/demonic possession, no hypnosis
+- #3972 Vashikaran: Pyaar Ka Shraap (2025) — magical or spell control without hypnosis or trance
+- #3973 Vashikaran – The Spell That Almost Ruined Her Life (2026) — magical or spell control without hypnosis or trance
+- #3975 Bhabhi Aur Vashikaran (2026) — magical or spell control without hypnosis or trance
+- #3976 Bhabhi Par Karwaya Pyaar Ka Vashikaran (2026) — magical or spell control without hypnosis or trance
+- #3977 Vashikaran (ViVeK comedy short) (2024) — magical or spell control without hypnosis or trance
+- #3979 Jhaad Phoonk (झाड़-फूंक) (2026) — magical or spell control without hypnosis or trance
+- #3980 ご近所の奥さん166人全員に催眠アプリみせてみた (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3981 両穴から白濁液…洗脳催眠で堕ちる人妻ヒルダ (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3983 I Can Hear My Fake Wife's Thoughts (2026) — magical or spell control without hypnosis or trance
+- #3984 Star Trek: Voyager — "Workforce" (2001) — technological or scientific mind control without hypnosis or trance
+- #3986 The Avengers — "Return of the Cybernauts" (1967) — technological or scientific mind control without hypnosis or trance
+- #3987 Doctor Who — "The Armageddon Factor" (1979) — technological or scientific mind control without hypnosis or trance
+- #3988 Blake's 7 — "Animals" (1981) — technological or scientific mind control without hypnosis or trance
+- #3995 Mass Effect (2007) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3996 Mass Effect 2: Arrival (2011) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3997 Gurren Lagann (2007) — mind manipulation, no hypnosis
+- #3998 Double Dragon Neon (2012) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #3999 The Abduction (1975) — technological or scientific mind control without hypnosis or trance
+- #4002 Nashville — Season 6 (Darius cult arc) (2018) — psychological manipulation or brainwashing, no hypnosis
+- #4004 The Avengers #200 (Marvel comic) (1980) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4044 Dewi Siluman Ular (2026) — ghost/spirit/demonic possession, no hypnosis
+- #4046 Fruit (Buah) (2026) — ghost/spirit/demonic possession, no hypnosis
+- #4047 Forbidden Fruits (2026) — magical or spell control without hypnosis or trance
+- #4048 Gravidarum (2026) — ghost/spirit/demonic possession, no hypnosis
+- #4057 CBS Radio Mystery Theater — "The Dominant Personality" (1979) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4058 CBS Radio Mystery Theater — "The Breaking Point" (1974) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4060 Witchblade Annual #1 — "If Looks Could Kill" (2009) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4063 被老公催眠99次后，他悔疯了 (After My Husband Hypnotized Me 99 Times, He Regretted It) (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4064 愛する妻を催眠術で強制的に寝取らせる (Hypnotizing My Beloved Wife Into Being Taken by Other Men) (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4065 愛する夫が催眠術で私に「貴方を愛することはありません」と言わせようとしている (My Beloved Husband Is Trying to Hypnotize Me Into Saying 'I Will Never Love You') (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4066 Heart Burn (The 1st Freak House Trilogy, book 3) (2013) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4067 人付き合いが苦手な未亡人の雪女さんと呪いの指輪 (2026) — mind manipulation, no hypnosis
+- #4068 隣の奥さんハ、もう催眠済ミ (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4069 Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! (どうも、好きな人に惚れ薬を依頼された魔女です。) — Episode 6 "The Witch and the Promised Love Potion" (Rose) (2026) — magical or spell control without hypnosis or trance
+- #4070 妻の幸せの為にやれること (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4071 スマホ催眠アプリで、社内のカーストが逆転した件。 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4072 巨乳人妻寝取られ催眠 ～シェアハウスで管理人と妻が…… ～ (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4073 催眠マッサージ種付けおじさん～何も知らずに孕まされる清楚人妻～ (2022) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4079 Revenge of the Zombies (1943) — ghost/spirit/demonic possession, no hypnosis
+- #4080 Executive Assistant: Iris (2009) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4084 Sea Change (Karen White novel) (2012) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4085 催眠妊活ランドへようこそ ☆ ―知らない内に我が家が妊活オヤジたちの托卵テーマパークになっていた件― (2022) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4086 ベビーカー産後処女ママ催●NTR キモ弱者男性専用肉便器化大成功！二人目托卵で離婚確定！?全部ノットリ上書きしちゃいましたSP (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4087 ヨガ教室の人妻ボインストラクターを催〇寝取り-気づかぬうちに托卵されてました- (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4088 「こんなん浮気になるわけないし」※ヤンママ天海姫子は催○中! (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4089 【催○不妊治療】100%妊娠デキる産婦人科 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4090 不妊に悩む美人若妻、催○種付け孕ませ治療 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4091 妊活人妻悪徳催○療法でご懐妊 (2022) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4092 催○ 子作り代行サービス (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4093 催●マッサージおじさん ～清楚人妻に種付け施術～ (2022) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4094 【NTR】中出し大好きキモおじ占い師に洗脳されて寝取られ孕まされた俺の美人妻 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4095 催○術で新婚人妻マナカさんとエッチしよう (2017) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4096 隣の新婚ホヤホヤの若妻を催○で夫と思わせ種付けする話 (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4097 隣の爆乳若妻サイミン寝取りー子なし夫婦に種付け托卵する俺ー (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4098 【催○】となりに引っ越してきた清楚な新妻に、托卵志願させるまで (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4099 兄の結婚式を催○ジャック～兄嫁が妊娠したのは俺の子でした～ (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4100 出張中に息子の嫁を催○アプリでワシの女にしちゃった件 (2022) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4101 区長に催○かけられて妊娠しちゃいました (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4102 孕ませレンタルワイフ種付け催○ (2023) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4103 催●支配！妊娠した隣の人妻が再び支配されるまでの話 (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4104 催●支配！引っ越してきた隣の人妻がラブドールにされた話 (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4105 催●支配！巨乳保育士と上流階級の人妻を孕ませるまでの話 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4106 タワマンの勝ち組妻たちを催●アプリで書き換えて、全員オレの女にした話 (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4107 【常識改変特化】学生時代に俺をいじめてたアイツがタワマン生活してたから、アイツの妻に俺の子を孕みたくなるよう書き換えて人生奪い取った話【寝取り無責任孕ませ】 (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4108 夏の海で堕ちゆく人妻 ―白石結菜28歳、催○に溺れる休日― (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4109 突然ですがオレ好みのエロい人妻が歩いていたので催○かけてみた。 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4110 近所の人妻を催○寝取り (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4111 堅物な人妻に催○かけてエロ漫画風孕まセックス (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4112 会社のムカつく先輩(人妻)に催●をかけて無責任中出ししまくって孕ませた話 (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4113 ムカつく女上司を催●で寝取って托卵した件 (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4114 催●支配された人妻すみれさん〜寝取られ妊娠記録〜 (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4115 母性スイッチ-妻から女に変わる瞬間- (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4116 人妻改牢 〜旦那想いの人妻は催○で淫らな風俗嬢へ変わり果てる〜 (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4117 即おち!〜"city girls"〜脈なし女子を即堕ち催○→新妻なっちゃん妊活中♪精子競争まけませんっ♪防衛失敗!敗北妊娠!完堕ち人妻NTR托卵♪ (2021) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4118 僕の犯した過ち～元人気アイドルの新妻に催○を掛けて寝取られプレイを楽しんだ結果の最悪の結末～ (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4119 催○で寝取られる貞淑で淑女な人妻のNTRおまんこ (2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4120 爆乳エルフ嫁と早漏くん ～催○寝取られ盗み見録～ (2019) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4121 สะกดจิต สะกิดชู้ (Hypnosis, Tempting an Affair) (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4123 親戚のおばさんが嫁を探せとうるさいので俺の嫁にした (2020) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4124 シュタイン教授の催○調教研究室 (Professor Stein's Hypnosis Training Lab) (2023–2024) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4165 The Perfect AI Wife (2026) — psychological manipulation or brainwashing, no hypnosis
+- #4174 Gods Don't Give Gifts (2026) — technological or scientific mind control without hypnosis or trance
+- #4177 FALLENMAGE Received: Hypnosis's Curse (2026) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4178 Mind-Control Talisman ~Strong and Beautiful Adventurers Meet Their End~ (2025) — not a video work (game, manga, novel, comic, audio, play, or similar)
+- #4180 Love Spell (2021) — magical or spell control without hypnosis or trance
+- #4195 Jaran Goyang (2018) — magical or spell control without hypnosis or trance
+- #4206 حين ينقلب السحر على الساحر (2025) — magical or spell control without hypnosis or trance
+- #4225 Magpakailanman: "Mag-asawa, Ginayuma" (2023) — magical or spell control without hypnosis or trance
+
+## Borderline cards kept in the main catalog
+
+- #5 Galavant (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #408 Gehrayee (1980) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #543 The Fairly OddParents (2003) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #618 Anandabhadram (2005) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #680 Master of Hypnotism (催眠大师) (2017) — Televised variety or talk-show hypnosis segment (a published TV programme, not a raw YouTube stage recording); kept as a borderline published audiovisual work.
+- #1101 Dark Shadows (1991) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #1277 Ghost Eyes (1974) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #1712 Rookie Agent Rouge (2016) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #1724 Santo and Blue Demon vs. Dracula and the Wolf Man (1973) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #2279 Tau kwai mou jeu 2 (2003) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2280 Murder Me Twice (1958) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2281 Take Her by Surprise — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2282 Be My Master — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2283 A Puppet (2013) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2284 Delusions of Murder — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2285 Segunda Mano (2009) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2287 El fantasma de Elena — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2288 Bepanah Pyaar — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2289 Laura Sin Censura — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2290 The Wishing Box (1991) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2293 The Strain — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2295 Penelope — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2296 Stardust — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2299 Cinderella (2015) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2301 Metamorphosis (1971) — Plot summary is too thin to be sure the mechanism is not hypnosis; kept pending clearer sources.
+- #2476 Raped by an Angel 3: Sexual Fantasy of the Chief Executive (強姦3OL誘惑) (1998) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #2566 Hercules in the Haunted World (1961) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3075 Blood from the Mummy's Tomb (1971) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #3094 It (1990) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3342 Dancing Village: The Curse Begins (Badarawuhi di Desa Penari) (2024) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+- #3635 Gracia Indri & Ibu Dihipnotis (Suka Suka Uya, 19 Dec 2013) (2013) — Televised variety or talk-show hypnosis segment (a published TV programme, not a raw YouTube stage recording); kept as a borderline published audiovisual work.
+- #3646 Caso Cerrado — «¡A mi mamá la hipnotizaron y se volvió lesbiana!» (Paloma y Fabricio) (2026) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3652 Buffy the Vampire Slayer (1997) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3653 Psycho Beach Party (2000) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3654 Doctor Who (1996) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3655 Poltergeist: The Legacy (1996) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3656 Superman & Lois (2021) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3657 Farscape (1999) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3659 Psi Factor (1996) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3660 Street Fighter: Resurrection (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3661 Seedpeople (1992) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3662 Andromeda (2000) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3663 Witches of East End (2013) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3665 Jennifer's Body (2009) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3666 Marcella (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3667 My Babysitter's a Vampire (2010) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3669 The Bionic Woman (1976) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3670 Charmed (1998) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3671 Lois & Clark: The New Adventures of Superman (1993) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3672 I Heart Vampires (2009) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3675 Never Cry Werewolf (2008) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3676 Young Sherlock Holmes (1985) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3677 Inner Demon (2014) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3678 Motherland: Fort Salem (2020) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3680 Ragini MMS (franchise) (2011) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3681 Dark Rising (2007) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3683 Seed of Chucky (2004) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3684 The Librarians (2014) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3685 Big Wolf on Campus (1999) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3686 Sliders (1995) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3687 Star Trek: Voyager (1995) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3688 Todd and the Book of Pure Evil (2010) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3689 First Wave (1998) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3690 Flash Gordon (2007) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3691 Fire Serpent (2007) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3692 Night of the Demons (1988) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3693 Night of the Demons 2 (1994) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3694 Coven Academy (2026) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3695 Roswell (1999) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3699 Radio Active (1998) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3701 Samantha Who? (2007) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3702 The Illusionist (2006) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3703 The Sinner (2017) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3704 Ghost Whisperer (2005) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3705 Travelers (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3707 Private Eyes (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3708 Debris (2021) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3709 The Recall (2017) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3710 The Believers (1987) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3712 The Box (2009) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3713 Dinner with a Vampire (1989) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3714 Helstrom (2019) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3715 Seven Days (1998) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3716 The Outpost (2018) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3717 Wu Assassins (2019) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3720 My Living Doll (1964) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3721 You Might Be the Killer (2018) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3722 BrainDead (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3723 Legends of Tomorrow (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3724 Minotaur (2006) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3725 Peacemaker (2021) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3726 Treadstone (2019) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3727 Nekrotronic (2018) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3729 The Lawnmower Man (1992) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3730 The Gates (2010) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3731 Young Hercules (1998) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3732 The Wizard of Gore (2007) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3733 Britannia (2018) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3734 Possessor (2020) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3735 The Winchesters (2022) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3736 My Life Is Murder (2019) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3737 The Legion of Extraordinary Dancers (2010) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3738 Exorcism at 60,000 Feet (2019) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3739 Truth Seekers (2020) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3741 Hisss (2010) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3742 The Irregulars (2021) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3743 The Middleman (2009) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3744 Massacre Mania (1967) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3745 The Night Sitter (2018) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3746 Lucifer (2016) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3747 Appendage (2023) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3748 Zombie High (1987) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3749 The Ark (2023) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3750 TC 2000 (1993) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3751 The Bondsman (2025) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3752 Valerian and the City of a Thousand Planets (2017) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3753 Workin' Moms (2017) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3756 Voltes V: Legacy (2023) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3757 The Chronicles of Riddick (2004) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3758 Puppet Master 4 (1993) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3759 Twin Peaks (1990) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3760 Manos Returns (2018) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #3761 Citadel (2023) — Card text mentions hypnosis or trance and also a caveat or mixed mechanism; kept because it is not clearly non-hypnosis.
+- #4045 放送禁止 ぼくの3人の妻 (2026) — A trance or induction is described alongside possession or a spirit; kept because a spell/rite explicitly puts a character into a trance.
+
+## Adult screen catalog
+
+The separate adult/ erotic catalog was not used to delete titles. The `hypnosis-mind-control` tag was removed from five titles whose plots are not hypnosis (À l’aventure; Killer Eye: Halloween Haunt; Zeta One; Erotic Ghost Story; St. Agatha). Augustine (2012) kept the tag.
