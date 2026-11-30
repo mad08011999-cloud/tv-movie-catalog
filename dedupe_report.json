@@ -53962,6 +53962,13 @@
      "subtitle": "",
      "year": "2026",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "weekly-nov30:2",
+     "title": "重度催眠 (Deep Hypnosis)",
+     "subtitle": "",
+     "year": "2026",
+     "matched_by": "title+year"
     }
    ]
   },
@@ -55497,11 +55504,12 @@
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
-  "female-hypno-nov26": 18
+  "female-hypno-nov26": 18,
+  "weekly-nov30": 2
  },
- "entry_count_after_dedupe": 4046,
+ "entry_count_after_dedupe": 4047,
  "within_source_groups": 6,
  "cross_source_groups": 2114,
  "index_only_records": 55,
- "local_only_records": 1774
+ "local_only_records": 1775
 }

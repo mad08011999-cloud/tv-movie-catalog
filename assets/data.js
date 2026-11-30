@@ -15054,6 +15054,92 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "weekly-nov30",
+   "label": "Weekly sweep (30 Nov 2026)",
+   "kind": "local",
+   "share_url": "sources/weekly-nov30.json",
+   "description": "Weekly routine sweep, 30 Nov 2026 PT. Adult women hypnotised, under vashikaran or mind-controlled in titles newly aired or newly listed between about 23 and 30 Nov 2026. Adults only; notes are non-explicit. Each record cites the channel or platform with a direct link.",
+   "dropped": [
+    {
+     "title": "Lo Chudail Chali Sasural (30 Nov 2026)",
+     "reason": "Kamini 'casts a spell on the Patel family' only to talk to Aarav alone; no woman is put under control. Show already tracked (weekly-nov23)"
+    },
+    {
+     "title": "Apsara (26 Nov 2026)",
+     "reason": "Adhir hypnotises a priest, a man; no woman is controlled"
+    },
+    {
+     "title": "Ganga Mai Ki Betiyan (29 Nov 2026)",
+     "reason": "'Brainwashing' Durgavati is used only as a figure of speech for manipulation; no hypnosis or mind control"
+    },
+    {
+     "title": "Pieces of Guilt (罪恶拼图) ep 18",
+     "reason": "Held back again: aired 21 Nov, before the window, and Chen Ying is still not confirmed to be an adult"
+    },
+    {
+     "title": "Vashikaranam – Kis Par Rakhe Vishwas (Sony LIV)",
+     "reason": "Already in the catalog; no new episodes in the window"
+    },
+    {
+     "title": "Annapoorna E1206 (Zee Kannada)",
+     "reason": "Old episode, already rejected (indian-langs-oct14, weekly-nov16)"
+    },
+    {
+     "title": "Irul Vasiyam (Kuku TV, Tamil)",
+     "reason": "Curses and possession-like forces on children and young women; no hypnosis of an adult woman confirmed, and no listing date in the window"
+    },
+    {
+     "title": "Octopus (ZEE5 Tamil, 27 Nov 2026)",
+     "reason": "Mystery about a missing newly-wed; sources mention no hypnosis or mind control"
+    },
+    {
+     "title": "My Comatose Sister Stole My Body, So I Made My Family Her Puppets (ShortMax)",
+     "reason": "Neural-link body takeover (possession-like), not hypnosis"
+    },
+    {
+     "title": "Puppet No More / When the Puppet Cuts the Strings / Fate's Puppeteer / Bow or Break: He Commands, They Obey",
+     "reason": "'Puppet' and 'obey' are only figures of speech; the synopses have no hypnosis or mind control of a woman"
+    },
+    {
+     "title": "Beneath the Hypnosis (ShortMax), The Mafia Queen Is a Nanny, The Perfect AI Wife",
+     "reason": "Already in the catalog and listed before the window"
+    },
+    {
+     "title": "Eternally Yours (CBS) — Phyllis mind-wiped",
+     "reason": "Already in the catalog (deep-refresh-nov12)"
+    },
+    {
+     "title": "Mr.都市伝説 関暁夫の裏都市伝説「催眠術」(タテドラ)",
+     "reason": "Already tracked (weekly-nov16); a talk/variety show with real hypnosis demos, not a scripted plot"
+    },
+    {
+     "title": "Hypnotic Finale 'The Jay(La) Chronicles' eps 28–33 (YouTube, 23–28 Nov 2026)",
+     "reason": "Fan-made/roleplay channel already excluded at channel level (adult-fanmade-oct15, youtube-sweep-oct15, weekly-nov16)"
+    },
+    {
+     "title": "Отлетевшие (Out of It) 5, ep 3 'The Power of Hypnosis'",
+     "reason": "Reality show with real hypnosis, not a scripted plot"
+    },
+    {
+     "title": "Miraculous Season 7 teaser (Camilo's hypnosis power)",
+     "reason": "Teen characters (minors); teaser only"
+    },
+    {
+     "title": "OVA 彼女催眠 / Kanojo Saimin",
+     "reason": "Previously excluded (student targets, saimin-sweep-nov11)"
+    },
+    {
+     "title": "Balthazar S05E02 'Sous influence' (TV Breizh rerun, 28 Nov 2026)",
+     "reason": "A 2023 rerun; the synopsis has no hypnosis of a woman"
+    }
+   ],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -15184,10 +15270,11 @@ window.CATALOG = {
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
-  "female-hypno-nov26": 18
+  "female-hypno-nov26": 18,
+  "weekly-nov30": 2
  },
- "raw_total": 7919,
- "entry_count": 4046,
+ "raw_total": 7921,
+ "entry_count": 4047,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -15433,7 +15520,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 492
+   "entry_count": 493
   },
   {
    "key": "parents-sleeping",
@@ -585615,7 +585702,9 @@ window.CATALOG = {
    "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
    "note": "",
    "tags": [
-    "hypnotized by therapist"
+    "hypnotized by therapist",
+    "weekly-nov30",
+    "enrichment"
    ],
    "hypnotist": "Psychiatrist Dong Bingchun (Tse Kwan-ho)",
    "method": "Hypnotherapy",
@@ -585639,20 +585728,32 @@ window.CATALOG = {
     {
      "label": "Maoyan",
      "url": "https://piaofang.maoyan.com/movie/1467755"
+    },
+    {
+     "label": "iQIYI English (official YouTube) — 【Multi-Sub】Severe Hypnosis | Suspense/Crime | Chinese movie 2026 (full film, posted 30 Nov 2026)",
+     "url": "https://www.youtube.com/watch?v=ZC96ZuUS_pQ"
+    },
+    {
+     "label": "iQIYI International — Severe Hypnosis (2026)",
+     "url": "https://www.iq.com/wiki/en_us/album/severe-hypnosis-2026-ho1hax4oy8"
     }
    ],
-   "youtube_ids": [],
+   "youtube_ids": [
+    "ZC96ZuUS_pQ"
+   ],
    "from_sources": [
     "deep-refresh-nov04",
-    "therapist-hypnosis-nov12"
+    "therapist-hypnosis-nov12",
+    "weekly-nov30"
    ],
    "source_records": [
     "deep-refresh-nov04:6",
-    "therapist-hypnosis-nov12:23"
+    "therapist-hypnosis-nov12:23",
+    "weekly-nov30:2"
    ],
    "index_only": false,
    "local_only": true,
-   "thumbnail": null,
+   "thumbnail": "thumbs/ZC96ZuUS_pQ.jpg",
    "primary_copy": {
     "rid": "deep-refresh-nov04:6",
     "source": "deep-refresh-nov04",
@@ -585730,6 +585831,50 @@ window.CATALOG = {
      "already_married": "unknown",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "weekly-nov30:2",
+     "source": "weekly-nov30",
+     "label": "重度催眠 (Deep Hypnosis) (2026)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "重度催眠 (Deep Hypnosis)",
+     "subtitle": "",
+     "year": "2026",
+     "meta": "Chinese psychological thriller · dir. Zuo Zhiguo · 6 Feb 2026 · full film posted free on the official iQIYI English YouTube channel as 'Severe Hypnosis' on 30 Nov 2026",
+     "summary": "A psychiatrist uses hypnotherapy on an adult woman to recover buried trauma memories, uncovering a drug-crime network. Per the iQIYI English upload, he uses deep hypnosis to implant a fictional murder case in her mind, and as she investigates it the clues point to herself.",
+     "character": "Huo Wencan (He Dujuan)",
+     "note": "Enrichment, not a new title. The YouTube blurb calls her 'a girl', but the existing sources describe Huo Wencan as an adult woman who saw the trauma as a child.",
+     "mechanism": "",
+     "confidence_flag": "Medium · existing 2 sources + official iQIYI listing/upload",
+     "categories": [
+      "medical",
+      "crime"
+     ],
+     "sources": [
+      {
+       "label": "iQIYI English (official YouTube) — 【Multi-Sub】Severe Hypnosis | Suspense/Crime | Chinese movie 2026 (full film, posted 30 Nov 2026)",
+       "url": "https://www.youtube.com/watch?v=ZC96ZuUS_pQ"
+      },
+      {
+       "label": "iQIYI International — Severe Hypnosis (2026)",
+       "url": "https://www.iq.com/wiki/en_us/album/severe-hypnosis-2026-ho1hax4oy8"
+      }
+     ],
+     "tags": [
+      "weekly-nov30",
+      "enrichment"
+     ],
+     "hypnotist": "Psychiatrist Dong Bingchun (Tse Kwan-ho)",
+     "method": "Hypnotherapy",
+     "kids_status": "no",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "evidence": "Enrichment of the existing card (deep-refresh-nov04 / therapist-hypnosis-nov12). The official iQIYI English upload of 30 Nov 2026 adds a free full-film watch link and its synopsis: 'a psychiatrist uses deep hypnosis to implant a fictional murder case in her mind'.",
+     "adult": "no",
+     "distinct_story": true,
+     "matched_by": "title+year"
     }
    ],
    "raw": {
@@ -585791,6 +585936,42 @@ window.CATALOG = {
        "url": "https://www.163.com/dy/article/KJCQ9UG80514R9KQ.html"
       }
      ]
+    },
+    "weekly-nov30:2": {
+     "title": "重度催眠 (Deep Hypnosis)",
+     "year": "2026",
+     "format": "film",
+     "meta": "Chinese psychological thriller · dir. Zuo Zhiguo · 6 Feb 2026 · full film posted free on the official iQIYI English YouTube channel as 'Severe Hypnosis' on 30 Nov 2026",
+     "character": "Huo Wencan (He Dujuan)",
+     "summary": "A psychiatrist uses hypnotherapy on an adult woman to recover buried trauma memories, uncovering a drug-crime network. Per the iQIYI English upload, he uses deep hypnosis to implant a fictional murder case in her mind, and as she investigates it the clues point to herself.",
+     "hypnotist": "Psychiatrist Dong Bingchun (Tse Kwan-ho)",
+     "method": "Hypnotherapy",
+     "categories": [
+      "medical",
+      "crime"
+     ],
+     "tags": [
+      "weekly-nov30",
+      "enrichment"
+     ],
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "iQIYI English (official YouTube) — 【Multi-Sub】Severe Hypnosis | Suspense/Crime | Chinese movie 2026 (full film, posted 30 Nov 2026)",
+       "url": "https://www.youtube.com/watch?v=ZC96ZuUS_pQ"
+      },
+      {
+       "label": "iQIYI International — Severe Hypnosis (2026)",
+       "url": "https://www.iq.com/wiki/en_us/album/severe-hypnosis-2026-ho1hax4oy8"
+      }
+     ],
+     "evidence": "Enrichment of the existing card (deep-refresh-nov04 / therapist-hypnosis-nov12). The official iQIYI English upload of 30 Nov 2026 adds a free full-film watch link and its synopsis: 'a psychiatrist uses deep hypnosis to implant a fictional murder case in her mind'.",
+     "confidence_flag": "Medium · existing 2 sources + official iQIYI listing/upload",
+     "provenance": "Weekly sweep, 30 Nov 2026 PT (enrichment only; adults only; non-explicit notes; no videos watched)",
+     "adult": "no",
+     "note": "Enrichment, not a new title. The YouTube blurb calls her 'a girl', but the existing sources describe Huo Wencan as an adult woman who saw the trauma as a child."
     }
    }
   },
@@ -625659,6 +625840,151 @@ window.CATALOG = {
      "provenance": "Adult female hypnotized (by anyone, incl. forced) — Philippines & Indonesia first, then worldwide; 26 Nov 2026 PT (literal hypnosis/trance/spell-trance; manipulation, gaslighting, brainwashing-by-talk and possession excluded; adults only; non-explicit notes; user requests t88u + t91u)"
     }
    }
+  },
+  {
+   "id": 4242,
+   "title": "Super Psychic Policeman Chojo (超巡！超条先輩) — Episode 8 \"The Kid-Eliminating Senior Patrolman / The Chaperone Senior Patrolman\" (子供狩り巡査長／見守り巡査長) (Nao Ippongi)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "TV anime · Japan · Japanese · Albo Animation · ep 8 aired 24 Nov 2026 JST (Kansai TV / Fuji TV network; AT-X) · streaming on Crunchyroll, Prime Video, TVer",
+   "mechanism": "Hypnosis requested by her, which implants a mix of personality suggestions",
+   "confidence_flag": "High · official synopsis + 2 independent recaps (episode not watched)",
+   "summary": "In the second half of episode 8, Ippongi is going on a lunch date with her colleague Hajime Keinain and wants to make a good impression. She asks her senior partner Meguru Chojo, a police officer with psychic powers, to help her with hypnosis. Chojo collects everyone at the police box's ideas of a 'good woman' and hypnotises her with all of them at once. On the date she keeps switching between the clashing personalities, acting like several people, and she also turns up in overdone makeup. Keinain stays calm and tells her she doesn't need to pretend. After the hypnosis wears off she apologises, and the two end the outing as themselves, with her asking him to spar. This is a comedy and the hypnosis is played for laughs.",
+   "character": "Nao Ippongi (一本木直), a rookie police officer and judo black belt",
+   "provenance": "Weekly sweep, 30 Nov 2026 PT (adults only; non-explicit notes; no videos watched)",
+   "note": "Ippongi is an adult, a newly appointed police officer (新米警官), so she clears the adults-only rule.",
+   "pregnancy_note": "Not stated in sources (series still airing).",
+   "episodes": [
+    {
+     "episode": "8",
+     "gist": "Chojo hypnotises Ippongi, at her request, with a mix of 'good woman' traits before her lunch date with Keinain. She acts like several people at once until the hypnosis wears off."
+    }
+   ],
+   "tags": [
+    "anime",
+    "comedy",
+    "loose fit",
+    "consensual hypnosis",
+    "weekly-nov30"
+   ],
+   "hypnotist": "Her senior partner Meguru Chojo (超条巡), a psychic police officer, at her own request",
+   "gain_motive": [
+    "help her impress a date (played for comedy)"
+   ],
+   "method": "Hypnosis (Chojo's hypnosis ability)",
+   "kids_status": "not stated",
+   "kids_note": "Sources mention no children for Ippongi and do not say whether she and Keinain end up together.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "The official synopsis (Animate Times) says Ippongi relies on Chojo's hypnosis for her date with Keinain. Two independent recaps (Indiatimes, ani-chara.net) describe Chojo hypnotising her with the station's combined 'good woman' ideas, her acting like several personalities on the date, and the hypnosis wearing off.",
+   "fit_note": "Loose fit: she asks to be hypnotised (consensual) and it is a one-episode comedy gag, with no intimacy and no lasting control.",
+   "adult": "no",
+   "already_married": "no",
+   "format": "anime",
+   "categories": [
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "Crunchyroll — Episode 8 'The Kid-Eliminating Senior Patrolman / The Chaperone Senior Patrolman'",
+     "url": "https://www.crunchyroll.com/watch/GE00389802JAJP/the-kid-eliminating-senior-patrolmanthe-chaperone-senior-patrolman"
+    },
+    {
+     "label": "TVer — 超巡！超条先輩 8話「子供狩り巡査長」「見守り巡査長」 11/24(火)放送 (official free catch-up)",
+     "url": "https://tver.jp/episodes/epc4l1r9le"
+    },
+    {
+     "label": "Animate Times — official episode 8 synopsis (Ippongi relies on Chojo's hypnosis for her date with Keinain)",
+     "url": "https://www.animatetimes.com/news/details.php?id=1794969923"
+    },
+    {
+     "label": "Indiatimes — Super Psychic Policeman Chojo episode 8 recap (25 Nov 2026)",
+     "url": "https://www.indiatimes.com/trending/super-psychic-policeman-chojo-episode-8-recap-chojo-faces-a-gaming-master-as-ippongis-hypnosis-makeover-turns-her-lunch-date-into-a-disaster/articleshow/136147264.html"
+    },
+    {
+     "label": "あにきゃら速報 — 第8話 感想 (催眠でいい女を目指す一本木)",
+     "url": "https://ani-chara.net/23911/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "weekly-nov30"
+   ],
+   "source_records": [
+    "weekly-nov30:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "weekly-nov30:1": {
+     "title": "Super Psychic Policeman Chojo (超巡！超条先輩) — Episode 8 \"The Kid-Eliminating Senior Patrolman / The Chaperone Senior Patrolman\" (子供狩り巡査長／見守り巡査長) (Nao Ippongi)",
+     "year": "2026",
+     "format": "anime",
+     "meta": "TV anime · Japan · Japanese · Albo Animation · ep 8 aired 24 Nov 2026 JST (Kansai TV / Fuji TV network; AT-X) · streaming on Crunchyroll, Prime Video, TVer",
+     "character": "Nao Ippongi (一本木直), a rookie police officer and judo black belt",
+     "summary": "In the second half of episode 8, Ippongi is going on a lunch date with her colleague Hajime Keinain and wants to make a good impression. She asks her senior partner Meguru Chojo, a police officer with psychic powers, to help her with hypnosis. Chojo collects everyone at the police box's ideas of a 'good woman' and hypnotises her with all of them at once. On the date she keeps switching between the clashing personalities, acting like several people, and she also turns up in overdone makeup. Keinain stays calm and tells her she doesn't need to pretend. After the hypnosis wears off she apologises, and the two end the outing as themselves, with her asking him to spar. This is a comedy and the hypnosis is played for laughs.",
+     "hypnotist": "Her senior partner Meguru Chojo (超条巡), a psychic police officer, at her own request",
+     "method": "Hypnosis (Chojo's hypnosis ability)",
+     "mechanism": "Hypnosis requested by her, which implants a mix of personality suggestions",
+     "gain_motive": [
+      "help her impress a date (played for comedy)"
+     ],
+     "categories": [
+      "other-control"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: she asks to be hypnotised (consensual) and it is a one-episode comedy gag, with no intimacy and no lasting control.",
+     "tags": [
+      "anime",
+      "comedy",
+      "loose fit",
+      "consensual hypnosis",
+      "weekly-nov30"
+     ],
+     "episodes": [
+      {
+       "episode": "8",
+       "gist": "Chojo hypnotises Ippongi, at her request, with a mix of 'good woman' traits before her lunch date with Keinain. She acts like several people at once until the hypnosis wears off."
+      }
+     ],
+     "already_married": "no",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated in sources (series still airing).",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Sources mention no children for Ippongi and do not say whether she and Keinain end up together.",
+     "sources": [
+      {
+       "label": "Crunchyroll — Episode 8 'The Kid-Eliminating Senior Patrolman / The Chaperone Senior Patrolman'",
+       "url": "https://www.crunchyroll.com/watch/GE00389802JAJP/the-kid-eliminating-senior-patrolmanthe-chaperone-senior-patrolman"
+      },
+      {
+       "label": "TVer — 超巡！超条先輩 8話「子供狩り巡査長」「見守り巡査長」 11/24(火)放送 (official free catch-up)",
+       "url": "https://tver.jp/episodes/epc4l1r9le"
+      },
+      {
+       "label": "Animate Times — official episode 8 synopsis (Ippongi relies on Chojo's hypnosis for her date with Keinain)",
+       "url": "https://www.animatetimes.com/news/details.php?id=1794969923"
+      },
+      {
+       "label": "Indiatimes — Super Psychic Policeman Chojo episode 8 recap (25 Nov 2026)",
+       "url": "https://www.indiatimes.com/trending/super-psychic-policeman-chojo-episode-8-recap-chojo-faces-a-gaming-master-as-ippongis-hypnosis-makeover-turns-her-lunch-date-into-a-disaster/articleshow/136147264.html"
+      },
+      {
+       "label": "あにきゃら速報 — 第8話 感想 (催眠でいい女を目指す一本木)",
+       "url": "https://ani-chara.net/23911/"
+      }
+     ],
+     "evidence": "The official synopsis (Animate Times) says Ippongi relies on Chojo's hypnosis for her date with Keinain. Two independent recaps (Indiatimes, ani-chara.net) describe Chojo hypnotising her with the station's combined 'good woman' ideas, her acting like several personalities on the date, and the hypnosis wearing off.",
+     "confidence_flag": "High · official synopsis + 2 independent recaps (episode not watched)",
+     "provenance": "Weekly sweep, 30 Nov 2026 PT (adults only; non-explicit notes; no videos watched)",
+     "adult": "no",
+     "note": "Ippongi is an adult, a newly appointed police officer (新米警官), so she clears the adults-only rule."
+    }
+   }
   }
  ],
  "sections": [
@@ -650908,7 +651234,8 @@ window.CATALOG = {
     "deep-refresh-nov19-pregnant-partner",
     "worldwide-hypnosis-discovery-nov25",
     "fandom-hypnosis-nov26",
-    "female-hypno-nov26"
+    "female-hypno-nov26",
+    "weekly-nov30"
    ],
    "groups": [
     {
@@ -652235,7 +652562,8 @@ window.CATALOG = {
     "deep-refresh-nov19-pregnant-partner": null,
     "worldwide-hypnosis-discovery-nov25": null,
     "fandom-hypnosis-nov26": null,
-    "female-hypno-nov26": null
+    "female-hypno-nov26": null,
+    "weekly-nov30": null
    }
   },
   {
@@ -658082,7 +658410,8 @@ window.CATALOG = {
     "hypnotic-healing-similar-nov25",
     "worldwide-hypnosis-discovery-nov25",
     "fandom-hypnosis-nov26",
-    "female-hypno-nov26"
+    "female-hypno-nov26",
+    "weekly-nov30"
    ],
    "groups": [
     {
@@ -660449,7 +660778,8 @@ window.CATALOG = {
     "hypnotic-healing-similar-nov25": null,
     "worldwide-hypnosis-discovery-nov25": null,
     "fandom-hypnosis-nov26": null,
-    "female-hypno-nov26": null
+    "female-hypno-nov26": null,
+    "weekly-nov30": null
    }
   },
   {
@@ -663679,7 +664009,8 @@ window.CATALOG = {
     "female-hypnosis-nov25",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
-    "female-hypno-nov26"
+    "female-hypno-nov26",
+    "weekly-nov30"
    ],
    "groups": [
     {
@@ -666998,6 +667329,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "female-hypno-nov26"
+    },
+    {
+     "title": "Weekly sweep — 30 Nov 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4242,
+       "from_source": "weekly-nov30"
+      }
+     ],
+     "from_source": "weekly-nov30"
     }
    ],
    "declared_count_by_source": {
@@ -667039,7 +667381,8 @@ window.CATALOG = {
     "female-hypnosis-nov25": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
-    "female-hypno-nov26": null
+    "female-hypno-nov26": null,
+    "weekly-nov30": null
    }
   },
   {
