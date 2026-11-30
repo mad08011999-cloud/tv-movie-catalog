@@ -15198,6 +15198,48 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-refresh-nov30b",
+   "label": "Second deep search across every main-catalog category (30 Nov 2026, pass b), all video media including YouTube and AI-generated works; alternate terms and languages",
+   "kind": "local",
+   "share_url": "sources/deep-refresh-nov30b.json",
+   "description": "New video works from a second full deep search of every existing main-catalog filter category in live data.json (all 98 keys/labels, 15 new queries each, no overlap with deep-nov30-tally.json). Games, Nigeria/Nollywood, Deleted/exclusions, teen/student-victim plots, The X-Files “Terms of Endearment”, and pure possession were excluded. New cards require actual hypnosis or trance, not only mind manipulation, gaslighting, or coercion. Prefer main-page categories.",
+   "dropped": [
+    {
+     "title": "Prométhée (TF1, 2023) — Episode 5",
+     "reason": "Held back: official TF1 Pro synopsis says Prométhée accepts a hypnosis session, but official and press descriptions identify the character as a 17-year-old. Teen/unclear-adulthood subjects are not added."
+    },
+    {
+     "title": "Gipnoz / The Hypnosis (Valery Todorovsky, 2020, Russia/Finland)",
+     "reason": "Held back: the official production-company synopsis states that teenager Misha attends hypnosis sessions with a psychotherapist. Distinct from already-cataloged Gipnoz (2026, Kazakhstan, #627). Not added because the hypnotized subject is a teenager."
+    },
+    {
+     "title": "True Crime Story: Look Into My Eyes (2023)",
+     "reason": "Held back: official/IMDb listings concern teenagers hypnotized by their principal. Teen/student victims are excluded."
+    },
+    {
+     "title": "L'Impasse (France 2 téléfilm, Delphine Lemoine, broadcast 20 Sept 2023)",
+     "reason": "Held back: official Unifrance and France Télévisions materials say psychiatrist Estelle practices Ericksonian hypnosis, and a Télé 7 Jours interview confirms she uses hypnosis at work, but no official synopsis located that confirms a hypnosis or trance session in the story itself. The same interview also states she has an adolescent son."
+    },
+    {
+     "title": "催眠对决 / Hypnosis Battle (2024, iQIYI)",
+     "reason": "Held back: official iQIYI listing describes a psychotherapist known for hypnosis who attends a hypnosis-themed script meeting; it does not clearly describe a hypnosis or trance session taking place in the film’s events. Stronger claims about hypnosis experiments were found only on non-official pages."
+    },
+    {
+     "title": "Como tú no hay 2 — Episode 21 “No soy Toño, ¡Soy Ricardo!” / ViX title “Hipnosis” (2020)",
+     "reason": "Held back: Spanish and English Wikipedia episode tables say Charlotte puts ‘Toño’ under regressive hypnosis, and ViX lists the episode as “Hipnosis”, but no official Las Estrellas or Televisa recap confirming the session was located. Not added on Wikipedia plus an episode title alone."
+    },
+    {
+     "title": "Pandora: Manipulated Paradise / 판도라: 조작된 낙원 (tvN, 2023)",
+     "reason": "Skipped: official materials describe manipulated memory / a forced fate, not confirmed hypnosis or trance. New cards require actual hypnosis/trance, not only mind manipulation."
+    }
+   ],
+   "check": {
+    "raw_count": 1,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -15330,10 +15372,11 @@ window.CATALOG = {
   "fandom-hypnosis-nov26": 21,
   "female-hypno-nov26": 18,
   "weekly-nov30": 2,
-  "deep-refresh-nov30": 3
+  "deep-refresh-nov30": 3,
+  "deep-refresh-nov30b": 1
  },
- "raw_total": 7924,
- "entry_count": 3738,
+ "raw_total": 7925,
+ "entry_count": 3739,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -15549,7 +15592,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 303
+   "entry_count": 304
   },
   {
    "key": "mom-partner-control",
@@ -591173,6 +591216,111 @@ window.CATALOG = {
      "note": "Tagged AI-generated because official festival pages state the film is made from AI-generated still images. No official listing names Nigeria. No official source located that identifies a child as a subject."
     }
    }
+  },
+  {
+   "id": 4246,
+   "title": "Hypnotica",
+   "subtitle": "",
+   "year": "2023",
+   "meta": "Feature film · United States · English · also known as Unhinged · written and directed by A.T. Sharma · The 4 Letter Film Company / Nilay Shah Entertainment · distributed by Terror Films · limited theatrical 10 March 2023, digital 31 March 2023 · 76–90 min depending on the listing (Terror Films 76 min; Apple TV 1h 30m)",
+   "mechanism": "Hypnosis / hypnotism during psychiatric sessions",
+   "confidence_flag": "High · official distributor + official platform, plus two independent reviews (film not watched). Source conflict: running time 76 min (Terror Films) vs 1h 30m (Apple TV); Mason’s surname Santino vs Kenney in reviews.",
+   "summary": "Official listings state that a young psychiatrist tries hypnotism to save an unstable patient, and that dark secrets are revealed. Independent reviews describe Mason putting Oliver under hypnosis after other treatment has not helped, in order to reach repressed memories, and later sessions in the psychiatrist’s office.",
+   "character": "Oliver Reese (Adam Johnson), an adult patient with job and family troubles; the hypnotist is psychiatrist Dr. Mason (Tim Torre; Assignment X gives the surname Santino, Rue Morgue gives Kenney — surname not resolved from official pages)",
+   "provenance": "Second deep search across every main-catalog category, 30 Nov 2026 (pass b)",
+   "note": "Adults: official synopses describe a psychiatrist and a patient; reviews describe the patient as an adult with a job and family life. Also released as Unhinged. Not Nigeria. Video feature film. Copyright on Apple TV is 2022 Atul Sharma; public release listings used here are 2023.",
+   "pregnancy_note": "Not stated in official listings or the reviews consulted.",
+   "hypnotist": "Dr. Mason (Tim Torre), a psychiatrist",
+   "method": "Clinical hypnosis of a patient",
+   "kids_status": "not stated",
+   "kids_note": "Reviews mention family life and childhood memories; they do not clearly state whether Oliver has children. Absence of a mention is not a no.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "The distributor’s official page and Apple TV’s official listing both state that a young psychiatrist tries hypnotism to save an unstable patient. Film Threat and Assignment X independently describe Mason hypnotizing adult patient Oliver Reese (job/board and family trouble; childhood is recalled under hypnosis, not as a present-day minor subject).",
+   "fit_note": "A psychiatrist hypnotizes an adult patient in session. Some reviews also discuss a supernatural or possession reading that official synopses do not state; this card is listed under medical for the official hypnotism plot, not as pure possession.",
+   "adult": "yes",
+   "already_married": "reviews describe family trouble and, in one review, a wife from whom he is estranged; official synopses do not state this",
+   "format": "movie",
+   "categories": [
+    "medical"
+   ],
+   "sources": [
+    {
+     "label": "Terror Films official title page — synopsis: a young psychiatrist tries hypnotism to save an unstable patient; release 31 March 2023; 76 min; dir. A.T. Sharma",
+     "url": "https://www.terrorfilms.net/film/hypnotica"
+    },
+    {
+     "label": "Apple TV official listing — Hypnotica (2023, 1h 30m): when a young psychiatrist tries hypnotism to save an unstable patient, neither are prepared for the dark secrets that are revealed; studio The 4 Letter Film Company",
+     "url": "https://tv.apple.com/us/movie/hypnotica/umc.cmc.5qp3sm4a8vd3lnkl9y2a5aopw"
+    },
+    {
+     "label": "Film Threat review, 12 April 2023 — names Oliver (Adam Johnson) and Dr. Mason (Tim Torre); Mason puts Oliver under hypnosis; Oliver is facing being ousted by his company’s board (adult patient)",
+     "url": "https://filmthreat.com/reviews/hypnotica/"
+    },
+    {
+     "label": "Assignment X review, 31 March 2023 — Mason hypnotizes Oliver; memories from before he was twelve and later life/job/family problems; digital release 31 March 2023 from Terror Films",
+     "url": "https://www.assignmentx.com/2023/movie-review-hypnotica-aka-unhinged/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-refresh-nov30b"
+   ],
+   "source_records": [
+    "deep-refresh-nov30b:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-refresh-nov30b:1": {
+     "title": "Hypnotica",
+     "year": "2023",
+     "format": "movie",
+     "meta": "Feature film · United States · English · also known as Unhinged · written and directed by A.T. Sharma · The 4 Letter Film Company / Nilay Shah Entertainment · distributed by Terror Films · limited theatrical 10 March 2023, digital 31 March 2023 · 76–90 min depending on the listing (Terror Films 76 min; Apple TV 1h 30m)",
+     "character": "Oliver Reese (Adam Johnson), an adult patient with job and family troubles; the hypnotist is psychiatrist Dr. Mason (Tim Torre; Assignment X gives the surname Santino, Rue Morgue gives Kenney — surname not resolved from official pages)",
+     "summary": "Official listings state that a young psychiatrist tries hypnotism to save an unstable patient, and that dark secrets are revealed. Independent reviews describe Mason putting Oliver under hypnosis after other treatment has not helped, in order to reach repressed memories, and later sessions in the psychiatrist’s office.",
+     "hypnotist": "Dr. Mason (Tim Torre), a psychiatrist",
+     "method": "Clinical hypnosis of a patient",
+     "mechanism": "Hypnosis / hypnotism during psychiatric sessions",
+     "categories": [
+      "medical"
+     ],
+     "fit": "core",
+     "fit_note": "A psychiatrist hypnotizes an adult patient in session. Some reviews also discuss a supernatural or possession reading that official synopses do not state; this card is listed under medical for the official hypnotism plot, not as pure possession.",
+     "already_married": "reviews describe family trouble and, in one review, a wife from whom he is estranged; official synopses do not state this",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated in official listings or the reviews consulted.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Reviews mention family life and childhood memories; they do not clearly state whether Oliver has children. Absence of a mention is not a no.",
+     "sources": [
+      {
+       "label": "Terror Films official title page — synopsis: a young psychiatrist tries hypnotism to save an unstable patient; release 31 March 2023; 76 min; dir. A.T. Sharma",
+       "url": "https://www.terrorfilms.net/film/hypnotica"
+      },
+      {
+       "label": "Apple TV official listing — Hypnotica (2023, 1h 30m): when a young psychiatrist tries hypnotism to save an unstable patient, neither are prepared for the dark secrets that are revealed; studio The 4 Letter Film Company",
+       "url": "https://tv.apple.com/us/movie/hypnotica/umc.cmc.5qp3sm4a8vd3lnkl9y2a5aopw"
+      },
+      {
+       "label": "Film Threat review, 12 April 2023 — names Oliver (Adam Johnson) and Dr. Mason (Tim Torre); Mason puts Oliver under hypnosis; Oliver is facing being ousted by his company’s board (adult patient)",
+       "url": "https://filmthreat.com/reviews/hypnotica/"
+      },
+      {
+       "label": "Assignment X review, 31 March 2023 — Mason hypnotizes Oliver; memories from before he was twelve and later life/job/family problems; digital release 31 March 2023 from Terror Films",
+       "url": "https://www.assignmentx.com/2023/movie-review-hypnotica-aka-unhinged/"
+      }
+     ],
+     "evidence": "The distributor’s official page and Apple TV’s official listing both state that a young psychiatrist tries hypnotism to save an unstable patient. Film Threat and Assignment X independently describe Mason hypnotizing adult patient Oliver Reese (job/board and family trouble; childhood is recalled under hypnosis, not as a present-day minor subject).",
+     "confidence_flag": "High · official distributor + official platform, plus two independent reviews (film not watched). Source conflict: running time 76 min (Terror Films) vs 1h 30m (Apple TV); Mason’s surname Santino vs Kenney in reviews.",
+     "provenance": "Second deep search across every main-catalog category, 30 Nov 2026 (pass b)",
+     "adult": "yes",
+     "note": "Adults: official synopses describe a psychiatrist and a patient; reviews describe the patient as an adult with a job and family life. Also released as Unhinged. Not Nigeria. Video feature film. Copyright on Apple TV is 2022 Atul Sharma; public release listings used here are 2023."
+    }
+   }
   }
  ],
  "sections": [
@@ -621744,7 +621892,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "weekly-nov30",
-    "deep-refresh-nov30"
+    "deep-refresh-nov30",
+    "deep-refresh-nov30b"
    ],
    "groups": [
     {
@@ -624007,6 +624156,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-refresh-nov30"
+    },
+    {
+     "title": "Deep refresh 30 Nov 2026 (pass b)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4246,
+       "from_source": "deep-refresh-nov30b"
+      }
+     ],
+     "from_source": "deep-refresh-nov30b"
     }
    ],
    "declared_count_by_source": {
@@ -624070,7 +624230,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "weekly-nov30": null,
-    "deep-refresh-nov30": null
+    "deep-refresh-nov30": null,
+    "deep-refresh-nov30b": null
    }
   },
   {

@@ -277,6 +277,8 @@ SOURCES = [
     {"id": "weekly-nov30", "label": "Weekly sweep (30 Nov 2026)", "local": "sources/weekly-nov30.json", "required": True},
     {"id": "deep-refresh-nov30", "label": "Deep search across every main-catalog category (30 Nov 2026), all video media including YouTube and AI-generated works",
      "local": "sources/deep-refresh-nov30.json", "required": False},
+    {"id": "deep-refresh-nov30b", "label": "Second deep search across every main-catalog category (30 Nov 2026, pass b), all video media including YouTube and AI-generated works; alternate terms and languages",
+     "local": "sources/deep-refresh-nov30b.json", "required": False},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
