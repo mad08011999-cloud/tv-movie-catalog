@@ -5331,6 +5331,36 @@
    "loose_fit": false,
    "note": "Source musical for the 1970 film already in the screen catalog (On A Clear Day You Can See Forever, #1622), which is enriched with a 'hypnotized by therapist' tag in the 12 Nov 2026 therapist-hypnosis pass. Adult woman hypnotized by her psychiatrist during smoking-cessation treatment. Not possession.",
    "adult_basis": "adult unmarried woman; no minors in the cited plot"
+  },
+  {
+   "title": "Can't Wait",
+   "original_title": "Can't Wait",
+   "creator": "Carol Weiss Rosenberg",
+   "year": 2025,
+   "format": "Novel",
+   "language": "English",
+   "publisher": "Outskirts Press",
+   "gist": "Adult neighbors Andrea and Sally answer a newspaper ad and submit to weight-loss hypnosis with Mme. LaMince. Official publisher copy states that Andrea is a married woman who has the hypnotist 'who has his wife under her influence,' and that unexpected consequences follow after Andrea's husband meets her.",
+   "where": "Weight-loss hypnosis sessions after they answer the newspaper ad (throughout)",
+   "wife": "yes (Andrea)",
+   "pregnant_end": "no (publisher materials mention a possible later family, not a pregnancy in the story as described)",
+   "kids_together": "no",
+   "kids_before": "no",
+   "categories": [
+    "wife-hypnotized",
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "Outskirts Press — Can't Wait (official publisher page)",
+     "url": "https://outskirtspress.com/cantwait"
+    },
+    {
+     "label": "Westside News — New novel has echoes of canalside village (1 June 2025)",
+     "url": "https://westsidenewsny.com/news/2025-06-01/new-novel-has-echoes-of-canalside-village/"
+    }
+   ],
+   "note": "ISBN 978-1977270528 / 1977270522. Published 11 February 2025. Set in the 1980s. Sally is also hypnotized; she is not described as a wife in the official copy."
   }
  ],
  "dropped": [

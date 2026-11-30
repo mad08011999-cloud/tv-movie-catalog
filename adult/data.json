@@ -4,7 +4,7 @@
   {
    "key": "hypnosis-mind-control",
    "label": "Hypnosis / mind control in the plot",
-   "entry_count": 1
+   "entry_count": 2
   },
   {
    "key": "pregnancy-motherhood",
@@ -75,9 +75,9 @@
  "formats": {
   "Movie": 2093,
   "TV series": 59,
+  "Short film": 19,
   "Web series": 128,
-  "TV movie": 30,
-  "Short film": 18
+  "TV movie": 30
  },
  "entries": [
   {
@@ -5125,6 +5125,37 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 144
+  },
+  {
+   "title": "Amazon Arrow: Sleep",
+   "year": "2022",
+   "format": "Short film",
+   "meta": "Short film · USA · English · Steve Noir / FearGirl / Noir Underground · listed 11 April 2022",
+   "summary": "Official studio listings state that Amazon Arrow (Selene) comes under the hypnotic gaze of a figure called SLEEP and is made an experimental subject under hypnosis and mind control.",
+   "pregnant_end": "no pregnancy mentioned in the plot summary",
+   "kids_together": "not stated in the plot summary",
+   "kids_before": "not stated in the plot summary",
+   "tags": [
+    "hypnosis",
+    "mind control",
+    "short film",
+    "english"
+   ],
+   "categories": [
+    "hypnosis-mind-control"
+   ],
+   "sources": [
+    {
+     "label": "Noir Underground — AMAZON ARROW: SLEEP (official studio listing, 11 April 2022)",
+     "url": "https://www.noirunderground.com/amazon-arrow-sleep/"
+    },
+    {
+     "label": "Steve Noir Films — AMAZON ARROW: SLEEP (official studio listing)",
+     "url": "https://stevenoirfilms.com/fg-films/feargirl-aa-sleep"
+    }
+   ],
+   "evidence": "Two official studio pages describe Selene under a hypnotic gaze and as a hypnosis / mind-control subject. Notes are non-explicit. Adulthood follows the adult-erotic superheroine presentation on those pages.",
+   "id": 2329
   },
   {
    "title": "Ambiguous",

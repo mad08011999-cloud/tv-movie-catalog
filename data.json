@@ -15233,10 +15233,14 @@
     {
      "title": "Pandora: Manipulated Paradise / 판도라: 조작된 낙원 (tvN, 2023)",
      "reason": "Skipped: official materials describe manipulated memory / a forced fate, not confirmed hypnosis or trance. New cards require actual hypnosis/trance, not only mind manipulation."
+    },
+    {
+     "title": "Hypnotique (2023, Dean McKendrick / Full Moon Features)",
+     "reason": "Not added as a new card: this is a shorter 2023 reissue of The Love Machine (2016), already on main as #2720 (same director and principal cast; Carter Cruise is listed as archive footage). Extra official sources and the Hypnotique aka were merged into #2720. IMDb tt28353278 / tt5820980."
     }
    ],
    "check": {
-    "raw_count": 1,
+    "raw_count": 2,
     "ok": true
    },
    "status": "local"
@@ -15373,9 +15377,9 @@
   "female-hypno-nov26": 18,
   "weekly-nov30": 2,
   "deep-refresh-nov30": 3,
-  "deep-refresh-nov30b": 1
+  "deep-refresh-nov30b": 2
  },
- "raw_total": 7925,
+ "raw_total": 7926,
  "entry_count": 3739,
  "categories": [
   {
@@ -451257,18 +451261,32 @@
     {
      "label": "BestSimilar tag: hypnosis",
      "url": "https://bestsimilar.com/tag/6496-hypnosis"
+    },
+    {
+     "label": "IMDb — The Love Machine (Video 2016)",
+     "url": "https://www.imdb.com/title/tt5820980/"
+    },
+    {
+     "label": "Tubi — Hypnotique (2023 Full Moon cut, official platform listing)",
+     "url": "https://tubitv.com/movies/100008604/hypnotique"
+    },
+    {
+     "label": "Prime Video — Hypnotique (official platform listing)",
+     "url": "https://www.amazon.com/Hypnotique-Jennifer-Corbin/dp/B0CBL5GVVS"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
     "hypno-sweep-oct9",
     "hypnosis-imdb-list-full-oct25",
-    "hypnosis-bestsimilar-nov5"
+    "hypnosis-bestsimilar-nov5",
+    "deep-refresh-nov30b"
    ],
    "source_records": [
     "hypno-sweep-oct9:5",
     "hypnosis-imdb-list-full-oct25:138",
-    "hypnosis-bestsimilar-nov5:5"
+    "hypnosis-bestsimilar-nov5:5",
+    "deep-refresh-nov30b:2"
    ],
    "index_only": false,
    "local_only": true,
@@ -451369,6 +451387,48 @@
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "deep-refresh-nov30b:2",
+     "source": "deep-refresh-nov30b",
+     "label": "The Love Machine · also released as Hypnotique (2023) (2016)",
+     "identifiers": [
+      "subtitle",
+      "year/date"
+     ],
+     "title": "The Love Machine",
+     "subtitle": "also released as Hypnotique (2023)",
+     "year": "2016",
+     "meta": "Feature film · USA · English · adult erotic horror/thriller · written and directed by Dean McKendrick · released 23 August 2016 (IMDb/TMDB, 1h 21m); later reissued in a shorter cut as Hypnotique (2023, about 43 min, Full Moon Features / Tubi), which lists Carter Cruise as Blair in archive footage",
+     "summary": "Women seeking therapy from a relationship counsellor are programmed, via the Love Machine, to kill their partners when a hypnotic trigger fires. Official Tubi and Prime listings for the 2023 Hypnotique cut state that a psychiatrist uses hypnosis to program patients to kill their mates.",
+     "character": "",
+     "note": "Hypnotique (2023, IMDb tt28353278) is a shorter Full Moon reissue of this 2016 film (same director and principal cast; Carter Cruise appears as archive footage). It is not a separate work and was not added as a second card. Letterboxd lists Hypnotique as an alternative title of The Love Machine (2016).",
+     "mechanism": "Hypnotic programming via a 'Love Machine' / clinical hypnosis of adult patients",
+     "confidence_flag": "High · official platform synopses plus TMDB/IMDb",
+     "categories": [
+      "adult-hypnosis"
+     ],
+     "sources": [
+      {
+       "label": "IMDb — The Love Machine (Video 2016)",
+       "url": "https://www.imdb.com/title/tt5820980/"
+      },
+      {
+       "label": "TMDB — The Love Machine (2016)",
+       "url": "https://www.themoviedb.org/movie/419590-the-love-machine"
+      },
+      {
+       "label": "Tubi — Hypnotique (2023 Full Moon cut, official platform listing)",
+       "url": "https://tubitv.com/movies/100008604/hypnotique"
+      },
+      {
+       "label": "Prime Video — Hypnotique (official platform listing)",
+       "url": "https://www.amazon.com/Hypnotique-Jennifer-Corbin/dp/B0CBL5GVVS"
+      }
+     ],
+     "adult": "yes",
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -451441,6 +451501,41 @@
       "bestsimilar-hypnosis-6496"
      ],
      "provenance": "BestSimilar tag 6496-hypnosis import, 5 Nov 2026 PT; source link only on existing catalog card"
+    },
+    "deep-refresh-nov30b:2": {
+     "title": "The Love Machine",
+     "year": "2016",
+     "match_title": "The Love Machine",
+     "match_year": "2016",
+     "format": "movie",
+     "subtitle": "also released as Hypnotique (2023)",
+     "meta": "Feature film · USA · English · adult erotic horror/thriller · written and directed by Dean McKendrick · released 23 August 2016 (IMDb/TMDB, 1h 21m); later reissued in a shorter cut as Hypnotique (2023, about 43 min, Full Moon Features / Tubi), which lists Carter Cruise as Blair in archive footage",
+     "summary": "Women seeking therapy from a relationship counsellor are programmed, via the Love Machine, to kill their partners when a hypnotic trigger fires. Official Tubi and Prime listings for the 2023 Hypnotique cut state that a psychiatrist uses hypnosis to program patients to kill their mates.",
+     "mechanism": "Hypnotic programming via a 'Love Machine' / clinical hypnosis of adult patients",
+     "confidence_flag": "High · official platform synopses plus TMDB/IMDb",
+     "categories": [
+      "adult-hypnosis"
+     ],
+     "sources": [
+      {
+       "label": "IMDb — The Love Machine (Video 2016)",
+       "url": "https://www.imdb.com/title/tt5820980/"
+      },
+      {
+       "label": "TMDB — The Love Machine (2016)",
+       "url": "https://www.themoviedb.org/movie/419590-the-love-machine"
+      },
+      {
+       "label": "Tubi — Hypnotique (2023 Full Moon cut, official platform listing)",
+       "url": "https://tubitv.com/movies/100008604/hypnotique"
+      },
+      {
+       "label": "Prime Video — Hypnotique (official platform listing)",
+       "url": "https://www.amazon.com/Hypnotique-Jennifer-Corbin/dp/B0CBL5GVVS"
+      }
+     ],
+     "note": "Hypnotique (2023, IMDb tt28353278) is a shorter Full Moon reissue of this 2016 film (same director and principal cast; Carter Cruise appears as archive footage). It is not a separate work and was not added as a second card. Letterboxd lists Hypnotique as an alternative title of The Love Machine (2016).",
+     "adult": "yes"
     }
    }
   },
@@ -591854,7 +591949,8 @@
     "deep-refresh-nov19-c",
     "female-hypnosis-nov25",
     "hypnotic-healing-similar-nov25",
-    "worldwide-hypnosis-discovery-nov25"
+    "worldwide-hypnosis-discovery-nov25",
+    "deep-refresh-nov30b"
    ],
    "groups": [
     {
@@ -596165,7 +596261,8 @@
     "deep-refresh-nov19-c": null,
     "female-hypnosis-nov25": null,
     "hypnotic-healing-similar-nov25": null,
-    "worldwide-hypnosis-discovery-nov25": null
+    "worldwide-hypnosis-discovery-nov25": null,
+    "deep-refresh-nov30b": null
    }
   },
   {

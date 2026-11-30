@@ -47174,6 +47174,13 @@
      "subtitle": "",
      "year": "2016",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "deep-refresh-nov30b:2",
+     "title": "The Love Machine",
+     "subtitle": "also released as Hypnotique (2023)",
+     "year": "2016",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -54771,7 +54778,7 @@
   "female-hypno-nov26": 18,
   "weekly-nov30": 2,
   "deep-refresh-nov30": 3,
-  "deep-refresh-nov30b": 1
+  "deep-refresh-nov30b": 2
  },
  "entry_count_after_dedupe": 3739,
  "within_source_groups": 5,
