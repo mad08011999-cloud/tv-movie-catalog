@@ -1060,17 +1060,34 @@ def load_exclusions():
         return json.load(f).get("exclude", [])
 
 
+def load_user_approved_keep():
+    """Titles the user has asked to keep in the main catalog (sources/user-approved-keep.json).
+    These must not be moved to Deleted, even if they later appear in exclusions.json."""
+    p = os.path.join(HERE, "..", "sources", "user-approved-keep.json")
+    if not os.path.exists(p):
+        return set()
+    with open(p, encoding="utf-8") as f:
+        rows = json.load(f).get("keep", [])
+    return {(norm_title(r["title"]), year_key(r.get("year", ""))) for r in rows}
+
+
 def apply_exclusions(groups, exclusions):
     """Curated removals (sources/exclusions.json): a card whose records match an entry (normalized title + first
     year of any member) is left out of the catalog on every run, whichever source lists it (so the daily re-scrape of
     muse.ai cannot bring it back). Like a merge, the excluded group keeps its slot in the numbering, so its ID is
-    retired and no other ID shifts."""
+    retired and no other ID shifts. Titles in sources/user-approved-keep.json are never excluded."""
     log = []
+    approved = load_user_approved_keep()
     for ex in exclusions:
         tk, yk = norm_title(ex["title"]), year_key(ex.get("year", ""))
+        entry = {"title": ex["title"], "year": ex.get("year", ""), "reason": ex.get("reason", "")}
+        if (tk, yk) in approved:
+            entry |= {"status": "skipped (user-approved keep)"}
+            print(f"[sync] exclusion skipped (user-approved keep): {entry['title']} ({entry['year']})", file=sys.stderr)
+            log.append(entry)
+            continue
         hit = [g for g in groups if not g.get("_absorbed_into") and not g.get("_excluded")
                and any(norm_title(m["title"]) == tk and year_key(m["year"]) == yk for m in g["members"])]
-        entry = {"title": ex["title"], "year": ex.get("year", ""), "reason": ex.get("reason", "")}
         if len(hit) != 1:
             entry |= {"status": "not applied", "matches": len(hit)}
             print(f"[sync] WARNING exclusion not applied: {entry}", file=sys.stderr)

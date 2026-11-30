@@ -1,5 +1,5 @@
 {
-  "description": "Curated removals applied by scripts/sync.py (apply_exclusions) on every run, so the daily muse.ai re-scrape cannot bring them back. Each entry names a card by normalized title + first year of any of its records; the card's ID is retired and no other ID shifts. Mind-manipulation cleanup, Oct 25 2026: cards that are only ordinary psychological manipulation (gaslighting, coercion, cult or con-artist influence, brainwashing by pressure) with no hypnosis, trance, mesmerism, drug, spell, device, tech or mind-control mechanism. Full copies of the removed records: sources/removed-mind-manipulation-oct25.json. 30 Nov 2026 hypnosis-audit: cards that are not actual hypnosis or trance induction (psychological manipulation, gaslighting, ghost/spirit/demonic possession, pure magical or technological control without hypnosis or trance, non-video works, and live/raw YouTube recordings of stage hypnosis or magic shows) are excluded from the main catalog, kept on the Deleted page with stable IDs and a short removal reason, and stay excluded on later syncs so they cannot reappear.",
+  "description": "Curated removals applied by scripts/sync.py (apply_exclusions) on every run, so the daily muse.ai re-scrape cannot bring them back. Each entry names a card by normalized title + first year of any of its records; the card's ID is retired and no other ID shifts. Mind-manipulation cleanup, Oct 25 2026: cards that are only ordinary psychological manipulation (gaslighting, coercion, cult or con-artist influence, brainwashing by pressure) with no hypnosis, trance, mesmerism, drug, spell, device, tech or mind-control mechanism. Full copies of the removed records: sources/removed-mind-manipulation-oct25.json. 30 Nov 2026 hypnosis-audit: cards that are not actual hypnosis or trance induction (psychological manipulation, gaslighting, ghost/spirit/demonic possession, pure magical or technological control without hypnosis or trance, non-video works, and live/raw YouTube recordings of stage hypnosis or magic shows) are excluded from the main catalog, kept on the Deleted page with stable IDs and a short removal reason, and stay excluded on later syncs so they cannot reappear. Titles listed in sources/user-approved-keep.json are never excluded, even if named here; they were restored to the main catalog at the user's request.",
   "exclude": [
     {
       "title": "Gaslight",
@@ -1807,11 +1807,6 @@
       "reason": "mind manipulation, no hypnosis"
     },
     {
-      "title": "Alem-i Cin 4",
-      "year": "2023",
-      "reason": "ghost/spirit/demonic possession, no hypnosis"
-    },
-    {
       "title": "Anything for Jackson",
       "year": "2020",
       "reason": "ghost/spirit/demonic possession, no hypnosis"
@@ -1869,11 +1864,6 @@
     {
       "title": "Agents of S.H.I.E.L.D",
       "year": "2013–2020",
-      "reason": "magical or spell control without hypnosis or trance"
-    },
-    {
-      "title": "Ali Baba: Ek Andaaz Andekha",
-      "year": "2022",
       "reason": "magical or spell control without hypnosis or trance"
     },
     {
@@ -2545,11 +2535,6 @@
       "title": "Art of the Devil / Khon len khong",
       "year": "2004",
       "reason": "ghost/spirit/demonic possession, no hypnosis"
-    },
-    {
-      "title": "Aashram",
-      "year": "2020–",
-      "reason": "psychological manipulation or brainwashing, no hypnosis"
     },
     {
       "title": "Jarann",
@@ -3605,11 +3590,6 @@
       "title": "Twisted Yoga",
       "year": "2026",
       "reason": "psychological manipulation or brainwashing, no hypnosis"
-    },
-    {
-      "title": "Al Amma",
-      "year": "2026",
-      "reason": "magical or spell control without hypnosis or trance"
     },
     {
       "title": "M3GAN 2.0",

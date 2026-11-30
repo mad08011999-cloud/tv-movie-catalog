@@ -1,0 +1,37 @@
+{
+  "description": "User-approved cards that must remain in the main hypnosis catalog. scripts/sync.py apply_exclusions() will not drop a matching title + first year, even if the same work is later listed in sources/exclusions.json. Future audits must not re-add these titles to the Deleted list or to exclusions.",
+  "keep": [
+    {
+      "title": "Aashram",
+      "year": "2020–",
+      "id": 2261,
+      "approved": "30 Nov 2026",
+      "approved_by": "user",
+      "note": "Restored from Deleted to the main catalog at the user's request."
+    },
+    {
+      "title": "Al Amma",
+      "year": "2026",
+      "id": 3768,
+      "approved": "30 Nov 2026",
+      "approved_by": "user",
+      "note": "Restored from Deleted to the main catalog at the user's request."
+    },
+    {
+      "title": "Alem-i Cin 4",
+      "year": "2023",
+      "id": 809,
+      "approved": "30 Nov 2026",
+      "approved_by": "user",
+      "note": "Restored from Deleted to the main catalog at the user's request."
+    },
+    {
+      "title": "Ali Baba: Ek Andaaz Andekha",
+      "year": "2022",
+      "id": 891,
+      "approved": "30 Nov 2026",
+      "approved_by": "user",
+      "note": "Restored from Deleted to the main catalog at the user's request."
+    }
+  ]
+}

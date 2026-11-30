@@ -12449,6 +12449,33 @@
    ]
   },
   {
+   "kept_id": 809,
+   "kept": "Alem-i Cin 4 (2023)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "xla62ucxbx02u5:818",
+     "title": "Alem-i Cin 4",
+     "subtitle": "",
+     "year": "2023"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:864",
+     "title": "Alem-i Cin 4 (2023)",
+     "subtitle": "",
+     "year": "2023",
+     "matched_by": "title+year"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:929",
+     "title": "Alem-i Cin 4 (2023)",
+     "subtitle": "",
+     "year": "2023",
+     "matched_by": "title+year"
+    }
+   ]
+  },
+  {
    "kept_id": 812,
    "kept": "Conde Vrolok (2009–10)",
    "scope": "cross-source",
@@ -14015,6 +14042,26 @@
     {
      "rid": "worldwide-hypnosis:56",
      "title": "Ali Baba",
+     "subtitle": "",
+     "year": "2022",
+     "matched_by": "title+year"
+    }
+   ]
+  },
+  {
+   "kept_id": 891,
+   "kept": "Ali Baba: Ek Andaaz Andekha (2022)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "xla62ucxbx02u5:901",
+     "title": "Ali Baba: Ek Andaaz Andekha",
+     "subtitle": "",
+     "year": "2022"
+    },
+    {
+     "rid": "india-catalog:50",
+     "title": "Ali Baba: Ek Andaaz Andekha",
      "subtitle": "",
      "year": "2022",
      "matched_by": "title+year"
@@ -47651,13 +47698,6 @@
    "retired_id": 807
   },
   {
-   "title": "Alem-i Cin 4",
-   "year": "2023",
-   "reason": "ghost/spirit/demonic possession, no hypnosis",
-   "status": "applied",
-   "retired_id": 809
-  },
-  {
    "title": "Anything for Jackson",
    "year": "2020",
    "reason": "ghost/spirit/demonic possession, no hypnosis",
@@ -47740,13 +47780,6 @@
    "reason": "magical or spell control without hypnosis or trance",
    "status": "applied",
    "retired_id": 883
-  },
-  {
-   "title": "Ali Baba: Ek Andaaz Andekha",
-   "year": "2022",
-   "reason": "magical or spell control without hypnosis or trance",
-   "status": "applied",
-   "retired_id": 891
   },
   {
    "title": "Amar en tiempos revueltos",
@@ -48685,13 +48718,6 @@
    "reason": "ghost/spirit/demonic possession, no hypnosis",
    "status": "applied",
    "retired_id": 2259
-  },
-  {
-   "title": "Aashram",
-   "year": "2020–",
-   "reason": "psychological manipulation or brainwashing, no hypnosis",
-   "status": "applied",
-   "retired_id": 2261
   },
   {
    "title": "Jarann",
@@ -50171,13 +50197,6 @@
    "retired_id": 3767
   },
   {
-   "title": "Al Amma",
-   "year": "2026",
-   "reason": "magical or spell control without hypnosis or trance",
-   "status": "applied",
-   "retired_id": 3768
-  },
-  {
    "title": "M3GAN 2.0",
    "year": "2025",
    "reason": "technological or scientific mind control without hypnosis or trance",
@@ -51611,10 +51630,10 @@
   "female-hypno-nov26": 18,
   "weekly-nov30": 2
  },
- "entry_count_after_dedupe": 3192,
+ "entry_count_after_dedupe": 3196,
  "within_source_groups": 3,
- "cross_source_groups": 1729,
- "index_only_records": 39,
- "local_only_records": 1386,
- "deleted_count": 908
+ "cross_source_groups": 1731,
+ "index_only_records": 40,
+ "local_only_records": 1387,
+ "deleted_count": 904
 }

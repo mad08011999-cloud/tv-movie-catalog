@@ -15274,7 +15274,7 @@
   "weekly-nov30": 2
  },
  "raw_total": 7921,
- "entry_count": 3192,
+ "entry_count": 3196,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -15322,7 +15322,7 @@
    "key": "cult",
    "label": "Cult / coercive brainwashing",
    "legend_label": "Cult / coercive brainwashing",
-   "entry_count": 30
+   "entry_count": 31
   },
   {
    "key": "occult",
@@ -15352,7 +15352,7 @@
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 270
+   "entry_count": 271
   },
   {
    "key": "child-controller",
@@ -15370,7 +15370,7 @@
    "key": "india-control",
    "label": "Female hypnosis / mind control — India",
    "legend_label": "Female hypnosis / mind control — India",
-   "entry_count": 145
+   "entry_count": 146
   },
   {
    "key": "hypnotized-to-marry",
@@ -15574,7 +15574,7 @@
    "key": "pregnant-variants",
    "label": "Pregnancy + mind control — variants and leads",
    "legend_label": "Pregnancy + mind control — variants and leads",
-   "entry_count": 33
+   "entry_count": 34
   },
   {
    "key": "pregnancy-adjacent",
@@ -15664,7 +15664,7 @@
    "key": "index-37",
    "label": "Pregnant woman hypnotized / mind-controlled",
    "legend_label": "Pregnant woman hypnotized / mind-controlled",
-   "entry_count": 12
+   "entry_count": 13
   },
   {
    "key": "pregnant-strict",
@@ -15676,7 +15676,7 @@
    "key": "pregnancy-evil",
    "label": "Pregnant women controlled / possessed by evil forces",
    "legend_label": "Pregnant women controlled / possessed by evil forces",
-   "entry_count": 13
+   "entry_count": 14
   },
   {
    "key": "regional-pregnancy",
@@ -15802,7 +15802,7 @@
    "key": "tantrik",
    "label": "Tantrik / black-magic control",
    "legend_label": "Tantrik / black-magic control",
-   "entry_count": 35
+   "entry_count": 36
   },
   {
    "key": "vampire",
@@ -123061,6 +123061,205 @@
    }
   },
   {
+   "id": 809,
+   "title": "Alem-i Cin 4",
+   "subtitle": "",
+   "year": "2023",
+   "meta": "Film · Turkey · Turkish",
+   "mechanism": "Djinn-claimed pregnancy through büyü (magic)",
+   "confidence_flag": "Provisional close variant · pregnancy confirmed · literal will-override unproven",
+   "summary": "İrem's pregnancy is confirmed in two Turkish synopsis sources. Unbeknownst to her, the baby in her womb is said to belong to the djinn because of a spell; the sources do not establish a literal override of İrem's will, so the title remains a provisional close variant rather than strict core.",
+   "character": "İrem (Merve Özel)",
+   "provenance": "Round-2 super-deep worldwide sweep completed 1 Oct 2026 across seven regional vectors; no net-new strict-core title was verified. Adult / R-rated / erotic plot indexes were included, with remaining access and documentation gaps stated in the catalog notes.",
+   "note": "",
+   "format": "movie",
+   "categories": [
+    "pregnancy-evil",
+    "pregnant-variants",
+    "index-37"
+   ],
+   "sources": [
+    {
+     "label": "Moviefone",
+     "url": "https://www.moviefone.com/movie/alem-i-cin-4/sBtyShCg9nc5U3vGrME0L5/main/"
+    },
+    {
+     "label": "ekşi sözlük · Turkish synopsis",
+     "url": "https://eksisozluk.com/alem-i-cin-4--7635298"
+    },
+    {
+     "label": "istanbul.net.tr · Turkish synopsis",
+     "url": "https://www.istanbul.net.tr/alem-i-cin-4-alem-i-cin-4-sinema-filmi-7738/amp/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:818",
+    "ig6qlxqxoxvcxla:864",
+    "ig6qlxqxoxvcxla:929"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:818",
+    "source": "xla62ucxbx02u5",
+    "label": "Alem-i Cin 4 (2023)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Alem-i Cin 4",
+    "subtitle": "",
+    "year": "2023",
+    "meta": "Film · Turkey · Turkish",
+    "summary": "İrem's pregnancy is confirmed in two Turkish synopsis sources. Unbeknownst to her, the baby in her womb is said to belong to the djinn because of a spell; the sources do not establish a literal override of İrem's will, so the title remains a provisional close variant rather than strict core.",
+    "character": "İrem (Merve Özel)",
+    "note": "",
+    "mechanism": "Djinn-claimed pregnancy through büyü (magic)",
+    "confidence_flag": "Provisional close variant · pregnancy confirmed · literal will-override unproven",
+    "categories": [
+     "pregnancy-evil",
+     "pregnant-variants"
+    ],
+    "sources": [
+     {
+      "label": "Moviefone",
+      "url": "https://www.moviefone.com/movie/alem-i-cin-4/sBtyShCg9nc5U3vGrME0L5/main/"
+     },
+     {
+      "label": "ekşi sözlük · Turkish synopsis",
+      "url": "https://eksisozluk.com/alem-i-cin-4--7635298"
+     },
+     {
+      "label": "istanbul.net.tr · Turkish synopsis",
+      "url": "https://www.istanbul.net.tr/alem-i-cin-4-alem-i-cin-4-sinema-filmi-7738/amp/"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:864",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Alem-i Cin 4 (2023)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Alem-i Cin 4",
+     "subtitle": "",
+     "year": "2023",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Variant",
+     "categories": [
+      "index-37"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Alem-i Cin 4 (2023)",
+     "matched_by": "title+year"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:929",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Alem-i Cin 4 (2023)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Alem-i Cin 4",
+     "subtitle": "",
+     "year": "2023",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Medium / close",
+     "categories": [
+      "pregnancy-evil"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Alem-i Cin 4 (2023)",
+     "matched_by": "title+year"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:818": {
+     "t": "Alem-i Cin 4",
+     "y": "2023",
+     "f": "movie",
+     "m": "Film · Turkey · Turkish",
+     "c": [
+      "pregnancy-evil",
+      "pregnant-variants"
+     ],
+     "phg": "variant",
+     "pg": "medium",
+     "ch": "İrem (Merve Özel)",
+     "mec": "Djinn-claimed pregnancy through büyü (magic)",
+     "flag": "Provisional close variant · pregnancy confirmed · literal will-override unproven",
+     "s": "İrem's pregnancy is confirmed in two Turkish synopsis sources. Unbeknownst to her, the baby in her womb is said to belong to the djinn because of a spell; the sources do not establish a literal override of İrem's will, so the title remains a provisional close variant rather than strict core.",
+     "src": [
+      [
+       "Moviefone",
+       "https://www.moviefone.com/movie/alem-i-cin-4/sBtyShCg9nc5U3vGrME0L5/main/"
+      ],
+      [
+       "ekşi sözlük · Turkish synopsis",
+       "https://eksisozluk.com/alem-i-cin-4--7635298"
+      ],
+      [
+       "istanbul.net.tr · Turkish synopsis",
+       "https://www.istanbul.net.tr/alem-i-cin-4-alem-i-cin-4-sinema-filmi-7738/amp/"
+      ]
+     ],
+     "prov": "Round-2 super-deep worldwide sweep completed 1 Oct 2026 across seven regional vectors; no net-new strict-core title was verified. Adult / R-rated / erotic plot indexes were included, with remaining access and documentation gaps stated in the catalog notes.",
+     "pvg": "possession",
+     "variantS": "İrem's pregnancy is confirmed in two Turkish synopsis sources. Unbeknownst to her, the baby in her womb is said to belong to the djinn because of a spell; the sources do not establish a literal override of İrem's will, so the title remains a provisional close variant rather than strict core.",
+     "variantMec": "Djinn-claimed pregnancy through büyü (magic)",
+     "variantFlag": "Provisional close variant · pregnancy confirmed · literal will-override unproven",
+     "variantSrc": [
+      [
+       "Moviefone",
+       "https://www.moviefone.com/movie/alem-i-cin-4/sBtyShCg9nc5U3vGrME0L5/main/"
+      ],
+      [
+       "ekşi sözlük · Turkish synopsis",
+       "https://eksisozluk.com/alem-i-cin-4--7635298"
+      ],
+      [
+       "istanbul.net.tr · Turkish synopsis",
+       "https://www.istanbul.net.tr/alem-i-cin-4-alem-i-cin-4-sinema-filmi-7738/amp/"
+      ]
+     ],
+     "variantCh": "İrem (Merve Özel)",
+     "variantProv": "Round-2 super-deep worldwide sweep completed 1 Oct 2026 across seven regional vectors; no net-new strict-core title was verified. Adult / R-rated / erotic plot indexes were included, with remaining access and documentation gaps stated in the catalog notes."
+    },
+    "ig6qlxqxoxvcxla:864": {
+     "title": "Alem-i Cin 4 (2023)",
+     "category": "Pregnant woman hypnotized / mind-controlled",
+     "group": "Close variants",
+     "confidence": "Variant",
+     "note": ""
+    },
+    "ig6qlxqxoxvcxla:929": {
+     "title": "Alem-i Cin 4 (2023)",
+     "category": "Pregnant women controlled / possessed by evil forces",
+     "group": "Medium-confidence close variants",
+     "confidence": "Medium / close",
+     "note": ""
+    }
+   }
+  },
+  {
    "id": 811,
    "title": "The Interns",
    "subtitle": "S1E17 · “Metamorphosis” · aired 5 Feb 1971",
@@ -135207,6 +135406,144 @@
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    }
+   }
+  },
+  {
+   "id": 891,
+   "title": "Ali Baba: Ek Andaaz Andekha",
+   "subtitle": "",
+   "year": "2022",
+   "meta": "TV series · Sony SAB · S2E139 · India · Hindi",
+   "mechanism": "Love spell",
+   "confidence_flag": "Medium",
+   "summary": "Simsin controls Nazia from a distance and makes her attack a guard and reach for a sword, until a protective spell knocks her out.",
+   "character": "",
+   "provenance": "India-only research pass, 30 Sep 2026 (Mental Block wiki)",
+   "note": "",
+   "format": "tv",
+   "categories": [
+    "fantasy",
+    "india-control"
+   ],
+   "sources": [
+    {
+     "label": "Mental Block wiki",
+     "url": "https://mentalblock.miraheze.org/wiki/Ali_Baba_%28TV_Show%29"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "india-catalog"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:901",
+    "india-catalog:50"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:901",
+    "source": "xla62ucxbx02u5",
+    "label": "Ali Baba: Ek Andaaz Andekha (2022)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Ali Baba: Ek Andaaz Andekha",
+    "subtitle": "",
+    "year": "2022",
+    "meta": "TV series · Sony SAB · S2E139 · India · Hindi",
+    "summary": "Simsin controls Nazia from a distance and makes her attack a guard and reach for a sword, until a protective spell knocks her out.",
+    "character": "",
+    "note": "",
+    "mechanism": "Love spell",
+    "confidence_flag": "Medium",
+    "categories": [
+     "fantasy",
+     "india-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Ali_Baba_%28TV_Show%29"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "india-catalog:50",
+     "source": "india-catalog",
+     "label": "Ali Baba: Ek Andaaz Andekha (2022)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Ali Baba: Ek Andaaz Andekha",
+     "subtitle": "",
+     "year": "2022",
+     "meta": "TV series · Sony SAB · S2E139 · India · Hindi",
+     "summary": "Simsin controls Nazia from a distance and makes her attack a guard and reach for a sword, until a protective spell knocks her out.",
+     "character": "",
+     "note": "",
+     "mechanism": "Remote mind-control spell",
+     "confidence_flag": "Medium",
+     "categories": [
+      "fantasy",
+      "india-control"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Ali_Baba_%28TV_Show%29"
+      }
+     ],
+     "distinct_story": false,
+     "matched_by": "title+year"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:901": {
+     "t": "Ali Baba: Ek Andaaz Andekha",
+     "y": "2022",
+     "f": "tv",
+     "m": "TV series · Sony SAB · S2E139 · India · Hindi",
+     "s": "Simsin controls Nazia from a distance and makes her attack a guard and reach for a sword, until a protective spell knocks her out.",
+     "mec": "Love spell",
+     "flag": "Medium",
+     "src": [
+      [
+       "Mental Block wiki",
+       "https://mentalblock.miraheze.org/wiki/Ali_Baba_%28TV_Show%29"
+      ]
+     ],
+     "prov": "India-only research pass, 30 Sep 2026 (Mental Block wiki)",
+     "c": [
+      "fantasy",
+      "india-control"
+     ],
+     "icg": "villain"
+    },
+    "india-catalog:50": {
+     "title": "Ali Baba: Ek Andaaz Andekha",
+     "year": "2022",
+     "format": "tv",
+     "meta": "TV series · Sony SAB · S2E139 · India · Hindi",
+     "summary": "Simsin controls Nazia from a distance and makes her attack a guard and reach for a sword, until a protective spell knocks her out.",
+     "confidence_flag": "Medium",
+     "mechanism": "Remote mind-control spell",
+     "provenance": "India-only research pass, 30 Sep 2026 (Mental Block wiki)",
+     "categories": [
+      "fantasy",
+      "india-control"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Ali_Baba_%28TV_Show%29"
+      }
+     ]
     }
    }
   },
@@ -369584,6 +369921,78 @@
    }
   },
   {
+   "id": 2261,
+   "title": "Aashram",
+   "subtitle": "",
+   "year": "2020–",
+   "meta": "Web series · India · Hindi · MX Player · 18+ context",
+   "mechanism": "",
+   "confidence_flag": "",
+   "summary": "Godman Baba Nirala drugs female devotees, including Pammi and Babita, with spiked prasad or kheer, rendering them unconscious for sexual exploitation under the guise of “purification”; followers are also subjected to coercive brainwashing.",
+   "character": "Pammi, Babita and other female devotees",
+   "provenance": "Added in the 9 Oct 2026 Indian female-hypnosis platform sweep; adult / R-rated-equivalent lane included.",
+   "note": "Pregnancy during the arc, pregnancy at the end, children before and children by the end are unknown; the reviewed sources are silent on those statuses.",
+   "format": "movie",
+   "categories": [
+    "cult"
+   ],
+   "sources": [],
+   "youtube_ids": [],
+   "from_sources": [
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "ig6qlxqxoxvcxla:174"
+   ],
+   "index_only": true,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "ig6qlxqxoxvcxla:174": {
+     "detailed": {
+      "cat": 28,
+      "title": "Aashram",
+      "year": "2020–",
+      "meta": "Web series · India · Hindi · MX Player · 18+ context",
+      "subgroup": "Cult exploitation",
+      "summary": "Godman Baba Nirala drugs female devotees, including Pammi and Babita, with spiked prasad or kheer, rendering them unconscious for sexual exploitation under the guise of “purification”; followers are also subjected to coercive brainwashing.",
+      "note": "Pregnancy during the arc, pregnancy at the end, children before and children by the end are unknown; the reviewed sources are silent on those statuses.",
+      "character": "Pammi, Babita and other female devotees",
+      "mechanism": "Drugged food plus coercive cult brainwashing",
+      "controller": "Baba Nirala",
+      "motive": "Sexual exploitation disguised as purification",
+      "tags": [
+       "Cult / coercive brainwashing",
+       "Adult female hypnosis — R-rated-equivalent worldwide",
+       "Verified",
+       "Pregnancy status · unknown",
+       "Children status · unknown"
+      ],
+      "sources": [
+       {
+        "name": "Cinema Express"
+       },
+       {
+        "name": "MensXP"
+       },
+       {
+        "name": "Bollywood Hungama"
+       },
+       {
+        "name": "LatestLY"
+       },
+       {
+        "name": "Koimoi"
+       }
+      ],
+      "provenance": "Added in the 9 Oct 2026 Indian female-hypnosis platform sweep; adult / R-rated-equivalent lane included."
+     }
+    }
+   }
+  },
+  {
    "id": 2262,
    "title": "Asambhav",
    "subtitle": "",
@@ -488928,6 +489337,76 @@
    }
   },
   {
+   "id": 3768,
+   "title": "Al Amma",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Iraqi series · season 2",
+   "mechanism": "",
+   "confidence_flag": "Single source · flag",
+   "summary": "Amjad uses magic to bring Marwa under his control.",
+   "character": "Marwa",
+   "provenance": "Deep refresh, 30 Oct 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "hypnotist": "Amjad",
+   "method": "Black magic / sorcery",
+   "kids_status": "no",
+   "kids_together": "no",
+   "pregnant_end": "no",
+   "evidence": "Series listing",
+   "adult": "no",
+   "format": "tv series",
+   "categories": [
+    "tantrik"
+   ],
+   "sources": [
+    {
+     "label": "elCinema",
+     "url": "https://elcinema.com/en/work/2098453/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-refresh-oct30"
+   ],
+   "source_records": [
+    "deep-refresh-oct30:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-refresh-oct30:7": {
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "provenance": "Deep refresh, 30 Oct 2026 PT (adults only; non-explicit notes)",
+     "adult": "no",
+     "title": "Al Amma",
+     "year": "2026",
+     "format": "tv series",
+     "meta": "Iraqi series · season 2",
+     "character": "Marwa",
+     "summary": "Amjad uses magic to bring Marwa under his control.",
+     "hypnotist": "Amjad",
+     "method": "Black magic / sorcery",
+     "categories": [
+      "tantrik"
+     ],
+     "sources": [
+      {
+       "label": "elCinema",
+       "url": "https://elcinema.com/en/work/2098453/"
+      }
+     ],
+     "evidence": "Series listing",
+     "confidence_flag": "Single source · flag"
+    }
+   }
+  },
+  {
    "id": 3771,
    "title": "I Gave Birth to His Lover's Twins",
    "subtitle": "",
@@ -523744,6 +524223,25 @@
      "from_source": "ig6qlxqxoxvcxla"
     },
     {
+     "title": "Cult exploitation",
+     "notes": [],
+     "items": [
+      {
+       "id": 2261,
+       "tags": [
+        "Cult / coercive brainwashing",
+        "Adult female hypnosis — R-rated-equivalent worldwide",
+        "Verified",
+        "Pregnancy status · unknown",
+        "Children status · unknown"
+       ],
+       "index_title": "Aashram",
+       "from_source": "ig6qlxqxoxvcxla"
+      }
+     ],
+     "from_source": "ig6qlxqxoxvcxla"
+    },
+    {
      "title": "Worldwide hypnotized-to-love additions (Sep 2026)",
      "notes": [],
      "items": [
@@ -526000,6 +526498,17 @@
        ],
        "provenance": "Source basis: Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
        "entry_note": "Note: Outcome facts: pregnancy outcome: not pregnant.",
+       "from_source": "xla62ucxbx02u5"
+      },
+      {
+       "id": 891,
+       "tags": [
+        "Fantasy enchantment",
+        "Female hypnosis / mind control — India",
+        "Love spell",
+        "Medium"
+       ],
+       "provenance": "Source basis: India-only research pass, 30 Sep 2026 (Mental Block wiki)",
        "from_source": "xla62ucxbx02u5"
       },
       {
@@ -529119,6 +529628,10 @@
       },
       {
        "id": 888,
+       "from_source": "india-catalog"
+      },
+      {
+       "id": 891,
        "from_source": "india-catalog"
       },
       {
@@ -558282,6 +558795,22 @@
      "from_source": "ig6qlxqxoxvcxla"
     },
     {
+     "title": "Close variants",
+     "notes": [],
+     "items": [
+      {
+       "id": 809,
+       "tags": [
+        "Variant",
+        "Close variants"
+       ],
+       "index_title": "Alem-i Cin 4 (2023)",
+       "from_source": "ig6qlxqxoxvcxla"
+      }
+     ],
+     "from_source": "ig6qlxqxoxvcxla"
+    },
+    {
      "title": "Unresolved leads",
      "notes": [],
      "items": [
@@ -559041,6 +559570,18 @@
      "notes": [],
      "items": [
       {
+       "id": 809,
+       "tags": [
+        "Pregnant women controlled / possessed by evil forces",
+        "Pregnant woman mind-controlled — variants and leads",
+        "Djinn-claimed pregnancy through büyü (magic)",
+        "Provisional close variant · pregnancy confirmed · literal will-override unproven"
+       ],
+       "provenance": "Source basis: Round-2 super-deep worldwide sweep completed 1 Oct 2026 across seven regional vectors; no net-new strict-core title was verified. Adult / R-rated / erotic plot indexes were included, with remaining access and documentation gaps stated in the catalog notes.",
+       "character": "Character: İrem (Merve Özel)",
+       "from_source": "xla62ucxbx02u5"
+      },
+      {
        "id": 2134,
        "tags": [
         "Pregnant woman mind-controlled — variants and leads",
@@ -559388,6 +559929,18 @@
      "title": "Medium-confidence close variants & weaker evidence",
      "notes": [],
      "items": [
+      {
+       "id": 809,
+       "tags": [
+        "Pregnant women controlled / possessed by evil forces",
+        "Pregnant woman mind-controlled — variants and leads",
+        "Djinn-claimed pregnancy through büyü (magic)",
+        "Provisional close variant · pregnancy confirmed · literal will-override unproven"
+       ],
+       "provenance": "Source basis: Round-2 super-deep worldwide sweep completed 1 Oct 2026 across seven regional vectors; no net-new strict-core title was verified. Adult / R-rated / erotic plot indexes were included, with remaining access and documentation gaps stated in the catalog notes.",
+       "character": "Character: İrem (Merve Özel)",
+       "from_source": "xla62ucxbx02u5"
+      },
       {
        "id": 1479,
        "tags": [
@@ -566069,6 +566622,10 @@
      "title": "Deep gap-check (missed titles)",
      "notes": [],
      "items": [
+      {
+       "id": 3768,
+       "from_source": "deep-refresh-oct30"
+      },
       {
        "id": 3278,
        "from_source": "deep-refresh-oct18"
