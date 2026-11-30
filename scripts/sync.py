@@ -275,6 +275,8 @@ SOURCES = [
     {"id": "fandom-hypnosis-nov26", "label": "Themed TV Episodes wiki — hypnosis (26 Nov 2026)", "local": "sources/fandom-hypnosis-nov26.json", "required": True},
     {"id": "female-hypno-nov26", "label": "Adult female hypnotized — PH/ID first + worldwide gap check (26 Nov 2026, t88u/t91u)", "local": "sources/female-hypno-nov26.json", "required": False},
     {"id": "weekly-nov30", "label": "Weekly sweep (30 Nov 2026)", "local": "sources/weekly-nov30.json", "required": True},
+    {"id": "deep-refresh-nov30", "label": "Deep search across every main-catalog category (30 Nov 2026), all video media including YouTube and AI-generated works",
+     "local": "sources/deep-refresh-nov30.json", "required": False},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

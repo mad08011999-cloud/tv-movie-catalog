@@ -1,0 +1,174 @@
+{
+  "id": "deep-refresh-nov30",
+  "label": "Deep search across every main-catalog category (30 Nov 2026), all video media including YouTube and AI-generated works",
+  "group_title": "Deep refresh 30 Nov 2026",
+  "description": "New video works found in a full deep search of every existing main-catalog filter category (15 searches each). Games, Nigeria/Nollywood, Deleted/exclusions, teen/student-victim plots, The X-Files “Terms of Endearment”, and pure possession were excluded. Prefer main-page categories.",
+  "category_labels": {},
+  "records": [
+    {
+      "title": "Past Life",
+      "year": "2026",
+      "format": "movie",
+      "meta": "Feature film · United Kingdom · English · Grimmfest Films · directed by Simeon Halligan · festival screenings in 2025; UK theatrical from 20 March 2026, US digital 24 March 2026, UK digital 6 April 2026 · also listed on Apple TV as a 2026, 96-minute thriller",
+      "character": "Jason Frey (Aneurin Barnard / some listings William Moseley in early production reports; released film lists Aneurin Barnard), a traumatized former war correspondent. His wife Clara (British Council) / Claira (Deadline and Common Sense Media), who is pregnant, is not the hypnotized subject.",
+      "summary": "A social visit turns dark when celebrity hypnotist Timothy Bevan invites guests to explore their “past lives.” Jason, dismissive at first, is subjected to hypnosis and finds himself inside the mind of a brutal murderer. Official listings describe him returning to Bevan for further past-life regression as the visions appear to connect to a real unsolved 1980s serial murder, and a later murder raises the possibility that what the sessions unearthed is not only recollection.",
+      "hypnotist": "Celebrity / television hypnotist Timothy Bevan (Jeremy Piven)",
+      "method": "Stage and television hypnosis; past-life regression",
+      "mechanism": "Hypnosis / past-life regression",
+      "categories": ["medical", "crime"],
+      "fit": "loose",
+      "fit_note": "Loose fit for medical: the hypnosis is a celebrity TV/stage past-life regression, not a clinical course of treatment, and the hypnotized subject is a man. Crime is also a loose fit: official synopses describe an investigation of unsolved murders linked to the sessions, not a woman hypnotized into committing a crime. The pregnant wife is present in official synopses but is not described as being hypnotized.",
+      "tags": ["loose fit"],
+      "already_married": "yes — official synopses refer to his pregnant wife",
+      "pregnant_end": "not the hypnotized character; wife is already pregnant in official synopses",
+      "pregnancy_note": "British Council, Deadline and Common Sense Media state that Jason’s wife is pregnant / that he is preparing for fatherhood. No official source located for a pregnancy of the hypnotized subject (Jason).",
+      "kids_status": "not stated (a child is expected; no official source located confirming a birth by the end of the film)",
+      "kids_together": "not stated",
+      "kids_note": "Absence of a mention is not a no.",
+      "sources": [
+        {
+          "label": "Apple TV official listing — Past Life (2026, 1h 36m): after a TV hypnotist pulls him under, traumatized journalist Jason begins experiencing life through the eyes of a 1980s serial killer",
+          "url": "https://tv.apple.com/gb/movie/past-life/umc.cmc.2cdk8hyihv0nxegx64rw1f54f"
+        },
+        {
+          "label": "Grimmfest Films official production page — logline and synopsis: hypnosis reveals Jason may have been a serial killer in a past life; he partners with celebrity hypnotist Bevan",
+          "url": "https://www.grimmfestfilms.com/past-life"
+        },
+        {
+          "label": "Grimmfest — UK theatrical from 20 March 2026, US digital 24 March 2026, UK digital from 6 April 2026; traumatized journalist crosses paths with a celebrity hypnotist",
+          "url": "https://www.grimmfest.com/past-life-trailer-and-poster-drop/"
+        },
+        {
+          "label": "British Council UK Films Database — official synopsis: celebrity hypnotist Timothy Bevan; Jason is subjected to hypnosis and finds himself inside the mind of a murderer; running time 95 min; year listed here as 2025 (production/festival listing; public release is 2026)",
+          "url": "https://filmsandfestivals.britishcouncil.org/projects/past-life"
+        },
+        {
+          "label": "Deadline, 12 Nov 2024 — production report: Jason reluctantly agrees to attend a hypnotism event with his pregnant wife Claira; under hypnosis he witnesses a murder through the eyes of a killer",
+          "url": "https://deadline.com/2024/11/jeremy-piven-william-moseley-pixie-lott-movie-past-life-uk-band-james-producing-score-1236173824/"
+        }
+      ],
+      "evidence": "Apple TV’s official synopsis states that a TV hypnotist pulls journalist Jason under and he experiences life through a 1980s serial killer’s eyes. The Grimmfest Films official page and Grimmfest release announcement describe the same hypnosis / past-life investigation with celebrity hypnotist Bevan. The British Council database gives a full official synopsis of the session and the later murder of Bevan. Deadline’s production report independently names the pregnant wife and the hypnotism event. Cast-name differences between the early Deadline production report (William Moseley) and released listings (Aneurin Barnard) are noted, not resolved here.",
+      "confidence_flag": "High · official platform + official production pages (plot not watched). Source conflict: wife’s name spelled Clara (British Council) vs Claira (Deadline); lead listed as William Moseley in the Nov 2024 production report vs Aneurin Barnard in released listings.",
+      "provenance": "Deep search across every main-catalog category, 30 Nov 2026",
+      "adult": "yes",
+      "note": "Adults: official synopses describe an adult journalist and his wife who is expecting a child. Not Nigeria. Video feature film. Distinct from other catalog titles that only mention past-life hypnosis in an episode subtitle."
+    },
+    {
+      "title": "The Oracle",
+      "year": "2026",
+      "format": "short",
+      "meta": "Short film · United States · English · 18 min · written and directed by JJ Adler · premiered in Short Film Program 1 at the 2026 Sundance Film Festival on 22 January 2026 · starring Kurt Fuller and Brandon Scott Jones",
+      "character": "Mark (Brandon Scott Jones), a con-artist patient; the hypnotist is atheist psychiatrist Dr. Conrad Smolinsky (Kurt Fuller)",
+      "summary": "An atheist psychiatrist hypnotizes his con-artist patient. Under hypnosis the patient speaks in the secret language of the doctor’s long-dead twin. Official festival and producer descriptions leave open whether this is an elaborate con or something the doctor cannot explain.",
+      "hypnotist": "Dr. Conrad Smolinsky (Kurt Fuller), an atheist psychiatrist",
+      "method": "Clinical hypnosis of a patient",
+      "mechanism": "Hypnosis during a psychiatric session",
+      "categories": ["medical"],
+      "fit": "core",
+      "fit_note": "A psychiatrist hypnotizes an adult patient in session. The subject of the hypnosis is a man.",
+      "already_married": "not stated",
+      "pregnant_end": "not stated",
+      "pregnancy_note": "Not stated in official sources.",
+      "kids_status": "not stated",
+      "kids_together": "not stated",
+      "kids_note": "The official plot mentions the psychiatrist’s long-dead twin, not children of the patient. Absence of a mention is not a no.",
+      "sources": [
+        {
+          "label": "Producer page (Jon Wolf) — official logline: when an atheist psychiatrist hypnotizes his con artist patient, a message from his long-dead twin emerges; credits JJ Adler; premiered at Sundance 2026",
+          "url": "https://jon-wolf.com/theoracle"
+        },
+        {
+          "label": "Sundance Film Festival official blog, 22 Jan 2026 — Short Film Program 1 premiere: JJ Adler’s The Oracle; psychiatrist (Kurt Fuller); con-artist patient (Brandon Scott Jones) speaks under hypnosis in the secret language of the doctor’s dead twin",
+          "url": "https://www.sundance.org/blogs/short-and-stunning-sundance-film-festival-kicks-off-day-one-with-short-film-program-1-premieres/"
+        }
+      ],
+      "evidence": "The producer’s official page and the Sundance Festival’s official day-one shorts blog both state that a psychiatrist hypnotizes a con-artist patient and that, under hypnosis, a message or speech appears in the secret language of the doctor’s dead twin. Sundance names the leads and records the 22 January 2026 premiere.",
+      "confidence_flag": "High · official producer page + official Sundance blog (short not watched)",
+      "provenance": "Deep search across every main-catalog category, 30 Nov 2026",
+      "adult": "yes",
+      "note": "Adults: official descriptions are of a psychiatrist and his patient (played by adult actors Kurt Fuller and Brandon Scott Jones). Not Nigeria. Completed and premiered short film."
+    },
+    {
+      "title": "Hypnosuggestion",
+      "year": "2023",
+      "format": "short",
+      "meta": "Experimental AI short film · Sweden · French · 8 min · written, directed, edited and produced by Per Bifrost (Intakt) · completion date 1 January 2023 · European premiere at IndieLisboa 26 May 2024 · also listed by the Tirana International Film Festival",
+      "character": "Not a conventional character drama. Festival notes describe a fragment of human memory persisting in a computer-like consciousness after a technological singularity.",
+      "summary": "An eight-minute science-fiction short made entirely of AI-generated still images. IndieLisboa’s official note says the clues are memory and the subconscious and the method is hypnosis, and that the film explores induction through recordings and the presence of a therapist. The Tirana festival page describes it as a collaboration between a human and an AI and as a hypnotic sci-fi thriller examining memory and the subconscious.",
+      "hypnotist": "Not a single named on-screen hypnotist in the festival notes; the IndieLisboa text refers to induction through recordings and to the presence of a therapist",
+      "method": "Hypnosis / hypnotic suggestion as described by festival notes, including recorded induction",
+      "mechanism": "Hypnosis (festival description); experimental AI-generated still-image form",
+      "categories": ["medical", "scifi", "tech"],
+      "fit": "loose",
+      "fit_note": "Loose fit: official festival texts describe hypnosis as the method and mention recorded induction versus a therapist, but this is an experimental still-image short about memory and a post-singularity consciousness, not a conventional story of one person placing another under control.",
+      "tags": ["AI-generated", "loose fit"],
+      "already_married": "not stated",
+      "pregnant_end": "not stated",
+      "pregnancy_note": "Not stated in official festival listings.",
+      "kids_status": "not stated",
+      "kids_together": "not stated",
+      "kids_note": "Absence of a mention is not a no.",
+      "sources": [
+        {
+          "label": "IndieLisboa official film page — 2023, Sweden, 8 min, French; “the method is hypnosis”; explores induction through recordings and the presence of a therapist; AI-generated still images",
+          "url": "https://indielisboa.com/en/film/hypnosuggestion/"
+        },
+        {
+          "label": "Tirana International Film Festival official film page — completion 1 January 2023; AI experimental; human–AI collaboration; hypnotic sci-fi thriller of AI-generated still images examining memory and the subconscious",
+          "url": "https://tiranafilmfest.org/films/hypnosuggestion/"
+        }
+      ],
+      "evidence": "Two official festival pages identify the same 2023 eight-minute Swedish short by Per Bifrost, made from AI-generated still images. IndieLisboa states that the method is hypnosis and that the film explores recorded induction and a therapist’s presence. Tirana confirms the AI-generated form, the 1 January 2023 completion date, and describes it as a hypnotic sci-fi examination of memory and the subconscious.",
+      "confidence_flag": "High · two official festival listings (short not watched). Fit is loose because the official descriptions are experimental rather than a conventional control plot.",
+      "provenance": "Deep search across every main-catalog category, 30 Nov 2026",
+      "adult": "yes",
+      "note": "Tagged AI-generated because official festival pages state the film is made from AI-generated still images. No official listing names Nigeria. No official source located that identifies a child as a subject."
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Kill My Sins / 掌心 (2025, Youku)",
+      "reason": "Held back: Zaobao describes Ye Ping'an as skilled in hypnosis (擅长催眠之术), but also says that as a child she was used by evildoers as an accomplice in luring 少女 (young girls / young women). Adulthood of those victims is unclear, so the title is listed and not added."
+    },
+    {
+      "title": "The Love of Hypnosis / 南烟斋笔录 (Liu Yifei, Jing Boran)",
+      "reason": "Held back: Wikipedia lists a 2026 Chinese series, but later reports describe a long-shelved production (sometimes retitled 一曲三笙) with no confirmed official broadcast date located. Official synopses emphasize a unique ability with scents / emotional problems more than documented hypnosis of an adult woman. Not added as a released video work."
+    },
+    {
+      "title": "HYPNOTIZED (HMI College of Hypnotherapy docu-reality series)",
+      "reason": "Held back: official hypnosis.edu pages confirm a four-episode therapeutic documentary series (Ep. 2 names Barb, a COO — an adult). Adulthood of the other episode subjects is not stated on the official synopses, so the series is not added."
+    },
+    {
+      "title": "His Hypnosis Never Worked! (ShortMax, 30 episodes)",
+      "reason": "Held back: multiple aggregator pages repeat a hypnosis-romance synopsis, but no official ShortMax title-page URL was located. Aggregators alone are not enough, so it is not added."
+    },
+    {
+      "title": "Project: MKUltra (HBO limited series, David Chase)",
+      "reason": "Skipped: reported as in development only, not a completed released video work."
+    },
+    {
+      "title": "The Interrogator (Fox series order, Stephen Fry)",
+      "reason": "Skipped: series order for a later season; official logline describes “mind-bending behavioral maneuvers,” not confirmed hypnosis, and no completed release was located."
+    },
+    {
+      "title": "Hypnosis / Гипнозис (Russia, 2025, TMDB tv/249726)",
+      "reason": "Skipped: official/listings describe a mind-reading detective and colleagues who see the future or the past, not hypnosis, despite the English title."
+    },
+    {
+      "title": "C.R.Y.S.T.A.L. (2026 short)",
+      "reason": "Skipped: listing text describes a non-narrative sensory short (stroboscopic light/sound), not a story of a character being hypnotized."
+    },
+    {
+      "title": "HYPNOSE (Interactive Studio AI short)",
+      "reason": "Skipped: official studio pages describe an AI-made Victorian illusionist/circus atmosphere piece; no official plot was located in which a character is placed under hypnosis."
+    },
+    {
+      "title": "Hypnagogia (2025 short, Eresha Sale)",
+      "reason": "Held back: official FilmFreeway listing is a dream/anxiety short using some AI imagery, not confirmed hypnosis, and the plot involves childhood trauma / missing parents (adulthood of related figures not fully clear from the listing)."
+    },
+    {
+      "title": "Spinned (2026, Angel)",
+      "reason": "Skipped: official listing is an enchanted-sleep / spinning-wheel fairy-tale plot, not hypnosis."
+    }
+  ]
+}
