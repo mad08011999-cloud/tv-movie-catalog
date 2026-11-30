@@ -2138,33 +2138,6 @@
    ]
   },
   {
-   "kept_id": 65,
-   "kept": "Thunderbolt: Magun (2001)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "xla62ucxbx02u5:65",
-     "title": "Thunderbolt: Magun",
-     "subtitle": "",
-     "year": "2001"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:318",
-     "title": "Thunderbolt: Magun (2001)",
-     "subtitle": "",
-     "year": "2001",
-     "matched_by": "title+year"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:337",
-     "title": "Thunderbolt: Magun",
-     "subtitle": "",
-     "year": "",
-     "matched_by": "title+year"
-    }
-   ]
-  },
-  {
    "kept_id": 66,
    "kept": "Gaslight (1944)",
    "scope": "cross-source",
@@ -8819,33 +8792,6 @@
    ]
   },
   {
-   "kept_id": 340,
-   "kept": "Karishika (1996 / 1998 (sources vary))",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "xla62ucxbx02u5:341",
-     "title": "Karishika",
-     "subtitle": "",
-     "year": "1996 / 1998 (sources vary)"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:668",
-     "title": "Karishika (1996/98)",
-     "subtitle": "",
-     "year": "1996/98",
-     "matched_by": "title+year"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:880",
-     "title": "Karishika (1996/98)",
-     "subtitle": "",
-     "year": "1996/98",
-     "matched_by": "title+year"
-    }
-   ]
-  },
-  {
    "kept_id": 342,
    "kept": "Raaz 3 (2012)",
    "scope": "cross-source",
@@ -9772,33 +9718,6 @@
      "subtitle": "",
      "year": "1980",
      "matched_by": "title+year"
-    }
-   ]
-  },
-  {
-   "kept_id": 416,
-   "kept": "Devi / Abhinetri / Tutak Tutak Tutiya (2016)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "xla62ucxbx02u5:419",
-     "title": "Devi / Abhinetri / Tutak Tutak Tutiya",
-     "subtitle": "Tamil original · Telugu and Hindi versions filmed simultaneously · counted once",
-     "year": "2016"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:518",
-     "title": "Abhinetri / Devi / Tutak Tutak Tutiya (2016)",
-     "subtitle": "",
-     "year": "2016",
-     "matched_by": "alias"
-    },
-    {
-     "rid": "india-catalog:60",
-     "title": "Abhinetri / Devi / Tutak Tutak Tutiya",
-     "subtitle": "",
-     "year": "2016",
-     "matched_by": "alias"
     }
    ]
   },
@@ -13627,33 +13546,6 @@
      "subtitle": "",
      "year": "2015",
      "matched_by": "title+year"
-    }
-   ]
-  },
-  {
-   "kept_id": 594,
-   "kept": "The Pregnant Widow (~2023–24)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "xla62ucxbx02u5:599",
-     "title": "The Pregnant Widow",
-     "subtitle": "",
-     "year": "~2023–24"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:96",
-     "title": "The Pregnant Widow",
-     "subtitle": "",
-     "year": "~2023–24",
-     "matched_by": "title+year"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:956",
-     "title": "The Pregnant Widow — Nollywood",
-     "subtitle": "",
-     "year": "",
-     "matched_by": "alias"
     }
    ]
   },
@@ -18343,26 +18235,6 @@
    ]
   },
   {
-   "kept_id": 813,
-   "kept": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her (c. 2026)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "xla62ucxbx02u5:822",
-     "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her",
-     "subtitle": "",
-     "year": "c. 2026"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:869",
-     "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her — Nollywood",
-     "subtitle": "",
-     "year": "",
-     "matched_by": "alias"
-    }
-   ]
-  },
-  {
    "kept_id": 814,
    "kept": "Petite Mort (2014)",
    "scope": "cross-source",
@@ -18737,33 +18609,6 @@
      "subtitle": "",
      "year": "2024 Malaysia",
      "matched_by": "alias"
-    }
-   ]
-  },
-  {
-   "kept_id": 827,
-   "kept": "Highway to the Grave (2002)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "xla62ucxbx02u5:836",
-     "title": "Highway to the Grave",
-     "subtitle": "",
-     "year": "2002"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:83",
-     "title": "Highway to the Grave",
-     "subtitle": "",
-     "year": "2002",
-     "matched_by": "title+year"
-    },
-    {
-     "rid": "ig6qlxqxoxvcxla:873",
-     "title": "Highway to the Grave (2002 Nigeria)",
-     "subtitle": "",
-     "year": "2002 Nigeria",
-     "matched_by": "title+year"
     }
    ]
   },
@@ -54526,6 +54371,286 @@
    "reason": "not a video work (game, manga, novel, comic, audio, play, or similar)",
    "status": "applied",
    "retired_id": 4178
+  },
+  {
+   "title": "Thunderbolt: Magun",
+   "year": "2001",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 65
+  },
+  {
+   "title": "Karishika",
+   "year": "1996 / 1998 (sources vary)",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 340
+  },
+  {
+   "title": "Devi / Abhinetri / Tutak Tutak Tutiya",
+   "year": "2016",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 416
+  },
+  {
+   "title": "The Pregnant Widow",
+   "year": "~2023–24",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 594
+  },
+  {
+   "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her",
+   "year": "c. 2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 813
+  },
+  {
+   "title": "Highway to the Grave",
+   "year": "2002",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 827
+  },
+  {
+   "title": "My Husband Is A Polygamist",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2064
+  },
+  {
+   "title": "Hold Your Tears",
+   "year": "2018",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2065
+  },
+  {
+   "title": "The Foolish Prince That Impregnated and Married 5 Women",
+   "year": "2020",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2066
+  },
+  {
+   "title": "Iyawo Meji",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2067
+  },
+  {
+   "title": "Asigbe",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2068
+  },
+  {
+   "title": "Two Wives Double Wahala",
+   "year": "2024",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2109
+  },
+  {
+   "title": "The Battle Of Co Wives",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2110
+  },
+  {
+   "title": "The Co-Wives War",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2111
+  },
+  {
+   "title": "War of Polygamy",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2112
+  },
+  {
+   "title": "Pains of Polygamy Pt 6",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2113
+  },
+  {
+   "title": "Problems of Two Wives",
+   "year": "2016",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2114
+  },
+  {
+   "title": "Polygamy 2: The Final Clash",
+   "year": "Year unconfirmed",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2115
+  },
+  {
+   "title": "Emperor of the Palace",
+   "year": "2019",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2119
+  },
+  {
+   "title": "My Mother, My Wife 1",
+   "year": "2018",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2120
+  },
+  {
+   "title": "Second Wife (Iyawo Keji)",
+   "year": "2025",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2121
+  },
+  {
+   "title": "Iyawo Keji Oba (The King's Second Wife)",
+   "year": "2025",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2122
+  },
+  {
+   "title": "The 3 Beautiful Mad Sisters 2",
+   "year": "2019",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2123
+  },
+  {
+   "title": "River-goddess barren-wife film (untitled upload)",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2125
+  },
+  {
+   "title": "My Two Wives And Their Evil Cravings",
+   "year": "Year unconfirmed",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 2126
+  },
+  {
+   "title": "Klinik am Südring",
+   "year": "2021",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3244
+  },
+  {
+   "title": "Drama Ibu Hamil — Melahirkan Setelah Dihipnotis Perampok",
+   "year": "2022",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3588
+  },
+  {
+   "title": "Drama: Kisah Ibu Hamil Dihipnotis Tamu Misterius Sampai Melahirkan",
+   "year": "2022",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3589
+  },
+  {
+   "title": "Ibu Hamil Di Hipnotis Dan Diikat Perampok",
+   "year": "2023",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3590
+  },
+  {
+   "title": "Drama Ibu Hamil Pingsan Dihipnotis Penjahat Baju Hitam",
+   "year": "2026",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3591
+  },
+  {
+   "title": "Ibu Hamil dan Revina Kena Hipnotis",
+   "year": "2023",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3592
+  },
+  {
+   "title": "We Hypnotized Our Parents… (LaiyaFace TV scripted skit)",
+   "year": "2024",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3636
+  },
+  {
+   "title": "Mom as a BABY and HYPNOTIZED (The Real Family skit)",
+   "year": "2025",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3638
+  },
+  {
+   "title": "Peppa Pig and the Hypnotic Spiral (Peppa Fun unofficial animations)",
+   "year": "2026",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3640
+  },
+  {
+   "title": "11 Year Old Hypnotized His Whole Family for 24 Hours (The Real Family)",
+   "year": "2024",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 3650
+  },
+  {
+   "title": "The Secret Lives of Baba Segi's Wives",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 3846
+  },
+  {
+   "title": "Married to a Deity",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 3873
+  },
+  {
+   "title": "Home Breaker",
+   "year": "2026",
+   "reason": "Nigeria",
+   "status": "applied",
+   "retired_id": 3876
+  },
+  {
+   "title": "The Memory Reset with The Love Erased (Memory Restored, Love Destroyed)",
+   "year": "Year unverified (listed 2026)",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 4061
+  },
+  {
+   "title": "The Memory He Stole",
+   "year": "2026",
+   "reason": "removed at user's request",
+   "status": "applied",
+   "retired_id": 4197
   }
  ],
  "raw_counts": {
@@ -54659,10 +54784,10 @@
   "female-hypno-nov26": 18,
   "weekly-nov30": 2
  },
- "entry_count_after_dedupe": 3776,
+ "entry_count_after_dedupe": 3736,
  "within_source_groups": 5,
- "cross_source_groups": 2003,
+ "cross_source_groups": 1997,
  "index_only_records": 56,
- "local_only_records": 1634,
- "deleted_count": 324
+ "local_only_records": 1619,
+ "deleted_count": 364
 }

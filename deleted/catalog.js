@@ -5,10 +5,10 @@ window.CATALOG = {
   "snapshot_label": "Deleted-list snapshot: 2026-11-30",
   "snapshot_breakdowns": [
    {
-    "html": "<b>113</b> movie"
+    "html": "<b>137</b> movie"
    },
    {
-    "html": "<b>66</b> tv"
+    "html": "<b>67</b> tv"
    },
    {
     "html": "<b>41</b> game"
@@ -17,13 +17,13 @@ window.CATALOG = {
     "html": "<b>19</b> illustrated work (adult, DLsite)"
    },
    {
+    "html": "<b>17</b> short"
+   },
+   {
+    "html": "<b>14</b> film"
+   },
+   {
     "html": "<b>13</b> digital manga (adult, DLsite)"
-   },
-   {
-    "html": "<b>11</b> film"
-   },
-   {
-    "html": "<b>6</b> short"
    },
    {
     "html": "<b>6</b> audio drama (adult, DLsite)"
@@ -104,6 +104,9 @@ window.CATALOG = {
     "html": "<b>1</b> Comic book"
    },
    {
+    "html": "<b>1</b> vertical / micro-drama"
+   },
+   {
     "html": "<b>1</b> novel / audiobook"
    },
    {
@@ -128,12 +131,12 @@ window.CATALOG = {
    "kind": "local",
    "share_url": "data.json",
    "check": {
-    "raw_count": 324
+    "raw_count": 364
    },
    "status": "live"
   }
  ],
- "entry_count": 324,
+ "entry_count": 364,
  "categories": [
   {
    "key": "possession-no-hypnosis",
@@ -178,10 +181,16 @@ window.CATALOG = {
    "entry_count": 6
   },
   {
+   "key": "other-removed",
+   "label": "Other removal",
+   "legend_label": "Other removal",
+   "entry_count": 40
+  },
+  {
    "key": "spirit",
    "label": "spirit",
    "legend_label": "spirit",
-   "entry_count": 81
+   "entry_count": 83
   },
   {
    "key": "adult-hypnosis",
@@ -193,7 +202,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "forced-obedience",
    "legend_label": "forced-obedience",
-   "entry_count": 77
+   "entry_count": 78
   },
   {
    "key": "scifi",
@@ -205,13 +214,13 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "wife-hypnotized",
    "legend_label": "wife-hypnotized",
-   "entry_count": 52
+   "entry_count": 54
   },
   {
    "key": "india-control",
    "label": "india-control",
    "legend_label": "india-control",
-   "entry_count": 39
+   "entry_count": 40
   },
   {
    "key": "hypno-intimacy",
@@ -223,7 +232,7 @@ window.CATALOG = {
    "key": "occult",
    "label": "occult",
    "legend_label": "occult",
-   "entry_count": 37
+   "entry_count": 38
   },
   {
    "key": "tech",
@@ -238,10 +247,28 @@ window.CATALOG = {
    "entry_count": 27
   },
   {
+   "key": "crime",
+   "label": "crime",
+   "legend_label": "crime",
+   "entry_count": 21
+  },
+  {
+   "key": "wife",
+   "label": "wife",
+   "legend_label": "wife",
+   "entry_count": 20
+  },
+  {
    "key": "fantasy",
    "label": "fantasy",
    "legend_label": "fantasy",
-   "entry_count": 18
+   "entry_count": 19
+  },
+  {
+   "key": "polygamy-pregnancy",
+   "label": "polygamy-pregnancy",
+   "legend_label": "polygamy-pregnancy",
+   "entry_count": 19
   },
   {
    "key": "other-control",
@@ -250,27 +277,27 @@ window.CATALOG = {
    "entry_count": 17
   },
   {
-   "key": "crime",
-   "label": "crime",
-   "legend_label": "crime",
-   "entry_count": 16
-  },
-  {
-   "key": "wife",
-   "label": "wife",
-   "legend_label": "wife",
-   "entry_count": 15
-  },
-  {
    "key": "medical",
    "label": "medical",
    "legend_label": "medical",
-   "entry_count": 12
+   "entry_count": 14
   },
   {
    "key": "evil-female",
    "label": "evil-female",
    "legend_label": "evil-female",
+   "entry_count": 12
+  },
+  {
+   "key": "partner-control",
+   "label": "partner-control",
+   "legend_label": "partner-control",
+   "entry_count": 11
+  },
+  {
+   "key": "mother",
+   "label": "mother",
+   "legend_label": "mother",
    "entry_count": 11
   },
   {
@@ -280,21 +307,21 @@ window.CATALOG = {
    "entry_count": 8
   },
   {
-   "key": "mother",
-   "label": "mother",
-   "legend_label": "mother",
-   "entry_count": 8
-  },
-  {
-   "key": "partner-control",
-   "label": "partner-control",
-   "legend_label": "partner-control",
-   "entry_count": 8
-  },
-  {
    "key": "doctor-gain",
    "label": "doctor-gain",
    "legend_label": "doctor-gain",
+   "entry_count": 7
+  },
+  {
+   "key": "regional-pregnancy",
+   "label": "regional-pregnancy",
+   "legend_label": "regional-pregnancy",
+   "entry_count": 6
+  },
+  {
+   "key": "pregnant-strict",
+   "label": "pregnant-strict",
+   "legend_label": "pregnant-strict",
    "entry_count": 6
   },
   {
@@ -302,6 +329,12 @@ window.CATALOG = {
    "label": "cheat-control",
    "legend_label": "cheat-control",
    "entry_count": 5
+  },
+  {
+   "key": "pregnant-variants",
+   "label": "pregnant-variants",
+   "legend_label": "pregnant-variants",
+   "entry_count": 4
   },
   {
    "key": "mom-pregnancy",
@@ -316,9 +349,21 @@ window.CATALOG = {
    "entry_count": 3
   },
   {
+   "key": "index-37",
+   "label": "index-37",
+   "legend_label": "index-37",
+   "entry_count": 3
+  },
+  {
    "key": "hypnotized-to-marry",
    "label": "hypnotized-to-marry",
    "legend_label": "hypnotized-to-marry",
+   "entry_count": 3
+  },
+  {
+   "key": "child-controller",
+   "label": "child-controller",
+   "legend_label": "child-controller",
    "entry_count": 3
   },
   {
@@ -346,6 +391,12 @@ window.CATALOG = {
    "entry_count": 2
   },
   {
+   "key": "devil-deal-pregnancy",
+   "label": "devil-deal-pregnancy",
+   "legend_label": "devil-deal-pregnancy",
+   "entry_count": 2
+  },
+  {
    "key": "cult",
    "label": "cult",
    "legend_label": "cult",
@@ -358,15 +409,15 @@ window.CATALOG = {
    "entry_count": 2
   },
   {
-   "key": "pregnant-variants",
-   "label": "pregnant-variants",
-   "legend_label": "pregnant-variants",
+   "key": "polygamy",
+   "label": "polygamy",
+   "legend_label": "polygamy",
    "entry_count": 2
   },
   {
-   "key": "index-37",
-   "label": "index-37",
-   "legend_label": "index-37",
+   "key": "therapist-wife",
+   "label": "therapist-wife",
+   "legend_label": "therapist-wife",
    "entry_count": 2
   },
   {
@@ -388,15 +439,27 @@ window.CATALOG = {
    "entry_count": 1
   },
   {
-   "key": "therapist-wife",
-   "label": "therapist-wife",
-   "legend_label": "therapist-wife",
+   "key": "pregnancy-evil",
+   "label": "pregnancy-evil",
+   "legend_label": "pregnancy-evil",
    "entry_count": 1
   },
   {
-   "key": "pregnant-strict",
-   "label": "pregnant-strict",
-   "legend_label": "pregnant-strict",
+   "key": "india-pregnancy",
+   "label": "india-pregnancy",
+   "legend_label": "india-pregnancy",
+   "entry_count": 1
+  },
+  {
+   "key": "pregnancy-adjacent",
+   "label": "pregnancy-adjacent",
+   "legend_label": "pregnancy-adjacent",
+   "entry_count": 1
+  },
+  {
+   "key": "pregnant-sex",
+   "label": "pregnant-sex",
+   "legend_label": "pregnant-sex",
    "entry_count": 1
   },
   {
@@ -421,11 +484,11 @@ window.CATALOG = {
  "formats": [
   {
    "key": "movie",
-   "label": "movie (113)"
+   "label": "movie (137)"
   },
   {
    "key": "tv",
-   "label": "tv (66)"
+   "label": "tv (67)"
   },
   {
    "key": "game",
@@ -436,20 +499,20 @@ window.CATALOG = {
    "label": "illustrated work (adult, DLsite) (19)"
   },
   {
+   "key": "short",
+   "label": "short (17)"
+  },
+  {
+   "key": "film",
+   "label": "film (14)"
+  },
+  {
    "key": "digital manga (adult, DLsite)",
    "label": "digital manga (adult, DLsite) (13)"
   },
   {
-   "key": "film",
-   "label": "film (11)"
-  },
-  {
    "key": "audio drama (adult, DLsite)",
    "label": "audio drama (adult, DLsite) (6)"
-  },
-  {
-   "key": "short",
-   "label": "short (6)"
   },
   {
    "key": "visual novel",
@@ -558,6 +621,10 @@ window.CATALOG = {
   {
    "key": "tv movie",
    "label": "tv movie (1)"
+  },
+  {
+   "key": "vertical / micro-drama",
+   "label": "vertical / micro-drama (1)"
   },
   {
    "key": "vertical microdrama",
@@ -956,6 +1023,161 @@ window.CATALOG = {
     "love",
     "adult-hypnosis",
     "scifi"
+   ]
+  },
+  {
+   "id": 65,
+   "title": "Thunderbolt: Magun",
+   "subtitle": "",
+   "year": "2001",
+   "meta": "Feature-length video film · Nigeria · Yoruba/English",
+   "mechanism": "Occult mind control",
+   "confidence_flag": "Cataloged",
+   "summary": "Jealous husband Yinka has a babalawo inflict “magun,” an occult chastity-control charm, on his wife Ngozi.",
+   "character": "",
+   "provenance": "",
+   "note": "",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "wife",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thunderbolt:_Magun"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:65",
+    "ig6qlxqxoxvcxla:318",
+    "ig6qlxqxoxvcxla:337"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:65",
+    "source": "xla62ucxbx02u5",
+    "label": "Thunderbolt: Magun (2001)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Thunderbolt: Magun",
+    "subtitle": "",
+    "year": "2001",
+    "meta": "Feature-length video film · Nigeria · Yoruba/English",
+    "summary": "Jealous husband Yinka has a babalawo inflict “magun,” an occult chastity-control charm, on his wife Ngozi.",
+    "character": "",
+    "note": "",
+    "mechanism": "Occult mind control",
+    "confidence_flag": "",
+    "categories": [
+     "wife",
+     "partner-control"
+    ],
+    "sources": [
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thunderbolt:_Magun"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:318",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Thunderbolt: Magun (2001)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Thunderbolt: Magun",
+     "subtitle": "",
+     "year": "2001",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Cataloged",
+     "categories": [
+      "wife"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Thunderbolt: Magun (2001)",
+     "matched_by": "title+year"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:337",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Thunderbolt: Magun",
+     "identifiers": [],
+     "title": "Thunderbolt: Magun",
+     "subtitle": "",
+     "year": "",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Variant",
+     "categories": [
+      "partner-control"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Thunderbolt: Magun",
+     "matched_by": "title+year"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:65": {
+     "t": "Thunderbolt: Magun",
+     "y": "2001",
+     "f": "movie",
+     "m": "Feature-length video film · Nigeria · Yoruba/English",
+     "c": [
+      "wife",
+      "partner-control"
+     ],
+     "wg": "control",
+     "mec": "Occult mind control",
+     "s": "Jealous husband Yinka has a babalawo inflict “magun,” an occult chastity-control charm, on his wife Ngozi.",
+     "src": [
+      [
+       "Wikipedia",
+       "https://en.wikipedia.org/wiki/Thunderbolt:_Magun"
+      ]
+     ],
+     "pcg": "partner-nearmiss"
+    },
+    "ig6qlxqxoxvcxla:318": {
+     "title": "Thunderbolt: Magun (2001)",
+     "category": "Husband hypnotizes / mind-controls wife",
+     "group": "Mind control / occult / simulated reality",
+     "confidence": "Cataloged",
+     "note": ""
+    },
+    "ig6qlxqxoxvcxla:337": {
+     "title": "Thunderbolt: Magun",
+     "category": "Female controlled by husband / boyfriend / ex-partner",
+     "group": "Partner-instigated / third-party variants",
+     "confidence": "Variant",
+     "note": ""
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "wife",
+    "partner-control"
    ]
   },
   {
@@ -8472,6 +8694,152 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 340,
+   "title": "Karishika",
+   "subtitle": "",
+   "year": "1996 / 1998 (sources vary)",
+   "meta": "Feature film · Nigeria · English",
+   "mechanism": "Spirit / ghost / djinn possession · Lucifer-agent fertility intervention",
+   "confidence_flag": "Unresolved lead · pregnancy YES · no bargain shown",
+   "summary": "Karishika possesses Bianca; prayer forces Karishika out of her body. Fertility subplot: In a subplot, Karishika, an agent of Lucifer, takes a woman struggling to conceive to “Daddy Jonathan.” The woman later dies giving birth to a baby-shaped tuber of yam.",
+   "character": "",
+   "provenance": "Plot evidence summarized in the 30 Sep 2026 worldwide sweep; no exact source URL was preserved in the report.",
+   "note": "No deal by the woman is shown, and Daddy Jonathan's identity is not established. Catalog sources disagree on the release year (1996 versus 1998).",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "spirit",
+    "devil-deal-pregnancy"
+   ],
+   "sources": [],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:341",
+    "ig6qlxqxoxvcxla:668",
+    "ig6qlxqxoxvcxla:880"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:341",
+    "source": "xla62ucxbx02u5",
+    "label": "Karishika (1996 / 1998 (sources vary))",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Karishika",
+    "subtitle": "",
+    "year": "1996 / 1998 (sources vary)",
+    "meta": "Feature film · Nigeria · English",
+    "summary": "Karishika possesses Bianca; prayer forces Karishika out of her body. Fertility subplot: In a subplot, Karishika, an agent of Lucifer, takes a woman struggling to conceive to “Daddy Jonathan.” The woman later dies giving birth to a baby-shaped tuber of yam.",
+    "character": "",
+    "note": "No deal by the woman is shown, and Daddy Jonathan's identity is not established. Catalog sources disagree on the release year (1996 versus 1998).",
+    "mechanism": "Spirit / ghost / djinn possession · Lucifer-agent fertility intervention",
+    "confidence_flag": "Unresolved lead · pregnancy YES · no bargain shown",
+    "categories": [
+     "spirit",
+     "devil-deal-pregnancy"
+    ],
+    "sources": [],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:668",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Karishika (1996/98)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Karishika",
+     "subtitle": "",
+     "year": "1996/98",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Cataloged",
+     "categories": [
+      "spirit"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Karishika (1996/98)",
+     "matched_by": "title+year"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:880",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Karishika (1996/98)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Karishika",
+     "subtitle": "",
+     "year": "1996/98",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Variant / lead",
+     "categories": [
+      "devil-deal-pregnancy"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Karishika (1996/98)",
+     "matched_by": "title+year"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:341": {
+     "t": "Karishika",
+     "y": "1996 / 1998 (sources vary)",
+     "f": "movie",
+     "m": "Feature film · Nigeria · English",
+     "c": [
+      "spirit",
+      "devil-deal-pregnancy"
+     ],
+     "mec": "Spirit / ghost / djinn possession · Lucifer-agent fertility intervention",
+     "flag": "Unresolved lead · pregnancy YES · no bargain shown",
+     "s": "Karishika possesses Bianca; prayer forces Karishika out of her body. Fertility subplot: In a subplot, Karishika, an agent of Lucifer, takes a woman struggling to conceive to “Daddy Jonathan.” The woman later dies giving birth to a baby-shaped tuber of yam.",
+     "rg": "Turkish, Arab, Latin & African",
+     "prov": "Plot evidence summarized in the 30 Sep 2026 worldwide sweep; no exact source URL was preserved in the report.",
+     "ddg": "lead",
+     "note": "No deal by the woman is shown, and Daddy Jonathan's identity is not established. Catalog sources disagree on the release year (1996 versus 1998)."
+    },
+    "ig6qlxqxoxvcxla:668": {
+     "title": "Karishika (1996/98)",
+     "category": "Spirit / ghost / djinn possession",
+     "group": "Turkish / Arab / Latin / African",
+     "confidence": "Cataloged",
+     "note": ""
+    },
+    "ig6qlxqxoxvcxla:880": {
+     "title": "Karishika (1996/98)",
+     "category": "Woman makes a deal with the devil / a demon to become pregnant / have a child",
+     "group": "Failed-deal variant & unresolved leads",
+     "confidence": "Variant / lead",
+     "note": ""
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "spirit",
+    "devil-deal-pregnancy"
+   ]
+  },
+  {
    "id": 341,
    "title": "Veerana",
    "subtitle": "",
@@ -12094,6 +12462,252 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 416,
+   "title": "Devi / Abhinetri / Tutak Tutak Tutiya",
+   "subtitle": "Tamil original · Telugu and Hindi versions filmed simultaneously · counted once",
+   "year": "2016",
+   "meta": "Film · India · Tamil / Telugu / Hindi",
+   "mechanism": "Ghost possession during established pregnancy",
+   "confidence_flag": "Verified · high confidence · direct page check",
+   "summary": "Actress Ruby's spirit possesses Devi. After Devi faints, a doctor reveals that she is pregnant with Krishna's child; Krishna then asks Ruby to leave his wife's body, and Ruby complies, establishing that the pregnancy reveal occurs while the possession is active.",
+   "character": "Devi",
+   "provenance": "Seven-region Indian-language gap-fill sweep; both matches re-verified by direct Wikipedia page fetch on 30 Sep 2026. · Wife-hypnotized YouTube-first sweep 2026-10-15",
+   "note": "",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "spirit",
+    "india-control",
+    "pregnancy-evil",
+    "india-pregnancy",
+    "regional-pregnancy",
+    "evil-female",
+    "pregnant-variants",
+    "wife",
+    "pregnancy-adjacent"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt6106494"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Devi_(2016_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt6106488"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla",
+    "india-catalog"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:419",
+    "ig6qlxqxoxvcxla:518",
+    "india-catalog:60"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:419",
+    "source": "xla62ucxbx02u5",
+    "label": "Devi / Abhinetri / Tutak Tutak Tutiya · Tamil original · Telugu and Hindi versions filmed simultaneously · counted once (2016)",
+    "identifiers": [
+     "subtitle",
+     "year/date"
+    ],
+    "title": "Devi / Abhinetri / Tutak Tutak Tutiya",
+    "subtitle": "Tamil original · Telugu and Hindi versions filmed simultaneously · counted once",
+    "year": "2016",
+    "meta": "Film · India · Tamil / Telugu / Hindi",
+    "summary": "Actress Ruby's spirit possesses Devi. After Devi faints, a doctor reveals that she is pregnant with Krishna's child; Krishna then asks Ruby to leave his wife's body, and Ruby complies, establishing that the pregnancy reveal occurs while the possession is active.",
+    "character": "Devi",
+    "note": "",
+    "mechanism": "Ghost possession during established pregnancy",
+    "confidence_flag": "Verified · high confidence · direct page check",
+    "categories": [
+     "spirit",
+     "india-control",
+     "pregnancy-evil",
+     "india-pregnancy",
+     "regional-pregnancy",
+     "evil-female",
+     "pregnant-variants",
+     "wife",
+     "pregnancy-adjacent"
+    ],
+    "sources": [
+     {
+      "label": "IMDb",
+      "url": "https://www.imdb.com/title/tt6106494"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Devi_(2016_film)"
+     },
+     {
+      "label": "IMDb",
+      "url": "https://www.imdb.com/title/tt6106488"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:518",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Abhinetri / Devi / Tutak Tutak Tutiya (2016)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Abhinetri / Devi / Tutak Tutak Tutiya",
+     "subtitle": "",
+     "year": "2016",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Cataloged",
+     "categories": [
+      "india-control"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Abhinetri / Devi / Tutak Tutak Tutiya (2016)",
+     "matched_by": "alias"
+    },
+    {
+     "rid": "india-catalog:60",
+     "source": "india-catalog",
+     "label": "Abhinetri / Devi / Tutak Tutak Tutiya (2016)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Abhinetri / Devi / Tutak Tutak Tutiya",
+     "subtitle": "",
+     "year": "2016",
+     "meta": "Film · Tamil–Telugu–Hindi trilingual · India · Tamil",
+     "summary": "Ruby's spirit possesses Krishna's wife Devi (Tamannaah) and changes her personality drastically.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "High",
+     "categories": [],
+     "sources": [],
+     "distinct_story": true,
+     "matched_by": "alias"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:419": {
+     "t": "Devi / Abhinetri / Tutak Tutak Tutiya",
+     "y": "2016",
+     "f": "movie",
+     "m": "Film · India · Tamil / Telugu / Hindi",
+     "c": [
+      "spirit",
+      "india-control",
+      "pregnancy-evil",
+      "india-pregnancy",
+      "regional-pregnancy",
+      "evil-female",
+      "pregnant-variants",
+      "wife",
+      "pregnancy-adjacent"
+     ],
+     "mec": "Ghost possession during established pregnancy",
+     "flag": "Verified · high confidence · direct page check",
+     "s": "Actress Ruby's spirit possesses Devi. After Devi faints, a doctor reveals that she is pregnant with Krishna's child; Krishna then asks Ruby to leave his wife's body, and Ruby complies, establishing that the pregnancy reveal occurs while the possession is active.",
+     "src": [
+      [
+       "IMDb",
+       "https://www.imdb.com/title/tt6106494"
+      ],
+      [
+       "Wikipedia",
+       "https://en.wikipedia.org/wiki/Devi_(2016_film)"
+      ],
+      [
+       "IMDb",
+       "https://www.imdb.com/title/tt6106488"
+      ]
+     ],
+     "icg": "supernatural",
+     "pg": "high",
+     "phg": "occult",
+     "ch": "Devi",
+     "sub": "Tamil original · Telugu and Hindi versions filmed simultaneously · counted once",
+     "prov": "Seven-region Indian-language gap-fill sweep; both matches re-verified by direct Wikipedia page fetch on 30 Sep 2026. · Wife-hypnotized YouTube-first sweep 2026-10-15",
+     "pvg": "possession",
+     "variantS": "Actress Ruby's spirit possesses Devi. After Devi faints, a doctor reveals that she is pregnant with Krishna's child; Krishna then asks Ruby to leave his wife's body, and Ruby complies, establishing that the pregnancy reveal occurs while the possession is active.",
+     "variantMec": "Ghost possession during established pregnancy",
+     "variantFlag": "Verified · high confidence · direct page check",
+     "variantSrc": [
+      [
+       "IMDb",
+       "https://www.imdb.com/title/tt6106494"
+      ],
+      [
+       "Wikipedia",
+       "https://en.wikipedia.org/wiki/Devi_(2016_film)"
+      ],
+      [
+       "IMDb",
+       "https://www.imdb.com/title/tt6106488"
+      ]
+     ],
+     "variantCh": "Devi",
+     "variantProv": "Seven-region Indian-language gap-fill sweep; both matches re-verified by direct Wikipedia page fetch on 30 Sep 2026.",
+     "wg": "control",
+     "peg": "unknown",
+     "ka": "unknown",
+     "kb": "unknown",
+     "hp": "no"
+    },
+    "ig6qlxqxoxvcxla:518": {
+     "title": "Abhinetri / Devi / Tutak Tutak Tutiya (2016)",
+     "category": "Female hypnosis / mind control — India",
+     "group": "Spirit / ghost / paranormal control",
+     "confidence": "Cataloged",
+     "note": ""
+    },
+    "india-catalog:60": {
+     "title": "Abhinetri / Devi / Tutak Tutak Tutiya",
+     "year": "2016",
+     "format": "movie",
+     "meta": "Film · Tamil–Telugu–Hindi trilingual · India · Tamil",
+     "summary": "Ruby's spirit possesses Krishna's wife Devi (Tamannaah) and changes her personality drastically.",
+     "confidence_flag": "High",
+     "mechanism": "",
+     "provenance": "India-only research pass, 30 Sep 2026 (Prior catalog)",
+     "categories": [],
+     "sources": [],
+     "present": true
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "spirit",
+    "india-control",
+    "pregnancy-evil",
+    "india-pregnancy",
+    "regional-pregnancy",
+    "evil-female",
+    "pregnant-variants",
+    "wife",
+    "pregnancy-adjacent"
+   ]
+  },
+  {
    "id": 418,
    "title": "Vish",
    "subtitle": "",
@@ -12879,6 +13493,198 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 594,
+   "title": "The Pregnant Widow",
+   "subtitle": "",
+   "year": "~2023–24",
+   "meta": "Nollywood film · Nigeria · English",
+   "mechanism": "Steamy romantic encounter with a new partner",
+   "confidence_flag": "Medium confidence · exact release year unverified",
+   "summary": "A pregnant widow is caught by her late husband’s family during a steamy, consensual moment described as kissing and romancing with a new partner. The scene was documented partly through filming publicity, and the exact release year remains unverified.",
+   "character": "",
+   "provenance": "",
+   "note": "",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "pregnant-sex"
+   ],
+   "sources": [
+    {
+     "label": "Praize Media",
+     "url": "https://trends.praizemedia.com/2023/05/01/nollywood-and-knacking-are-56-romance-movie-scene-between-somadina-adinma-and-chioma-nwaoha-gets-fans-talking-video/"
+    },
+    {
+     "label": "African Movie Database",
+     "url": "https://africanmoviedb.com/person/chioma-nwoha"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:599",
+    "ig6qlxqxoxvcxla:96",
+    "ig6qlxqxoxvcxla:956"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:599",
+    "source": "xla62ucxbx02u5",
+    "label": "The Pregnant Widow (~2023–24)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "The Pregnant Widow",
+    "subtitle": "",
+    "year": "~2023–24",
+    "meta": "Nollywood film · Nigeria · English",
+    "summary": "A pregnant widow is caught by her late husband’s family during a steamy, consensual moment described as kissing and romancing with a new partner. The scene was documented partly through filming publicity, and the exact release year remains unverified.",
+    "character": "",
+    "note": "",
+    "mechanism": "Steamy romantic encounter with a new partner",
+    "confidence_flag": "Medium confidence · exact release year unverified",
+    "categories": [
+     "pregnant-sex"
+    ],
+    "sources": [
+     {
+      "label": "Praize Media",
+      "url": "https://trends.praizemedia.com/2023/05/01/nollywood-and-knacking-are-56-romance-movie-scene-between-somadina-adinma-and-chioma-nwaoha-gets-fans-talking-video/"
+     },
+     {
+      "label": "African Movie Database",
+      "url": "https://africanmoviedb.com/person/chioma-nwoha"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:96",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "The Pregnant Widow (~2023–24)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "The Pregnant Widow",
+     "subtitle": "",
+     "year": "~2023–24",
+     "meta": "Nollywood film · Nigeria · English",
+     "summary": "A pregnant widow is caught by her late husband's family during a steamy, consensual moment described as kissing and romancing with a new partner. The scene was documented partly through filming publicity, and the exact release year remains unverified.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "pregnant-sex"
+     ],
+     "sources": [
+      {
+       "label": "Praize Media",
+       "url": "https://trends.praizemedia.com/2023/05/01/nollywood-and-knacking-are-56-romance-movie-scene-between-somadina-adinma-and-chioma-nwaoha-gets-fans-talking-video/"
+      },
+      {
+       "label": "African Movie Database",
+       "url": "https://africanmoviedb.com/person/chioma-nwoha"
+      }
+     ],
+     "distinct_story": false,
+     "index_title": "The Pregnant Widow",
+     "matched_by": "title+year"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:956",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "The Pregnant Widow — Nollywood",
+     "identifiers": [
+      "own title/qualifier"
+     ],
+     "title": "The Pregnant Widow — Nollywood",
+     "subtitle": "",
+     "year": "",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Cataloged",
+     "categories": [
+      "pregnant-sex"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "The Pregnant Widow — Nollywood",
+     "matched_by": "alias"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:599": {
+     "t": "The Pregnant Widow",
+     "y": "~2023–24",
+     "f": "movie",
+     "m": "Nollywood film · Nigeria · English",
+     "c": [
+      "pregnant-sex"
+     ],
+     "psg": "affair-new-partner",
+     "mec": "Steamy romantic encounter with a new partner",
+     "flag": "Medium confidence · exact release year unverified",
+     "s": "A pregnant widow is caught by her late husband’s family during a steamy, consensual moment described as kissing and romancing with a new partner. The scene was documented partly through filming publicity, and the exact release year remains unverified.",
+     "src": [
+      [
+       "Praize Media",
+       "https://trends.praizemedia.com/2023/05/01/nollywood-and-knacking-are-56-romance-movie-scene-between-somadina-adinma-and-chioma-nwaoha-gets-fans-talking-video/"
+      ],
+      [
+       "African Movie Database",
+       "https://africanmoviedb.com/person/chioma-nwoha"
+      ]
+     ]
+    },
+    "ig6qlxqxoxvcxla:96": {
+     "detailed": {
+      "cat": 43,
+      "title": "The Pregnant Widow",
+      "year": "~2023–24",
+      "meta": "Nollywood film · Nigeria · English",
+      "subgroup": "Pleasure-scene expansion · affair / new partner",
+      "summary": "A pregnant widow is caught by her late husband's family during a steamy, consensual moment described as kissing and romancing with a new partner. The scene was documented partly through filming publicity, and the exact release year remains unverified.",
+      "tags": [
+       "Pregnant characters having sex",
+       "Steamy romantic encounter with a new partner",
+       "Medium confidence · exact release year unverified"
+      ],
+      "sources": [
+       {
+        "name": "Praize Media",
+        "url": "https://trends.praizemedia.com/2023/05/01/nollywood-and-knacking-are-56-romance-movie-scene-between-somadina-adinma-and-chioma-nwaoha-gets-fans-talking-video/"
+       },
+       {
+        "name": "African Movie Database",
+        "url": "https://africanmoviedb.com/person/chioma-nwoha"
+       }
+      ]
+     }
+    },
+    "ig6qlxqxoxvcxla:956": {
+     "title": "The Pregnant Widow — Nollywood",
+     "category": "Pregnant characters having sex",
+     "group": "Pleasure-scene expansion",
+     "confidence": "Cataloged",
+     "note": ""
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "pregnant-sex"
+   ]
+  },
+  {
    "id": 727,
    "title": "Subliminal Seduction",
    "subtitle": "Also released as Flash Frame / The Corporation",
@@ -13088,6 +13894,273 @@ window.CATALOG = {
     "adult-hypnosis",
     "scifi",
     "human"
+   ]
+  },
+  {
+   "id": 813,
+   "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her",
+   "subtitle": "",
+   "year": "c. 2026",
+   "meta": "Film · Nigeria / Nollywood · language unverified",
+   "mechanism": "Possible demonic influence",
+   "confidence_flag": "Unresolved lead · single video source · production details unverified",
+   "summary": "A single video listing suggests a woman becomes pregnant while involved with a demon. The available evidence does not establish whether the influence literally overrides her will, and no production details were independently verified.",
+   "character": "",
+   "provenance": "Single YouTube lead reported by the MENA and sub-Saharan Africa sweep; exact URL was not preserved in the coordinator report.",
+   "note": "",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "pregnant-variants",
+    "index-37"
+   ],
+   "sources": [],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:822",
+    "ig6qlxqxoxvcxla:869"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:822",
+    "source": "xla62ucxbx02u5",
+    "label": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her (c. 2026)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her",
+    "subtitle": "",
+    "year": "c. 2026",
+    "meta": "Film · Nigeria / Nollywood · language unverified",
+    "summary": "A single video listing suggests a woman becomes pregnant while involved with a demon. The available evidence does not establish whether the influence literally overrides her will, and no production details were independently verified.",
+    "character": "",
+    "note": "",
+    "mechanism": "Possible demonic influence",
+    "confidence_flag": "Unresolved lead · single video source · production details unverified",
+    "categories": [
+     "pregnant-variants"
+    ],
+    "sources": [],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:869",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her — Nollywood",
+     "identifiers": [
+      "own title/qualifier"
+     ],
+     "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her — Nollywood",
+     "subtitle": "",
+     "year": "",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Lead",
+     "categories": [
+      "index-37"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her — Nollywood",
+     "matched_by": "alias"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:822": {
+     "t": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her",
+     "y": "c. 2026",
+     "f": "movie",
+     "m": "Film · Nigeria / Nollywood · language unverified",
+     "c": [
+      "pregnant-variants"
+     ],
+     "phg": "lead",
+     "mec": "Possible demonic influence",
+     "flag": "Unresolved lead · single video source · production details unverified",
+     "s": "A single video listing suggests a woman becomes pregnant while involved with a demon. The available evidence does not establish whether the influence literally overrides her will, and no production details were independently verified.",
+     "src": [],
+     "prov": "Single YouTube lead reported by the MENA and sub-Saharan Africa sweep; exact URL was not preserved in the coordinator report.",
+     "pvg": "lead",
+     "variantS": "A single video listing suggests a woman becomes pregnant while involved with a demon. The available evidence does not establish whether the influence literally overrides her will, and no production details were independently verified.",
+     "variantMec": "Possible demonic influence",
+     "variantFlag": "Unresolved lead · single video source · production details unverified",
+     "variantSrc": [],
+     "variantProv": "Single YouTube lead reported by the MENA and sub-Saharan Africa sweep; exact URL was not preserved in the coordinator report."
+    },
+    "ig6qlxqxoxvcxla:869": {
+     "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her — Nollywood",
+     "category": "Pregnant woman hypnotized / mind-controlled",
+     "group": "Unresolved leads",
+     "confidence": "Lead",
+     "note": ""
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "pregnant-variants",
+    "index-37"
+   ]
+  },
+  {
+   "id": 827,
+   "title": "Highway to the Grave",
+   "subtitle": "",
+   "year": "2002",
+   "meta": "Feature film · Nigeria · English",
+   "mechanism": "Knowing river sacrifice for fertility",
+   "confidence_flag": "High confidence · pregnancy YES",
+   "summary": "Mocked for being barren, Sonia's mother goes to a neighbourhood Babalawo and knowingly takes part in a river sacrifice “for the fruit of the womb.” Sonia is born and revealed as a princess of the underworld with demonic powers.",
+   "character": "Sonia's mother",
+   "provenance": "Source sites cited in the 30 Sep 2026 worldwide sweep: zikoko.com (full-plot recap based on viewing), Ogaga Okuyade's peer-reviewed KAJH article, newslodge.com.ng and africine.org.",
+   "note": "The counterparty is the marine kingdom / Mamiwata, treated as devil- or demon-coded in the film's Pentecostal cosmology rather than literally identified as Satan.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "devil-deal-pregnancy"
+   ],
+   "sources": [],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5",
+    "ig6qlxqxoxvcxla"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:836",
+    "ig6qlxqxoxvcxla:83",
+    "ig6qlxqxoxvcxla:873"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:836",
+    "source": "xla62ucxbx02u5",
+    "label": "Highway to the Grave (2002)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Highway to the Grave",
+    "subtitle": "",
+    "year": "2002",
+    "meta": "Feature film · Nigeria · English",
+    "summary": "Mocked for being barren, Sonia's mother goes to a neighbourhood Babalawo and knowingly takes part in a river sacrifice “for the fruit of the womb.” Sonia is born and revealed as a princess of the underworld with demonic powers.",
+    "character": "Sonia's mother",
+    "note": "The counterparty is the marine kingdom / Mamiwata, treated as devil- or demon-coded in the film's Pentecostal cosmology rather than literally identified as Satan.",
+    "mechanism": "Knowing river sacrifice for fertility",
+    "confidence_flag": "High confidence · pregnancy YES",
+    "categories": [
+     "devil-deal-pregnancy"
+    ],
+    "sources": [],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "ig6qlxqxoxvcxla:83",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Highway to the Grave (2002)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Highway to the Grave",
+     "subtitle": "",
+     "year": "2002",
+     "meta": "Feature film · Nigeria · English | Character: Sonia's mother",
+     "summary": "Mocked for being barren, Sonia's mother goes to a neighbourhood Babalawo and knowingly takes part in a river sacrifice \"for the fruit of the womb.\" Sonia is born and revealed as a princess of the underworld with demonic powers.",
+     "character": "",
+     "note": "The counterparty is the marine kingdom / Mamiwata, treated as devil- or demon-coded in the film's Pentecostal cosmology rather than literally identified as Satan.",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "devil-deal-pregnancy"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Highway to the Grave",
+     "matched_by": "title+year"
+    },
+    {
+     "rid": "ig6qlxqxoxvcxla:873",
+     "source": "ig6qlxqxoxvcxla",
+     "label": "Highway to the Grave (2002 Nigeria)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Highway to the Grave",
+     "subtitle": "",
+     "year": "2002 Nigeria",
+     "meta": "Movies & film serials",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Core",
+     "categories": [
+      "devil-deal-pregnancy"
+     ],
+     "sources": [],
+     "distinct_story": false,
+     "index_title": "Highway to the Grave (2002 Nigeria)",
+     "matched_by": "title+year"
+    }
+   ],
+   "raw": {
+    "xla62ucxbx02u5:836": {
+     "t": "Highway to the Grave",
+     "y": "2002",
+     "f": "movie",
+     "m": "Feature film · Nigeria · English",
+     "c": [
+      "devil-deal-pregnancy"
+     ],
+     "ddg": "knowing-mainstream",
+     "ch": "Sonia's mother",
+     "mec": "Knowing river sacrifice for fertility",
+     "flag": "High confidence · pregnancy YES",
+     "s": "Mocked for being barren, Sonia's mother goes to a neighbourhood Babalawo and knowingly takes part in a river sacrifice “for the fruit of the womb.” Sonia is born and revealed as a princess of the underworld with demonic powers.",
+     "note": "The counterparty is the marine kingdom / Mamiwata, treated as devil- or demon-coded in the film's Pentecostal cosmology rather than literally identified as Satan.",
+     "prov": "Source sites cited in the 30 Sep 2026 worldwide sweep: zikoko.com (full-plot recap based on viewing), Ogaga Okuyade's peer-reviewed KAJH article, newslodge.com.ng and africine.org."
+    },
+    "ig6qlxqxoxvcxla:83": {
+     "detailed": {
+      "cat": 38,
+      "title": "Highway to the Grave",
+      "year": "2002",
+      "meta": "Feature film · Nigeria · English | Character: Sonia's mother",
+      "subgroup": "Knowing deal → pregnancy / child YES · feature films",
+      "summary": "Mocked for being barren, Sonia's mother goes to a neighbourhood Babalawo and knowingly takes part in a river sacrifice \"for the fruit of the womb.\" Sonia is born and revealed as a princess of the underworld with demonic powers.",
+      "note": "The counterparty is the marine kingdom / Mamiwata, treated as devil- or demon-coded in the film's Pentecostal cosmology rather than literally identified as Satan.",
+      "tags": [
+       "Woman makes a deal with the devil / a demon to become pregnant / have a child",
+       "Knowing river sacrifice for fertility",
+       "High confidence · pregnancy YES"
+      ],
+      "provenance": "Source basis: Source sites cited in the 30 Sep 2026 worldwide sweep: zikoko.com (full-plot recap based on viewing), Ogaga Okuyade's peer-reviewed KAJH article, newslodge.com.ng and africine.org.",
+      "sources": []
+     }
+    },
+    "ig6qlxqxoxvcxla:873": {
+     "title": "Highway to the Grave (2002 Nigeria)",
+     "category": "Woman makes a deal with the devil / a demon to become pregnant / have a child",
+     "group": "Knowing deal → pregnancy yes; feature films",
+     "confidence": "Core",
+     "note": ""
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "devil-deal-pregnancy"
    ]
   },
   {
@@ -20544,6 +21617,1501 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 2064,
+   "title": "My Husband Is A Polygamist",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "MEDIUM confidence",
+   "summary": "Husband whose wife denies intimacy takes up with another woman; she arrives pregnant; uneasy under-one-roof arrangement as one family.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Uncertain: formal second-wife status; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=TA7lr4pUz34"
+    }
+   ],
+   "youtube_ids": [
+    "TA7lr4pUz34"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2081"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2081": {
+     "t": "My Husband Is A Polygamist",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Husband whose wife denies intimacy takes up with another woman; she arrives pregnant; uneasy under-one-roof arrangement as one family.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "MEDIUM confidence",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=TA7lr4pUz34"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Uncertain: formal second-wife status; depicted intimacy.",
+     "ppg": "a",
+     "ppgT": "My Husband Is A Polygamist",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Husband whose wife denies intimacy takes up with another woman; she arrives pregnant; uneasy under-one-roof arrangement as one family.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "MEDIUM confidence",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=TA7lr4pUz34"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Uncertain: formal second-wife status; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2065,
+   "title": "Hold Your Tears",
+   "subtitle": "",
+   "year": "2018",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "MEDIUM confidence",
+   "summary": "Izunna takes a second wife; both wives pregnant; household splits into warring camps.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+   "note": "FILE ONCE: five Naijapals listings (My Two Pregnant Wives, Problems of a Second Wife, University Tears) are one film.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/nigerian-movie/MY_TWO_PREGNANT_WIVES_-52836"
+    },
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/video/HOLD_YOUR_TEARS_2___2018_Nigerian_Nollywood_Movies___2018_African_Movies-154148"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2082"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2082": {
+     "t": "Hold Your Tears",
+     "y": "2018",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Izunna takes a second wife; both wives pregnant; household splits into warring camps.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "MEDIUM confidence",
+     "src": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/nigerian-movie/MY_TWO_PREGNANT_WIVES_-52836"
+      ],
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/HOLD_YOUR_TEARS_2___2018_Nigerian_Nollywood_Movies___2018_African_Movies-154148"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "note": "FILE ONCE: five Naijapals listings (My Two Pregnant Wives, Problems of a Second Wife, University Tears) are one film.",
+     "ppg": "a",
+     "ppgT": "Hold Your Tears",
+     "ppgY": "2018",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Izunna takes a second wife; both wives pregnant; household splits into warring camps.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "MEDIUM confidence",
+     "ppgSrc": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/nigerian-movie/MY_TWO_PREGNANT_WIVES_-52836"
+      ],
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/HOLD_YOUR_TEARS_2___2018_Nigerian_Nollywood_Movies___2018_African_Movies-154148"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "ppgNote": "FILE ONCE: five Naijapals listings (My Two Pregnant Wives, Problems of a Second Wife, University Tears) are one film."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2066,
+   "title": "The Foolish Prince That Impregnated and Married 5 Women",
+   "subtitle": "",
+   "year": "2020",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "MEDIUM confidence",
+   "summary": "Crown prince impregnates four women, then marries them; co-wife quarreling drives the drama. Upload title of THE ROYAL PRINCE.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+   "note": "Single-source; depicted intimacy unconfirmed.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/video/THE_FOOLISH_PRINCE_THAT_IMPREGNATED_AND_MARRIED_5_WOMEN___african_movies_2020_nollywood_full_movies-196124"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2083"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2083": {
+     "t": "The Foolish Prince That Impregnated and Married 5 Women",
+     "y": "2020",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Crown prince impregnates four women, then marries them; co-wife quarreling drives the drama. Upload title of THE ROYAL PRINCE.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "MEDIUM confidence",
+     "src": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/THE_FOOLISH_PRINCE_THAT_IMPREGNATED_AND_MARRIED_5_WOMEN___african_movies_2020_nollywood_full_movies-196124"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "note": "Single-source; depicted intimacy unconfirmed.",
+     "ppg": "a",
+     "ppgT": "The Foolish Prince That Impregnated and Married 5 Women",
+     "ppgY": "2020",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Crown prince impregnates four women, then marries them; co-wife quarreling drives the drama. Upload title of THE ROYAL PRINCE.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "MEDIUM confidence",
+     "ppgSrc": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/THE_FOOLISH_PRINCE_THAT_IMPREGNATED_AND_MARRIED_5_WOMEN___african_movies_2020_nollywood_full_movies-196124"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "ppgNote": "Single-source; depicted intimacy unconfirmed."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2067,
+   "title": "Iyawo Meji",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · Yoruba",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "MEDIUM confidence",
+   "summary": "Serially cheating husband takes a second wife; both wives become pregnant by other men; household rivalry.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "FILE ONCE: likely same film as Gen Z Wives (identical loglines, overlapping cast). Depicted intimacy unconfirmed.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=VNjKpPIbfN0&lc=UgzHwLyWxcgjPFdG4Al4AaABAg"
+    }
+   ],
+   "youtube_ids": [
+    "VNjKpPIbfN0"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2084"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2084": {
+     "t": "Iyawo Meji",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · Yoruba",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Serially cheating husband takes a second wife; both wives become pregnant by other men; household rivalry.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "MEDIUM confidence",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=VNjKpPIbfN0&lc=UgzHwLyWxcgjPFdG4Al4AaABAg"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "FILE ONCE: likely same film as Gen Z Wives (identical loglines, overlapping cast). Depicted intimacy unconfirmed.",
+     "ppg": "a",
+     "ppgT": "Iyawo Meji",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · Yoruba",
+     "ppgS": "Serially cheating husband takes a second wife; both wives become pregnant by other men; household rivalry.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "MEDIUM confidence",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=VNjKpPIbfN0&lc=UgzHwLyWxcgjPFdG4Al4AaABAg"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "FILE ONCE: likely same film as Gen Z Wives (identical loglines, overlapping cast). Depicted intimacy unconfirmed."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2068,
+   "title": "Asigbe",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · Yoruba",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "MEDIUM confidence",
+   "summary": "Modern polygamy drama; husband's pregnant wife struck in a pivotal scene; corporate second wife; regret and terminal illness themes.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Nollywoodtimes",
+   "note": "Single review-blog source; depicted intimacy unconfirmed.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Nollywoodtimes",
+     "url": "https://www.nollywoodtimes.com/2026/03/asigbe-yoruba-movie-2026-review.html"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2085"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2085": {
+     "t": "Asigbe",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · Yoruba",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Modern polygamy drama; husband's pregnant wife struck in a pivotal scene; corporate second wife; regret and terminal illness themes.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "MEDIUM confidence",
+     "src": [
+      [
+       "Nollywoodtimes",
+       "https://www.nollywoodtimes.com/2026/03/asigbe-yoruba-movie-2026-review.html"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Nollywoodtimes",
+     "note": "Single review-blog source; depicted intimacy unconfirmed.",
+     "ppg": "a",
+     "ppgT": "Asigbe",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · Yoruba",
+     "ppgS": "Modern polygamy drama; husband's pregnant wife struck in a pivotal scene; corporate second wife; regret and terminal illness themes.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "MEDIUM confidence",
+     "ppgSrc": [
+      [
+       "Nollywoodtimes",
+       "https://www.nollywoodtimes.com/2026/03/asigbe-yoruba-movie-2026-review.html"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Nollywoodtimes",
+     "ppgNote": "Single review-blog source; depicted intimacy unconfirmed."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2109,
+   "title": "Two Wives Double Wahala",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Man takes a second wife because his wife has yet to conceive; peaceful home becomes a warzone.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=Ge1usob8NU0"
+    }
+   ],
+   "youtube_ids": [
+    "Ge1usob8NU0"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2126"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2126": {
+     "t": "Two Wives Double Wahala",
+     "y": "2024",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Man takes a second wife because his wife has yet to conceive; peaceful home becomes a warzone.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=Ge1usob8NU0"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "Two Wives Double Wahala",
+     "ppgY": "2024",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Man takes a second wife because his wife has yet to conceive; peaceful home becomes a warzone.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=Ge1usob8NU0"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2110,
+   "title": "The Battle Of Co Wives",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Ejiro grows up in a polygamous family; co-wife rivalry threatens the household.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=q3ZNV0OXLNs"
+    }
+   ],
+   "youtube_ids": [
+    "q3ZNV0OXLNs"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2127"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2127": {
+     "t": "The Battle Of Co Wives",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Ejiro grows up in a polygamous family; co-wife rivalry threatens the household.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=q3ZNV0OXLNs"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "The Battle Of Co Wives",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Ejiro grows up in a polygamous family; co-wife rivalry threatens the household.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=q3ZNV0OXLNs"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2111,
+   "title": "The Co-Wives War",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Two women married to the same man spiral from jealousy into a battle threatening family and community. Trailer only.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Trailer only; full release unconfirmed.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=q3ZNV0OXLNs"
+    }
+   ],
+   "youtube_ids": [
+    "q3ZNV0OXLNs"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2128"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2128": {
+     "t": "The Co-Wives War",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Two women married to the same man spiral from jealousy into a battle threatening family and community. Trailer only.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=q3ZNV0OXLNs"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Trailer only; full release unconfirmed.",
+     "ppg": "e",
+     "ppgT": "The Co-Wives War",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Two women married to the same man spiral from jealousy into a battle threatening family and community. Trailer only.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=q3ZNV0OXLNs"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Trailer only; full release unconfirmed."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2112,
+   "title": "War of Polygamy",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Polygamous-family drama (no detailed synopsis published).",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=4M3IDdulMlE"
+    }
+   ],
+   "youtube_ids": [
+    "4M3IDdulMlE"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2129"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2129": {
+     "t": "War of Polygamy",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Polygamous-family drama (no detailed synopsis published).",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=4M3IDdulMlE"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "War of Polygamy",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Polygamous-family drama (no detailed synopsis published).",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=4M3IDdulMlE"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2113,
+   "title": "Pains of Polygamy Pt 6",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Polygamous-family drama, part of a multi-part series.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Part-numbering confusion.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=u6c2S0XiqDo"
+    }
+   ],
+   "youtube_ids": [
+    "u6c2S0XiqDo"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2130"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2130": {
+     "t": "Pains of Polygamy Pt 6",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Polygamous-family drama, part of a multi-part series.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=u6c2S0XiqDo"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Part-numbering confusion.",
+     "ppg": "e",
+     "ppgT": "Pains of Polygamy Pt 6",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Polygamous-family drama, part of a multi-part series.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=u6c2S0XiqDo"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Part-numbering confusion."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2114,
+   "title": "Problems of Two Wives",
+   "subtitle": "",
+   "year": "2016",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "A son's demand for his share of his father's wealth throws a polygamous household into pandemonium.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Archive",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Archive",
+     "url": "https://archive.org/details/youtube-4ITMK28QGkU"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2131"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2131": {
+     "t": "Problems of Two Wives",
+     "y": "2016",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "A son's demand for his share of his father's wealth throws a polygamous household into pandemonium.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "Archive",
+       "https://archive.org/details/youtube-4ITMK28QGkU"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Archive",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "Problems of Two Wives",
+     "ppgY": "2016",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "A son's demand for his share of his father's wealth throws a polygamous household into pandemonium.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "Archive",
+       "https://archive.org/details/youtube-4ITMK28QGkU"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Archive",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2115,
+   "title": "Polygamy 2: The Final Clash",
+   "subtitle": "",
+   "year": "Year unconfirmed",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "After a chief's death, various other wives and concubines reveal themselves while elders divide the estate; women connive with deadly consequences.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · IMDb",
+   "note": "Year unconfirmed; 'Polygamy 2' implies an unverified part 1.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0376083"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2132"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2132": {
+     "t": "Polygamy 2: The Final Clash",
+     "y": "Year unconfirmed",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "After a chief's death, various other wives and concubines reveal themselves while elders divide the estate; women connive with deadly consequences.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "IMDb",
+       "https://www.imdb.com/title/tt0376083"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · IMDb",
+     "note": "Year unconfirmed; 'Polygamy 2' implies an unverified part 1.",
+     "ppg": "e",
+     "ppgT": "Polygamy 2: The Final Clash",
+     "ppgY": "Year unconfirmed",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "After a chief's death, various other wives and concubines reveal themselves while elders divide the estate; women connive with deadly consequences.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "IMDb",
+       "https://www.imdb.com/title/tt0376083"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · IMDb",
+     "ppgNote": "Year unconfirmed; 'Polygamy 2' implies an unverified part 1."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2119,
+   "title": "Emperor of the Palace",
+   "subtitle": "",
+   "year": "2019",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Rancor in a polygamous family especially when a throne is involved; a princess battles for kingship.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/video/EMPEROR_OF_THE_PALACE_2___nigerian_movies_2019_latest_full_movies___african_movies-176877"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2136"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2136": {
+     "t": "Emperor of the Palace",
+     "y": "2019",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Rancor in a polygamous family especially when a throne is involved; a princess battles for kingship.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/EMPEROR_OF_THE_PALACE_2___nigerian_movies_2019_latest_full_movies___african_movies-176877"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "Emperor of the Palace",
+     "ppgY": "2019",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Rancor in a polygamous family especially when a throne is involved; a princess battles for kingship.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/EMPEROR_OF_THE_PALACE_2___nigerian_movies_2019_latest_full_movies___african_movies-176877"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2120,
+   "title": "My Mother, My Wife 1",
+   "subtitle": "",
+   "year": "2018",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "A man keeps two families separately, then brings his other wife and children under one roof.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/nigerian-movie/MY_MOTHER__MY_WIFE_1_-54729"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2137"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2137": {
+     "t": "My Mother, My Wife 1",
+     "y": "2018",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "A man keeps two families separately, then brings his other wife and children under one roof.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/nigerian-movie/MY_MOTHER__MY_WIFE_1_-54729"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "My Mother, My Wife 1",
+     "ppgY": "2018",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "A man keeps two families separately, then brings his other wife and children under one roof.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/nigerian-movie/MY_MOTHER__MY_WIFE_1_-54729"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2121,
+   "title": "Second Wife (Iyawo Keji)",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Film · Nigeria · Yoruba",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "A man failing in marital duties opens the door to a mysterious woman determined to become his second wife.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=UBC1v5xaeRI"
+    }
+   ],
+   "youtube_ids": [
+    "UBC1v5xaeRI"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2138"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2138": {
+     "t": "Second Wife (Iyawo Keji)",
+     "y": "2025",
+     "f": "movie",
+     "m": "Film · Nigeria · Yoruba",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "A man failing in marital duties opens the door to a mysterious woman determined to become his second wife.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=UBC1v5xaeRI"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "Second Wife (Iyawo Keji)",
+     "ppgY": "2025",
+     "ppgM": "Film · Nigeria · Yoruba",
+     "ppgS": "A man failing in marital duties opens the door to a mysterious woman determined to become his second wife.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=UBC1v5xaeRI"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2122,
+   "title": "Iyawo Keji Oba (The King's Second Wife)",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Film · Nigeria · Yoruba",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "To secure an heir, the queen finds a second wife for the childless king; a jealous princess vows no child of the new queen will return.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+   "note": "Pregnancy only anticipated, not shown.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/video/Iyawo_Keji_Oba___Latest_Yoruba_Movies_2025_Wunmi_Toriola__Yinka_Salau__Ronke_Odusanya__Peju_Ogunmola-266421"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2139"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2139": {
+     "t": "Iyawo Keji Oba (The King's Second Wife)",
+     "y": "2025",
+     "f": "movie",
+     "m": "Film · Nigeria · Yoruba",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "To secure an heir, the queen finds a second wife for the childless king; a jealous princess vows no child of the new queen will return.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/Iyawo_Keji_Oba___Latest_Yoruba_Movies_2025_Wunmi_Toriola__Yinka_Salau__Ronke_Odusanya__Peju_Ogunmola-266421"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "note": "Pregnancy only anticipated, not shown.",
+     "ppg": "e",
+     "ppgT": "Iyawo Keji Oba (The King's Second Wife)",
+     "ppgY": "2025",
+     "ppgM": "Film · Nigeria · Yoruba",
+     "ppgS": "To secure an heir, the queen finds a second wife for the childless king; a jealous princess vows no child of the new queen will return.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/video/Iyawo_Keji_Oba___Latest_Yoruba_Movies_2025_Wunmi_Toriola__Yinka_Salau__Ronke_Odusanya__Peju_Ogunmola-266421"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "ppgNote": "Pregnancy only anticipated, not shown."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2123,
+   "title": "The 3 Beautiful Mad Sisters 2",
+   "subtitle": "",
+   "year": "2019",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "Amechi's polygamous family consumed by hatred, jealousy and battles over who is better.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+   "note": "Uncertain: pregnancy; depicted intimacy.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Naijapals",
+     "url": "https://www.naijapals.com/nigerian-movie/The_3_Beautiful_Mad_Sisters_2___Nigerian_movie-59240"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2140"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2140": {
+     "t": "The 3 Beautiful Mad Sisters 2",
+     "y": "2019",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "Amechi's polygamous family consumed by hatred, jealousy and battles over who is better.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/nigerian-movie/The_3_Beautiful_Mad_Sisters_2___Nigerian_movie-59240"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "note": "Uncertain: pregnancy; depicted intimacy.",
+     "ppg": "e",
+     "ppgT": "The 3 Beautiful Mad Sisters 2",
+     "ppgY": "2019",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "Amechi's polygamous family consumed by hatred, jealousy and battles over who is better.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "Naijapals",
+       "https://www.naijapals.com/nigerian-movie/The_3_Beautiful_Mad_Sisters_2___Nigerian_movie-59240"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · Naijapals",
+     "ppgNote": "Uncertain: pregnancy; depicted intimacy."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2125,
+   "title": "River-goddess barren-wife film (untitled upload)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Film · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "A barren wife begs her husband to take another wife; the new co-wife is cruel; a river goddess grants the first wife a child.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Actual title unknown; depicted intimacy unconfirmed.",
+   "format": "movie",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=VmgmFR9eVOM"
+    }
+   ],
+   "youtube_ids": [
+    "VmgmFR9eVOM"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2142"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2142": {
+     "t": "River-goddess barren-wife film (untitled upload)",
+     "y": "2026",
+     "f": "movie",
+     "m": "Film · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "A barren wife begs her husband to take another wife; the new co-wife is cruel; a river goddess grants the first wife a child.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=VmgmFR9eVOM"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Actual title unknown; depicted intimacy unconfirmed.",
+     "ppg": "e",
+     "ppgT": "River-goddess barren-wife film (untitled upload)",
+     "ppgY": "2026",
+     "ppgM": "Film · Nigeria · English",
+     "ppgS": "A barren wife begs her husband to take another wife; the new co-wife is cruel; a river goddess grants the first wife a child.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=VmgmFR9eVOM"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Actual title unknown; depicted intimacy unconfirmed."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
+   "id": 2126,
+   "title": "My Two Wives And Their Evil Cravings",
+   "subtitle": "",
+   "year": "Year unconfirmed",
+   "meta": "Web video · Nigeria · English",
+   "mechanism": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+   "confidence_flag": "LOW confidence · unresolved lead",
+   "summary": "A man with two wives finds both pregnant at the same time; pregnancy cravings drive comedy-drama. Folktale-channel video.",
+   "character": "",
+   "provenance": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+   "note": "Likely AI-narrated; no verifiable film record. Lead only.",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "polygamy-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=6nNntCkWoos"
+    }
+   ],
+   "youtube_ids": [
+    "6nNntCkWoos"
+   ],
+   "from_sources": [
+    "xla62ucxbx02u5"
+   ],
+   "source_records": [
+    "xla62ucxbx02u5:2143"
+   ],
+   "index_only": false,
+   "local_only": false,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "xla62ucxbx02u5:2143": {
+     "t": "My Two Wives And Their Evil Cravings",
+     "y": "Year unconfirmed",
+     "f": "short",
+     "m": "Web video · Nigeria · English",
+     "c": [
+      "polygamy-pregnancy"
+     ],
+     "s": "A man with two wives finds both pregnant at the same time; pregnancy cravings drive comedy-drama. Folktale-channel video.",
+     "mec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "flag": "LOW confidence · unresolved lead",
+     "src": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=6nNntCkWoos"
+      ]
+     ],
+     "prov": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "note": "Likely AI-narrated; no verifiable film record. Lead only.",
+     "ppg": "e",
+     "ppgT": "My Two Wives And Their Evil Cravings",
+     "ppgY": "Year unconfirmed",
+     "ppgM": "Web video · Nigeria · English",
+     "ppgS": "A man with two wives finds both pregnant at the same time; pregnancy cravings drive comedy-drama. Folktale-channel video.",
+     "ppgMec": "Polygamy / concurrent partners + pregnancy + depicted or reported intimacy",
+     "ppgFlag": "LOW confidence · unresolved lead",
+     "ppgSrc": [
+      [
+       "YouTube",
+       "https://www.youtube.com/watch?v=6nNntCkWoos"
+      ]
+     ],
+     "ppgProv": "Worldwide ten-vector sweep · 1–2 Oct 2026 · YouTube",
+     "ppgNote": "Likely AI-narrated; no verifiable film record. Lead only."
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy-pregnancy"
+   ]
+  },
+  {
    "id": 2147,
    "title": "El Extraño Retorno de Diana Salazar",
    "subtitle": "",
@@ -23484,6 +26052,96 @@ window.CATALOG = {
     "spirit",
     "india-control",
     "evil-female"
+   ]
+  },
+  {
+   "id": 3244,
+   "title": "Klinik am Südring",
+   "subtitle": "",
+   "year": "2021",
+   "meta": "Germany · German · Sat.1 medical docudrama",
+   "mechanism": "therapeutic hypnosis",
+   "confidence_flag": "medium",
+   "summary": "A woman undergoes hypnosis to get rid of headaches, falls and is brought to the ER, where a stroke is suspected while her roommate turns criminal.",
+   "character": "a female patient",
+   "provenance": "Hypnosis YouTube sweep 15 Oct 2026 PT — yt-dlp titles, descriptions, auto-captions (where not rate-limited) and top comments; no video downloaded",
+   "note": "",
+   "pregnancy_note": "not stated",
+   "tags": [
+    "hypnosis-yt-oct15"
+   ],
+   "kids_status": "unknown",
+   "kids_note": "not stated",
+   "kids_together": "unknown",
+   "married": "unknown",
+   "pregnant_end": "unknown",
+   "pregnant_end_note": "not stated",
+   "evidence": "official description + German auto-captions",
+   "already_married": "unknown",
+   "already_married_note": "not stated",
+   "format": "tv",
+   "categories": [
+    "other-removed",
+    "medical"
+   ],
+   "sources": [
+    {
+     "label": "Klinik am Südring official",
+     "url": "https://www.youtube.com/watch?v=3PCoV-Ur2Ew"
+    }
+   ],
+   "youtube_ids": [
+    "3PCoV-Ur2Ew"
+   ],
+   "from_sources": [
+    "hypnosis-yt-oct15"
+   ],
+   "source_records": [
+    "hypnosis-yt-oct15:15"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypnosis-yt-oct15:15": {
+     "title": "Klinik am Südring",
+     "year": "2021",
+     "format": "tv",
+     "meta": "Germany · German · Sat.1 medical docudrama",
+     "mechanism": "therapeutic hypnosis",
+     "character": "a female patient",
+     "summary": "A woman undergoes hypnosis to get rid of headaches, falls and is brought to the ER, where a stroke is suspected while her roommate turns criminal.",
+     "categories": [
+      "medical"
+     ],
+     "already_married": "unknown",
+     "already_married_note": "not stated",
+     "married": "unknown",
+     "kids_status": "unknown",
+     "kids_note": "not stated",
+     "pregnant_end": "unknown",
+     "pregnant_end_note": "not stated",
+     "pregnancy_note": "not stated",
+     "kids_together": "unknown",
+     "sources": [
+      {
+       "label": "Klinik am Südring official",
+       "url": "https://www.youtube.com/watch?v=3PCoV-Ur2Ew"
+      }
+     ],
+     "evidence": "official description + German auto-captions",
+     "confidence_flag": "medium",
+     "provenance": "Hypnosis YouTube sweep 15 Oct 2026 PT — yt-dlp titles, descriptions, auto-captions (where not rate-limited) and top comments; no video downloaded",
+     "tags": [
+      "hypnosis-yt-oct15"
+     ]
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "medical"
    ]
   },
   {
@@ -27222,6 +29880,541 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 3588,
+   "title": "Drama Ibu Hamil — Melahirkan Setelah Dihipnotis Perampok",
+   "subtitle": "",
+   "year": "2022",
+   "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Rika Official · 2022-12-18 · 5:09",
+   "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+   "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+   "summary": "A pregnant mother is hypnotised by robbers and, per the title, goes on to give birth in the skit.",
+   "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+   "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+   "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+   "pregnancy_outcome": "Gives birth within the skit (per title).",
+   "pregnancy_note": "Visible pregnancy: title 'Ibu Hamil' and a prop belly in the thumbnail (checked on a frame); hypnosis by robbers per title. No captions on the video other than auto-generated.",
+   "episodes": [
+    {
+     "episode": "YouTube video, 18 Dec 2022",
+     "air_date": "2022-12-18",
+     "gist": "Pregnant mother is hypnotised by robbers; the skit continues to a birth scene (title)",
+     "number_verified": false
+    }
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No prior children stated in the title, description or captions.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "yes (within the skit)",
+   "evidence": "Visible pregnancy: title 'Ibu Hamil' and a prop belly in the thumbnail (checked on a frame); hypnosis by robbers per title. No captions on the video other than auto-generated.",
+   "adult": "unconfirmed (appears adult)",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Rika Official: Drama Ibu Hamil — Melahirkan Setelah Dihipnotis Perampok",
+     "url": "https://www.youtube.com/watch?v=4FWV_KlwO9Q"
+    }
+   ],
+   "youtube_ids": [
+    "4FWV_KlwO9Q"
+   ],
+   "from_sources": [
+    "hypno-pregnant-yt-oct25"
+   ],
+   "source_records": [
+    "hypno-pregnant-yt-oct25:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-pregnant-yt-oct25:1": {
+     "title": "Drama Ibu Hamil — Melahirkan Setelah Dihipnotis Perampok",
+     "year": "2022",
+     "format": "short",
+     "standalone": true,
+     "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Rika Official · 2022-12-18 · 5:09",
+     "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+     "categories": [
+      "pregnant-strict",
+      "regional-pregnancy",
+      "crime"
+     ],
+     "summary": "A pregnant mother is hypnotised by robbers and, per the title, goes on to give birth in the skit.",
+     "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+     "episodes": [
+      {
+       "episode": "YouTube video, 18 Dec 2022",
+       "air_date": "2022-12-18",
+       "gist": "Pregnant mother is hypnotised by robbers; the skit continues to a birth scene (title)",
+       "number_verified": false
+      }
+     ],
+     "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+     "pregnant_end": "yes (within the skit)",
+     "pregnancy_outcome": "Gives birth within the skit (per title).",
+     "pregnancy_note": "Visible pregnancy: title 'Ibu Hamil' and a prop belly in the thumbnail (checked on a frame); hypnosis by robbers per title. No captions on the video other than auto-generated.",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "No prior children stated in the title, description or captions.",
+     "married": "not stated",
+     "sources": [
+      {
+       "label": "YouTube — Rika Official: Drama Ibu Hamil — Melahirkan Setelah Dihipnotis Perampok",
+       "url": "https://www.youtube.com/watch?v=4FWV_KlwO9Q"
+      }
+     ],
+     "evidence": "Visible pregnancy: title 'Ibu Hamil' and a prop belly in the thumbnail (checked on a frame); hypnosis by robbers per title. No captions on the video other than auto-generated.",
+     "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+     "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+     "group": "Visibly-pregnant hypnotised women sweep (Oct 2026)",
+     "adult": "unconfirmed (appears adult)"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ]
+  },
+  {
+   "id": 3589,
+   "title": "Drama: Kisah Ibu Hamil Dihipnotis Tamu Misterius Sampai Melahirkan",
+   "subtitle": "",
+   "year": "2022",
+   "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Liya family · 2022-12-02 · 4:29",
+   "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+   "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+   "summary": "A heavily pregnant mother is hypnotised by a mysterious visitor; the skit runs until she gives birth (description mentions twins and a doctor).",
+   "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+   "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+   "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+   "pregnancy_outcome": "Gives birth within the skit (per title/tags: twins, helped by a doctor).",
+   "pregnancy_note": "Visible pregnancy: auto-caption (Indonesian) has the woman saying she is 'sudah hamil besar' (already heavily pregnant) and wants to eat; prop belly seen in thumbnail. Hypnosis by a visitor per title.",
+   "episodes": [
+    {
+     "episode": "YouTube video, 2 Dec 2022",
+     "air_date": "2022-12-02",
+     "gist": "Heavily pregnant mother is hypnotised by a mysterious guest; skit continues to the birth (title and tags)",
+     "number_verified": false
+    }
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No prior children stated in the title, description or captions.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "yes (within the skit)",
+   "evidence": "Visible pregnancy: auto-caption (Indonesian) has the woman saying she is 'sudah hamil besar' (already heavily pregnant) and wants to eat; prop belly seen in thumbnail. Hypnosis by a visitor per title.",
+   "adult": "unconfirmed (appears adult)",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Liya family: Drama: Kisah Ibu Hamil Dihipnotis Tamu Misterius Sampai Melahirkan",
+     "url": "https://www.youtube.com/watch?v=qws5Ztd3R1I"
+    }
+   ],
+   "youtube_ids": [
+    "qws5Ztd3R1I"
+   ],
+   "from_sources": [
+    "hypno-pregnant-yt-oct25"
+   ],
+   "source_records": [
+    "hypno-pregnant-yt-oct25:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-pregnant-yt-oct25:2": {
+     "title": "Drama: Kisah Ibu Hamil Dihipnotis Tamu Misterius Sampai Melahirkan",
+     "year": "2022",
+     "format": "short",
+     "standalone": true,
+     "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Liya family · 2022-12-02 · 4:29",
+     "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+     "categories": [
+      "pregnant-strict",
+      "regional-pregnancy",
+      "crime"
+     ],
+     "summary": "A heavily pregnant mother is hypnotised by a mysterious visitor; the skit runs until she gives birth (description mentions twins and a doctor).",
+     "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+     "episodes": [
+      {
+       "episode": "YouTube video, 2 Dec 2022",
+       "air_date": "2022-12-02",
+       "gist": "Heavily pregnant mother is hypnotised by a mysterious guest; skit continues to the birth (title and tags)",
+       "number_verified": false
+      }
+     ],
+     "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+     "pregnant_end": "yes (within the skit)",
+     "pregnancy_outcome": "Gives birth within the skit (per title/tags: twins, helped by a doctor).",
+     "pregnancy_note": "Visible pregnancy: auto-caption (Indonesian) has the woman saying she is 'sudah hamil besar' (already heavily pregnant) and wants to eat; prop belly seen in thumbnail. Hypnosis by a visitor per title.",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "No prior children stated in the title, description or captions.",
+     "married": "not stated",
+     "sources": [
+      {
+       "label": "YouTube — Liya family: Drama: Kisah Ibu Hamil Dihipnotis Tamu Misterius Sampai Melahirkan",
+       "url": "https://www.youtube.com/watch?v=qws5Ztd3R1I"
+      }
+     ],
+     "evidence": "Visible pregnancy: auto-caption (Indonesian) has the woman saying she is 'sudah hamil besar' (already heavily pregnant) and wants to eat; prop belly seen in thumbnail. Hypnosis by a visitor per title.",
+     "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+     "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+     "group": "Visibly-pregnant hypnotised women sweep (Oct 2026)",
+     "adult": "unconfirmed (appears adult)"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ]
+  },
+  {
+   "id": 3590,
+   "title": "Ibu Hamil Di Hipnotis Dan Diikat Perampok",
+   "subtitle": "",
+   "year": "2023",
+   "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · ANOT GO · 2023-10-03 · 5:10",
+   "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+   "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+   "summary": "A pregnant mother is hypnotised and tied up by robbers; in the auto-caption the robbers notice she has woken and run off.",
+   "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+   "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+   "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+   "pregnancy_outcome": "No birth shown in the title; mother wakes and robbers flee (caption).",
+   "pregnancy_note": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption: robbers say 'the mother is already awake, let's run'. A commenter asks for a chloroform variant.",
+   "episodes": [
+    {
+     "episode": "YouTube video, 3 Oct 2023",
+     "air_date": "2023-10-03",
+     "gist": "Pregnant mother is hypnotised and tied by robbers; she wakes and the robbers flee (auto-caption)",
+     "number_verified": false
+    }
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No prior children stated in the title, description or captions.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption: robbers say 'the mother is already awake, let's run'. A commenter asks for a chloroform variant.",
+   "adult": "unconfirmed (appears adult)",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — ANOT GO: Ibu Hamil Di Hipnotis Dan Diikat Perampok",
+     "url": "https://www.youtube.com/watch?v=yzSeVoArVYM"
+    }
+   ],
+   "youtube_ids": [
+    "yzSeVoArVYM"
+   ],
+   "from_sources": [
+    "hypno-pregnant-yt-oct25"
+   ],
+   "source_records": [
+    "hypno-pregnant-yt-oct25:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-pregnant-yt-oct25:3": {
+     "title": "Ibu Hamil Di Hipnotis Dan Diikat Perampok",
+     "year": "2023",
+     "format": "short",
+     "standalone": true,
+     "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · ANOT GO · 2023-10-03 · 5:10",
+     "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+     "categories": [
+      "pregnant-strict",
+      "regional-pregnancy",
+      "crime"
+     ],
+     "summary": "A pregnant mother is hypnotised and tied up by robbers; in the auto-caption the robbers notice she has woken and run off.",
+     "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+     "episodes": [
+      {
+       "episode": "YouTube video, 3 Oct 2023",
+       "air_date": "2023-10-03",
+       "gist": "Pregnant mother is hypnotised and tied by robbers; she wakes and the robbers flee (auto-caption)",
+       "number_verified": false
+      }
+     ],
+     "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "No birth shown in the title; mother wakes and robbers flee (caption).",
+     "pregnancy_note": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption: robbers say 'the mother is already awake, let's run'. A commenter asks for a chloroform variant.",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "No prior children stated in the title, description or captions.",
+     "married": "not stated",
+     "sources": [
+      {
+       "label": "YouTube — ANOT GO: Ibu Hamil Di Hipnotis Dan Diikat Perampok",
+       "url": "https://www.youtube.com/watch?v=yzSeVoArVYM"
+      }
+     ],
+     "evidence": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption: robbers say 'the mother is already awake, let's run'. A commenter asks for a chloroform variant.",
+     "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+     "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+     "group": "Visibly-pregnant hypnotised women sweep (Oct 2026)",
+     "adult": "unconfirmed (appears adult)"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ]
+  },
+  {
+   "id": 3591,
+   "title": "Drama Ibu Hamil Pingsan Dihipnotis Penjahat Baju Hitam",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Imut Kiyut Channel · 2026-08-05 · 6:27",
+   "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+   "confidence_flag": "Loose fit · single YouTube source (title + description + thumbnail frame); age unstated",
+   "summary": "A pregnant woman faints after being hypnotised by a criminal dressed in black; the video is labelled fictional drama.",
+   "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+   "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+   "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+   "pregnancy_outcome": "Not stated.",
+   "pregnancy_note": "Visible pregnancy: hashtags #perutbuncit (big belly) and #ibuhamil, prop belly in the thumbnail; hypnosis by a criminal per title; #dramafiksi marks it fictional.",
+   "episodes": [
+    {
+     "episode": "YouTube video, 5 Aug 2026",
+     "air_date": "2026-08-05",
+     "gist": "Pregnant woman faints after being hypnotised by a criminal in black (title)",
+     "number_verified": false
+    }
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No prior children stated in the title, description or captions.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Visible pregnancy: hashtags #perutbuncit (big belly) and #ibuhamil, prop belly in the thumbnail; hypnosis by a criminal per title; #dramafiksi marks it fictional.",
+   "adult": "unconfirmed (appears adult)",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Imut Kiyut Channel: Drama Ibu Hamil Pingsan Dihipnotis Penjahat Baju Hitam",
+     "url": "https://www.youtube.com/watch?v=S3Oz4Bi3zEQ"
+    }
+   ],
+   "youtube_ids": [
+    "S3Oz4Bi3zEQ"
+   ],
+   "from_sources": [
+    "hypno-pregnant-yt-oct25"
+   ],
+   "source_records": [
+    "hypno-pregnant-yt-oct25:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-pregnant-yt-oct25:4": {
+     "title": "Drama Ibu Hamil Pingsan Dihipnotis Penjahat Baju Hitam",
+     "year": "2026",
+     "format": "short",
+     "standalone": true,
+     "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Imut Kiyut Channel · 2026-08-05 · 6:27",
+     "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+     "categories": [
+      "pregnant-strict",
+      "regional-pregnancy",
+      "crime"
+     ],
+     "summary": "A pregnant woman faints after being hypnotised by a criminal dressed in black; the video is labelled fictional drama.",
+     "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+     "episodes": [
+      {
+       "episode": "YouTube video, 5 Aug 2026",
+       "air_date": "2026-08-05",
+       "gist": "Pregnant woman faints after being hypnotised by a criminal in black (title)",
+       "number_verified": false
+      }
+     ],
+     "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. ",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated.",
+     "pregnancy_note": "Visible pregnancy: hashtags #perutbuncit (big belly) and #ibuhamil, prop belly in the thumbnail; hypnosis by a criminal per title; #dramafiksi marks it fictional.",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "No prior children stated in the title, description or captions.",
+     "married": "not stated",
+     "sources": [
+      {
+       "label": "YouTube — Imut Kiyut Channel: Drama Ibu Hamil Pingsan Dihipnotis Penjahat Baju Hitam",
+       "url": "https://www.youtube.com/watch?v=S3Oz4Bi3zEQ"
+      }
+     ],
+     "evidence": "Visible pregnancy: hashtags #perutbuncit (big belly) and #ibuhamil, prop belly in the thumbnail; hypnosis by a criminal per title; #dramafiksi marks it fictional.",
+     "confidence_flag": "Loose fit · single YouTube source (title + description + thumbnail frame); age unstated",
+     "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+     "group": "Visibly-pregnant hypnotised women sweep (Oct 2026)",
+     "adult": "unconfirmed (appears adult)"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ]
+  },
+  {
+   "id": 3592,
+   "title": "Ibu Hamil dan Revina Kena Hipnotis",
+   "subtitle": "",
+   "year": "2023",
+   "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Revina Syakira · 2023-10-12 · 6:07",
+   "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+   "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+   "summary": "A pregnant mother and a second woman, Revina, are hypnotised by a thief in a comedy sketch; the thumbnail shows both women entranced while a man holds gold items.",
+   "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+   "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+   "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. Revina's age is not stated; she may be a teen, so she is not counted. The pregnant mother appears adult.",
+   "pregnancy_outcome": "Not stated.",
+   "pregnancy_note": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption (Indonesian) has a woman saying she is hungry and the mother heading to market. Hypnosis of the pregnant mother and Revina per title.",
+   "episodes": [
+    {
+     "episode": "YouTube video, 12 Oct 2023",
+     "air_date": "2023-10-12",
+     "gist": "Pregnant mother and Revina are hypnotised by a thief (title, thumbnail)",
+     "number_verified": false
+    }
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No prior children stated in the title, description or captions.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption (Indonesian) has a woman saying she is hungry and the mother heading to market. Hypnosis of the pregnant mother and Revina per title.",
+   "adult": "unconfirmed (appears adult)",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Revina Syakira: Ibu Hamil dan Revina Kena Hipnotis",
+     "url": "https://www.youtube.com/watch?v=mSU9tv3K6HQ"
+    }
+   ],
+   "youtube_ids": [
+    "mSU9tv3K6HQ"
+   ],
+   "from_sources": [
+    "hypno-pregnant-yt-oct25"
+   ],
+   "source_records": [
+    "hypno-pregnant-yt-oct25:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-pregnant-yt-oct25:5": {
+     "title": "Ibu Hamil dan Revina Kena Hipnotis",
+     "year": "2023",
+     "format": "short",
+     "standalone": true,
+     "meta": "YouTube comedy skit · Indonesia · Bahasa Indonesia · Revina Syakira · 2023-10-12 · 6:07",
+     "mechanism": "Street-style hypnosis (gendam) by robbers/intruders (staged comedy)",
+     "categories": [
+      "pregnant-strict",
+      "regional-pregnancy",
+      "crime"
+     ],
+     "summary": "A pregnant mother and a second woman, Revina, are hypnotised by a thief in a comedy sketch; the thumbnail shows both women entranced while a man holds gold items.",
+     "character": "Unnamed pregnant mother (performer in a prop pregnancy belly; age not stated, appears adult)",
+     "episodes": [
+      {
+       "episode": "YouTube video, 12 Oct 2023",
+       "air_date": "2023-10-12",
+       "gist": "Pregnant mother and Revina are hypnotised by a thief (title, thumbnail)",
+       "number_verified": false
+      }
+     ],
+     "note": "Staged Indonesian YouTube parody with a prop belly ('hamil bohongan'-style channel). Single YouTube source, so loose fit. Age not stated; performer appears adult. Revina's age is not stated; she may be a teen, so she is not counted. The pregnant mother appears adult.",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated.",
+     "pregnancy_note": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption (Indonesian) has a woman saying she is hungry and the mother heading to market. Hypnosis of the pregnant mother and Revina per title.",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "No prior children stated in the title, description or captions.",
+     "married": "not stated",
+     "sources": [
+      {
+       "label": "YouTube — Revina Syakira: Ibu Hamil dan Revina Kena Hipnotis",
+       "url": "https://www.youtube.com/watch?v=mSU9tv3K6HQ"
+      }
+     ],
+     "evidence": "Visible pregnancy: title 'Ibu Hamil' and prop belly in the thumbnail; auto-caption (Indonesian) has a woman saying she is hungry and the mother heading to market. Hypnosis of the pregnant mother and Revina per title.",
+     "confidence_flag": "Loose fit · single YouTube source (title + description + auto-caption + thumbnail frame); age unstated",
+     "provenance": "Visibly-pregnant hypnosis max-list sweep, 25 Oct 2026 PT (YouTube metadata/captions via yt-dlp, thumbnails; adults only; clinical wording)",
+     "group": "Visibly-pregnant hypnotised women sweep (Oct 2026)",
+     "adult": "unconfirmed (appears adult)"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "pregnant-strict",
+    "regional-pregnancy",
+    "crime"
+   ]
+  },
+  {
    "id": 3610,
    "title": "Kangoku Senkan: Hidou no Sennou Kaizou Koukai",
    "subtitle": "",
@@ -29244,6 +32437,294 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 3636,
+   "title": "We Hypnotized Our Parents… (LaiyaFace TV scripted skit)",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "YouTube · channel: LaiyaFace TV · uploaded 11 Sep 2024 · 9 min 3 s · scripted family skit (description: 'All skits are scripted & fictional')",
+   "mechanism": "",
+   "confidence_flag": "Low · scripted skit; evidence from title/chapters only",
+   "summary": "Scripted family skit: the siblings find a viral 'hypnosis' video, the parents fall under a spell, and the kids take control of them (chapters: 'Parents fall under a spell', 'Kids take control of parents'). Hypnotist: the children. Why: comedy / to control their parents. Method: viral hypnosis video / spell. Children who see it: the children are the ones controlling the hypnotized parents. Kids: yes. Pregnancy: not stated.",
+   "character": "The kids' mother (with their father), in a scripted skit",
+   "provenance": "Female-hypnotized-with-child-present pass, any video media + YouTube (25 Oct 2026 PT): YouTube search (titles, descriptions, captions where present, top comments), Mental Block wiki, Wikipedia, TV Tropes, fan wikis; strict hypnosis only (possession / black magic excluded); adult women only; non-explicit notes; no title where children witness sexual content.",
+   "note": "",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Not mentioned.",
+   "hypnotist": "the children (skit cast)",
+   "gain_motive": [
+    "comedy / controlling the parents"
+   ],
+   "method": "viral hypnosis video",
+   "kids_status": "yes",
+   "kids_note": "siblings (skit actors; exact ages not given)",
+   "evidence": "YouTube chapter list ('Parents fall under a spell', 'Kids take control of parents') + description stating the skit is scripted",
+   "fit_note": "YouTube SKIT: scripted and fictional per its own description; not a real hypnosis event. Low confidence.",
+   "child_witness": "the children direct the hypnotized parents",
+   "adult": "no",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "mother",
+    "child-controller"
+   ],
+   "sources": [
+    {
+     "label": "YouTube: LaiyaFace TV — We Hypnotized Our Parents… (uploaded 2024-09-11)",
+     "url": "https://www.youtube.com/watch?v=AwddOiEx9NM"
+    }
+   ],
+   "youtube_ids": [
+    "AwddOiEx9NM"
+   ],
+   "from_sources": [
+    "hypno-kids-witness-oct25"
+   ],
+   "source_records": [
+    "hypno-kids-witness-oct25:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-kids-witness-oct25:9": {
+     "title": "We Hypnotized Our Parents… (LaiyaFace TV scripted skit)",
+     "year": "2024",
+     "format": "short",
+     "meta": "YouTube · channel: LaiyaFace TV · uploaded 11 Sep 2024 · 9 min 3 s · scripted family skit (description: 'All skits are scripted & fictional')",
+     "character": "The kids' mother (with their father), in a scripted skit",
+     "summary": "Scripted family skit: the siblings find a viral 'hypnosis' video, the parents fall under a spell, and the kids take control of them (chapters: 'Parents fall under a spell', 'Kids take control of parents'). Hypnotist: the children. Why: comedy / to control their parents. Method: viral hypnosis video / spell. Children who see it: the children are the ones controlling the hypnotized parents. Kids: yes. Pregnancy: not stated.",
+     "hypnotist": "the children (skit cast)",
+     "gain_motive": [
+      "comedy / controlling the parents"
+     ],
+     "method": "viral hypnosis video",
+     "categories": [
+      "mother",
+      "child-controller"
+     ],
+     "kids_status": "yes",
+     "kids_note": "siblings (skit actors; exact ages not given)",
+     "child_witness": "the children direct the hypnotized parents",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Not mentioned.",
+     "sources": [
+      {
+       "label": "YouTube: LaiyaFace TV — We Hypnotized Our Parents… (uploaded 2024-09-11)",
+       "url": "https://www.youtube.com/watch?v=AwddOiEx9NM"
+      }
+     ],
+     "evidence": "YouTube chapter list ('Parents fall under a spell', 'Kids take control of parents') + description stating the skit is scripted",
+     "confidence_flag": "Low · scripted skit; evidence from title/chapters only",
+     "adult": "no",
+     "provenance": "Female-hypnotized-with-child-present pass, any video media + YouTube (25 Oct 2026 PT): YouTube search (titles, descriptions, captions where present, top comments), Mental Block wiki, Wikipedia, TV Tropes, fan wikis; strict hypnosis only (possession / black magic excluded); adult women only; non-explicit notes; no title where children witness sexual content.",
+     "note": "",
+     "fit_note": "YouTube SKIT: scripted and fictional per its own description; not a real hypnosis event. Low confidence."
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "mother",
+    "child-controller"
+   ]
+  },
+  {
+   "id": 3638,
+   "title": "Mom as a BABY and HYPNOTIZED (The Real Family skit)",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "YouTube · channel: The Real Family (acting/comedy videos) · uploaded 22 Sep 2025 · 14 min 32 s · acted family skit/prank video",
+   "mechanism": "",
+   "confidence_flag": "Low · acted skit; title, chapters and tags only",
+   "summary": "Acted family comedy/prank video with a 'hypnosis challenge' chapter in which the mom is hypnotized; the tags name 'brother and sister'. Hypnotist: her kids (skit). Why: comedy challenge. Method: acted hypnosis challenge. Children who see it: the brother and sister. Kids: yes. Pregnancy: not stated.",
+   "character": "The mom (skit cast)",
+   "provenance": "Female-hypnotized-with-child-present pass, any video media + YouTube (25 Oct 2026 PT): YouTube search (titles, descriptions, captions where present, top comments), Mental Block wiki, Wikipedia, TV Tropes, fan wikis; strict hypnosis only (possession / black magic excluded); adult women only; non-explicit notes; no title where children witness sexual content.",
+   "note": "",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Not mentioned.",
+   "hypnotist": "her kids (skit)",
+   "gain_motive": [
+    "comedy challenge"
+   ],
+   "method": "acted hypnosis challenge",
+   "kids_status": "yes",
+   "kids_note": "brother and sister (per tags)",
+   "evidence": "YouTube title + chapters ('The hypnosis challenge') + tags ('brother and sister')",
+   "fit_note": "YouTube SKIT / prank video: acted; evidence is title, chapters and tags only. Low confidence.",
+   "child_witness": "the kids run the challenge on their mom",
+   "adult": "no",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "mother",
+    "child-controller"
+   ],
+   "sources": [
+    {
+     "label": "YouTube: The Real Family — Mom as a BABY and HYPNOTIZED *Hilarious* (uploaded 2025-09-22)",
+     "url": "https://www.youtube.com/watch?v=mlomrSAgkwY"
+    }
+   ],
+   "youtube_ids": [
+    "mlomrSAgkwY"
+   ],
+   "from_sources": [
+    "hypno-kids-witness-oct25"
+   ],
+   "source_records": [
+    "hypno-kids-witness-oct25:11"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-kids-witness-oct25:11": {
+     "title": "Mom as a BABY and HYPNOTIZED (The Real Family skit)",
+     "year": "2025",
+     "format": "short",
+     "meta": "YouTube · channel: The Real Family (acting/comedy videos) · uploaded 22 Sep 2025 · 14 min 32 s · acted family skit/prank video",
+     "character": "The mom (skit cast)",
+     "summary": "Acted family comedy/prank video with a 'hypnosis challenge' chapter in which the mom is hypnotized; the tags name 'brother and sister'. Hypnotist: her kids (skit). Why: comedy challenge. Method: acted hypnosis challenge. Children who see it: the brother and sister. Kids: yes. Pregnancy: not stated.",
+     "hypnotist": "her kids (skit)",
+     "gain_motive": [
+      "comedy challenge"
+     ],
+     "method": "acted hypnosis challenge",
+     "categories": [
+      "mother",
+      "child-controller"
+     ],
+     "kids_status": "yes",
+     "kids_note": "brother and sister (per tags)",
+     "child_witness": "the kids run the challenge on their mom",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Not mentioned.",
+     "sources": [
+      {
+       "label": "YouTube: The Real Family — Mom as a BABY and HYPNOTIZED *Hilarious* (uploaded 2025-09-22)",
+       "url": "https://www.youtube.com/watch?v=mlomrSAgkwY"
+      }
+     ],
+     "evidence": "YouTube title + chapters ('The hypnosis challenge') + tags ('brother and sister')",
+     "confidence_flag": "Low · acted skit; title, chapters and tags only",
+     "adult": "no",
+     "provenance": "Female-hypnotized-with-child-present pass, any video media + YouTube (25 Oct 2026 PT): YouTube search (titles, descriptions, captions where present, top comments), Mental Block wiki, Wikipedia, TV Tropes, fan wikis; strict hypnosis only (possession / black magic excluded); adult women only; non-explicit notes; no title where children witness sexual content.",
+     "note": "",
+     "fit_note": "YouTube SKIT / prank video: acted; evidence is title, chapters and tags only. Low confidence."
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "mother",
+    "child-controller"
+   ]
+  },
+  {
+   "id": 3640,
+   "title": "Peppa Pig and the Hypnotic Spiral (Peppa Fun unofficial animations)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "YouTube · channel: Peppa Fun (unofficial, apparently fan/AI-made) · two uploads: 14 Jul 2026 (31 min 52 s) and 21 Jul 2026 (43 min 7 s)",
+   "mechanism": "",
+   "confidence_flag": "Low · unofficial uploads; titles and descriptions only (not from the official Peppa Pig series)",
+   "summary": "Two unofficial Peppa Pig-style videos: in the descriptions 'Mummy Pig has been hypnotized by a mysterious swirling spiral villain' and Peppa has to break the spell. Hypnotist: a spiral villain. Why: not stated. Method: hypnotic spiral. Children who see it: Peppa, her daughter, acts to rescue her. Kids: yes (Peppa and George). Pregnancy: not stated.",
+   "character": "Mummy Pig",
+   "provenance": "Female-hypnotized-with-child-present pass, any video media + YouTube (25 Oct 2026 PT): YouTube search (titles, descriptions, captions where present, top comments), Mental Block wiki, Wikipedia, TV Tropes, fan wikis; strict hypnosis only (possession / black magic excluded); adult women only; non-explicit notes; no title where children witness sexual content.",
+   "note": "Not an official Peppa Pig episode; kept as an online-video entry flagged Low.",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Not mentioned.",
+   "hypnotist": "a swirling-spiral villain",
+   "gain_motive": [
+    "not stated"
+   ],
+   "method": "hypnotic spiral",
+   "kids_status": "yes",
+   "kids_note": "Peppa and George (cartoon piglets)",
+   "evidence": "YouTube titles + descriptions ('Mummy Pig has been hypnotized by a mysterious swirling spiral villain … up to Peppa pig to break the spell') + two comments",
+   "fit_note": "YouTube UNOFFICIAL fan/AI-style uploads, not official Peppa Pig episodes; description-only evidence. Low confidence.",
+   "child_witness": "Peppa acts to break the spell on her mother",
+   "adult": "no",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "mother",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube: Peppa Fun — Peppa pig's Mommy Gets Hypnotized by a Magical Spiral! (uploaded 2026-07-14)",
+     "url": "https://www.youtube.com/watch?v=vEtEB_4I1VI"
+    },
+    {
+     "label": "YouTube: Peppa Fun — Peppa pig Saves Mummy Pig from the Hypnotic Spiral Trap! (uploaded 2026-07-21)",
+     "url": "https://www.youtube.com/watch?v=BfYClCxPwf4"
+    }
+   ],
+   "youtube_ids": [
+    "vEtEB_4I1VI",
+    "BfYClCxPwf4"
+   ],
+   "from_sources": [
+    "hypno-kids-witness-oct25"
+   ],
+   "source_records": [
+    "hypno-kids-witness-oct25:13"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-kids-witness-oct25:13": {
+     "title": "Peppa Pig and the Hypnotic Spiral (Peppa Fun unofficial animations)",
+     "year": "2026",
+     "format": "short",
+     "meta": "YouTube · channel: Peppa Fun (unofficial, apparently fan/AI-made) · two uploads: 14 Jul 2026 (31 min 52 s) and 21 Jul 2026 (43 min 7 s)",
+     "character": "Mummy Pig",
+     "summary": "Two unofficial Peppa Pig-style videos: in the descriptions 'Mummy Pig has been hypnotized by a mysterious swirling spiral villain' and Peppa has to break the spell. Hypnotist: a spiral villain. Why: not stated. Method: hypnotic spiral. Children who see it: Peppa, her daughter, acts to rescue her. Kids: yes (Peppa and George). Pregnancy: not stated.",
+     "hypnotist": "a swirling-spiral villain",
+     "gain_motive": [
+      "not stated"
+     ],
+     "method": "hypnotic spiral",
+     "categories": [
+      "mother",
+      "fantasy"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Peppa and George (cartoon piglets)",
+     "child_witness": "Peppa acts to break the spell on her mother",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Not mentioned.",
+     "sources": [
+      {
+       "label": "YouTube: Peppa Fun — Peppa pig's Mommy Gets Hypnotized by a Magical Spiral! (uploaded 2026-07-14)",
+       "url": "https://www.youtube.com/watch?v=vEtEB_4I1VI"
+      },
+      {
+       "label": "YouTube: Peppa Fun — Peppa pig Saves Mummy Pig from the Hypnotic Spiral Trap! (uploaded 2026-07-21)",
+       "url": "https://www.youtube.com/watch?v=BfYClCxPwf4"
+      }
+     ],
+     "evidence": "YouTube titles + descriptions ('Mummy Pig has been hypnotized by a mysterious swirling spiral villain … up to Peppa pig to break the spell') + two comments",
+     "confidence_flag": "Low · unofficial uploads; titles and descriptions only (not from the official Peppa Pig series)",
+     "adult": "no",
+     "note": "Not an official Peppa Pig episode; kept as an online-video entry flagged Low.",
+     "provenance": "Female-hypnotized-with-child-present pass, any video media + YouTube (25 Oct 2026 PT): YouTube search (titles, descriptions, captions where present, top comments), Mental Block wiki, Wikipedia, TV Tropes, fan wikis; strict hypnosis only (possession / black magic excluded); adult women only; non-explicit notes; no title where children witness sexual content.",
+     "fit_note": "YouTube UNOFFICIAL fan/AI-style uploads, not official Peppa Pig episodes; description-only evidence. Low confidence."
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "mother",
+    "fantasy"
+   ]
+  },
+  {
    "id": 3648,
    "title": "Hipnotis anak dan ibu jadi joget (Andika Jerman)",
    "subtitle": "",
@@ -29421,6 +32902,96 @@ window.CATALOG = {
    "removal_reason": "live/raw YouTube recording of a stage hypnosis or magic show, not a scripted film or series",
    "original_categories": [
     "mother"
+   ]
+  },
+  {
+   "id": 3650,
+   "title": "11 Year Old Hypnotized His Whole Family for 24 Hours (The Real Family)",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "YouTube · channel: The Real Family (acting / challenge videos) · 19 min 47 s · uploaded 2 Dec 2024",
+   "mechanism": "",
+   "confidence_flag": "Low · acted skit; title and chapters only",
+   "summary": "Gist: an acted skit in which an 11-year-old hypnotizes his whole family for 24 hours; chapters: the hypnotic plan, hypnotizing the family, confirming the trance, a trip to Barcelona, missing grandma, 'the banana command', final commands, relaxing at home.",
+   "character": "'His whole family' incl. a grandmother (mother not specified)",
+   "provenance": "Previously dropped 'female hypnotized with child present' leads, re-added as Low-confidence loose fits at the owner's request (25 Oct 2026 PT). Evidence is limited to what is quoted per record (Mental Block wiki, TV Tropes, YouTube title/description/captions/chapters); child presence was NOT verified. Adults only; non-explicit; strict hypnosis only.",
+   "note": "",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Pregnancy not stated in any source seen.",
+   "hypnotist": "the 11-year-old boy (acted)",
+   "gain_motive": [
+    "not stated (the plan is in the first chapter)"
+   ],
+   "method": "acted hypnosis / commands",
+   "kids_status": "not stated",
+   "kids_note": "The hypnotist is a child; the title does not say that his mother is among the family members hypnotized.",
+   "evidence": "YouTube title + chapter titles; the channel describes itself as 'Acting videos, challenges'",
+   "fit_note": "Loose fit: child presence unverified — dropped because the title does not specify that the mother is hypnotized (only 'his whole family'), and it is an acted YouTube SKIT, not a real hypnosis event. Filed under child-controller as the closest existing category.",
+   "child_witness": "the child is the hypnotist; the mother's inclusion is not specified",
+   "adult": "no",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "child-controller"
+   ],
+   "sources": [
+    {
+     "label": "YouTube: The Real Family — 11 Year Old Hypnotized his whole family for 24 hours (uploaded 2024-12-02)",
+     "url": "https://www.youtube.com/watch?v=Xsa-IjrAo98"
+    }
+   ],
+   "youtube_ids": [
+    "Xsa-IjrAo98"
+   ],
+   "from_sources": [
+    "hypno-kids-witness-unverified-oct25"
+   ],
+   "source_records": [
+    "hypno-kids-witness-unverified-oct25:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "hypno-kids-witness-unverified-oct25:8": {
+     "title": "11 Year Old Hypnotized His Whole Family for 24 Hours (The Real Family)",
+     "year": "2024",
+     "format": "short",
+     "meta": "YouTube · channel: The Real Family (acting / challenge videos) · 19 min 47 s · uploaded 2 Dec 2024",
+     "character": "'His whole family' incl. a grandmother (mother not specified)",
+     "summary": "Gist: an acted skit in which an 11-year-old hypnotizes his whole family for 24 hours; chapters: the hypnotic plan, hypnotizing the family, confirming the trance, a trip to Barcelona, missing grandma, 'the banana command', final commands, relaxing at home.",
+     "hypnotist": "the 11-year-old boy (acted)",
+     "gain_motive": [
+      "not stated (the plan is in the first chapter)"
+     ],
+     "method": "acted hypnosis / commands",
+     "categories": [
+      "child-controller"
+     ],
+     "kids_note": "The hypnotist is a child; the title does not say that his mother is among the family members hypnotized.",
+     "child_witness": "the child is the hypnotist; the mother's inclusion is not specified",
+     "sources": [
+      {
+       "label": "YouTube: The Real Family — 11 Year Old Hypnotized his whole family for 24 hours (uploaded 2024-12-02)",
+       "url": "https://www.youtube.com/watch?v=Xsa-IjrAo98"
+      }
+     ],
+     "evidence": "YouTube title + chapter titles; the channel describes itself as 'Acting videos, challenges'",
+     "confidence_flag": "Low · acted skit; title and chapters only",
+     "fit_note": "Loose fit: child presence unverified — dropped because the title does not specify that the mother is hypnotized (only 'his whole family'), and it is an acted YouTube SKIT, not a real hypnosis event. Filed under child-controller as the closest existing category.",
+     "provenance": "Previously dropped 'female hypnotized with child present' leads, re-added as Low-confidence loose fits at the owner's request (25 Oct 2026 PT). Evidence is limited to what is quoted per record (Mental Block wiki, TV Tropes, YouTube title/description/captions/chapters); child presence was NOT verified. Adults only; non-explicit; strict hypnosis only.",
+     "note": "",
+     "adult": "no",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Pregnancy not stated in any source seen.",
+     "kids_status": "not stated"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "child-controller"
    ]
   },
   {
@@ -31574,6 +35145,96 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 3846,
+   "title": "The Secret Lives of Baba Segi's Wives",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Nigeria · TIFF 2026 · Nigerian release 4 Dec 2026",
+   "mechanism": "",
+   "confidence_flag": "High · 3+ sources",
+   "summary": "A wealthy patriarch's four-wife household is shaken when his youngest wife cannot conceive.",
+   "character": "",
+   "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "hypnotist": "n/a",
+   "method": "Polygamous household",
+   "kids_status": "no",
+   "kids_together": "no",
+   "pregnant_end": "no",
+   "evidence": "Festival + trade + official",
+   "adult": "no",
+   "format": "film",
+   "categories": [
+    "other-removed",
+    "polygamy"
+   ],
+   "sources": [
+    {
+     "label": "TIFF",
+     "url": "https://2026.tiffr.com/films/the-secret-lives-of-baba-segi-s-wives"
+    },
+    {
+     "label": "Deadline",
+     "url": "https://deadline.com/video/the-secret-lives-of-baba-segos-wives-trailer-tiff-mo-abudu/"
+    },
+    {
+     "label": "Official site",
+     "url": "https://babasegiswives.com/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-refresh-nov04"
+   ],
+   "source_records": [
+    "deep-refresh-nov04:14"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-refresh-nov04:14": {
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
+     "adult": "no",
+     "title": "The Secret Lives of Baba Segi's Wives",
+     "year": "2026",
+     "format": "film",
+     "meta": "Nigeria · TIFF 2026 · Nigerian release 4 Dec 2026",
+     "summary": "A wealthy patriarch's four-wife household is shaken when his youngest wife cannot conceive.",
+     "hypnotist": "n/a",
+     "method": "Polygamous household",
+     "categories": [
+      "polygamy"
+     ],
+     "sources": [
+      {
+       "label": "TIFF",
+       "url": "https://2026.tiffr.com/films/the-secret-lives-of-baba-segi-s-wives"
+      },
+      {
+       "label": "Deadline",
+       "url": "https://deadline.com/video/the-secret-lives-of-baba-segos-wives-trailer-tiff-mo-abudu/"
+      },
+      {
+       "label": "Official site",
+       "url": "https://babasegiswives.com/"
+      }
+     ],
+     "evidence": "Festival + trade + official",
+     "confidence_flag": "High · 3+ sources"
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy"
+   ]
+  },
+  {
    "id": 3849,
    "title": "A Doctor to Die For: The Sarah Harris Story",
    "subtitle": "",
@@ -32094,6 +35755,89 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 3873,
+   "title": "Married to a Deity",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Nollywood · Lizzygold Onuwaje, Clems Agbogidi · full movie on YouTube",
+   "mechanism": "",
+   "confidence_flag": "Single source · flag",
+   "summary": "A native doctor who styles himself a god uses love charms to make village women marry and worship him; one woman later breaks the spell and turns it back on him.",
+   "character": "Kelechi; Bochi (village women)",
+   "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "hypnotist": "Ogedi / Chukwuemeka (native doctor)",
+   "method": "Love charm / juju spell",
+   "kids_status": "no",
+   "kids_together": "no",
+   "pregnant_end": "no",
+   "evidence": "Full film transcript on YouTube",
+   "adult": "no",
+   "format": "film",
+   "categories": [
+    "other-removed",
+    "occult",
+    "wife",
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "YouTube (full movie)",
+     "url": "https://www.youtube.com/watch?v=DVQL1SraybQ"
+    }
+   ],
+   "youtube_ids": [
+    "DVQL1SraybQ"
+   ],
+   "from_sources": [
+    "deep-refresh-nov04"
+   ],
+   "source_records": [
+    "deep-refresh-nov04:42"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-refresh-nov04:42": {
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
+     "adult": "no",
+     "title": "Married to a Deity",
+     "year": "2026",
+     "format": "film",
+     "meta": "Nollywood · Lizzygold Onuwaje, Clems Agbogidi · full movie on YouTube",
+     "character": "Kelechi; Bochi (village women)",
+     "summary": "A native doctor who styles himself a god uses love charms to make village women marry and worship him; one woman later breaks the spell and turns it back on him.",
+     "hypnotist": "Ogedi / Chukwuemeka (native doctor)",
+     "method": "Love charm / juju spell",
+     "categories": [
+      "occult",
+      "wife",
+      "forced-obedience"
+     ],
+     "sources": [
+      {
+       "label": "YouTube (full movie)",
+       "url": "https://www.youtube.com/watch?v=DVQL1SraybQ"
+      }
+     ],
+     "evidence": "Full film transcript on YouTube",
+     "confidence_flag": "Single source · flag"
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "occult",
+    "wife",
+    "forced-obedience"
+   ]
+  },
+  {
    "id": 3875,
    "title": "Kadhal Countdown",
    "subtitle": "",
@@ -32176,6 +35920,88 @@ window.CATALOG = {
    "original_categories": [
     "crime",
     "forced-obedience"
+   ]
+  },
+  {
+   "id": 3876,
+   "title": "Home Breaker",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Nollywood · dir. Frederick Leonard, Desmond Anyanwu · released 1 Jul 2026 · 2h37m",
+   "mechanism": "",
+   "confidence_flag": "Single source · flag",
+   "summary": "A husband's mother arrives with a younger woman and imposes her as his second wife, turning the home into a battleground between the two wives.",
+   "character": "Akachi; Chichi",
+   "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Emeka's mother",
+   "method": "Family pressure / imposed polygamy",
+   "kids_status": "no",
+   "kids_together": "no",
+   "pregnant_end": "no",
+   "evidence": "Database synopsis",
+   "adult": "no",
+   "format": "film",
+   "categories": [
+    "other-removed",
+    "polygamy"
+   ],
+   "sources": [
+    {
+     "label": "AfricanMovieDB",
+     "url": "https://africanmoviedb.com/title/home-breaker-2026"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-refresh-nov04"
+   ],
+   "source_records": [
+    "deep-refresh-nov04:45"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-refresh-nov04:45": {
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "provenance": "Deep refresh, 4 Nov 2026 PT (adults only; non-explicit notes)",
+     "adult": "no",
+     "title": "Home Breaker",
+     "year": "2026",
+     "format": "film",
+     "meta": "Nollywood · dir. Frederick Leonard, Desmond Anyanwu · released 1 Jul 2026 · 2h37m",
+     "character": "Akachi; Chichi",
+     "summary": "A husband's mother arrives with a younger woman and imposes her as his second wife, turning the home into a battleground between the two wives.",
+     "hypnotist": "Emeka's mother",
+     "method": "Family pressure / imposed polygamy",
+     "categories": [
+      "polygamy"
+     ],
+     "sources": [
+      {
+       "label": "AfricanMovieDB",
+       "url": "https://africanmoviedb.com/title/home-breaker-2026"
+      }
+     ],
+     "evidence": "Database synopsis",
+     "confidence_flag": "Single source · flag",
+     "fit": "loose",
+     "tags": [
+      "loose fit"
+     ]
+    }
+   },
+   "removal_reason": "Nigeria",
+   "original_categories": [
+    "polygamy"
    ]
   },
   {
@@ -33235,6 +37061,140 @@ window.CATALOG = {
     "partner-control",
     "wife-hypnotized",
     "crime",
+    "doctor-gain"
+   ]
+  },
+  {
+   "id": 4061,
+   "title": "The Memory Reset with The Love Erased (Memory Restored, Love Destroyed)",
+   "subtitle": "",
+   "year": "Year unverified (listed 2026)",
+   "meta": "Vertical short drama · English-language release · 10 episodes · primary platform Toonory, also ToonShort · adapted from the web novel 'Memory Restored, Love Destroyed' (Minishorts / Melolo); the same story circulates as narrated YouTube audio novels",
+   "mechanism": "husband erases wife's memory by hypnosis",
+   "confidence_flag": "high · 3+ sources",
+   "summary": "After Evelyn suffers a miscarriage, her psychiatrist husband Noah hypnotizes her to erase her memory 'as treatment', then leaves her in a hospital for three months while he travels with a female patient. When her memories are restored she no longer feels any love for him or their son and, despite his regret, her son's pleas and the other woman's pressure, files for divorce.",
+   "character": "Evelyn, wife of psychiatrist Noah and mother of their son",
+   "provenance": "Husband-hypnotist pass, 12 Nov 2026 PT (adult women hypnotized by their own husband; possession excluded; non-explicit notes)",
+   "note": "",
+   "pregnancy_note": "Pregnant at the start (by her husband Noah) but miscarries; not pregnant at the end.",
+   "tags": [
+    "husband-hypnosis-nov12",
+    "hypnotized by partner/husband",
+    "vertical drama",
+    "micro-drama"
+   ],
+   "hypnotist": "her husband Noah, a psychiatrist",
+   "method": "hypnotic memory erasure",
+   "kids_status": "yes — a son with Noah from before",
+   "kids_note": "Synopses mention her son pleading with her; the lost pregnancy was also Noah's.",
+   "kids_together": "yes — their existing son; no new child (she divorces Noah)",
+   "married": "yes",
+   "pregnant_end": "no — she miscarried before the hypnosis",
+   "evidence": "EveryDrama synopsis plus the novel listing and two narrated versions agree on the husband-psychiatrist hypnosis after the miscarriage.",
+   "already_married": "yes",
+   "format": "vertical / micro-drama",
+   "categories": [
+    "other-removed",
+    "wife",
+    "partner-control",
+    "wife-hypnotized",
+    "medical",
+    "doctor-gain"
+   ],
+   "sources": [
+    {
+     "label": "EveryDrama — where to watch (Toonory / ToonShort, 10 episodes) and synopsis",
+     "url": "https://everydrama.com/drama/the-memory-reset-with-the-love-erased-24992"
+    },
+    {
+     "label": "Melolo — source novel 'Memory Restored, Love Destroyed'",
+     "url": "https://melolo.com/novels/memory-restored-love-destroyed"
+    },
+    {
+     "label": "YouTube (Audio Novel) — narrated version of the same story",
+     "url": "https://www.youtube.com/watch?v=1pEVjNf1iiQ"
+    },
+    {
+     "label": "YouTube (Romance Diary) — narrated version, 'my husband—who is a psychologist—hypnotized me'",
+     "url": "https://www.youtube.com/watch?v=HBy7CNmzob4"
+    }
+   ],
+   "youtube_ids": [
+    "1pEVjNf1iiQ",
+    "HBy7CNmzob4"
+   ],
+   "from_sources": [
+    "husband-hypnosis-nov12"
+   ],
+   "source_records": [
+    "husband-hypnosis-nov12:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypnosis-nov12:6": {
+     "title": "The Memory Reset with The Love Erased (Memory Restored, Love Destroyed)",
+     "year": "Year unverified (listed 2026)",
+     "format": "vertical / micro-drama",
+     "meta": "Vertical short drama · English-language release · 10 episodes · primary platform Toonory, also ToonShort · adapted from the web novel 'Memory Restored, Love Destroyed' (Minishorts / Melolo); the same story circulates as narrated YouTube audio novels",
+     "character": "Evelyn, wife of psychiatrist Noah and mother of their son",
+     "summary": "After Evelyn suffers a miscarriage, her psychiatrist husband Noah hypnotizes her to erase her memory 'as treatment', then leaves her in a hospital for three months while he travels with a female patient. When her memories are restored she no longer feels any love for him or their son and, despite his regret, her son's pleas and the other woman's pressure, files for divorce.",
+     "hypnotist": "her husband Noah, a psychiatrist",
+     "method": "hypnotic memory erasure",
+     "mechanism": "husband erases wife's memory by hypnosis",
+     "categories": [
+      "wife",
+      "partner-control",
+      "wife-hypnotized",
+      "medical",
+      "doctor-gain"
+     ],
+     "fit": "core",
+     "tags": [
+      "husband-hypnosis-nov12",
+      "hypnotized by partner/husband",
+      "vertical drama",
+      "micro-drama"
+     ],
+     "pregnant_end": "no — she miscarried before the hypnosis",
+     "pregnancy_note": "Pregnant at the start (by her husband Noah) but miscarries; not pregnant at the end.",
+     "kids_status": "yes — a son with Noah from before",
+     "kids_together": "yes — their existing son; no new child (she divorces Noah)",
+     "kids_note": "Synopses mention her son pleading with her; the lost pregnancy was also Noah's.",
+     "sources": [
+      {
+       "label": "EveryDrama — where to watch (Toonory / ToonShort, 10 episodes) and synopsis",
+       "url": "https://everydrama.com/drama/the-memory-reset-with-the-love-erased-24992"
+      },
+      {
+       "label": "Melolo — source novel 'Memory Restored, Love Destroyed'",
+       "url": "https://melolo.com/novels/memory-restored-love-destroyed"
+      },
+      {
+       "label": "YouTube (Audio Novel) — narrated version of the same story",
+       "url": "https://www.youtube.com/watch?v=1pEVjNf1iiQ"
+      },
+      {
+       "label": "YouTube (Romance Diary) — narrated version, 'my husband—who is a psychologist—hypnotized me'",
+       "url": "https://www.youtube.com/watch?v=HBy7CNmzob4"
+      }
+     ],
+     "evidence": "EveryDrama synopsis plus the novel listing and two narrated versions agree on the husband-psychiatrist hypnosis after the miscarriage.",
+     "confidence_flag": "high · 3+ sources",
+     "provenance": "Husband-hypnotist pass, 12 Nov 2026 PT (adult women hypnotized by their own husband; possession excluded; non-explicit notes)",
+     "married": "yes",
+     "already_married": "yes"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "wife",
+    "partner-control",
+    "wife-hypnotized",
+    "medical",
     "doctor-gain"
    ]
   },
@@ -38697,6 +42657,122 @@ window.CATALOG = {
     "fantasy",
     "other-control"
    ]
+  },
+  {
+   "id": 4197,
+   "title": "The Memory He Stole",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Narrated web-novel story · English · YouTube channel Ms. Neko-chan · published 25 Mar 2026 · 41 min",
+   "mechanism": "Hypnosis by husband (memory wipe)",
+   "confidence_flag": "low",
+   "summary": "After a fight that ends in a miscarriage, Eleanor's psychiatrist husband Arthur uses an experimental hypnosis technique to wipe her memory and leaves her at the hospital, then spends three months in the mountains with his patient Emily Rose and their son Tommy. When he restores her memory, her feelings for him and her old life do not come back; she divorces Arthur, Emily is later exposed as faking her illness, and a year later Eleanor marries McKenzie.",
+   "character": "Eleanor (narrator); husband Arthur Sterling, a psychiatrist; their son Tommy Sterling; patient Emily Rose; later partner McKenzie",
+   "provenance": "Female hypnotized / mind-controlled by her own partner — Philippines & Indonesia focus plus worldwide sweep, 25 Nov 2026 PT (adult women only; literal hypnosis, trance, love-charm/black-magic or tech control; mere manipulation, gaslighting and possession excluded; non-explicit notes; user request t84u)",
+   "note": "Controller: her husband (hypnotic memory erasure). Loose fit: only the YouTube narration was fetched; Medium and Reddit postings of the same story appear in search listings but could not be opened. May be AI-narrated (not confirmed).",
+   "pregnancy_outcome": "Miscarriage (before the hypnosis)",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "no",
+   "kids_note": "No children from before the marriage.",
+   "kids_together": "yes",
+   "kids_together_note": "Son Tommy with Arthur; a later pregnancy ended in miscarriage before the hypnosis.",
+   "married": "yes",
+   "married_note": "Married to Arthur; divorces him and later marries McKenzie.",
+   "pregnant_end": "no",
+   "evidence": "One fetched source (YouTube narration); two search-indexed postings not opened.",
+   "adult": "no",
+   "format": "short",
+   "categories": [
+    "other-removed",
+    "wife",
+    "partner-control",
+    "wife-hypnotized",
+    "therapist-wife"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — [Full Story] The Memory He Stole (Ms. Neko-chan)",
+     "url": "https://www.youtube.com/watch?v=J5Qa2O5xP1E"
+    },
+    {
+     "label": "Medium — The Memory He Stole (novel) [search listing; page not openable]",
+     "url": "https://medium.com/@h16610031/the-memory-he-stole-novel-94d41f75b0c3"
+    },
+    {
+     "label": "Reddit r/YourGoodNovelFix — The Memory He Stole [search listing]",
+     "url": "https://www.reddit.com/r/YourGoodNovelFix/comments/1ryri8g/the_memory_he_stole/"
+    }
+   ],
+   "youtube_ids": [
+    "J5Qa2O5xP1E"
+   ],
+   "from_sources": [
+    "wife-hypno-partner-nov25"
+   ],
+   "source_records": [
+    "wife-hypno-partner-nov25:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "wife-hypno-partner-nov25:4": {
+     "title": "The Memory He Stole",
+     "year": "2026",
+     "format": "short",
+     "meta": "Narrated web-novel story · English · YouTube channel Ms. Neko-chan · published 25 Mar 2026 · 41 min",
+     "character": "Eleanor (narrator); husband Arthur Sterling, a psychiatrist; their son Tommy Sterling; patient Emily Rose; later partner McKenzie",
+     "summary": "After a fight that ends in a miscarriage, Eleanor's psychiatrist husband Arthur uses an experimental hypnosis technique to wipe her memory and leaves her at the hospital, then spends three months in the mountains with his patient Emily Rose and their son Tommy. When he restores her memory, her feelings for him and her old life do not come back; she divorces Arthur, Emily is later exposed as faking her illness, and a year later Eleanor marries McKenzie.",
+     "note": "Controller: her husband (hypnotic memory erasure). Loose fit: only the YouTube narration was fetched; Medium and Reddit postings of the same story appear in search listings but could not be opened. May be AI-narrated (not confirmed).",
+     "mechanism": "Hypnosis by husband (memory wipe)",
+     "kids_together": "yes",
+     "kids_together_note": "Son Tommy with Arthur; a later pregnancy ended in miscarriage before the hypnosis.",
+     "kids_status": "no",
+     "kids_note": "No children from before the marriage.",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "Miscarriage (before the hypnosis)",
+     "married": "yes",
+     "married_note": "Married to Arthur; divorces him and later marries McKenzie.",
+     "sources": [
+      {
+       "label": "YouTube — [Full Story] The Memory He Stole (Ms. Neko-chan)",
+       "url": "https://www.youtube.com/watch?v=J5Qa2O5xP1E"
+      },
+      {
+       "label": "Medium — The Memory He Stole (novel) [search listing; page not openable]",
+       "url": "https://medium.com/@h16610031/the-memory-he-stole-novel-94d41f75b0c3"
+      },
+      {
+       "label": "Reddit r/YourGoodNovelFix — The Memory He Stole [search listing]",
+       "url": "https://www.reddit.com/r/YourGoodNovelFix/comments/1ryri8g/the_memory_he_stole/"
+      }
+     ],
+     "evidence": "One fetched source (YouTube narration); two search-indexed postings not opened.",
+     "confidence_flag": "low",
+     "tags": [
+      "loose fit"
+     ],
+     "categories": [
+      "wife",
+      "partner-control",
+      "wife-hypnotized",
+      "therapist-wife"
+     ],
+     "adult": "no",
+     "provenance": "Female hypnotized / mind-controlled by her own partner — Philippines & Indonesia focus plus worldwide sweep, 25 Nov 2026 PT (adult women only; literal hypnosis, trance, love-charm/black-magic or tech control; mere manipulation, gaslighting and possession excluded; non-explicit notes; user request t84u)"
+    }
+   },
+   "removal_reason": "removed at user's request",
+   "original_categories": [
+    "wife",
+    "partner-control",
+    "wife-hypnotized",
+    "therapist-wife"
+   ]
   }
  ],
  "sections": [
@@ -39792,6 +43868,143 @@ window.CATALOG = {
    ]
   },
   {
+   "title": "Other removal",
+   "category": "other-removed",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 65
+      },
+      {
+       "id": 340
+      },
+      {
+       "id": 416
+      },
+      {
+       "id": 594
+      },
+      {
+       "id": 813
+      },
+      {
+       "id": 827
+      },
+      {
+       "id": 2064
+      },
+      {
+       "id": 2065
+      },
+      {
+       "id": 2066
+      },
+      {
+       "id": 2067
+      },
+      {
+       "id": 2068
+      },
+      {
+       "id": 2109
+      },
+      {
+       "id": 2110
+      },
+      {
+       "id": 2111
+      },
+      {
+       "id": 2112
+      },
+      {
+       "id": 2113
+      },
+      {
+       "id": 2114
+      },
+      {
+       "id": 2115
+      },
+      {
+       "id": 2119
+      },
+      {
+       "id": 2120
+      },
+      {
+       "id": 2121
+      },
+      {
+       "id": 2122
+      },
+      {
+       "id": 2123
+      },
+      {
+       "id": 2125
+      },
+      {
+       "id": 2126
+      },
+      {
+       "id": 3244
+      },
+      {
+       "id": 3588
+      },
+      {
+       "id": 3589
+      },
+      {
+       "id": 3590
+      },
+      {
+       "id": 3591
+      },
+      {
+       "id": 3592
+      },
+      {
+       "id": 3636
+      },
+      {
+       "id": 3638
+      },
+      {
+       "id": 3640
+      },
+      {
+       "id": 3650
+      },
+      {
+       "id": 3846
+      },
+      {
+       "id": 3873
+      },
+      {
+       "id": 3876
+      },
+      {
+       "id": 4061
+      },
+      {
+       "id": 4197
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "spirit",
    "category": "spirit",
    "description": "",
@@ -39910,6 +44123,9 @@ window.CATALOG = {
        "id": 339
       },
       {
+       "id": 340
+      },
+      {
        "id": 341
       },
       {
@@ -39935,6 +44151,9 @@ window.CATALOG = {
       },
       {
        "id": 415
+      },
+      {
+       "id": 416
       },
       {
        "id": 418
@@ -40514,6 +44733,9 @@ window.CATALOG = {
        "id": 3866
       },
       {
+       "id": 3873
+      },
+      {
        "id": 3875
       },
       {
@@ -40785,6 +45007,9 @@ window.CATALOG = {
        "id": 4060
       },
       {
+       "id": 4061
+      },
+      {
        "id": 4063
       },
       {
@@ -40921,6 +45146,9 @@ window.CATALOG = {
       },
       {
        "id": 4121
+      },
+      {
+       "id": 4197
       }
      ]
     }
@@ -40986,6 +45214,9 @@ window.CATALOG = {
       },
       {
        "id": 415
+      },
+      {
+       "id": 416
       },
       {
        "id": 418
@@ -41317,6 +45548,9 @@ window.CATALOG = {
       },
       {
        "id": 3844
+      },
+      {
+       "id": 3873
       }
      ]
     }
@@ -41540,6 +45774,163 @@ window.CATALOG = {
    ]
   },
   {
+   "title": "crime",
+   "category": "crime",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 954
+      },
+      {
+       "id": 1523
+      },
+      {
+       "id": 1892
+      },
+      {
+       "id": 2181
+      },
+      {
+       "id": 2838
+      },
+      {
+       "id": 3436
+      },
+      {
+       "id": 3456
+      },
+      {
+       "id": 3541
+      },
+      {
+       "id": 3546
+      },
+      {
+       "id": 3588
+      },
+      {
+       "id": 3589
+      },
+      {
+       "id": 3590
+      },
+      {
+       "id": 3591
+      },
+      {
+       "id": 3592
+      },
+      {
+       "id": 3611
+      },
+      {
+       "id": 3620
+      },
+      {
+       "id": 3792
+      },
+      {
+       "id": 3866
+      },
+      {
+       "id": 3875
+      },
+      {
+       "id": 4060
+      },
+      {
+       "id": 4080
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "wife",
+   "category": "wife",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 65
+      },
+      {
+       "id": 416
+      },
+      {
+       "id": 3615
+      },
+      {
+       "id": 3616
+      },
+      {
+       "id": 3619
+      },
+      {
+       "id": 3834
+      },
+      {
+       "id": 3873
+      },
+      {
+       "id": 3980
+      },
+      {
+       "id": 3981
+      },
+      {
+       "id": 4060
+      },
+      {
+       "id": 4061
+      },
+      {
+       "id": 4063
+      },
+      {
+       "id": 4064
+      },
+      {
+       "id": 4065
+      },
+      {
+       "id": 4066
+      },
+      {
+       "id": 4084
+      },
+      {
+       "id": 4118
+      },
+      {
+       "id": 4121
+      },
+      {
+       "id": 4124
+      },
+      {
+       "id": 4197
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "fantasy",
    "category": "fantasy",
    "description": "",
@@ -41589,6 +45980,9 @@ window.CATALOG = {
        "id": 3623
       },
       {
+       "id": 3640
+      },
+      {
        "id": 3825
       },
       {
@@ -41605,6 +45999,80 @@ window.CATALOG = {
       },
       {
        "id": 4178
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "polygamy-pregnancy",
+   "category": "polygamy-pregnancy",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 2064
+      },
+      {
+       "id": 2065
+      },
+      {
+       "id": 2066
+      },
+      {
+       "id": 2067
+      },
+      {
+       "id": 2068
+      },
+      {
+       "id": 2109
+      },
+      {
+       "id": 2110
+      },
+      {
+       "id": 2111
+      },
+      {
+       "id": 2112
+      },
+      {
+       "id": 2113
+      },
+      {
+       "id": 2114
+      },
+      {
+       "id": 2115
+      },
+      {
+       "id": 2119
+      },
+      {
+       "id": 2120
+      },
+      {
+       "id": 2121
+      },
+      {
+       "id": 2122
+      },
+      {
+       "id": 2123
+      },
+      {
+       "id": 2125
+      },
+      {
+       "id": 2126
       }
      ]
     }
@@ -41679,133 +46147,6 @@ window.CATALOG = {
    ]
   },
   {
-   "title": "crime",
-   "category": "crime",
-   "description": "",
-   "notes": [],
-   "from_sources": [
-    "deleted"
-   ],
-   "groups": [
-    {
-     "title": "",
-     "notes": [],
-     "items": [
-      {
-       "id": 954
-      },
-      {
-       "id": 1523
-      },
-      {
-       "id": 1892
-      },
-      {
-       "id": 2181
-      },
-      {
-       "id": 2838
-      },
-      {
-       "id": 3436
-      },
-      {
-       "id": 3456
-      },
-      {
-       "id": 3541
-      },
-      {
-       "id": 3546
-      },
-      {
-       "id": 3611
-      },
-      {
-       "id": 3620
-      },
-      {
-       "id": 3792
-      },
-      {
-       "id": 3866
-      },
-      {
-       "id": 3875
-      },
-      {
-       "id": 4060
-      },
-      {
-       "id": 4080
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "wife",
-   "category": "wife",
-   "description": "",
-   "notes": [],
-   "from_sources": [
-    "deleted"
-   ],
-   "groups": [
-    {
-     "title": "",
-     "notes": [],
-     "items": [
-      {
-       "id": 3615
-      },
-      {
-       "id": 3616
-      },
-      {
-       "id": 3619
-      },
-      {
-       "id": 3834
-      },
-      {
-       "id": 3980
-      },
-      {
-       "id": 3981
-      },
-      {
-       "id": 4060
-      },
-      {
-       "id": 4063
-      },
-      {
-       "id": 4064
-      },
-      {
-       "id": 4065
-      },
-      {
-       "id": 4066
-      },
-      {
-       "id": 4084
-      },
-      {
-       "id": 4118
-      },
-      {
-       "id": 4121
-      },
-      {
-       "id": 4124
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "medical",
    "category": "medical",
    "description": "",
@@ -41823,6 +46164,9 @@ window.CATALOG = {
       },
       {
        "id": 286
+      },
+      {
+       "id": 3244
       },
       {
        "id": 3493
@@ -41850,6 +46194,9 @@ window.CATALOG = {
       },
       {
        "id": 3858
+      },
+      {
+       "id": 4061
       },
       {
        "id": 4084
@@ -41887,6 +46234,9 @@ window.CATALOG = {
        "id": 310
       },
       {
+       "id": 416
+      },
+      {
        "id": 2201
       },
       {
@@ -41903,6 +46253,106 @@ window.CATALOG = {
       },
       {
        "id": 3349
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "partner-control",
+   "category": "partner-control",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 65
+      },
+      {
+       "id": 4060
+      },
+      {
+       "id": 4061
+      },
+      {
+       "id": 4063
+      },
+      {
+       "id": 4064
+      },
+      {
+       "id": 4065
+      },
+      {
+       "id": 4066
+      },
+      {
+       "id": 4118
+      },
+      {
+       "id": 4121
+      },
+      {
+       "id": 4124
+      },
+      {
+       "id": 4197
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "mother",
+   "category": "mother",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 3631
+      },
+      {
+       "id": 3632
+      },
+      {
+       "id": 3633
+      },
+      {
+       "id": 3634
+      },
+      {
+       "id": 3636
+      },
+      {
+       "id": 3638
+      },
+      {
+       "id": 3640
+      },
+      {
+       "id": 3648
+      },
+      {
+       "id": 3649
+      },
+      {
+       "id": 3837
+      },
+      {
+       "id": 3995
       }
      ]
     }
@@ -41950,88 +46400,6 @@ window.CATALOG = {
    ]
   },
   {
-   "title": "mother",
-   "category": "mother",
-   "description": "",
-   "notes": [],
-   "from_sources": [
-    "deleted"
-   ],
-   "groups": [
-    {
-     "title": "",
-     "notes": [],
-     "items": [
-      {
-       "id": 3631
-      },
-      {
-       "id": 3632
-      },
-      {
-       "id": 3633
-      },
-      {
-       "id": 3634
-      },
-      {
-       "id": 3648
-      },
-      {
-       "id": 3649
-      },
-      {
-       "id": 3837
-      },
-      {
-       "id": 3995
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "partner-control",
-   "category": "partner-control",
-   "description": "",
-   "notes": [],
-   "from_sources": [
-    "deleted"
-   ],
-   "groups": [
-    {
-     "title": "",
-     "notes": [],
-     "items": [
-      {
-       "id": 4060
-      },
-      {
-       "id": 4063
-      },
-      {
-       "id": 4064
-      },
-      {
-       "id": 4065
-      },
-      {
-       "id": 4066
-      },
-      {
-       "id": 4118
-      },
-      {
-       "id": 4121
-      },
-      {
-       "id": 4124
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "doctor-gain",
    "category": "doctor-gain",
    "description": "",
@@ -42054,6 +46422,9 @@ window.CATALOG = {
        "id": 4060
       },
       {
+       "id": 4061
+      },
+      {
        "id": 4089
       },
       {
@@ -42061,6 +46432,76 @@ window.CATALOG = {
       },
       {
        "id": 4091
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "regional-pregnancy",
+   "category": "regional-pregnancy",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 416
+      },
+      {
+       "id": 3588
+      },
+      {
+       "id": 3589
+      },
+      {
+       "id": 3590
+      },
+      {
+       "id": 3591
+      },
+      {
+       "id": 3592
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "pregnant-strict",
+   "category": "pregnant-strict",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 3588
+      },
+      {
+       "id": 3589
+      },
+      {
+       "id": 3590
+      },
+      {
+       "id": 3591
+      },
+      {
+       "id": 3592
+      },
+      {
+       "id": 4103
       }
      ]
     }
@@ -42093,6 +46534,35 @@ window.CATALOG = {
       },
       {
        "id": 4121
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "pregnant-variants",
+   "category": "pregnant-variants",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 416
+      },
+      {
+       "id": 813
+      },
+      {
+       "id": 4004
+      },
+      {
+       "id": 4124
       }
      ]
     }
@@ -42154,6 +46624,32 @@ window.CATALOG = {
    ]
   },
   {
+   "title": "index-37",
+   "category": "index-37",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 813
+      },
+      {
+       "id": 4004
+      },
+      {
+       "id": 4103
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "hypnotized-to-marry",
    "category": "hypnotized-to-marry",
    "description": "",
@@ -42174,6 +46670,32 @@ window.CATALOG = {
       },
       {
        "id": 4123
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "child-controller",
+   "category": "child-controller",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 3636
+      },
+      {
+       "id": 3638
+      },
+      {
+       "id": 3650
       }
      ]
     }
@@ -42281,6 +46803,29 @@ window.CATALOG = {
    ]
   },
   {
+   "title": "devil-deal-pregnancy",
+   "category": "devil-deal-pregnancy",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 340
+      },
+      {
+       "id": 827
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "cult",
    "category": "cult",
    "description": "",
@@ -42327,8 +46872,8 @@ window.CATALOG = {
    ]
   },
   {
-   "title": "pregnant-variants",
-   "category": "pregnant-variants",
+   "title": "polygamy",
+   "category": "polygamy",
    "description": "",
    "notes": [],
    "from_sources": [
@@ -42340,18 +46885,18 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4004
+       "id": 3846
       },
       {
-       "id": 4124
+       "id": 3876
       }
      ]
     }
    ]
   },
   {
-   "title": "index-37",
-   "category": "index-37",
+   "title": "therapist-wife",
+   "category": "therapist-wife",
    "description": "",
    "notes": [],
    "from_sources": [
@@ -42363,10 +46908,10 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4004
+       "id": 4091
       },
       {
-       "id": 4103
+       "id": 4197
       }
      ]
     }
@@ -42433,8 +46978,8 @@ window.CATALOG = {
    ]
   },
   {
-   "title": "therapist-wife",
-   "category": "therapist-wife",
+   "title": "pregnancy-evil",
+   "category": "pregnancy-evil",
    "description": "",
    "notes": [],
    "from_sources": [
@@ -42446,15 +46991,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4091
+       "id": 416
       }
      ]
     }
    ]
   },
   {
-   "title": "pregnant-strict",
-   "category": "pregnant-strict",
+   "title": "india-pregnancy",
+   "category": "india-pregnancy",
    "description": "",
    "notes": [],
    "from_sources": [
@@ -42466,7 +47011,47 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4103
+       "id": 416
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "pregnancy-adjacent",
+   "category": "pregnancy-adjacent",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 416
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "pregnant-sex",
+   "category": "pregnant-sex",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 594
       }
      ]
     }
