@@ -8,7 +8,7 @@ window.CATALOG = {
     "html": "<b>137</b> movie"
    },
    {
-    "html": "<b>67</b> tv"
+    "html": "<b>68</b> tv"
    },
    {
     "html": "<b>41</b> game"
@@ -131,12 +131,12 @@ window.CATALOG = {
    "kind": "local",
    "share_url": "data.json",
    "check": {
-    "raw_count": 364
+    "raw_count": 365
    },
    "status": "live"
   }
  ],
- "entry_count": 364,
+ "entry_count": 365,
  "categories": [
   {
    "key": "possession-no-hypnosis",
@@ -184,7 +184,7 @@ window.CATALOG = {
    "key": "other-removed",
    "label": "Other removal",
    "legend_label": "Other removal",
-   "entry_count": 40
+   "entry_count": 41
   },
   {
    "key": "spirit",
@@ -214,13 +214,13 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "wife-hypnotized",
    "legend_label": "wife-hypnotized",
-   "entry_count": 54
+   "entry_count": 55
   },
   {
    "key": "india-control",
    "label": "india-control",
    "legend_label": "india-control",
-   "entry_count": 40
+   "entry_count": 41
   },
   {
    "key": "hypno-intimacy",
@@ -247,16 +247,16 @@ window.CATALOG = {
    "entry_count": 27
   },
   {
+   "key": "wife",
+   "label": "wife",
+   "legend_label": "wife",
+   "entry_count": 21
+  },
+  {
    "key": "crime",
    "label": "crime",
    "legend_label": "crime",
    "entry_count": 21
-  },
-  {
-   "key": "wife",
-   "label": "wife",
-   "legend_label": "wife",
-   "entry_count": 20
   },
   {
    "key": "fantasy",
@@ -286,7 +286,7 @@ window.CATALOG = {
    "key": "evil-female",
    "label": "evil-female",
    "legend_label": "evil-female",
-   "entry_count": 12
+   "entry_count": 13
   },
   {
    "key": "partner-control",
@@ -488,7 +488,7 @@ window.CATALOG = {
   },
   {
    "key": "tv",
-   "label": "tv (67)"
+   "label": "tv (68)"
   },
   {
    "key": "game",
@@ -1174,7 +1174,7 @@ window.CATALOG = {
      "note": ""
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "wife",
     "partner-control"
@@ -8833,7 +8833,7 @@ window.CATALOG = {
      "note": ""
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "spirit",
     "devil-deal-pregnancy"
@@ -12694,7 +12694,7 @@ window.CATALOG = {
      "present": true
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "spirit",
     "india-control",
@@ -13679,7 +13679,7 @@ window.CATALOG = {
      "note": ""
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-sex"
    ]
@@ -14005,7 +14005,7 @@ window.CATALOG = {
      "note": ""
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-variants",
     "index-37"
@@ -14158,7 +14158,7 @@ window.CATALOG = {
      "note": ""
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "devil-deal-pregnancy"
    ]
@@ -21690,7 +21690,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: formal second-wife status; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -21779,7 +21779,7 @@ window.CATALOG = {
      "ppgNote": "FILE ONCE: five Naijapals listings (My Two Pregnant Wives, Problems of a Second Wife, University Tears) are one film."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -21856,7 +21856,7 @@ window.CATALOG = {
      "ppgNote": "Single-source; depicted intimacy unconfirmed."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -21935,7 +21935,7 @@ window.CATALOG = {
      "ppgNote": "FILE ONCE: likely same film as Gen Z Wives (identical loglines, overlapping cast). Depicted intimacy unconfirmed."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22012,7 +22012,7 @@ window.CATALOG = {
      "ppgNote": "Single review-blog source; depicted intimacy unconfirmed."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22091,7 +22091,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22170,7 +22170,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22249,7 +22249,7 @@ window.CATALOG = {
      "ppgNote": "Trailer only; full release unconfirmed."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22328,7 +22328,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22407,7 +22407,7 @@ window.CATALOG = {
      "ppgNote": "Part-numbering confusion."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22484,7 +22484,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22561,7 +22561,7 @@ window.CATALOG = {
      "ppgNote": "Year unconfirmed; 'Polygamy 2' implies an unverified part 1."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22638,7 +22638,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22715,7 +22715,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22794,7 +22794,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22871,7 +22871,7 @@ window.CATALOG = {
      "ppgNote": "Pregnancy only anticipated, not shown."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -22948,7 +22948,7 @@ window.CATALOG = {
      "ppgNote": "Uncertain: pregnancy; depicted intimacy."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -23027,7 +23027,7 @@ window.CATALOG = {
      "ppgNote": "Actual title unknown; depicted intimacy unconfirmed."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -23106,7 +23106,7 @@ window.CATALOG = {
      "ppgNote": "Likely AI-narrated; no verifiable film record. Lead only."
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy-pregnancy"
    ]
@@ -25972,6 +25972,176 @@ window.CATALOG = {
    ]
   },
   {
+   "id": 2986,
+   "title": "Saath Nibhaana Saathiya",
+   "subtitle": "Full Ep. 783",
+   "year": "2026 (YouTube upload; series 2010–2017)",
+   "meta": "TV serial · StarPlus · Hindi · India",
+   "mechanism": "Vash (control)",
+   "confidence_flag": "Low-Medium · official episode title",
+   "summary": "Urmila brings Rashi (Gopi's sister-in-law, an adult married woman in the Modi family) under her control.",
+   "character": "Rashi",
+   "provenance": "Official-channel YouTube sweep, 15 Oct 2026 PT",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Loose fit: YouTube-upload framing; hypnosis loosely depicted",
+   "already_married": "yes",
+   "already_married_note": "Yes — husband: Rashi's husband",
+   "format": "tv",
+   "categories": [
+    "other-removed",
+    "india-control",
+    "evil-female",
+    "wife",
+    "wife-hypnotized"
+   ],
+   "sources": [
+    {
+     "label": "StarPlus (YouTube): Urmila Rashi को अपने वश में कर लेती है! | Full Ep. 783 | Saath Nibhaana Saathiya",
+     "url": "https://www.youtube.com/watch?v=OBbYXmPMmvs"
+    }
+   ],
+   "youtube_ids": [
+    "OBbYXmPMmvs"
+   ],
+   "from_sources": [
+    "official-yt-oct15",
+    "wife-hypnosis-oct15"
+   ],
+   "source_records": [
+    "official-yt-oct15:16",
+    "wife-hypnosis-oct15:87"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "official-yt-oct15:16",
+    "source": "official-yt-oct15",
+    "label": "Saath Nibhaana Saathiya · Full Ep. 783 (2026 (YouTube upload; series 2010–2017))",
+    "identifiers": [
+     "subtitle",
+     "year/date"
+    ],
+    "title": "Saath Nibhaana Saathiya",
+    "subtitle": "Full Ep. 783",
+    "year": "2026 (YouTube upload; series 2010–2017)",
+    "meta": "TV serial · StarPlus · Hindi · India",
+    "summary": "Urmila brings Rashi (Gopi's sister-in-law, an adult married woman in the Modi family) under her control.",
+    "character": "Rashi",
+    "note": "",
+    "mechanism": "Vash (control)",
+    "confidence_flag": "Low-Medium · official episode title",
+    "categories": [
+     "india-control",
+     "evil-female",
+     "wife"
+    ],
+    "sources": [
+     {
+      "label": "StarPlus (YouTube): Urmila Rashi को अपने वश में कर लेती है! | Full Ep. 783 | Saath Nibhaana Saathiya",
+      "url": "https://www.youtube.com/watch?v=OBbYXmPMmvs"
+     }
+    ],
+    "kids_status": "not stated",
+    "kids_together": "not stated",
+    "married": "not stated",
+    "pregnant_end": "not stated",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "wife-hypnosis-oct15:87",
+     "source": "wife-hypnosis-oct15",
+     "label": "Saath Nibhaana Saathiya (2026 (YouTube upload; series 2010–2017))",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Saath Nibhaana Saathiya",
+     "subtitle": "",
+     "year": "2026 (YouTube upload; series 2010–2017)",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "wife-hypnotized"
+     ],
+     "sources": [],
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: YouTube-upload framing; hypnosis loosely depicted",
+     "already_married": "yes",
+     "already_married_note": "Yes — husband: Rashi's husband",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
+   "raw": {
+    "official-yt-oct15:16": {
+     "standalone": true,
+     "provenance": "Official-channel YouTube sweep, 15 Oct 2026 PT",
+     "group": "Official channel episode additions (Oct 2026)",
+     "format": "tv",
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "married": "not stated",
+     "title": "Saath Nibhaana Saathiya",
+     "subtitle": "Full Ep. 783",
+     "year": "2026 (YouTube upload; series 2010–2017)",
+     "meta": "TV serial · StarPlus · Hindi · India",
+     "mechanism": "Vash (control)",
+     "confidence_flag": "Low-Medium · official episode title",
+     "summary": "Urmila brings Rashi (Gopi's sister-in-law, an adult married woman in the Modi family) under her control.",
+     "character": "Rashi",
+     "categories": [
+      "india-control",
+      "evil-female",
+      "wife"
+     ],
+     "sources": [
+      {
+       "label": "StarPlus (YouTube): Urmila Rashi को अपने वश में कर लेती है! | Full Ep. 783 | Saath Nibhaana Saathiya",
+       "url": "https://www.youtube.com/watch?v=OBbYXmPMmvs"
+      }
+     ]
+    },
+    "wife-hypnosis-oct15:87": {
+     "title": "Saath Nibhaana Saathiya",
+     "year": "2026 (YouTube upload; series 2010–2017)",
+     "format": "tv",
+     "match_title": "Saath Nibhaana Saathiya",
+     "match_year": "2026 (YouTube upload; series 2010–2017)",
+     "categories": [
+      "wife-hypnotized"
+     ],
+     "already_married": "yes",
+     "already_married_note": "Yes — husband: Rashi's husband",
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: YouTube-upload framing; hypnosis loosely depicted"
+    }
+   },
+   "removal_reason": "excluded by the user",
+   "original_categories": [
+    "india-control",
+    "evil-female",
+    "wife",
+    "wife-hypnotized"
+   ]
+  },
+  {
    "id": 2993,
    "title": "Noyontara",
    "subtitle": "Ep. 168",
@@ -26139,7 +26309,7 @@ window.CATALOG = {
      ]
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "medical"
    ]
@@ -29979,7 +30149,7 @@ window.CATALOG = {
      "adult": "unconfirmed (appears adult)"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-strict",
     "regional-pregnancy",
@@ -30086,7 +30256,7 @@ window.CATALOG = {
      "adult": "unconfirmed (appears adult)"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-strict",
     "regional-pregnancy",
@@ -30193,7 +30363,7 @@ window.CATALOG = {
      "adult": "unconfirmed (appears adult)"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-strict",
     "regional-pregnancy",
@@ -30300,7 +30470,7 @@ window.CATALOG = {
      "adult": "unconfirmed (appears adult)"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-strict",
     "regional-pregnancy",
@@ -30407,7 +30577,7 @@ window.CATALOG = {
      "adult": "unconfirmed (appears adult)"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "pregnant-strict",
     "regional-pregnancy",
@@ -32523,7 +32693,7 @@ window.CATALOG = {
      "fit_note": "YouTube SKIT: scripted and fictional per its own description; not a real hypnosis event. Low confidence."
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "mother",
     "child-controller"
@@ -32616,7 +32786,7 @@ window.CATALOG = {
      "fit_note": "YouTube SKIT / prank video: acted; evidence is title, chapters and tags only. Low confidence."
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "mother",
     "child-controller"
@@ -32718,7 +32888,7 @@ window.CATALOG = {
      "fit_note": "YouTube UNOFFICIAL fan/AI-style uploads, not official Peppa Pig episodes; description-only evidence. Low confidence."
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "mother",
     "fantasy"
@@ -32989,7 +33159,7 @@ window.CATALOG = {
      "kids_status": "not stated"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "child-controller"
    ]
@@ -35229,7 +35399,7 @@ window.CATALOG = {
      "confidence_flag": "High · 3+ sources"
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy"
    ]
@@ -35830,7 +36000,7 @@ window.CATALOG = {
      "confidence_flag": "Single source · flag"
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "occult",
     "wife",
@@ -35999,7 +36169,7 @@ window.CATALOG = {
      ]
     }
    },
-   "removal_reason": "Nigeria",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "polygamy"
    ]
@@ -37189,7 +37359,7 @@ window.CATALOG = {
      "already_married": "yes"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "wife",
     "partner-control",
@@ -42766,7 +42936,7 @@ window.CATALOG = {
      "provenance": "Female hypnotized / mind-controlled by her own partner — Philippines & Indonesia focus plus worldwide sweep, 25 Nov 2026 PT (adult women only; literal hypnosis, trance, love-charm/black-magic or tech control; mere manipulation, gaslighting and possession excluded; non-explicit notes; user request t84u)"
     }
    },
-   "removal_reason": "removed at user's request",
+   "removal_reason": "excluded by the user",
    "original_categories": [
     "wife",
     "partner-control",
@@ -43956,6 +44126,9 @@ window.CATALOG = {
        "id": 2126
       },
       {
+       "id": 2986
+      },
+      {
        "id": 3244
       },
       {
@@ -44989,6 +45162,9 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
+       "id": 2986
+      },
+      {
        "id": 3800
       },
       {
@@ -45280,6 +45456,9 @@ window.CATALOG = {
       },
       {
        "id": 2305
+      },
+      {
+       "id": 2986
       },
       {
        "id": 2993
@@ -45774,6 +45953,86 @@ window.CATALOG = {
    ]
   },
   {
+   "title": "wife",
+   "category": "wife",
+   "description": "",
+   "notes": [],
+   "from_sources": [
+    "deleted"
+   ],
+   "groups": [
+    {
+     "title": "",
+     "notes": [],
+     "items": [
+      {
+       "id": 65
+      },
+      {
+       "id": 416
+      },
+      {
+       "id": 2986
+      },
+      {
+       "id": 3615
+      },
+      {
+       "id": 3616
+      },
+      {
+       "id": 3619
+      },
+      {
+       "id": 3834
+      },
+      {
+       "id": 3873
+      },
+      {
+       "id": 3980
+      },
+      {
+       "id": 3981
+      },
+      {
+       "id": 4060
+      },
+      {
+       "id": 4061
+      },
+      {
+       "id": 4063
+      },
+      {
+       "id": 4064
+      },
+      {
+       "id": 4065
+      },
+      {
+       "id": 4066
+      },
+      {
+       "id": 4084
+      },
+      {
+       "id": 4118
+      },
+      {
+       "id": 4121
+      },
+      {
+       "id": 4124
+      },
+      {
+       "id": 4197
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "crime",
    "category": "crime",
    "description": "",
@@ -45848,83 +46107,6 @@ window.CATALOG = {
       },
       {
        "id": 4080
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "wife",
-   "category": "wife",
-   "description": "",
-   "notes": [],
-   "from_sources": [
-    "deleted"
-   ],
-   "groups": [
-    {
-     "title": "",
-     "notes": [],
-     "items": [
-      {
-       "id": 65
-      },
-      {
-       "id": 416
-      },
-      {
-       "id": 3615
-      },
-      {
-       "id": 3616
-      },
-      {
-       "id": 3619
-      },
-      {
-       "id": 3834
-      },
-      {
-       "id": 3873
-      },
-      {
-       "id": 3980
-      },
-      {
-       "id": 3981
-      },
-      {
-       "id": 4060
-      },
-      {
-       "id": 4061
-      },
-      {
-       "id": 4063
-      },
-      {
-       "id": 4064
-      },
-      {
-       "id": 4065
-      },
-      {
-       "id": 4066
-      },
-      {
-       "id": 4084
-      },
-      {
-       "id": 4118
-      },
-      {
-       "id": 4121
-      },
-      {
-       "id": 4124
-      },
-      {
-       "id": 4197
       }
      ]
     }
@@ -46247,6 +46429,9 @@ window.CATALOG = {
       },
       {
        "id": 2962
+      },
+      {
+       "id": 2986
       },
       {
        "id": 2993

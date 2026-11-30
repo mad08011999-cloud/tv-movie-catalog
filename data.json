@@ -15274,7 +15274,7 @@
   "weekly-nov30": 2
  },
  "raw_total": 7921,
- "entry_count": 3736,
+ "entry_count": 3735,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -15370,7 +15370,7 @@
    "key": "india-control",
    "label": "Female hypnosis / mind control — India",
    "legend_label": "Female hypnosis / mind control — India",
-   "entry_count": 185
+   "entry_count": 184
   },
   {
    "key": "hypnotized-to-marry",
@@ -15412,7 +15412,7 @@
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 159
+   "entry_count": 158
   },
   {
    "key": "index-54",
@@ -15778,7 +15778,7 @@
    "key": "evil-female",
    "label": "Supernatural female control — India & Indonesia",
    "legend_label": "Supernatural female control — India & Indonesia",
-   "entry_count": 55
+   "entry_count": 54
   },
   {
    "key": "index-59",
@@ -15838,7 +15838,7 @@
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 189
+   "entry_count": 188
   },
   {
    "key": "therapist-wife",
@@ -483689,168 +483689,6 @@
    }
   },
   {
-   "id": 2986,
-   "title": "Saath Nibhaana Saathiya",
-   "subtitle": "Full Ep. 783",
-   "year": "2026 (YouTube upload; series 2010–2017)",
-   "meta": "TV serial · StarPlus · Hindi · India",
-   "mechanism": "Vash (control)",
-   "confidence_flag": "Low-Medium · official episode title",
-   "summary": "Urmila brings Rashi (Gopi's sister-in-law, an adult married woman in the Modi family) under her control.",
-   "character": "Rashi",
-   "provenance": "Official-channel YouTube sweep, 15 Oct 2026 PT",
-   "note": "",
-   "tags": [
-    "loose fit"
-   ],
-   "kids_status": "not stated",
-   "kids_together": "not stated",
-   "married": "not stated",
-   "pregnant_end": "not stated",
-   "fit_note": "Loose fit: YouTube-upload framing; hypnosis loosely depicted",
-   "already_married": "yes",
-   "already_married_note": "Yes — husband: Rashi's husband",
-   "format": "tv",
-   "categories": [
-    "india-control",
-    "evil-female",
-    "wife",
-    "wife-hypnotized"
-   ],
-   "sources": [
-    {
-     "label": "StarPlus (YouTube): Urmila Rashi को अपने वश में कर लेती है! | Full Ep. 783 | Saath Nibhaana Saathiya",
-     "url": "https://www.youtube.com/watch?v=OBbYXmPMmvs"
-    }
-   ],
-   "youtube_ids": [
-    "OBbYXmPMmvs"
-   ],
-   "from_sources": [
-    "official-yt-oct15",
-    "wife-hypnosis-oct15"
-   ],
-   "source_records": [
-    "official-yt-oct15:16",
-    "wife-hypnosis-oct15:87"
-   ],
-   "index_only": false,
-   "local_only": true,
-   "thumbnail": "thumbs/OBbYXmPMmvs.jpg",
-   "primary_copy": {
-    "rid": "official-yt-oct15:16",
-    "source": "official-yt-oct15",
-    "label": "Saath Nibhaana Saathiya · Full Ep. 783 (2026 (YouTube upload; series 2010–2017))",
-    "identifiers": [
-     "subtitle",
-     "year/date"
-    ],
-    "title": "Saath Nibhaana Saathiya",
-    "subtitle": "Full Ep. 783",
-    "year": "2026 (YouTube upload; series 2010–2017)",
-    "meta": "TV serial · StarPlus · Hindi · India",
-    "summary": "Urmila brings Rashi (Gopi's sister-in-law, an adult married woman in the Modi family) under her control.",
-    "character": "Rashi",
-    "note": "",
-    "mechanism": "Vash (control)",
-    "confidence_flag": "Low-Medium · official episode title",
-    "categories": [
-     "india-control",
-     "evil-female",
-     "wife"
-    ],
-    "sources": [
-     {
-      "label": "StarPlus (YouTube): Urmila Rashi को अपने वश में कर लेती है! | Full Ep. 783 | Saath Nibhaana Saathiya",
-      "url": "https://www.youtube.com/watch?v=OBbYXmPMmvs"
-     }
-    ],
-    "kids_status": "not stated",
-    "kids_together": "not stated",
-    "married": "not stated",
-    "pregnant_end": "not stated",
-    "distinct_story": false
-   },
-   "merged_from": [
-    {
-     "rid": "wife-hypnosis-oct15:87",
-     "source": "wife-hypnosis-oct15",
-     "label": "Saath Nibhaana Saathiya (2026 (YouTube upload; series 2010–2017))",
-     "identifiers": [
-      "year/date"
-     ],
-     "title": "Saath Nibhaana Saathiya",
-     "subtitle": "",
-     "year": "2026 (YouTube upload; series 2010–2017)",
-     "meta": "",
-     "summary": "",
-     "character": "",
-     "note": "",
-     "mechanism": "",
-     "confidence_flag": "",
-     "categories": [
-      "wife-hypnotized"
-     ],
-     "sources": [],
-     "tags": [
-      "loose fit"
-     ],
-     "fit_note": "Loose fit: YouTube-upload framing; hypnosis loosely depicted",
-     "already_married": "yes",
-     "already_married_note": "Yes — husband: Rashi's husband",
-     "distinct_story": false,
-     "matched_by": "match_title"
-    }
-   ],
-   "raw": {
-    "official-yt-oct15:16": {
-     "standalone": true,
-     "provenance": "Official-channel YouTube sweep, 15 Oct 2026 PT",
-     "group": "Official channel episode additions (Oct 2026)",
-     "format": "tv",
-     "pregnant_end": "not stated",
-     "kids_status": "not stated",
-     "kids_together": "not stated",
-     "married": "not stated",
-     "title": "Saath Nibhaana Saathiya",
-     "subtitle": "Full Ep. 783",
-     "year": "2026 (YouTube upload; series 2010–2017)",
-     "meta": "TV serial · StarPlus · Hindi · India",
-     "mechanism": "Vash (control)",
-     "confidence_flag": "Low-Medium · official episode title",
-     "summary": "Urmila brings Rashi (Gopi's sister-in-law, an adult married woman in the Modi family) under her control.",
-     "character": "Rashi",
-     "categories": [
-      "india-control",
-      "evil-female",
-      "wife"
-     ],
-     "sources": [
-      {
-       "label": "StarPlus (YouTube): Urmila Rashi को अपने वश में कर लेती है! | Full Ep. 783 | Saath Nibhaana Saathiya",
-       "url": "https://www.youtube.com/watch?v=OBbYXmPMmvs"
-      }
-     ]
-    },
-    "wife-hypnosis-oct15:87": {
-     "title": "Saath Nibhaana Saathiya",
-     "year": "2026 (YouTube upload; series 2010–2017)",
-     "format": "tv",
-     "match_title": "Saath Nibhaana Saathiya",
-     "match_year": "2026 (YouTube upload; series 2010–2017)",
-     "categories": [
-      "wife-hypnotized"
-     ],
-     "already_married": "yes",
-     "already_married_note": "Yes — husband: Rashi's husband",
-     "tags": [
-      "loose fit"
-     ],
-     "fit_note": "Loose fit: YouTube-upload framing; hypnosis loosely depicted"
-    }
-   }
-  },
-  {
    "id": 2987,
    "title": "Divya Drishti",
    "subtitle": "Episode 40",
@@ -604177,10 +604015,6 @@
        "from_source": "official-yt-oct15"
       },
       {
-       "id": 2986,
-       "from_source": "official-yt-oct15"
-      },
-      {
        "id": 2989,
        "from_source": "official-yt-oct15"
       },
@@ -613070,10 +612904,6 @@
       },
       {
        "id": 2983,
-       "from_source": "official-yt-oct15"
-      },
-      {
-       "id": 2986,
        "from_source": "official-yt-oct15"
       },
       {
@@ -645383,10 +645213,6 @@
        "from_source": "official-yt-oct15"
       },
       {
-       "id": 2986,
-       "from_source": "official-yt-oct15"
-      },
-      {
        "id": 3001,
        "from_source": "official-yt-oct15"
       },
@@ -653313,10 +653139,6 @@
       },
       {
        "id": 42,
-       "from_source": "wife-hypnosis-oct15"
-      },
-      {
-       "id": 2986,
        "from_source": "wife-hypnosis-oct15"
       },
       {
