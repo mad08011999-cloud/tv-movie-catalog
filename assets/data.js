@@ -15911,7 +15911,7 @@ window.CATALOG = {
     }
    ],
    "check": {
-    "raw_count": 30,
+    "raw_count": 32,
     "ok": true
    },
    "status": "local"
@@ -16050,9 +16050,9 @@ window.CATALOG = {
   "deep-refresh-nov30": 3,
   "deep-refresh-nov30b": 2,
   "muse-share-nov30": 726,
-  "muse-share-nov30-research": 30
+  "muse-share-nov30-research": 32
  },
- "raw_total": 8682,
+ "raw_total": 8684,
  "entry_count": 3798,
  "categories": [
   {
@@ -645736,9 +645736,9 @@ window.CATALOG = {
    "year": "2014",
    "meta": "TV, soaps & episodes · Muse section: Widowed/divorced woman remarries and gets pregnant again",
    "mechanism": "",
-   "confidence_flag": "Medium · Muse extract plus its cited source URL(s); adulthood treated as adult-cast scripted series/film (not a teen soap). Not a hypnosis title unless the plot says so.",
-   "summary": "Character: Cristina",
-   "character": "",
+   "confidence_flag": "Medium · Spanish Wikipedia is the plot source; remarry-and-pregnant-again beat not confirmed on that plot",
+   "summary": "Spanish Wikipedia: Acacia's father Alonso dies in a riding accident; Cristina, his widow and Acacia's mother, is left with the mortgaged hacienda, later rebuilt with the laborer Esteban, and they develop a romantic attachment; Acacia is still a child then and is sent to live with Cristina's parents; 10 years later Acacia returns as a young woman. A sourced remarriage-and-pregnancy beat specifically for Cristina was not confirmed on the Wikipedia plot (Wikipedia does not state that she becomes pregnant again). Not invented. Pregnancy outcome: Not stated.",
+   "character": "Cristina (Victoria Ruffo), widow of Alonso and mother of Acacia",
    "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT",
    "note": "Imported from the Muse share under an existing main-catalog category. Plot is the Muse-page source text, not invented.",
    "pregnant_end": "not stated",
@@ -645763,16 +645763,93 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "muse-share-nov30-research"
    ],
    "source_records": [
-    "muse-share-nov30:23"
+    "muse-share-nov30:23",
+    "muse-share-nov30-research:32"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "muse-share-nov30:23",
+    "source": "muse-share-nov30",
+    "label": "La Malquerida (2014)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "La Malquerida",
+    "subtitle": "",
+    "year": "2014",
+    "meta": "TV, soaps & episodes · Muse section: Widowed/divorced woman remarries and gets pregnant again",
+    "summary": "Character: Cristina",
+    "character": "",
+    "note": "Imported from the Muse share under an existing main-catalog category. Plot is the Muse-page source text, not invented.",
+    "mechanism": "",
+    "confidence_flag": "Medium · Muse extract plus its cited source URL(s); adulthood treated as adult-cast scripted series/film (not a teen soap). Not a hypnosis title unless the plot says so.",
+    "categories": [
+     "widow-divorcee-remarry-pregnant"
+    ],
+    "sources": [
+     {
+      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+      "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+     },
+     {
+      "label": "Wikipedia (Spanish)",
+      "url": "https://es.wikipedia.org/wiki/La_malquerida_(telenovela)"
+     },
+     {
+      "label": "ViX",
+      "url": "https://vix.com/es-es/detail/video-3002311"
+     }
+    ],
+    "pregnant_end": "not stated",
+    "adult": "yes",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "muse-share-nov30-research:32",
+     "source": "muse-share-nov30-research",
+     "label": "La Malquerida (2014)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "La Malquerida",
+     "subtitle": "",
+     "year": "2014",
+     "meta": "",
+     "summary": "Spanish Wikipedia: Acacia's father Alonso dies in a riding accident; Cristina, his widow and Acacia's mother, is left with the mortgaged hacienda, later rebuilt with the laborer Esteban, and they develop a romantic attachment; Acacia is still a child then and is sent to live with Cristina's parents; 10 years later Acacia returns as a young woman. A sourced remarriage-and-pregnancy beat specifically for Cristina was not confirmed on the Wikipedia plot (Wikipedia does not state that she becomes pregnant again). Not invented. Pregnancy outcome: Not stated.",
+     "character": "Cristina (Victoria Ruffo), widow of Alonso and mother of Acacia",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Medium · Spanish Wikipedia is the plot source; remarry-and-pregnant-again beat not confirmed on that plot",
+     "categories": [
+      "widow-divorcee-remarry-pregnant"
+     ],
+     "sources": [
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      },
+      {
+       "label": "Wikipedia (Spanish) — La malquerida (telenovela)",
+       "url": "https://es.wikipedia.org/wiki/La_malquerida_(telenovela)"
+      },
+      {
+       "label": "ViX",
+       "url": "https://vix.com/es-es/detail/video-3002311"
+      }
+     ],
+     "pregnant_end": "not stated",
+     "adult": "yes",
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "muse-share-nov30:23": {
      "title": "La Malquerida",
@@ -645805,6 +645882,42 @@ window.CATALOG = {
      "note": "Imported from the Muse share under an existing main-catalog category. Plot is the Muse-page source text, not invented.",
      "group": "Muse share import 30 Nov 2026 — new titles",
      "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT"
+    },
+    "muse-share-nov30-research:32": {
+     "title": "La Malquerida",
+     "year": "2014",
+     "match_title": "La Malquerida",
+     "match_year": "2014",
+     "categories": [
+      "widow-divorcee-remarry-pregnant"
+     ],
+     "character": "Cristina (Victoria Ruffo), widow of Alonso and mother of Acacia",
+     "summary": "Spanish Wikipedia: Acacia's father Alonso dies in a riding accident; Cristina, his widow and Acacia's mother, is left with the mortgaged hacienda, later rebuilt with the laborer Esteban, and they develop a romantic attachment; Acacia is still a child then and is sent to live with Cristina's parents; 10 years later Acacia returns as a young woman. A sourced remarriage-and-pregnancy beat specifically for Cristina was not confirmed on the Wikipedia plot (Wikipedia does not state that she becomes pregnant again). Not invented. Pregnancy outcome: Not stated.",
+     "confidence_flag": "Medium · Spanish Wikipedia is the plot source; remarry-and-pregnant-again beat not confirmed on that plot",
+     "pregnant_end": "not stated",
+     "adult": "yes",
+     "override_fields": [
+      "summary",
+      "character",
+      "confidence_flag",
+      "pregnant_end"
+     ],
+     "sources": [
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      },
+      {
+       "label": "Wikipedia (Spanish) — La malquerida (telenovela)",
+       "url": "https://es.wikipedia.org/wiki/La_malquerida_(telenovela)"
+      },
+      {
+       "label": "ViX",
+       "url": "https://vix.com/es-es/detail/video-3002311"
+      }
+     ],
+     "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+     "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)"
     }
    }
   },
@@ -646376,12 +646489,12 @@ window.CATALOG = {
    "year": "2018-2019",
    "meta": "TV, soaps & episodes · Muse section: Widowed/divorced woman remarries and gets pregnant again",
    "mechanism": "",
-   "confidence_flag": "Medium · Muse extract plus its cited source URL(s); adulthood treated as adult-cast scripted series/film (not a teen soap). Not a hypnosis title unless the plot says so.",
-   "summary": "Character: Mauli",
-   "character": "",
+   "confidence_flag": "Medium · Wikipedia is the plot source",
+   "summary": "Wikipedia: Mauli, a gynaecologist, is married to Dr. Kunal Malhotra. After Kunal's affair with Nandini, Mauli files for divorce. After they part ways, Mauli finds out she is pregnant; Kunal accuses her of faking the pregnancy, marries Nandini, and they move to London. That child is Mishti (Mauli and Kunal's daughter). Muse's own tag said Mishti was conceived before the divorce and is NOT the qualifying pregnancy. Later Mauli marries Ishaan Khanna and they soon have a son, Ansh. Cast list: Aditi Sharma as Dr. Mauli Srivastav Khanna, Kunal's ex-wife, Ishaan's wife, mother of Mishti and Ansh. The qualifying remarriage-and-new-pregnancy beat is Mauli + Ishaan to Ansh. Pregnancy outcome: they have a son, Ansh (sourced).",
+   "character": "Mauli (Aditi Sharma as Dr. Mauli Srivastav Khanna)",
    "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT",
    "note": "Imported from the Muse share under an existing main-catalog category. Plot is the Muse-page source text, not invented.",
-   "pregnant_end": "not stated",
+   "pregnant_end": "they have a son, Ansh (sourced)",
    "adult": "yes",
    "format": "tv",
    "categories": [
@@ -646399,16 +646512,85 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "muse-share-nov30-research"
    ],
    "source_records": [
-    "muse-share-nov30:27"
+    "muse-share-nov30:27",
+    "muse-share-nov30-research:31"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "muse-share-nov30:27",
+    "source": "muse-share-nov30",
+    "label": "Silsila Badalte Rishton Ka (2018-2019)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Silsila Badalte Rishton Ka",
+    "subtitle": "",
+    "year": "2018-2019",
+    "meta": "TV, soaps & episodes · Muse section: Widowed/divorced woman remarries and gets pregnant again",
+    "summary": "Character: Mauli",
+    "character": "",
+    "note": "Imported from the Muse share under an existing main-catalog category. Plot is the Muse-page source text, not invented.",
+    "mechanism": "",
+    "confidence_flag": "Medium · Muse extract plus its cited source URL(s); adulthood treated as adult-cast scripted series/film (not a teen soap). Not a hypnosis title unless the plot says so.",
+    "categories": [
+     "widow-divorcee-remarry-pregnant"
+    ],
+    "sources": [
+     {
+      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+      "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Silsila_Badalte_Rishton_Ka"
+     }
+    ],
+    "pregnant_end": "not stated",
+    "adult": "yes",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "muse-share-nov30-research:31",
+     "source": "muse-share-nov30-research",
+     "label": "Silsila Badalte Rishton Ka (2018-2019)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Silsila Badalte Rishton Ka",
+     "subtitle": "",
+     "year": "2018-2019",
+     "meta": "",
+     "summary": "Wikipedia: Mauli, a gynaecologist, is married to Dr. Kunal Malhotra. After Kunal's affair with Nandini, Mauli files for divorce. After they part ways, Mauli finds out she is pregnant; Kunal accuses her of faking the pregnancy, marries Nandini, and they move to London. That child is Mishti (Mauli and Kunal's daughter). Muse's own tag said Mishti was conceived before the divorce and is NOT the qualifying pregnancy. Later Mauli marries Ishaan Khanna and they soon have a son, Ansh. Cast list: Aditi Sharma as Dr. Mauli Srivastav Khanna, Kunal's ex-wife, Ishaan's wife, mother of Mishti and Ansh. The qualifying remarriage-and-new-pregnancy beat is Mauli + Ishaan to Ansh. Pregnancy outcome: they have a son, Ansh (sourced).",
+     "character": "Mauli (Aditi Sharma as Dr. Mauli Srivastav Khanna)",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Medium · Wikipedia is the plot source",
+     "categories": [
+      "widow-divorcee-remarry-pregnant"
+     ],
+     "sources": [
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      },
+      {
+       "label": "Wikipedia — Silsila Badalte Rishton Ka",
+       "url": "https://en.wikipedia.org/wiki/Silsila_Badalte_Rishton_Ka"
+      }
+     ],
+     "pregnant_end": "they have a son, Ansh (sourced)",
+     "adult": "yes",
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "muse-share-nov30:27": {
      "title": "Silsila Badalte Rishton Ka",
@@ -646437,6 +646619,38 @@ window.CATALOG = {
      "note": "Imported from the Muse share under an existing main-catalog category. Plot is the Muse-page source text, not invented.",
      "group": "Muse share import 30 Nov 2026 — new titles",
      "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT"
+    },
+    "muse-share-nov30-research:31": {
+     "title": "Silsila Badalte Rishton Ka",
+     "year": "2018-2019",
+     "match_title": "Silsila Badalte Rishton Ka",
+     "match_year": "2018-2019",
+     "categories": [
+      "widow-divorcee-remarry-pregnant"
+     ],
+     "character": "Mauli (Aditi Sharma as Dr. Mauli Srivastav Khanna)",
+     "summary": "Wikipedia: Mauli, a gynaecologist, is married to Dr. Kunal Malhotra. After Kunal's affair with Nandini, Mauli files for divorce. After they part ways, Mauli finds out she is pregnant; Kunal accuses her of faking the pregnancy, marries Nandini, and they move to London. That child is Mishti (Mauli and Kunal's daughter). Muse's own tag said Mishti was conceived before the divorce and is NOT the qualifying pregnancy. Later Mauli marries Ishaan Khanna and they soon have a son, Ansh. Cast list: Aditi Sharma as Dr. Mauli Srivastav Khanna, Kunal's ex-wife, Ishaan's wife, mother of Mishti and Ansh. The qualifying remarriage-and-new-pregnancy beat is Mauli + Ishaan to Ansh. Pregnancy outcome: they have a son, Ansh (sourced).",
+     "confidence_flag": "Medium · Wikipedia is the plot source",
+     "pregnant_end": "they have a son, Ansh (sourced)",
+     "adult": "yes",
+     "override_fields": [
+      "summary",
+      "character",
+      "confidence_flag",
+      "pregnant_end"
+     ],
+     "sources": [
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      },
+      {
+       "label": "Wikipedia — Silsila Badalte Rishton Ka",
+       "url": "https://en.wikipedia.org/wiki/Silsila_Badalte_Rishton_Ka"
+      }
+     ],
+     "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+     "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)"
     }
    }
   },
