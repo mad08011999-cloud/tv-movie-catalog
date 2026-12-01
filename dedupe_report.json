@@ -1617,6 +1617,13 @@
      "subtitle": "",
      "year": "1998–99 / 2019–20",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:2",
+     "title": "Days of Our Lives",
+     "subtitle": "",
+     "year": "1998–99 / 2019–20",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -1943,6 +1950,13 @@
     },
     {
      "rid": "partner-hypnosis-nov19c:2",
+     "title": "被催眠的她",
+     "subtitle": "",
+     "year": "2026",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:14",
      "title": "被催眠的她",
      "subtitle": "",
      "year": "2026",
@@ -3055,6 +3069,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "alias"
+    },
+    {
+     "rid": "muse-share-nov30-research:12",
+     "title": "Binbir Gece (Turkey)",
+     "subtitle": "season 2 finale · Şehrazat / Onur wedding",
+     "year": "2006–2009",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -7665,6 +7686,13 @@
      "subtitle": "",
      "year": "2015–2016",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:3",
+     "title": "Naagin",
+     "subtitle": "season 1 · Guru Maa interrogation recap dated 27 March 2016",
+     "year": "2015–2016",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -7794,6 +7822,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "alias"
+    },
+    {
+     "rid": "muse-share-nov30-research:7",
+     "title": "Malam Minggu Miko",
+     "subtitle": "",
+     "year": "Early 2010s",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -12492,6 +12527,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "alias"
+    },
+    {
+     "rid": "muse-share-nov30-research:13",
+     "title": "The New Dick Van Dyke Show",
+     "subtitle": "",
+     "year": "1973–74",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -13887,6 +13929,13 @@
      "subtitle": "",
      "year": "2003",
      "matched_by": "alias"
+    },
+    {
+     "rid": "muse-share-nov30-research:4",
+     "title": "The Twilight Zone / Twilight Zone: The Movie",
+     "subtitle": "",
+     "year": "1961 / 1983 / 2003",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -15046,6 +15095,13 @@
     },
     {
      "rid": "hypnosis-imdb-list-oct24:5",
+     "title": "Angel",
+     "subtitle": "",
+     "year": "2000",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:1",
      "title": "Angel",
      "subtitle": "",
      "year": "2000",
@@ -21038,6 +21094,13 @@
      "subtitle": "S1E6 “The Princess and the Queen” · Daemon and Laena",
      "year": "2022",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "muse-share-nov30-research:9",
+     "title": "House of the Dragon",
+     "subtitle": "",
+     "year": "2022",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -21839,6 +21902,13 @@
      "subtitle": "",
      "year": "2009",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:8",
+     "title": "Conde Vrolok",
+     "subtitle": "",
+     "year": "2009–10",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -22266,6 +22336,13 @@
      "subtitle": "",
      "year": "2019 / 2024",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:10",
+     "title": "Anak Perjanjian Syaitan",
+     "subtitle": "",
+     "year": "2019 / 2024",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -22544,6 +22621,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "alias"
+    },
+    {
+     "rid": "muse-share-nov30-research:11",
+     "title": "GESTACIÓN",
+     "subtitle": "",
+     "year": "Year unverified",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -32101,6 +32185,13 @@
     },
     {
      "rid": "muse-share-nov30:312",
+     "title": "Fright",
+     "subtitle": "",
+     "year": "1956",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:24",
      "title": "Fright",
      "subtitle": "",
      "year": "1956",
@@ -50856,6 +50947,13 @@
      "subtitle": "",
      "year": "1958",
      "matched_by": "same title+year"
+    },
+    {
+     "rid": "muse-share-nov30-research:21",
+     "title": "Murder Me Twice",
+     "subtitle": "Alfred Hitchcock Presents · “Murder Me Twice” · S04E09",
+     "year": "1958",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -50875,6 +50973,13 @@
      "title": "Take Her by Surprise",
      "subtitle": "",
      "year": "",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:15",
+     "title": "Take Her by Surprise",
+     "subtitle": "",
+     "year": "1967",
      "matched_by": "match_title"
     }
    ]
@@ -50915,6 +51020,13 @@
      "title": "Delusions of Murder",
      "subtitle": "",
      "year": "",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:22",
+     "title": "Delusions of Murder",
+     "subtitle": "Diagnosis: Murder · S04E19 · 27 February 1997",
+     "year": "1997",
      "matched_by": "match_title"
     }
    ]
@@ -51176,6 +51288,13 @@
      "subtitle": "",
      "year": "2015",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:16",
+     "title": "Cinderella",
+     "subtitle": "",
+     "year": "2015",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -51223,6 +51342,13 @@
      "subtitle": "",
      "year": "1971",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:23",
+     "title": "Metamorphosis",
+     "subtitle": "The Interns · S01E17 “Metamorphosis” · aired 5 February 1971",
+     "year": "1971",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -51239,6 +51365,13 @@
     },
     {
      "rid": "muse-share-nov30:442",
+     "title": "A Grande Família — excluded",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:26",
      "title": "A Grande Família — excluded",
      "subtitle": "",
      "year": "",
@@ -56100,6 +56233,13 @@
      "subtitle": "",
      "year": "2002",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-share-nov30-research:6",
+     "title": "Close Your Eyes (Hypnotic)",
+     "subtitle": "also released as Doctor Sleep and Hypnotic · Nick Willing · Goran Višnjić",
+     "year": "2002",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -56692,6 +56832,26 @@
    ]
   },
   {
+   "kept_id": 3895,
+   "kept": "Hipnos (2004)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "hypnosis-bestsimilar-nov5:179",
+     "title": "Hipnos",
+     "subtitle": "",
+     "year": "2004"
+    },
+    {
+     "rid": "muse-share-nov30-research:5",
+     "title": "Hipnos",
+     "subtitle": "",
+     "year": "2004",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
    "kept_id": 3922,
    "kept": "追凶之瞒天过海 (2026)",
    "scope": "cross-source",
@@ -56847,6 +57007,106 @@
      "title": "You Are My Sunshine",
      "subtitle": "",
      "year": "2015",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 4267,
+   "kept": "Kızılcık Şerbeti (One Love) (2022-)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "muse-share-nov30:21",
+     "title": "Kızılcık Şerbeti (One Love)",
+     "subtitle": "",
+     "year": "2022-"
+    },
+    {
+     "rid": "muse-share-nov30-research:25",
+     "title": "Kızılcık Şerbeti (One Love)",
+     "subtitle": "",
+     "year": "2022-",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 4268,
+   "kept": "Kumkuma Puvvu (2016-2024)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "muse-share-nov30:22",
+     "title": "Kumkuma Puvvu",
+     "subtitle": "",
+     "year": "2016-2024"
+    },
+    {
+     "rid": "muse-share-nov30-research:20",
+     "title": "Kumkuma Puvvu",
+     "subtitle": "",
+     "year": "2016-2024",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 4270,
+   "kept": "Love (ft. Marriage and Divorce) Season 3 (2022 (S3))",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "muse-share-nov30:24",
+     "title": "Love (ft. Marriage and Divorce) Season 3",
+     "subtitle": "",
+     "year": "2022 (S3)"
+    },
+    {
+     "rid": "muse-share-nov30-research:17",
+     "title": "Love (ft. Marriage and Divorce) Season 3",
+     "subtitle": "Season 3, Episode 16 (finale) · Lee Si-eun / Seo Ban",
+     "year": "2022 (S3)",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 4271,
+   "kept": "Mundo de Fieras (2006-2007)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "muse-share-nov30:25",
+     "title": "Mundo de Fieras",
+     "subtitle": "",
+     "year": "2006-2007"
+    },
+    {
+     "rid": "muse-share-nov30-research:18",
+     "title": "Mundo de Fieras",
+     "subtitle": "",
+     "year": "2006-2007",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 4272,
+   "kept": "Oohalu Gusagusalade (2021-2024)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "muse-share-nov30:26",
+     "title": "Oohalu Gusagusalade",
+     "subtitle": "",
+     "year": "2021-2024"
+    },
+    {
+     "rid": "muse-share-nov30-research:19",
+     "title": "Oohalu Gusagusalade",
+     "subtitle": "",
+     "year": "2021-2024",
      "matched_by": "match_title"
     }
    ]
@@ -60451,12 +60711,13 @@
   "weekly-nov30": 2,
   "deep-refresh-nov30": 3,
   "deep-refresh-nov30b": 2,
-  "muse-share-nov30": 726
+  "muse-share-nov30": 726,
+  "muse-share-nov30-research": 30
  },
- "entry_count_after_dedupe": 3794,
+ "entry_count_after_dedupe": 3798,
  "within_source_groups": 4,
- "cross_source_groups": 2072,
+ "cross_source_groups": 2078,
  "index_only_records": 2,
- "local_only_records": 1677,
+ "local_only_records": 1681,
  "deleted_count": 365
 }

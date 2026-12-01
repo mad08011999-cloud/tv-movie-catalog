@@ -1,0 +1,1024 @@
+{
+  "id": "muse-share-nov30-research",
+  "label": "Muse.ai ig6qlxqxoxvcxla share research follow-up (30 Nov 2026): fill missing plots/episodes, merge former holds, add sourced new titles",
+  "group_title": "Muse catalog share research follow-up 30 Nov 2026",
+  "description": "Follow-up research for the 30 Nov 2026 Muse share import. Former holds that already exist on main are merged into those IDs (no second card). Thin or empty summaries are filled only with sourced text (override_fields used when replacing Character-only or To Add text). New titles are added only when a qualifying beat is sourced, adults-only rules pass, and an existing category key fits. IDs are not shifted.",
+  "category_labels": {},
+  "records": [
+    {
+      "title": "Angel",
+      "year": "2000",
+      "match_title": "Angel",
+      "match_year": "2000",
+      "categories": [
+        "pregnant-child"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Angel season 1",
+          "url": "https://en.wikipedia.org/wiki/Angel_season_1"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Days of Our Lives",
+      "year": "1998–99 / 2019–20",
+      "match_title": "Days of Our Lives",
+      "match_year": "1998–99 / 2019–20",
+      "categories": [
+        "cheat-control",
+        "royal-hypnosis"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Naagin",
+      "year": "2015–2016",
+      "match_title": "Naagin",
+      "match_year": "2015–2016",
+      "categories": [
+        "other-control",
+        "india-control"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "SerialGossip — Shesha-Shivanya hypnotize Guruma (27 Mar 2016)",
+          "url": "https://www.serialgossip.com/spoiler-4333-a"
+        },
+        {
+          "label": "BollywoodLife — Shivanya and Shesha capture Guru Maa",
+          "url": "https://www.bollywoodlife.com/news-gossip/naagin-episode-review-shivanya-and-shesha-kill-mayuri-and-capture-guru-maa/"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "season 1 · Guru Maa interrogation recap dated 27 March 2016",
+      "override_fields": [
+        "subtitle"
+      ]
+    },
+    {
+      "title": "The Twilight Zone / Twilight Zone: The Movie",
+      "year": "1961 / 1983 / 2003",
+      "match_title": "The Twilight Zone / Twilight Zone: The Movie",
+      "match_year": "1961 / 1983 / 2003",
+      "categories": [
+        "child-controller"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — It's Still a Good Life",
+          "url": "https://en.wikipedia.org/wiki/It%27s_Still_a_Good_Life"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Hipnos",
+      "year": "2004",
+      "match_title": "Hipnos",
+      "match_year": "2004",
+      "categories": [
+        "medical",
+        "other-control"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Hypnos (film)",
+          "url": "https://en.wikipedia.org/wiki/Hypnos_(film)"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "summary": "Wikipedia: Hypnos (Spanish title Hipnos; 2004, directed by David Carreras) is set in a hi-tech psychiatric institution and follows Beatriz Vargas, a young psychiatrist specialised in hypnosis, who tries to help a traumatised girl. BestSimilar also describes Dr Sánchez Blanch as operating a psychiatric hospital and specializing in hypnotizing emotionally disturbed patients. These descriptions are of the same 2004 Spanish film (also listed as Hypnos). The traumatised girl’s age is not confirmed as adult in the Wikipedia plot; this merge does not create a child-controller intimacy card.",
+      "confidence_flag": "High that this is the 2004 Spanish film Hypnos/Hipnos with therapist hypnosis; medium on the girl’s adulthood (not stated as adult).",
+      "override_fields": [
+        "summary",
+        "confidence_flag"
+      ],
+      "adult": "unconfirmed for the girl patient; psychiatrist Beatriz Vargas is an adult"
+    },
+    {
+      "title": "Close Your Eyes (Hypnotic)",
+      "year": "2002",
+      "match_title": "Close Your Eyes (Hypnotic)",
+      "match_year": "2002",
+      "categories": [
+        "forced-obedience",
+        "medical"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Doctor Sleep (2002 film)",
+          "url": "https://en.wikipedia.org/wiki/Doctor_Sleep_(2002_film)"
+        },
+        {
+          "label": "Encyclopedia.com — Close Your Eyes / Hypnotic / Dr. Sleep (2002)",
+          "url": "https://www.encyclopedia.com/arts/culture-magazines/close-your-eyes"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "also released as Doctor Sleep and Hypnotic · Nick Willing · Goran Višnjić",
+      "summary": "The 2002 British thriller Doctor Sleep, also released as Close Your Eyes and Hypnotic (directed by Nick Willing, starring Goran Višnjić), follows hypnotherapist Michael Strother. Wikipedia: while treating a policewoman for smoking he has a telepathic vision of a young girl who escaped a ritualistic serial killer and has become mute; Strother is called upon to unlock the secrets she holds. Encyclopedia.com states he hypnotizes the now-mute Heather to find answers, against the wishes of his pregnant wife. The adult subject of the smoking-treatment hypnosis is Detective Janet Losey (Shirley Henderson). Heather is a child victim; this merge does not create a child-controller intimacy card.",
+      "confidence_flag": "High · Wikipedia and Encyclopedia.com confirm the aliases and hypnosis; Heather is a child (flagged, not a new intimacy card).",
+      "override_fields": [
+        "summary",
+        "subtitle",
+        "confidence_flag"
+      ]
+    },
+    {
+      "title": "Malam Minggu Miko",
+      "year": "Early 2010s",
+      "match_title": "Malam Minggu Miko",
+      "match_year": "Early 2010s",
+      "categories": [
+        "other-control"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "YouTube — Malam Minggu Miko: Hipnotis Vania",
+          "url": "https://www.youtube.com/watch?v=Y9TpmrIHJS4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Conde Vrolok",
+      "year": "2009–10",
+      "match_title": "Conde Vrolok",
+      "match_year": "2009–10",
+      "categories": [
+        "partner-control",
+        "pregnant-variants"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "House of the Dragon",
+      "year": "2022",
+      "match_title": "House of the Dragon",
+      "match_year": "2022",
+      "categories": [
+        "another-man",
+        "mom-pregnancy"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — House of the Dragon season 1",
+          "url": "https://en.wikipedia.org/wiki/House_of_the_Dragon_season_1"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Anak Perjanjian Syaitan",
+      "year": "2019 / 2024",
+      "match_title": "Anak Perjanjian Syaitan",
+      "match_year": "2019 / 2024",
+      "categories": [
+        "devil-deal-pregnancy"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "GESTACIÓN",
+      "year": "Year unverified",
+      "match_title": "GESTACIÓN",
+      "match_year": "Year unverified",
+      "categories": [
+        "devil-deal-pregnancy"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Binbir Gece (Turkey)",
+      "year": "2006–2009",
+      "match_title": "Binbir Gece (Turkey)",
+      "match_year": "",
+      "categories": [
+        "family"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia (Spanish) — Las mil y una noches (serie de televisión)",
+          "url": "https://es.wikipedia.org/wiki/Las_mil_y_una_noches_(serie_de_televisi%C3%B3n)"
+        },
+        {
+          "label": "Hürriyet — Türkiye 'Binbir Gece'yi izledi (season-finale report)",
+          "url": "https://www.hurriyet.com.tr/gundem/turkiye-binbir-geceyi-izledi-9093613"
+        },
+        {
+          "label": "Wikipedia (English) — Binbir Gece",
+          "url": "https://en.wikipedia.org/wiki/Binbir_Gece"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "season 2 finale · Şehrazat / Onur wedding",
+      "summary": "Şehrazat Evliyaoğlu is a widow and single mother of Kaan. Spanish Wikipedia states that she becomes pregnant by Onur Aksal and they decide to marry; on the wedding day Eda Akinay poisons her, she collapses during the celebration, and she loses the baby. Hürriyet’s report on the season finale likewise describes the wedding of pregnant Şehrazat and her collapsing and bleeding after Eda’s plot. English Wikipedia confirms she is a widowed architect and mother of Kaan who later becomes involved with her boss Onur.",
+      "confidence_flag": "High · Spanish Wikipedia and Hürriyet independently describe the wedding-day collapse of pregnant Şehrazat; miscarriage is stated by Spanish Wikipedia.",
+      "pregnant_end": "miscarriage",
+      "override_fields": [
+        "summary",
+        "year",
+        "subtitle",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "The New Dick Van Dyke Show",
+      "year": "1973–74",
+      "match_title": "The New Dick Van Dyke Show",
+      "match_year": "1973–74",
+      "categories": [
+        "walkin"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — The New Dick Van Dyke Show",
+          "url": "https://en.wikipedia.org/wiki/The_New_Dick_Van_Dyke_Show"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "被催眠的她",
+      "year": "2026",
+      "match_title": "被催眠的她",
+      "match_year": "2026",
+      "categories": [
+        "wife",
+        "remarried-wife-control"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — merge into existing IDs",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (merge into existing IDs; no new ID)"
+    },
+    {
+      "title": "Take Her by Surprise",
+      "year": "1967",
+      "match_title": "Take Her by Surprise",
+      "match_year": "",
+      "categories": [
+        "partner-commissioned"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "FilmAffinity — Take Her by Surprise (1967)",
+          "url": "https://www.filmaffinity.com/en/film819036.html"
+        },
+        {
+          "label": "Letterboxd — Take Her by Surprise (1967)",
+          "url": "https://letterboxd.com/film/take-her-by-surprise/"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "format": "movie",
+      "meta": "Canadian crime thriller · 1967 · directed by John Gaisford and Rudi Dorn",
+      "character": "Margaret Dorland (Joan Armstrong), adult wife of gangster Walter Dorland; hypnotist Korba (Peter Adamson); programmed attacker Miklos (Noel Bennett / Beckett)",
+      "summary": "A gangster, Walter Dorland, decides to murder his wife Margaret, who (per Letterboxd) has threatened to reveal his drug dealing. FilmAffinity and Letterboxd both state that he hires a hypnotist to program a psychopathic sex offender to kill her at a remote Canadian cabin where she is vacationing alone. After the attack fails and the programmed killer dies, Margaret shoots Walter with the attacker’s gun.",
+      "mechanism": "Third-party hypnotist hired by the husband to program a killer",
+      "confidence_flag": "High · FilmAffinity and Letterboxd independently describe the hired-hypnotist murder plot",
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "year",
+        "meta",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "Cinderella",
+      "year": "2015",
+      "match_title": "Cinderella",
+      "match_year": "2015",
+      "categories": [
+        "fantasy"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Cinderella (2015 American film)",
+          "url": "https://en.wikipedia.org/wiki/Cinderella_(2015_American_film)"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "summary": "Kenneth Branagh’s 2015 live-action Cinderella: after Ella’s stepfamily rips her dress and leaves her behind, she meets her fairy godmother, who magically transforms a pumpkin into a carriage, mice into horses, lizards into footmen and a goose into a coachman, and bestows a blue ball gown and glass slippers. Wikipedia states that after a final spell to prevent the stepfamily from recognizing her, the Fairy Godmother warns that the magic will end at the last stroke of midnight. Ella (Lily James) is a marriageable adult.",
+      "confidence_flag": "High · Wikipedia plot of the fairy-godmother enchantment",
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "confidence_flag"
+      ]
+    },
+    {
+      "title": "Love (ft. Marriage and Divorce) Season 3",
+      "year": "2022 (S3)",
+      "match_title": "Love (ft. Marriage and Divorce) Season 3",
+      "match_year": "2022 (S3)",
+      "categories": [
+        "widow-divorcee-remarry-pregnant"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Ready Steady Cut — Season 3 Episode 16 finale recap",
+          "url": "https://readysteadycut.com/2022/05/01/recap-love-ft-marriage-and-divorce-season-3-episode-16-finale-ending-netflix-k-drama-series/"
+        },
+        {
+          "label": "The Review Geek — Season 3 ending explained",
+          "url": "https://www.thereviewgeek.com/lovemarriagedivorce-s3endingexplained/"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "Season 3, Episode 16 (finale) · Lee Si-eun / Seo Ban",
+      "character": "Lee Si-eun",
+      "summary": "In the season 3 finale (episode 16), Lee Si-eun tells Seo Ban she is five weeks pregnant and is worried about a miscarriage; they share the news with his father, who is already attending to another pregnancy in the household (Pi-young). Ready Steady Cut and The Review Geek both recap this beat. A birth or loss is not confirmed in the finale (Not stated). The two finale recaps show Si-eun as Seo Ban’s partner and planning to move with him; a wedding/remarriage ceremony was not located in those recaps (loose fit to widow-divorcee-remarry-pregnant: pregnancy with a new partner is sourced; a ceremony is not).",
+      "confidence_flag": "High for the five-week pregnancy reveal in S3E16 (two recaps); loose fit on ‘remarry’ because a wedding was not in the finale recaps",
+      "pregnant_end": "not stated",
+      "override_fields": [
+        "summary",
+        "subtitle",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "Mundo de Fieras",
+      "year": "2006-2007",
+      "match_title": "Mundo de Fieras",
+      "match_year": "2006-2007",
+      "categories": [
+        "widow-divorcee-remarry-pregnant"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia (English) — Mundo de fieras (Mexican TV series)",
+          "url": "https://en.wikipedia.org/wiki/Mundo_de_fieras_(Mexican_TV_series)"
+        },
+        {
+          "label": "Wikipedia (Spanish) — Mundo de fieras (telenovela de 2006)",
+          "url": "https://es.wikipedia.org/wiki/Mundo_de_fieras_(telenovela_de_2006)"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "character": "Joselyn Rivas del Castillo (Edith González)",
+      "summary": "English Wikipedia: Gabriel, a widower, remarried ‘the hysterical Joselyn’; an accident makes Joselyn miscarry and causes disability to Luisito, her son with Gabriel; Joselyn has a daughter, Karen, from her first marriage. Spanish Wikipedia likewise calls Joselyn a hysterical widow in a second marriage to Gabriel, and states that an accident causes her to suffer a miscarriage (aborto) and leaves Luisito disabled.",
+      "confidence_flag": "High · English and Spanish Wikipedia independently describe Joselyn as previously married, remarried to Gabriel, then miscarrying",
+      "pregnant_end": "miscarriage (accident pregnancy stated); she also has son Luisito with Gabriel",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "Oohalu Gusagusalade",
+      "year": "2021-2024",
+      "match_title": "Oohalu Gusagusalade",
+      "match_year": "2021-2024",
+      "categories": [
+        "widow-divorcee-remarry-pregnant"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Oohalu Gusagusalade (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Oohalu_Gusagusalade_(TV_series)"
+        },
+        {
+          "label": "ZEE5 — Vasundhara's family learns about her pregnancy",
+          "url": "https://www.zee5.com/tv-shows/details/oohalu-gusagusalade/0-6-3306/vasundharas-family-learns-about-her-pregnancy/0-1-6z5223435"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "character": "Vasundhara 'Vasu'",
+      "summary": "Wikipedia: this Zee Telugu remake of Punar Vivaah – Zindagi Milegi Dobara stars a divorced mother, Vasundhara, and a widower, Abhiram, whose families encourage both to remarry, leading to their marriage. A ZEE5 episode page is titled “Vasundhara's family learns about her pregnancy.” The pregnancy outcome is not stated on the pages retrieved (Not stated).",
+      "confidence_flag": "Medium-high · Wikipedia confirms the divorcee remarriage; pregnancy is taken from a ZEE5 episode title (streaming page), not a full plot recap",
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "Kumkuma Puvvu",
+      "year": "2016-2024",
+      "match_title": "Kumkuma Puvvu",
+      "match_year": "2016-2024",
+      "categories": [
+        "widow-divorcee-remarry-pregnant"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Kumkuma Puvvu",
+          "url": "https://en.wikipedia.org/wiki/Kumkuma_Puvvu"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "character": "Amrutha",
+      "summary": "Wikipedia plot: after Rudra is murdered, Amrutha becomes a widow and finds she is pregnant; she gives birth to daughter Anjali. She later remarries Arun. Wikipedia then states that Amrutha gets pregnant again and that Arun suspects the baby may not be his; the cast list identifies Rahul and Vaishnavi as Amrutha and Arun’s son and daughter. Pregnancy outcome of the second marriage: children with Arun are stated.",
+      "confidence_flag": "Medium · Wikipedia is the sole narrative source retrieved for the post-remarriage pregnancy (single-source flag)",
+      "pregnant_end": "children with second husband Arun stated (Rahul, Vaishnavi)",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "Murder Me Twice",
+      "year": "1958",
+      "match_title": "Murder Me Twice",
+      "match_year": "1958",
+      "categories": [
+        "forced-obedience",
+        "adult-hypnosis"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Peacock: Alfred Hitchcock Presents S4E9 Murder Me Twice",
+          "url": "https://www.peacocktv.com/watch-online/tv/alfred-hitchcock-presents/6231083507338548112/seasons/4/episodes/murder-me-twice-episode-9/50786e0c-6cd5-31e4-89e7-dee4eaa4b16d"
+        },
+        {
+          "label": "TheTVDB — Alfred Hitchcock Presents",
+          "url": "https://thetvdb.com/series/alfred-hitchcock-presents/allseasons/official"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "Alfred Hitchcock Presents · “Murder Me Twice” · S04E09",
+      "summary": "This stub is the same 1958 Alfred Hitchcock Presents episode already cataloged as #608. Amateur hypnotist Miles Farnham puts Lucy Pryor into a trance during a séance; under hypnosis she stabs her husband with total amnesia and, when hypnotized again in court, kills Farnham. The episode frames the acts as past-life regression or possession, and Lucy initially volunteers for the trance. Existing ID #2280 is kept (no merge-rule absorb, so IDs do not shift).",
+      "confidence_flag": "High · same episode as #608; plot taken from the already-sourced #608 card plus Peacock/TheTVDB listings",
+      "override_fields": [
+        "summary",
+        "subtitle",
+        "confidence_flag"
+      ]
+    },
+    {
+      "title": "Delusions of Murder",
+      "year": "1997",
+      "match_title": "Delusions of Murder",
+      "match_year": "",
+      "categories": [
+        "therapist-wife"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "IMDb — Diagnosis: Murder S04E19 Delusions of Murder",
+          "url": "https://www.imdb.com/title/tt0559177/"
+        },
+        {
+          "label": "Wikipedia — Diagnosis: Murder season 4",
+          "url": "https://en.wikipedia.org/wiki/Diagnosis:_Murder_season_4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "Diagnosis: Murder · S04E19 · 27 February 1997",
+      "summary": "This stub is the same episode already cataloged as #1132 Diagnosis: Murder S04E19 “Delusions of Murder.” Psychiatrist Dr. Gavin Reed hypnotizes female patients in order to rape them, kills his estranged wife Claire, and uses hypnosis to frame patient Barbara Bennings. Existing ID #2284 is kept (no absorb), so IDs do not shift.",
+      "confidence_flag": "High · same work as #1132; IMDb and Wikipedia season 4",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "year",
+        "subtitle",
+        "confidence_flag"
+      ]
+    },
+    {
+      "title": "Metamorphosis",
+      "year": "1971",
+      "match_title": "Metamorphosis",
+      "match_year": "1971",
+      "categories": [
+        "index-37"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "TheTVDB — The Interns, S01E17 Metamorphosis",
+          "url": "https://www.thetvdb.com/series/the-interns/episodes/5801"
+        },
+        {
+          "label": "RewindClan — The Interns S1E17 Metamorphosis",
+          "url": "https://rewindclan.com/show/the-interns-1970/s1e17"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "subtitle": "The Interns · S01E17 “Metamorphosis” · aired 5 February 1971",
+      "character": "Jeanne Eldridge / Jenny (Lois Nettleton), an adult librarian",
+      "summary": "Identified as The Interns, season 1 episode 17 “Metamorphosis,” aired 5 February 1971. Episode guides state that Lois Nettleton plays librarian Jeanne Eldridge, who has a second personality, Jenny, and that Jeanne claims to be a virgin despite tests confirming she is pregnant. No independent source retrieved in this pass confirmed hypnosis or external mind-control of the pregnant woman (the Muse section was “Pregnant woman hypnotized / mind-controlled”). Left as a sourced pregnancy / second-personality plot with that gap flagged.",
+      "confidence_flag": "Medium · episode identity and pregnancy/DID beat sourced; hypnosis or external mind-control not confirmed",
+      "pregnant_end": "pregnant (tests confirm); outcome not stated",
+      "adult": "yes",
+      "override_fields": [
+        "summary",
+        "subtitle",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "Fright",
+      "year": "1956",
+      "match_title": "Fright",
+      "match_year": "1956",
+      "categories": [
+        "other-control",
+        "royal-hypnosis",
+        "medical"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Mental Block wiki — Fright (1956)",
+          "url": "https://mentalblock.miraheze.org/wiki/Fright_%281956%29"
+        },
+        {
+          "label": "AFI Catalog — Spell of the Hypnotist / Fright",
+          "url": "https://catalog.afi.com/Film/52010-SPELL-OFTHEHYPNOTIST"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "summary": "1956 film also listed by AFI as Spell of the Hypnotist. Mental Block and the catalog’s existing scene notes (from those sources) state that a woman is placed in a trance in which she believes she is a princess from ancient times, and that while mesmerized she believes she sees a beautiful starry sky.",
+      "confidence_flag": "Medium · AFI listing plus Mental Block scene notes; not a full independent plot synopsis",
+      "override_fields": [
+        "summary",
+        "confidence_flag"
+      ]
+    },
+    {
+      "title": "Kızılcık Şerbeti (One Love)",
+      "year": "2022-",
+      "match_title": "Kızılcık Şerbeti (One Love)",
+      "match_year": "2022-",
+      "categories": [
+        "widow-divorcee-remarry-pregnant"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Kızılcık Şerbeti",
+          "url": "https://en.wikipedia.org/wiki/K%C4%B1z%C4%B1lc%C4%B1k_%C5%9Eerbeti"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "character": "Kıvılcım",
+      "summary": "Wikipedia describes Kızılcık Şerbeti as a Turkish drama (premiered 28 October 2022) about two families joined through the marriage of Doğa and Fatih. A sourced remarriage-and-pregnancy beat specifically for Kıvılcım was not confirmed in this pass (Wikipedia’s introduction does not state it). Not invented. Pregnancy outcome: Not stated.",
+      "confidence_flag": "Low · character is named on the Muse card; qualifying widow/divorcee-remarry-pregnant beat for Kıvılcım not confirmed",
+      "pregnant_end": "not stated",
+      "override_fields": [
+        "summary",
+        "character",
+        "confidence_flag",
+        "pregnant_end"
+      ]
+    },
+    {
+      "title": "A Grande Família — excluded",
+      "year": "",
+      "match_title": "A Grande Família — excluded",
+      "match_year": "",
+      "categories": [
+        "pregnant-walkin"
+      ],
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        }
+      ],
+      "group": "Muse share research 30 Nov 2026 — fill missing plots / episodes",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT (fill missing fields on an existing ID)",
+      "note": "Muse listed this title as ‘excluded’ under Pregnant mother + child walk-in. No independent walk-in plot was sourced in this pass. The existing stub is not restored as a new qualifying card and is not treated as a Deleted/exclusions.json restore onto main.",
+      "confidence_flag": "Partial / exclusion · Muse itself marked the title excluded; plot still unconfirmed",
+      "override_fields": [
+        "note",
+        "confidence_flag"
+      ]
+    },
+    {
+      "title": "Sybil",
+      "year": "2008",
+      "standalone": true,
+      "format": "tv-movie",
+      "meta": "American made-for-television drama · filmed 2007 · US CBS broadcast 7 June 2008 · directed by Joseph Sargent · written by John Pielmeier · distinct from the 1976 mini-series already cataloged as #392",
+      "character": "Sybil Dorsett (Tammy Blanchard), an adult Columbia University art student and later student teacher; hypnotist is psychiatrist Dr. Cornelia Wilbur (Jessica Lange)",
+      "summary": "Wikipedia: although Dr. Wilbur had promised never to hypnotize Sybil, later in the treatment she takes her adult patient to her home by a lake and hypnotizes her so that all 16 personalities become the same age as Sybil and just aspects of her. Variety’s review likewise states that Wilbur eventually hypnotizes Sybil, seeking to bring the discordant personalities into harmony. This is the 2007/2008 remake, not a duplicate of the 1976 film.",
+      "mechanism": "Clinical hypnosis during psychotherapy",
+      "categories": [
+        "medical"
+      ],
+      "fit": "core",
+      "confidence_flag": "High · Wikipedia plot and Variety review independently state the hypnosis of the adult patient",
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Sybil (2007 film)",
+          "url": "https://en.wikipedia.org/wiki/Sybil_(2007_film)"
+        },
+        {
+          "label": "Variety — Sybil review (30 May 2008)",
+          "url": "https://variety.com/2008/scene/markets-festivals/sybil-1200522023/"
+        }
+      ],
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "group": "Muse share research 30 Nov 2026 — new titles",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT"
+    },
+    {
+      "title": "Take Off",
+      "year": "2017",
+      "format": "movie",
+      "meta": "Indian Malayalam-language survival thriller · directed by Mahesh Narayanan · released 24 March 2017 (India) · starring Parvathy Thiruvothu as Sameera",
+      "character": "Sameera (Parvathy Thiruvothu), an adult nurse; divorced from Faizal, mother of Ibrahim, later married to Shaheed",
+      "summary": "Wikipedia: Sameera, a Kerala nurse, divorces Faizal after a dispute over her going to work in Iraq and leaves their son Ibrahim in Faizal’s care. She later marries colleague Shaheed before the group of nurses moves to Tikrit. In Iraq she becomes pregnant and tries to hide this from Ibrahim when he visits. This is the 2017 Malayalam feature, not the 1968 adult film Take Off Your Clothes, Doll.",
+      "categories": [
+        "widow-divorcee-remarry-pregnant"
+      ],
+      "fit": "core",
+      "confidence_flag": "Medium-high · Wikipedia supplies the divorce, remarriage and pregnancy; IMDb confirms the 2017 feature listing (plot beat is single-narrative-source)",
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Wikipedia — Take Off (2017 film)",
+          "url": "https://en.wikipedia.org/wiki/Take_Off_(2017_film)"
+        },
+        {
+          "label": "IMDb — Take Off (2017)",
+          "url": "https://www.imdb.com/title/tt6315524/"
+        }
+      ],
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "group": "Muse share research 30 Nov 2026 — new titles",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT"
+    },
+    {
+      "title": "Beyond Belief: Fact or Fiction",
+      "year": "2002",
+      "format": "tv",
+      "meta": "US anthology series · season 4, episode 4 segment “Who Was I” (2002) · also billed with segments Second Sight, The Fine Line, The Wrong Turn, and You Are Next",
+      "subtitle": "“Who Was I” · S04E04",
+      "character": "Ted Reed (adult husband with claustrophobia); hypnotist Dr. Hainer; Ted’s wife takes him to the hypnotist but is never entranced",
+      "summary": "A wife takes her husband Ted Reed to a hypnotist, Dr. Hainer, for his claustrophobia; he is hypnotized and she is never entranced (switched-target / partner-taken-to-a-hypnotist). Under hypnosis Ted describes a farmhouse childhood and identifies himself as “Stuart Metcalf,” a name he had not known. Afterwards he recognizes a building from compulsive sketches, digs beneath it, and finds Stuart Metcalf’s remains; records say Stuart disappeared the day before Ted was born, and Ted’s claustrophobia disappears. Plot details of the session and discovery are taken from the episode script listing; TMDB lists the segment in season 4, episode 4.",
+      "mechanism": "Clinical-style hypnosis of the husband; wife is not hypnotized",
+      "categories": [
+        "index-48"
+      ],
+      "fit": "core",
+      "confidence_flag": "Medium-high · TMDB confirms the 2002 S4E4 segment listing; the hypnosis plot is from a script/transcript page (not a second independent prose synopsis)",
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "Springfield! Springfield! — Beyond Belief S04E04 episode script",
+          "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e04&tv-show=beyond-belief-fact-or-fiction-1997"
+        },
+        {
+          "label": "TMDB — Beyond Belief: Fact or Fiction season 4",
+          "url": "https://www.themoviedb.org/tv/12323-beyond-belief-fact-or-fiction/season/4"
+        }
+      ],
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "group": "Muse share research 30 Nov 2026 — new titles",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT"
+    },
+    {
+      "title": "Plus belle la vie, encore plus belle",
+      "year": "2024–",
+      "format": "tv",
+      "meta": "French daily series (TF1 revival/continuation of Plus belle la vie) · episode 478 aired 4 December 2025 · distinct from the 2008 Plus belle la vie hypnosis card #761",
+      "subtitle": "Episode 478 · 4 December 2025 · Ariane / Djawad ultrasound",
+      "character": "Ariane (adult), partner Djawad; they already have a child, Zoé",
+      "summary": "A Plus belle la vie fan-site spoiler for episode 478 (4 December 2025) states that at the obstetrician the doctor performs an ultrasound and tells Ariane and Djawad that everything is normal, but that at Ariane’s age it is a high-risk pregnancy (grossesse à risque). They ask to know the baby’s sex; the doctor says it is still a little early but will try to look. Single-source flag: only plusbellelavie.org was retrieved for this beat (it points to a TF1+ video that was not independently transcribed).",
+      "categories": [
+        "index-58",
+        "index-56"
+      ],
+      "fit": "core",
+      "confidence_flag": "Low-medium · single fan-site source for the 4 Dec 2025 ultrasound / high-risk / gender-ask beat",
+      "sources": [
+        {
+          "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
+          "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+        },
+        {
+          "label": "plusbellelavie.org — spoiler, episode 478 of 4 December 2025 (streaming mention: TF1+)",
+          "url": "https://www.plusbellelavie.org/2025/12/01/plus-belle-la-vie-spoiler-garcon-ou-fille-pour-ariane-et-djawad-video-episode-du-4-decembre/"
+        }
+      ],
+      "pregnant_end": "not stated",
+      "adult": "yes",
+      "group": "Muse share research 30 Nov 2026 — new titles",
+      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT"
+    }
+  ],
+  "dropped": [
+    {
+      "title": "Magiranger the Movie: Bride of Infershia",
+      "year": "2005",
+      "reason": "Already on Deleted as #12 (psychological manipulation / ring, no hypnosis). Not re-added."
+    },
+    {
+      "title": "Shameless (US) S6E4 Going Once, Going Twice",
+      "year": "2016",
+      "reason": "Held: Muse and recaps describe Frank escorting pregnant teenage Debbie to an ultrasound. Teen pregnancy is not added."
+    },
+    {
+      "title": "Unexpected",
+      "year": "2015",
+      "reason": "Held: Wikipedia states high-school student Jasmine is also unexpectedly pregnant alongside adult teacher Samantha Abbott (Cobie Smulders). Teen pregnancy is not added, even though the Muse ultrasound note is about Smulders."
+    },
+    {
+      "title": "The Doctors — Althea Davis / Dr Raymond Geller eps 1.1704, 1.1708, 1.1709",
+      "year": "1969",
+      "reason": "Held: IMDb episode pages (tt4807590, tt4820848, tt4824428) could not be retrieved (HTTP 202 empty; WebFetch timeout; Wayback empty). It's Only the Soaps June 1969 recap covers Althea’s post-surgery amnesia and Dr Geller advising she recover memories naturally, and does not mention hypnosis. Two independent sources confirming a hypnosis session were not obtained."
+    },
+    {
+      "title": "Al-Dabab (The Fog)",
+      "year": "1977",
+      "reason": "Held: Muse gives an unnamed widowed character, IMDb tt21249564 and a YouTube link; year marked less strongly sourced. IMDb page could not be retrieved (HTTP 202 empty). No independent plot of a widow remarrying and becoming pregnant was confirmed. Not invented."
+    },
+    {
+      "title": "Big Little Lies",
+      "year": "2017-2019",
+      "reason": "Held: secondary character pages describe Madeline Mackenzie as divorced from Nathan, married to Ed, with daughter Chloe by Ed, but Chloe is already school-age when the series begins. No sourced on-screen pregnancy-after-remarriage plot was confirmed from Wikipedia or press in this pass (Muse cited only a fandom wiki)."
+    },
+    {
+      "title": "Altered Carbon",
+      "year": "2018",
+      "reason": "Held: searched Wikipedia, fandom (Lizzie Elliot, Wei Clinic, Reileen Kawahara, Force of Evil S1E4). Kovacs’s VR interrogation is a male subject. Lizzie Elliot is subjected to VR torture at the Wei Clinic, not described as hypnosis/trance. Reileen’s use of Ortega’s sleeve is a physical takeover/impersonation. A qualifying female hypnosis or clearly catalog-fitting tech-control beat was not confirmed with two sources."
+    },
+    {
+      "title": "Brothers & Sisters",
+      "year": "2007",
+      "reason": "Held: Muse cited only brothersandsisters.fandom.com (HTTP 403 this pass) for Kitty’s sonogram miscarriage. The English Wikipedia series article describes Rebecca’s miscarriage, not Kitty’s first-sonogram miscarriage. A second independent source for Kitty’s beat was not retrieved."
+    },
+    {
+      "title": "I Love Paraisópolis",
+      "year": "2015",
+      "reason": "Held: Muse quoted Portuguese Wikipedia (‘Margot faz uma ultrassom e Grego a acompanha’), but the current pt.wikipedia.org article fetched 30 Nov 2026 does not contain that sentence (ultrassom appears only in a citation context; gravidez/grávida counts were 0). No second independent source was retrieved."
+    },
+    {
+      "title": "Danganronpa 3",
+      "year": "",
+      "reason": "Held: child/teen-controller section. Controlled person’s adulthood and a non-sexual control beat were not confirmed; not added."
+    },
+    {
+      "title": "My Hero Academia season 5",
+      "year": "",
+      "reason": "Held: child/teen-controller section. Controlled person’s adulthood and a non-sexual control beat were not confirmed; not added."
+    },
+    {
+      "title": "Juno",
+      "reason": "Keep holding: official sources identify Juno MacGuff as a 16-year-old. Teen pregnancy is not added."
+    },
+    {
+      "title": "Hitoriga The Animation",
+      "reason": "Keep holding: listings identify Shirakawa Sumire as a 13-year-old / middle-school student."
+    },
+    {
+      "title": "Never Rarely Sometimes Always",
+      "reason": "Keep holding: follows a teenage girl seeking an abortion."
+    },
+    {
+      "title": "La maternal",
+      "reason": "Keep holding: official synopses identify Carla as a 14-year-old pregnant girl."
+    },
+    {
+      "title": "The Secret Life of the American Teenager",
+      "reason": "Keep holding: teen-drama about teenage pregnancy."
+    },
+    {
+      "title": "The Pregnancy Project",
+      "reason": "Keep holding: high-school senior (teen) faking a pregnancy."
+    },
+    {
+      "title": "Malhação ID",
+      "reason": "Keep holding: teen soap; adulthood not confirmed as adult-only."
+    },
+    {
+      "title": "Malhação – Viva a Diferença",
+      "reason": "Keep holding: teen soap; adulthood not confirmed as adult-only."
+    },
+    {
+      "title": "Star Trek episodes",
+      "reason": "Keep holding: unnamed bundle, not a specific titled work."
+    },
+    {
+      "title": "A Midsummer Night’s Dream variants",
+      "reason": "Keep holding: unnamed bundle; specific Midsummer cards already exist."
+    },
+    {
+      "title": "Beauty and the Beast variants",
+      "reason": "Keep holding: unnamed bundle; a Beauty and the Beast card already exists."
+    },
+    {
+      "title": "Unnamed Chinese short (Xu Qiao)",
+      "reason": "Keep holding: no confirmed official title or year."
+    },
+    {
+      "title": "I Got Pregnant With Quadruplets After Remarriage",
+      "reason": "Held year-n/a vertical: circulating 2025–26, no adequate official title/year/platform source; adulthood of the heroine not independently confirmed. Not added."
+    },
+    {
+      "title": "Remarried Into the Marquis's House",
+      "reason": "Held year-n/a vertical: insufficient official source; YouTube-only / unnamed heroine; adulthood not independently confirmed."
+    },
+    {
+      "title": "Remarried the Rough Man",
+      "reason": "Held year-n/a vertical: insufficient official source."
+    },
+    {
+      "title": "Second Marriage, Good Match / Divorced Mom Forced to Remarry",
+      "reason": "Held year-n/a vertical: insufficient official source."
+    },
+    {
+      "title": "The Barren Union / Seven Years of Difficulty Conceiving, She Has Twins After Remarriage",
+      "reason": "Held year-n/a vertical: insufficient official source; may overlap an existing similarly titled card."
+    },
+    {
+      "title": "The Emperor's Barren Bride",
+      "reason": "Held year-n/a vertical: insufficient official source."
+    },
+    {
+      "title": "Law & Order: SVU (2003, adopt-then-pregnant)",
+      "reason": "Existing empty card #2291 left without an invented plot. Searched 2003-era episodes: S5E5 Serendipity (birth mother planned adoption; adoptive couple do not conceive) and S5E7 Choice (prior adoption then a new pregnancy, but not the ‘adopt a child then become pregnant’ couple beat). Benson’s adoption of Noah is later seasons and she does not conceive. Qualifying 2003 beat not confirmed."
+    },
+    {
+      "title": "Be My Master",
+      "reason": "Existing empty card #2282 left without an invented plot. A 2018 Japanese R18+ film of this title (also Be My Slave 2) is about blackmail/domination; no sourced partner-hired hypnotist or controller was confirmed on TMDB/MyDramaList/IMDb listings. Identity with the Muse partner-commissioned card is not confirmed."
+    },
+    {
+      "title": "Laura Sin Censura",
+      "reason": "Existing empty card #2289 left without an invented plot. Searched news about Laura Bozzo’s talk show and ex-spouse conflicts; no sourced ‘wife controlled by husband’s ex’ storyline was confirmed."
+    },
+    {
+      "title": "The Wishing Box (1991)",
+      "reason": "Existing empty card #2290 left in place (ID kept). No 1991 film of this title was located. The known work is The Wishing Box (2011), already cataloged as #569 (segment “Room 213, The Stepmother and The Box”). Groups were not merged, to avoid retiring #2290 or shifting later IDs."
+    },
+    {
+      "title": "A Puppet (2013)",
+      "reason": "Existing empty card #2283: no sourced therapist-wife plot was located in this pass. The exclusions list has The Puppet Masters (1994), a different work."
+    },
+    {
+      "title": "La Malquerida (Cristina)",
+      "reason": "Existing thin card #4269 left as Character: Cristina. Wikipedia intros do not state a widow-remarry-pregnant beat for Cristina; press recaps about a miscarriage/divorce were not independently fetched and verified this pass. Not invented."
+    },
+    {
+      "title": "Silsila Badalte Rishton Ka (Mauli)",
+      "reason": "Existing thin card #4273 left as Character: Mauli. Search hits about a faked pregnancy were not independently fetched and verified this pass. Not invented."
+    }
+  ]
+}

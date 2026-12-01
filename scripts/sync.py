@@ -281,6 +281,8 @@ SOURCES = [
      "local": "sources/deep-refresh-nov30b.json", "required": False},
     {"id": "muse-share-nov30", "label": "Muse.ai ig6qlxqxoxvcxla share import (30 Nov 2026): copy missing titles, merge sources/plots/episodes/categories, research missing plots",
      "local": "sources/muse-share-nov30.json", "required": False},
+    {"id": "muse-share-nov30-research", "label": "Muse.ai ig6qlxqxoxvcxla share research follow-up (30 Nov 2026): fill missing plots/episodes, merge former holds, add sourced new titles",
+     "local": "sources/muse-share-nov30-research.json", "required": False},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
