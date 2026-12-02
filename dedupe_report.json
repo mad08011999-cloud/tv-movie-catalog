@@ -60752,12 +60752,13 @@
   "deep-refresh-nov30": 3,
   "deep-refresh-nov30b": 2,
   "muse-share-nov30": 726,
-  "muse-share-nov30-research": 32
+  "muse-share-nov30-research": 32,
+  "deep-dec01": 10
  },
- "entry_count_after_dedupe": 3798,
+ "entry_count_after_dedupe": 3808,
  "within_source_groups": 4,
  "cross_source_groups": 2080,
  "index_only_records": 2,
- "local_only_records": 1681,
+ "local_only_records": 1691,
  "deleted_count": 365
 }

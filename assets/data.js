@@ -15915,6 +15915,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-dec01",
+   "label": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026), all video media including YouTube, vertical and AI-generated works",
+   "kind": "local",
+   "share_url": "sources/deep-dec01.json",
+   "description": "New video works from a category-by-category deep search of all main-catalog categories (grouped by related themes), 1 Dec 2026 PT. Games, Nigeria/Nollywood, Deleted/exclusions, duplicates, teen/student victims, men-only control, pure manipulation/gaslighting/coercion and pure possession were excluded. Low-confidence or loose fits are flagged on each card.",
+   "dropped": [],
+   "check": {
+    "raw_count": 10,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -16050,10 +16063,11 @@ window.CATALOG = {
   "deep-refresh-nov30": 3,
   "deep-refresh-nov30b": 2,
   "muse-share-nov30": 726,
-  "muse-share-nov30-research": 32
+  "muse-share-nov30-research": 32,
+  "deep-dec01": 10
  },
- "raw_total": 8684,
- "entry_count": 3798,
+ "raw_total": 8694,
+ "entry_count": 3808,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -16071,7 +16085,7 @@ window.CATALOG = {
    "key": "adult-hypnosis",
    "label": "Adult female hypnosis — R-rated-equivalent worldwide",
    "legend_label": "Adult female hypnosis — R-rated-equivalent worldwide",
-   "entry_count": 350
+   "entry_count": 351
   },
   {
    "key": "belly",
@@ -16119,19 +16133,19 @@ window.CATALOG = {
    "key": "doctor-gain",
    "label": "Doctor hypnotizes female characters for personal gain",
    "legend_label": "Doctor controls female character for personal gain",
-   "entry_count": 56
+   "entry_count": 57
   },
   {
    "key": "tech",
    "label": "Drugs / science / technology control",
    "legend_label": "Drugs / science / technology control",
-   "entry_count": 108
+   "entry_count": 110
   },
   {
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 312
+   "entry_count": 313
   },
   {
    "key": "child-controller",
@@ -16161,7 +16175,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 334
+   "entry_count": 335
   },
   {
    "key": "index-56",
@@ -16185,7 +16199,7 @@ window.CATALOG = {
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 717
+   "entry_count": 719
   },
   {
    "key": "wife",
@@ -16239,7 +16253,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 245
+   "entry_count": 247
   },
   {
    "key": "hypno-intimacy",
@@ -16269,7 +16283,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 322
+   "entry_count": 325
   },
   {
    "key": "mom-partner-control",
@@ -16281,7 +16295,7 @@ window.CATALOG = {
    "key": "mother",
    "label": "Mother with child hypnotized / mind-controlled",
    "legend_label": "Mother with child hypnotized / mind-controlled",
-   "entry_count": 122
+   "entry_count": 123
   },
   {
    "key": "mom-pregnancy",
@@ -16299,7 +16313,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 477
+   "entry_count": 479
   },
   {
    "key": "parents-sleeping",
@@ -16317,7 +16331,7 @@ window.CATALOG = {
    "key": "partner-commissioned",
    "label": "Partner hires a third party to control wife / girlfriend",
    "legend_label": "Partner hires a third-party controller",
-   "entry_count": 19
+   "entry_count": 20
   },
   {
    "key": "index-48",
@@ -16521,7 +16535,7 @@ window.CATALOG = {
    "key": "scifi",
    "label": "Sci-fi / alien / technological control",
    "legend_label": "Sci-fi / alien / technological control",
-   "entry_count": 368
+   "entry_count": 369
   },
   {
    "key": "scifi-tech",
@@ -16617,7 +16631,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 188
+   "entry_count": 189
   },
   {
    "key": "therapist-wife",
@@ -649072,6 +649086,933 @@ window.CATALOG = {
      "provenance": "Muse.ai ig6qlxqxoxvcxla research follow-up, 30 Nov 2026 PT"
     }
    }
+  },
+  {
+   "id": 4306,
+   "title": "Third Person (ถ้อยรัก...คำลวง)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Thai GL TV series · Channel 3 HD (Sat 22:25 ICT) with an uncut version on the North Star Entertainment YouTube channel · 10 episodes · 12 Sep – 21 Nov 2026 · based on the novel by SIIX",
+   "mechanism": "Hypnosis used to alter and replace her memories",
+   "confidence_flag": "Medium-high · detailed Thai synopsis (Siamzone) plus official channel listings; series not watched",
+   "summary": "Kris lives with Nadia, who presents herself as Kris's partner. Kris later meets Sun, a doctor who was really her partner before the accident. The official synopsis states that Kris's memories of the past years were distorted: Kris's psychiatrist, Dr. Jean, hypnotised her at Nadia's request, so that Sun was replaced by Nadia in her memories. When some memories return, Kris is made to believe Sun was only a close friend and the 'third person'. Kris gradually pieces the truth together.",
+   "character": "Kris (Nuttacha Ratchayangkanont), an adult woman who lost her memory in an accident four years earlier",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "Adult women. Thailand. Not Nigeria.",
+   "pregnancy_note": "Not stated in the synopsis.",
+   "hypnotist": "Dr. Jean (หมอจีน), Kris's psychiatrist, acting at the request of Nadia (Kris's live-in girlfriend)",
+   "method": "Hypnosis by a psychiatrist",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Actual hypnosis by a psychiatrist, commissioned by her partner (Nadia) to rewrite her memories; not only verbal manipulation.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "partner-commissioned",
+    "medical"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — North Star Entertainment (official): Third Person “ถ้อยรัก...คำลวง” EP.1 UNCUT (1/4)",
+     "url": "https://www.youtube.com/watch?v=jKTTpHZZ_NE"
+    },
+    {
+     "label": "3Plus (Channel 3 streaming) — broadcaster platform",
+     "url": "https://ch3plus.com/"
+    },
+    {
+     "label": "Siamzone — Thai synopsis naming Dr. Jean’s hypnosis at Nadia’s request",
+     "url": "https://www.siamzone.com/drama/2832"
+    },
+    {
+     "label": "BLGL Hub — air dates and official platforms",
+     "url": "https://blglhub.com/series/third-person/"
+    }
+   ],
+   "youtube_ids": [
+    "jKTTpHZZ_NE"
+   ],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/jKTTpHZZ_NE.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:1": {
+     "title": "Third Person (ถ้อยรัก...คำลวง)",
+     "year": "2026",
+     "format": "tv",
+     "meta": "Thai GL TV series · Channel 3 HD (Sat 22:25 ICT) with an uncut version on the North Star Entertainment YouTube channel · 10 episodes · 12 Sep – 21 Nov 2026 · based on the novel by SIIX",
+     "character": "Kris (Nuttacha Ratchayangkanont), an adult woman who lost her memory in an accident four years earlier",
+     "summary": "Kris lives with Nadia, who presents herself as Kris's partner. Kris later meets Sun, a doctor who was really her partner before the accident. The official synopsis states that Kris's memories of the past years were distorted: Kris's psychiatrist, Dr. Jean, hypnotised her at Nadia's request, so that Sun was replaced by Nadia in her memories. When some memories return, Kris is made to believe Sun was only a close friend and the 'third person'. Kris gradually pieces the truth together.",
+     "hypnotist": "Dr. Jean (หมอจีน), Kris's psychiatrist, acting at the request of Nadia (Kris's live-in girlfriend)",
+     "method": "Hypnosis by a psychiatrist",
+     "mechanism": "Hypnosis used to alter and replace her memories",
+     "categories": [
+      "partner-commissioned",
+      "medical"
+     ],
+     "fit": "core",
+     "fit_note": "Actual hypnosis by a psychiatrist, commissioned by her partner (Nadia) to rewrite her memories; not only verbal manipulation.",
+     "pregnancy_note": "Not stated in the synopsis.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "YouTube — North Star Entertainment (official): Third Person “ถ้อยรัก...คำลวง” EP.1 UNCUT (1/4)",
+       "url": "https://www.youtube.com/watch?v=jKTTpHZZ_NE"
+      },
+      {
+       "label": "3Plus (Channel 3 streaming) — broadcaster platform",
+       "url": "https://ch3plus.com/"
+      },
+      {
+       "label": "Siamzone — Thai synopsis naming Dr. Jean’s hypnosis at Nadia’s request",
+       "url": "https://www.siamzone.com/drama/2832"
+      },
+      {
+       "label": "BLGL Hub — air dates and official platforms",
+       "url": "https://blglhub.com/series/third-person/"
+      }
+     ],
+     "confidence_flag": "Medium-high · detailed Thai synopsis (Siamzone) plus official channel listings; series not watched",
+     "note": "Adult women. Thailand. Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4307,
+   "title": "Survive Girls 2 (女たちの最終形態 第二幕 サバイブ＃２)",
+   "subtitle": "Segment “Hypnosis” (催眠)",
+   "year": "2006",
+   "meta": "Japanese two-segment horror/erotic anthology (V-cinema) · dir. Bon Ando & Yoshifumi Tsubota · 75 min · released 26 Oct 2006 · AKA Survive #2 · TV-MA on Tubi",
+   "mechanism": "Hypnotic trance that paralyses her and keeps her imprisoned",
+   "confidence_flag": "Medium · consistent synopsis across a review, a film database and a DVD listing; not watched",
+   "summary": "In the second segment, “Hypnosis”, a woman visits a hypnotherapist who hypnotises her. Under his control she is held captive and her body will not obey her; he plays mind games with her while she struggles inside her own mind to break free, even hurting herself to escape. The first segment (“Bind”) has no hypnosis.",
+   "character": "A young woman patient (Ruri Saito, “Hypnosis” segment); described as a woman, no age given",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "Japan. The victim is described as a woman/patient; no age is given.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "The hypnotherapist she consults",
+   "method": "Hypnotherapy turned into captivity",
+   "kids_status": "not stated",
+   "kids_note": "Not stated for the Hypnosis segment (the single mother is in the other segment).",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Forced, non-consensual hypnotic control by a hypnotherapist. Erotic V-cinema context; note kept non-explicit.",
+   "adult": "yes",
+   "format": "movie",
+   "categories": [
+    "doctor-gain",
+    "forced-obedience",
+    "adult-hypnosis"
+   ],
+   "sources": [
+    {
+     "label": "Tubi — Survive Girls 2 (listing; marked “content unavailable” when checked 1 Dec 2026)",
+     "url": "https://tubitv.com/movies/530814/survive-girls-2"
+    },
+    {
+     "label": "The Video Vacuum — review describing the “Hypnosis” segment",
+     "url": "https://thevideovacuum.blogspot.com/2023/01/tubi-continued-survive-girls-2-2006.html"
+    },
+    {
+     "label": "Charmy Movies — synopsis of both segments (Chinese/Dutch)",
+     "url": "https://movies.charmy.global/film/405828"
+    },
+    {
+     "label": "Destroy the Brain — US DVD release note (26 Oct 2010)",
+     "url": "https://www.destroythebrain.com/movies/home-invasion/dvd-and-blu-ray-releases-for-october-26-2010"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:2": {
+     "title": "Survive Girls 2 (女たちの最終形態 第二幕 サバイブ＃２)",
+     "subtitle": "Segment “Hypnosis” (催眠)",
+     "year": "2006",
+     "format": "movie",
+     "meta": "Japanese two-segment horror/erotic anthology (V-cinema) · dir. Bon Ando & Yoshifumi Tsubota · 75 min · released 26 Oct 2006 · AKA Survive #2 · TV-MA on Tubi",
+     "character": "A young woman patient (Ruri Saito, “Hypnosis” segment); described as a woman, no age given",
+     "summary": "In the second segment, “Hypnosis”, a woman visits a hypnotherapist who hypnotises her. Under his control she is held captive and her body will not obey her; he plays mind games with her while she struggles inside her own mind to break free, even hurting herself to escape. The first segment (“Bind”) has no hypnosis.",
+     "hypnotist": "The hypnotherapist she consults",
+     "method": "Hypnotherapy turned into captivity",
+     "mechanism": "Hypnotic trance that paralyses her and keeps her imprisoned",
+     "categories": [
+      "doctor-gain",
+      "forced-obedience",
+      "adult-hypnosis"
+     ],
+     "fit": "core",
+     "fit_note": "Forced, non-consensual hypnotic control by a hypnotherapist. Erotic V-cinema context; note kept non-explicit.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated for the Hypnosis segment (the single mother is in the other segment).",
+     "sources": [
+      {
+       "label": "Tubi — Survive Girls 2 (listing; marked “content unavailable” when checked 1 Dec 2026)",
+       "url": "https://tubitv.com/movies/530814/survive-girls-2"
+      },
+      {
+       "label": "The Video Vacuum — review describing the “Hypnosis” segment",
+       "url": "https://thevideovacuum.blogspot.com/2023/01/tubi-continued-survive-girls-2-2006.html"
+      },
+      {
+       "label": "Charmy Movies — synopsis of both segments (Chinese/Dutch)",
+       "url": "https://movies.charmy.global/film/405828"
+      },
+      {
+       "label": "Destroy the Brain — US DVD release note (26 Oct 2010)",
+       "url": "https://www.destroythebrain.com/movies/home-invasion/dvd-and-blu-ray-releases-for-october-26-2010"
+      }
+     ],
+     "confidence_flag": "Medium · consistent synopsis across a review, a film database and a DVD listing; not watched",
+     "note": "Japan. The victim is described as a woman/patient; no age is given.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4308,
+   "title": "The Treatment of Betty Lou",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Short film · psychological thriller/mystery · 27 min · English · Hunyifilms SL (Spain) · on Vimeo (link on request)",
+   "mechanism": "Hypnosis to recover a repressed memory",
+   "confidence_flag": "Low · single source (producer logline)",
+   "summary": "Official logline: a desperate woman turns to hypnosis to confront a forgotten trauma, only to discover that her trusted psychiatrist is entwined in the nightmare she is trying to remember.",
+   "character": "Betty Lou, an adult woman",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Not named in the logline (hypnosis linked to her psychiatrist)",
+   "method": "Therapeutic hypnosis",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Low confidence: only the producer’s logline was found; whether the psychiatrist is the hypnotist is not stated.",
+   "adult": "yes",
+   "format": "short",
+   "categories": [
+    "medical"
+   ],
+   "sources": [
+    {
+     "label": "Hunyifilms — official project page (Vimeo screener on request)",
+     "url": "https://hunyifilms.com/the-treatment-of-betty-lou/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:3": {
+     "title": "The Treatment of Betty Lou",
+     "year": "2025",
+     "format": "short",
+     "meta": "Short film · psychological thriller/mystery · 27 min · English · Hunyifilms SL (Spain) · on Vimeo (link on request)",
+     "character": "Betty Lou, an adult woman",
+     "summary": "Official logline: a desperate woman turns to hypnosis to confront a forgotten trauma, only to discover that her trusted psychiatrist is entwined in the nightmare she is trying to remember.",
+     "hypnotist": "Not named in the logline (hypnosis linked to her psychiatrist)",
+     "method": "Therapeutic hypnosis",
+     "mechanism": "Hypnosis to recover a repressed memory",
+     "categories": [
+      "medical"
+     ],
+     "fit": "loose",
+     "fit_note": "Low confidence: only the producer’s logline was found; whether the psychiatrist is the hypnotist is not stated.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Hunyifilms — official project page (Vimeo screener on request)",
+       "url": "https://hunyifilms.com/the-treatment-of-betty-lou/"
+      }
+     ],
+     "confidence_flag": "Low · single source (producer logline)",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4309,
+   "title": "Mobile Fighter G Gundam (機動武闘伝Gガンダム)",
+   "subtitle": "Episode 14 · “Shocking! Shining Finger Defeated!” (衝撃! シャイニング・フィンガー敗れたり)",
+   "year": "1994",
+   "meta": "TV anime · Japan · Sunrise · TV Asahi · ep. 14 aired 22 Jul 1994",
+   "mechanism": "Trance induced by a mysterious light",
+   "confidence_flag": "Medium · Wikipedia episode summary; Crunchyroll episode page confirms the episode",
+   "summary": "Rain follows Master Asia into an abandoned subway station, where she is hypnotized by a strange light and follows it until she finds the other teams’ crew members trapped in DG Cell capsules. She frees them.",
+   "character": "Rain Mikamura, an adult doctor and mechanic (Domon’s partner)",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "A strange light in the abandoned station (linked to the DG Cell base)",
+   "method": "Hypnotic light",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Brief trance in one episode; she recovers and frees the captives.",
+   "adult": "yes",
+   "format": "anime",
+   "categories": [
+    "other-control",
+    "scifi"
+   ],
+   "sources": [
+    {
+     "label": "Crunchyroll — episode page",
+     "url": "https://www.crunchyroll.com/watch/G6K58Q84Y/shocking-shining-finger-defeated"
+    },
+    {
+     "label": "Wikipedia — List of Mobile Fighter G Gundam episodes (ep. 14 summary)",
+     "url": "https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_episodes"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:4": {
+     "title": "Mobile Fighter G Gundam (機動武闘伝Gガンダム)",
+     "subtitle": "Episode 14 · “Shocking! Shining Finger Defeated!” (衝撃! シャイニング・フィンガー敗れたり)",
+     "year": "1994",
+     "format": "anime",
+     "meta": "TV anime · Japan · Sunrise · TV Asahi · ep. 14 aired 22 Jul 1994",
+     "character": "Rain Mikamura, an adult doctor and mechanic (Domon’s partner)",
+     "summary": "Rain follows Master Asia into an abandoned subway station, where she is hypnotized by a strange light and follows it until she finds the other teams’ crew members trapped in DG Cell capsules. She frees them.",
+     "hypnotist": "A strange light in the abandoned station (linked to the DG Cell base)",
+     "method": "Hypnotic light",
+     "mechanism": "Trance induced by a mysterious light",
+     "categories": [
+      "other-control",
+      "scifi"
+     ],
+     "fit": "loose",
+     "fit_note": "Brief trance in one episode; she recovers and frees the captives.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Crunchyroll — episode page",
+       "url": "https://www.crunchyroll.com/watch/G6K58Q84Y/shocking-shining-finger-defeated"
+      },
+      {
+       "label": "Wikipedia — List of Mobile Fighter G Gundam episodes (ep. 14 summary)",
+       "url": "https://en.wikipedia.org/wiki/List_of_Mobile_Fighter_G_Gundam_episodes"
+      }
+     ],
+     "confidence_flag": "Medium · Wikipedia episode summary; Crunchyroll episode page confirms the episode",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4310,
+   "title": "Kamen Rider Ex-Aid (仮面ライダーエグゼイド)",
+   "subtitle": "Episode 24 · “Embracing Ambitions, Go Together!” (大志を抱いてgo together！)",
+   "year": "2017",
+   "meta": "Tokusatsu TV series · Japan · TV Asahi / Toei · ep. 24 aired 26 Mar 2017",
+   "mechanism": "Hypnotised into returning to the villains",
+   "confidence_flag": "Medium · Wikipedia episode summary citing TV Asahi’s official story page",
+   "summary": "The new Genm Corp. CEO (Masamune Dan) hypnotises Poppy and brings her back to Parado, who then revives the other Bugsters to complete the base coding for Kamen Rider Chronicle.",
+   "character": "Poppy Pipopapo (Asuna Karino), an adult-presenting Bugster who works as a nurse at the CR",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Masamune Dan, the new Genm Corp. CEO",
+   "method": "Hypnosis",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "She is hypnotised against her will by a human villain.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "Kamen Rider WEB (Toei, official) — episode 24 page",
+     "url": "https://www.kamen-rider-official.com/series/ex-aid/episodes/73/"
+    },
+    {
+     "label": "Prime Video Japan — 仮面ライダーエグゼイド",
+     "url": "https://www.amazon.co.jp/dp/B0D9Q9M15X"
+    },
+    {
+     "label": "Wikipedia — List of Kamen Rider Ex-Aid episodes (ep. 24)",
+     "url": "https://en.wikipedia.org/wiki/List_of_Kamen_Rider_Ex-Aid_episodes"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:5": {
+     "title": "Kamen Rider Ex-Aid (仮面ライダーエグゼイド)",
+     "subtitle": "Episode 24 · “Embracing Ambitions, Go Together!” (大志を抱いてgo together！)",
+     "year": "2017",
+     "format": "tv",
+     "meta": "Tokusatsu TV series · Japan · TV Asahi / Toei · ep. 24 aired 26 Mar 2017",
+     "character": "Poppy Pipopapo (Asuna Karino), an adult-presenting Bugster who works as a nurse at the CR",
+     "summary": "The new Genm Corp. CEO (Masamune Dan) hypnotises Poppy and brings her back to Parado, who then revives the other Bugsters to complete the base coding for Kamen Rider Chronicle.",
+     "hypnotist": "Masamune Dan, the new Genm Corp. CEO",
+     "method": "Hypnosis",
+     "mechanism": "Hypnotised into returning to the villains",
+     "categories": [
+      "human"
+     ],
+     "fit": "core",
+     "fit_note": "She is hypnotised against her will by a human villain.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Kamen Rider WEB (Toei, official) — episode 24 page",
+       "url": "https://www.kamen-rider-official.com/series/ex-aid/episodes/73/"
+      },
+      {
+       "label": "Prime Video Japan — 仮面ライダーエグゼイド",
+       "url": "https://www.amazon.co.jp/dp/B0D9Q9M15X"
+      },
+      {
+       "label": "Wikipedia — List of Kamen Rider Ex-Aid episodes (ep. 24)",
+       "url": "https://en.wikipedia.org/wiki/List_of_Kamen_Rider_Ex-Aid_episodes"
+      }
+     ],
+     "confidence_flag": "Medium · Wikipedia episode summary citing TV Asahi’s official story page",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4311,
+   "title": "Stargate Atlantis — “Irresistible”",
+   "subtitle": "Season 3, Episode 3",
+   "year": "2006",
+   "meta": "TV series · Canada/United States · Sci Fi Channel · aired 28 Jul 2006",
+   "mechanism": "Drug-like pheromone that makes people adore and obey him",
+   "confidence_flag": "High · several fan references agree. Streaming link not verified.",
+   "summary": "Lucius Lavin drinks a potion made from an off-world herb that makes him give off a pheromone. People near him become euphoric, unusually suggestible and eager to obey him. Weir and Teyla fall under its influence along with most of the expedition, until the effect is countered.",
+   "character": "Dr. Elizabeth Weir and Teyla Emmagan (adult women), among most of the Atlantis personnel",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Lucius Lavin",
+   "method": "Herbal potion / pheromone",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Chemical control rather than hypnosis; it affects men and women, including Weir and Teyla.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "tech",
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "GateWorld — episode guide",
+     "url": "https://www.gateworld.net/atlantis/s3/irresistible/"
+    },
+    {
+     "label": "GateWorld Omnipedia — Lucius’s pheromone",
+     "url": "https://www.gateworld.net/wiki/Lucius's_pheromone"
+    },
+    {
+     "label": "Stargate Wiki (Fandom) — Irresistible",
+     "url": "https://stargate.fandom.com/wiki/Irresistible"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:6": {
+     "title": "Stargate Atlantis — “Irresistible”",
+     "subtitle": "Season 3, Episode 3",
+     "year": "2006",
+     "format": "tv",
+     "meta": "TV series · Canada/United States · Sci Fi Channel · aired 28 Jul 2006",
+     "character": "Dr. Elizabeth Weir and Teyla Emmagan (adult women), among most of the Atlantis personnel",
+     "summary": "Lucius Lavin drinks a potion made from an off-world herb that makes him give off a pheromone. People near him become euphoric, unusually suggestible and eager to obey him. Weir and Teyla fall under its influence along with most of the expedition, until the effect is countered.",
+     "hypnotist": "Lucius Lavin",
+     "method": "Herbal potion / pheromone",
+     "mechanism": "Drug-like pheromone that makes people adore and obey him",
+     "categories": [
+      "tech",
+      "love"
+     ],
+     "fit": "core",
+     "fit_note": "Chemical control rather than hypnosis; it affects men and women, including Weir and Teyla.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "GateWorld — episode guide",
+       "url": "https://www.gateworld.net/atlantis/s3/irresistible/"
+      },
+      {
+       "label": "GateWorld Omnipedia — Lucius’s pheromone",
+       "url": "https://www.gateworld.net/wiki/Lucius's_pheromone"
+      },
+      {
+       "label": "Stargate Wiki (Fandom) — Irresistible",
+       "url": "https://stargate.fandom.com/wiki/Irresistible"
+      }
+     ],
+     "confidence_flag": "High · several fan references agree. Streaming link not verified.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4312,
+   "title": "Batwoman — “Time Off for Good Behavior”",
+   "subtitle": "Season 2, Episode 10",
+   "year": "2021",
+   "meta": "TV series · United States · The CW · aired 11 Apr 2021",
+   "mechanism": "Brainwashing by an injected substance (memory alteration)",
+   "confidence_flag": "Medium · Wikipedia episode summary plus official streaming listings",
+   "summary": "Julia confronts Enigma, the memory-altering villain, to learn why she lost her memory. Enigma brainwashes her with a syringe hidden in her cane, and Julia suddenly announces a transfer to Berlin.",
+   "character": "Julia Pennyworth (Rachel Skarsten), an adult former intelligence agent",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Enigma",
+   "method": "Injection",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Brainwashing by drug injection, not hypnosis. This is an episode card, separate from the general Batwoman card.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "tech",
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "Tubi — Batwoman S02:E10 episode page",
+     "url": "https://tubitv.com/tv-shows/200024769/s02-e10-time-off-for-good-behavior"
+    },
+    {
+     "label": "ITVX — Batwoman Series 2 Episode 10",
+     "url": "https://www.itv.com/watch/batwoman/10a6397/10a6397a0030"
+    },
+    {
+     "label": "Wikipedia — Batwoman season 2 (episode 10 summary)",
+     "url": "https://en.wikipedia.org/wiki/Batwoman_season_2"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:7": {
+     "title": "Batwoman — “Time Off for Good Behavior”",
+     "subtitle": "Season 2, Episode 10",
+     "year": "2021",
+     "format": "tv",
+     "meta": "TV series · United States · The CW · aired 11 Apr 2021",
+     "character": "Julia Pennyworth (Rachel Skarsten), an adult former intelligence agent",
+     "summary": "Julia confronts Enigma, the memory-altering villain, to learn why she lost her memory. Enigma brainwashes her with a syringe hidden in her cane, and Julia suddenly announces a transfer to Berlin.",
+     "hypnotist": "Enigma",
+     "method": "Injection",
+     "mechanism": "Brainwashing by an injected substance (memory alteration)",
+     "categories": [
+      "tech",
+      "human"
+     ],
+     "fit": "core",
+     "fit_note": "Brainwashing by drug injection, not hypnosis. This is an episode card, separate from the general Batwoman card.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Tubi — Batwoman S02:E10 episode page",
+       "url": "https://tubitv.com/tv-shows/200024769/s02-e10-time-off-for-good-behavior"
+      },
+      {
+       "label": "ITVX — Batwoman Series 2 Episode 10",
+       "url": "https://www.itv.com/watch/batwoman/10a6397/10a6397a0030"
+      },
+      {
+       "label": "Wikipedia — Batwoman season 2 (episode 10 summary)",
+       "url": "https://en.wikipedia.org/wiki/Batwoman_season_2"
+      }
+     ],
+     "confidence_flag": "Medium · Wikipedia episode summary plus official streaming listings",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4313,
+   "title": "Angel — “Shiny Happy People”",
+   "subtitle": "Season 4, Episode 18",
+   "year": "2003",
+   "meta": "TV series · United States · The WB · aired 9 Apr 2003",
+   "mechanism": "Hypnotic enthrallment on sight",
+   "confidence_flag": "High · Wikipedia episode article plus official listings",
+   "summary": "Jasmine, a former higher being born fully grown, hypnotizes anyone she meets just by being seen, and the whole team becomes enchanted and devoted to her. Fred breaks free after a vision shows Jasmine’s true nature and has to uncover the truth on her own.",
+   "character": "Winifred “Fred” Burkle and the rest of the Angel Investigations team (adults)",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated for Fred.",
+   "hypnotist": "Jasmine (Gina Torres)",
+   "method": "Supernatural presence",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Mass hypnotic enthrallment, not possession. The controller is female and the victims are both men and women, including Fred.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "fantasy",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "Plex — Angel S4 E18 episode page",
+     "url": "https://watch.plex.tv/show/angel/season/4/episode/18"
+    },
+    {
+     "label": "Disney+ — Angel",
+     "url": "https://www.disneyplus.com/browse/entity-8034c900-f242-4cea-96ba-1c6f61f812af"
+    },
+    {
+     "label": "Wikipedia — Shiny Happy People (Angel)",
+     "url": "https://en.wikipedia.org/wiki/Shiny_Happy_People_(Angel)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:8": {
+     "title": "Angel — “Shiny Happy People”",
+     "subtitle": "Season 4, Episode 18",
+     "year": "2003",
+     "format": "tv",
+     "meta": "TV series · United States · The WB · aired 9 Apr 2003",
+     "character": "Winifred “Fred” Burkle and the rest of the Angel Investigations team (adults)",
+     "summary": "Jasmine, a former higher being born fully grown, hypnotizes anyone she meets just by being seen, and the whole team becomes enchanted and devoted to her. Fred breaks free after a vision shows Jasmine’s true nature and has to uncover the truth on her own.",
+     "hypnotist": "Jasmine (Gina Torres)",
+     "method": "Supernatural presence",
+     "mechanism": "Hypnotic enthrallment on sight",
+     "categories": [
+      "fantasy",
+      "other-control"
+     ],
+     "fit": "core",
+     "fit_note": "Mass hypnotic enthrallment, not possession. The controller is female and the victims are both men and women, including Fred.",
+     "pregnancy_note": "Not stated for Fred.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Plex — Angel S4 E18 episode page",
+       "url": "https://watch.plex.tv/show/angel/season/4/episode/18"
+      },
+      {
+       "label": "Disney+ — Angel",
+       "url": "https://www.disneyplus.com/browse/entity-8034c900-f242-4cea-96ba-1c6f61f812af"
+      },
+      {
+       "label": "Wikipedia — Shiny Happy People (Angel)",
+       "url": "https://en.wikipedia.org/wiki/Shiny_Happy_People_(Angel)"
+      }
+     ],
+     "confidence_flag": "High · Wikipedia episode article plus official listings",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4314,
+   "title": "Veronika",
+   "subtitle": "Season 1, Episode 4 · “The Hypnosis”",
+   "year": "2024",
+   "meta": "Swedish crime drama · Viaplay · SBS On Demand (AU) / SkyShowtime (EU) · 8 episodes",
+   "mechanism": "Regression hypnosis to recover childhood memories",
+   "confidence_flag": "High · official episode title plus Wikipedia synopsis",
+   "summary": "Veronika agrees to be hypnotised and afterwards remembers more about her father, Bengt, including his death. This sets her on the trail of the child psychologist who had sedated her as a child.",
+   "character": "Veronika (Alexandra Rapaport), an adult small-town policewoman; married to Tomas, mother of Liv and Simon",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "A hypnotherapist (name not stated in the sources consulted)",
+   "method": "Therapeutic hypnosis",
+   "kids_status": "Yes — two children, Liv and Simon",
+   "kids_note": "Two children from before (Liv and Simon); no new children stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Consensual therapeutic hypnosis of an adult wife and mother.",
+   "adult": "yes",
+   "already_married": "Yes — married to Tomas",
+   "format": "tv",
+   "categories": [
+    "medical",
+    "mother",
+    "wife-hypnotized"
+   ],
+   "sources": [
+    {
+     "label": "SBS On Demand — Veronika S1 Ep4 “The Hypnosis”",
+     "url": "https://www.sbs.com.au/ondemand/tv-series/veronika/season-1/veronika-s1-ep4/2307424323522"
+    },
+    {
+     "label": "Apple TV — The Hypnosis (Season 1, Episode 4)",
+     "url": "https://tv.apple.com/us/episode/the-hypnosis/umc.cmc.2m0hevd005k7oy6wxfd9xzevn?showId=umc.cmc.1abh3jhh179qjb5vti5fjsto"
+    },
+    {
+     "label": "Wikipedia — Veronika (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Veronika_(TV_series)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:9": {
+     "title": "Veronika",
+     "subtitle": "Season 1, Episode 4 · “The Hypnosis”",
+     "year": "2024",
+     "format": "tv",
+     "meta": "Swedish crime drama · Viaplay · SBS On Demand (AU) / SkyShowtime (EU) · 8 episodes",
+     "character": "Veronika (Alexandra Rapaport), an adult small-town policewoman; married to Tomas, mother of Liv and Simon",
+     "summary": "Veronika agrees to be hypnotised and afterwards remembers more about her father, Bengt, including his death. This sets her on the trail of the child psychologist who had sedated her as a child.",
+     "hypnotist": "A hypnotherapist (name not stated in the sources consulted)",
+     "method": "Therapeutic hypnosis",
+     "mechanism": "Regression hypnosis to recover childhood memories",
+     "categories": [
+      "medical",
+      "mother",
+      "wife-hypnotized"
+     ],
+     "fit": "core",
+     "fit_note": "Consensual therapeutic hypnosis of an adult wife and mother.",
+     "already_married": "Yes — married to Tomas",
+     "kids_status": "Yes — two children, Liv and Simon",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Two children from before (Liv and Simon); no new children stated.",
+     "sources": [
+      {
+       "label": "SBS On Demand — Veronika S1 Ep4 “The Hypnosis”",
+       "url": "https://www.sbs.com.au/ondemand/tv-series/veronika/season-1/veronika-s1-ep4/2307424323522"
+      },
+      {
+       "label": "Apple TV — The Hypnosis (Season 1, Episode 4)",
+       "url": "https://tv.apple.com/us/episode/the-hypnosis/umc.cmc.2m0hevd005k7oy6wxfd9xzevn?showId=umc.cmc.1abh3jhh179qjb5vti5fjsto"
+      },
+      {
+       "label": "Wikipedia — Veronika (TV series)",
+       "url": "https://en.wikipedia.org/wiki/Veronika_(TV_series)"
+      }
+     ],
+     "confidence_flag": "High · official episode title plus Wikipedia synopsis",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated"
+    }
+   }
+  },
+  {
+   "id": 4315,
+   "title": "He Tried to Hypnotize Me—Now I Love His Rival",
+   "subtitle": "",
+   "year": "",
+   "meta": "Vertical short drama · VibeShort · English · 25 episodes",
+   "mechanism": "Hypnosis meant to make her love another man",
+   "confidence_flag": "Low · single aggregator synopsis; release year not stated",
+   "summary": "Ethan hypnotizes Claire to make her love another man, but Claire is only pretending to be under. When she unexpectedly falls for the cold, mysterious Noah, Ethan realizes his mistake and becomes desperate to win her back.",
+   "character": "Claire, an adult woman",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+   "note": "",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Ethan",
+   "method": "Hypnosis (attempted)",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Loose fit: the platform synopsis says she was only pretending, so the hypnosis may not have worked.",
+   "adult": "yes",
+   "format": "vertical series",
+   "categories": [
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "ReelLantern — streams from VibeShort (25 episodes)",
+     "url": "https://reellantern.com/drama/he-tried-to-hypnotize-me-now-i-love-his-rival-89fk2b"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec01"
+   ],
+   "source_records": [
+    "deep-dec01:10"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec01:10": {
+     "title": "He Tried to Hypnotize Me—Now I Love His Rival",
+     "year": "",
+     "format": "vertical series",
+     "meta": "Vertical short drama · VibeShort · English · 25 episodes",
+     "character": "Claire, an adult woman",
+     "summary": "Ethan hypnotizes Claire to make her love another man, but Claire is only pretending to be under. When she unexpectedly falls for the cold, mysterious Noah, Ethan realizes his mistake and becomes desperate to win her back.",
+     "hypnotist": "Ethan",
+     "method": "Hypnosis (attempted)",
+     "mechanism": "Hypnosis meant to make her love another man",
+     "categories": [
+      "love"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: the platform synopsis says she was only pretending, so the hypnosis may not have worked.",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "ReelLantern — streams from VibeShort (25 episodes)",
+       "url": "https://reellantern.com/drama/he-tried-to-hypnotize-me-now-i-love-his-rival-89fk2b"
+      }
+     ],
+     "confidence_flag": "Low · single aggregator synopsis; release year not stated",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated"
+    }
+   }
   }
  ],
  "sections": [
@@ -649838,7 +650779,8 @@ window.CATALOG = {
     "worldwide-hypnosis-discovery-nov25",
     "deep-refresh-nov30b",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -654784,6 +655726,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4307,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -654837,7 +655790,8 @@ window.CATALOG = {
     "worldwide-hypnosis-discovery-nov25": null,
     "deep-refresh-nov30b": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec01": null
    }
   },
   {
@@ -657945,7 +658899,8 @@ window.CATALOG = {
     "hypnotic-healing-similar-nov25",
     "worldwide-hypnosis-discovery-nov25",
     "female-hypno-nov26",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -658569,6 +659524,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4307,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -658588,7 +659554,8 @@ window.CATALOG = {
     "hypnotic-healing-similar-nov25": null,
     "worldwide-hypnosis-discovery-nov25": null,
     "female-hypno-nov26": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    }
   },
   {
@@ -658634,7 +659601,8 @@ window.CATALOG = {
     "deep-refresh-nov19-pregnant-partner",
     "fandom-hypnosis-nov26",
     "deep-refresh-nov30",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -659274,6 +660242,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4312,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4311,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -659313,7 +660296,8 @@ window.CATALOG = {
     "deep-refresh-nov19-pregnant-partner": null,
     "fandom-hypnosis-nov26": null,
     "deep-refresh-nov30": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    }
   },
   {
@@ -659371,7 +660355,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -661892,6 +662877,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4313,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -661943,7 +662939,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec01": null
    }
   },
   {
@@ -666956,7 +667953,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -672229,6 +673227,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4312,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4310,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -672280,7 +673293,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    }
   },
   {
@@ -672313,7 +673327,8 @@ window.CATALOG = {
     "weekly-nov23",
     "wife-hypno-partner-nov25",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -672626,6 +673641,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "weekly-nov23"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4306,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -672641,7 +673667,8 @@ window.CATALOG = {
     "weekly-nov23": null,
     "wife-hypno-partner-nov25": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec01": null
    }
   },
   {
@@ -677897,7 +678924,8 @@ window.CATALOG = {
     "worldwide-hypnosis-discovery-nov25",
     "forced-female-hypnosis-nov26",
     "female-hypno-nov26",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -680651,6 +681679,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4315,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4311,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -680695,7 +681738,8 @@ window.CATALOG = {
     "worldwide-hypnosis-discovery-nov25": null,
     "forced-female-hypnosis-nov26": null,
     "female-hypno-nov26": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    }
   },
   {
@@ -683342,7 +684386,8 @@ window.CATALOG = {
     "deep-refresh-nov30",
     "deep-refresh-nov30b",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -685753,6 +686798,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30-research"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4306,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4308,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4314,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -685819,7 +686883,8 @@ window.CATALOG = {
     "deep-refresh-nov30": null,
     "deep-refresh-nov30b": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec01": null
    }
   },
   {
@@ -685955,7 +687020,8 @@ window.CATALOG = {
     "partner-hypnosis-nov19b",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -687332,6 +688398,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4314,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -687361,7 +688438,8 @@ window.CATALOG = {
     "partner-hypnosis-nov19b": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    }
   },
   {
@@ -689323,7 +690401,8 @@ window.CATALOG = {
     "female-hypno-nov26",
     "weekly-nov30",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -692646,6 +693725,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4313,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4309,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -692690,7 +693784,8 @@ window.CATALOG = {
     "female-hypno-nov26": null,
     "weekly-nov30": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec01": null
    }
   },
   {
@@ -703864,7 +704959,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "deep-refresh-nov30",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -707841,6 +708937,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4309,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -707872,7 +708979,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "deep-refresh-nov30": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    }
   },
   {
@@ -715501,7 +716609,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec01"
    ],
    "groups": [
     {
@@ -718565,6 +719674,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4307,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ],
    "declared_count_by_source": {
@@ -718613,7 +719733,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec01": null
    }
   },
   {
@@ -718662,7 +719783,8 @@ window.CATALOG = {
     "wife-hypno-partner-nov25",
     "partner-hypnosis-discovery-t64u",
     "female-hypno-nov26",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec01"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -718705,7 +719827,8 @@ window.CATALOG = {
     "wife-hypno-partner-nov25": null,
     "partner-hypnosis-discovery-t64u": null,
     "female-hypno-nov26": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec01": null
    },
    "groups": [
     {
@@ -719641,6 +720764,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "female-hypno-nov26"
+    },
+    {
+     "title": "Deep search 1 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4314,
+       "from_source": "deep-dec01"
+      }
+     ],
+     "from_source": "deep-dec01"
     }
    ]
   },

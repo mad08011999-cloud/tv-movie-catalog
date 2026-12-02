@@ -283,6 +283,8 @@ SOURCES = [
      "local": "sources/muse-share-nov30.json", "required": False},
     {"id": "muse-share-nov30-research", "label": "Muse.ai ig6qlxqxoxvcxla share research follow-up (30 Nov 2026): fill missing plots/episodes, merge former holds, add sourced new titles",
      "local": "sources/muse-share-nov30-research.json", "required": False},
+    {"id": "deep-dec01", "label": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026), all video media including YouTube, vertical and AI-generated works",
+     "local": "sources/deep-dec01.json", "required": False},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
