@@ -15928,6 +15928,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-dec06",
+   "label": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026), all video media including YouTube, vertical and AI-generated works",
+   "kind": "local",
+   "share_url": "sources/deep-dec06.json",
+   "description": "New video works from a second category-by-category deep search of all main-catalog categories (grouped by related themes), 6 Dec 2026 PT. Games, Nigeria/Nollywood, Deleted/exclusions, duplicates, teen/student victims, men-only control, pure manipulation/gaslighting/coercion, tech-only control and pure possession were excluded. Low-confidence or loose fits are flagged on each card.",
+   "dropped": [],
+   "check": {
+    "raw_count": 7,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -16064,10 +16077,11 @@ window.CATALOG = {
   "deep-refresh-nov30b": 2,
   "muse-share-nov30": 726,
   "muse-share-nov30-research": 32,
-  "deep-dec01": 10
+  "deep-dec01": 10,
+  "deep-dec06": 7
  },
- "raw_total": 8694,
- "entry_count": 3808,
+ "raw_total": 8701,
+ "entry_count": 3815,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -16145,7 +16159,7 @@ window.CATALOG = {
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 313
+   "entry_count": 314
   },
   {
    "key": "child-controller",
@@ -16157,7 +16171,7 @@ window.CATALOG = {
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 101
+   "entry_count": 102
   },
   {
    "key": "india-control",
@@ -16175,7 +16189,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 335
+   "entry_count": 336
   },
   {
    "key": "index-56",
@@ -16199,13 +16213,13 @@ window.CATALOG = {
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 719
+   "entry_count": 720
   },
   {
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 159
+   "entry_count": 160
   },
   {
    "key": "index-54",
@@ -16253,7 +16267,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 247
+   "entry_count": 250
   },
   {
    "key": "hypno-intimacy",
@@ -16283,7 +16297,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 325
+   "entry_count": 327
   },
   {
    "key": "mom-partner-control",
@@ -16313,7 +16327,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 479
+   "entry_count": 480
   },
   {
    "key": "parents-sleeping",
@@ -16499,7 +16513,7 @@ window.CATALOG = {
    "key": "index-49",
    "label": "Rich woman hypnotized — money / inheritance / fraud",
    "legend_label": "Rich woman hypnotized — money / inheritance / fraud",
-   "entry_count": 33
+   "entry_count": 34
   },
   {
    "key": "index-52",
@@ -16517,7 +16531,7 @@ window.CATALOG = {
    "key": "index-53",
    "label": "Rich woman — love-potion romances",
    "legend_label": "Rich woman — love-potion romances",
-   "entry_count": 3
+   "entry_count": 4
   },
   {
    "key": "index-66",
@@ -16535,7 +16549,7 @@ window.CATALOG = {
    "key": "scifi",
    "label": "Sci-fi / alien / technological control",
    "legend_label": "Sci-fi / alien / technological control",
-   "entry_count": 369
+   "entry_count": 370
   },
   {
    "key": "scifi-tech",
@@ -650013,6 +650027,614 @@ window.CATALOG = {
      "kids_status": "not stated"
     }
    }
+  },
+  {
+   "id": 4316,
+   "title": "Backlash (反噬)",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Chinese vertical short drama · 84 episodes · Hongguo Short Drama (红果短剧) · cast: Yi Wang, Zhang Zhengyue, Ouyang Zhongwei, Li Xinchen, Zhang Yue",
+   "mechanism": "Magical love-binding that keeps her devoted and compliant until it is broken",
+   "confidence_flag": "High · official platform synopsis states the love-gu control explicitly",
+   "summary": "Qiao Mu's husband, Xiao Zhengyou, controls her with a love-gu (情蛊, a love-binding potion/charm), while his family squanders her parents' inheritance and lives off her. He is also having an affair with her best friend Fan Yun, and the pair plan to take over the Qiao family business and drive her to her death. With the help of Shen Beilun (who has been reborn and remembers her dying in his previous life), she is freed from the gu, pretends to still be devoted, and turns their scheme back on them.",
+   "character": "Qiao Mu (乔木), an adult married woman and heiress to her late parents’ estate",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "China. Adult married woman. Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Her husband, Xiao Zhengyou",
+   "method": "Love-gu (情蛊) — magical love potion / binding charm",
+   "kids_status": "not stated",
+   "kids_note": "Not stated in the synopsis.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Actual magical control (love-gu) by her husband to drain her inheritance; not mere persuasion.",
+   "adult": "yes",
+   "format": "vertical series",
+   "categories": [
+    "wife",
+    "index-49",
+    "index-53",
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "Hongguo Short Drama (红果短剧) — official series page, 84 episodes (free)",
+     "url": "https://hongguoduanju.com/detail?series_id=7497071397525523518"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:1": {
+     "title": "Backlash (反噬)",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Chinese vertical short drama · 84 episodes · Hongguo Short Drama (红果短剧) · cast: Yi Wang, Zhang Zhengyue, Ouyang Zhongwei, Li Xinchen, Zhang Yue",
+     "character": "Qiao Mu (乔木), an adult married woman and heiress to her late parents’ estate",
+     "summary": "Qiao Mu's husband, Xiao Zhengyou, controls her with a love-gu (情蛊, a love-binding potion/charm), while his family squanders her parents' inheritance and lives off her. He is also having an affair with her best friend Fan Yun, and the pair plan to take over the Qiao family business and drive her to her death. With the help of Shen Beilun (who has been reborn and remembers her dying in his previous life), she is freed from the gu, pretends to still be devoted, and turns their scheme back on them.",
+     "hypnotist": "Her husband, Xiao Zhengyou",
+     "method": "Love-gu (情蛊) — magical love potion / binding charm",
+     "mechanism": "Magical love-binding that keeps her devoted and compliant until it is broken",
+     "categories": [
+      "wife",
+      "index-49",
+      "index-53",
+      "love"
+     ],
+     "fit": "core",
+     "fit_note": "Actual magical control (love-gu) by her husband to drain her inheritance; not mere persuasion.",
+     "kids_note": "Not stated in the synopsis.",
+     "sources": [
+      {
+       "label": "Hongguo Short Drama (红果短剧) — official series page, 84 episodes (free)",
+       "url": "https://hongguoduanju.com/detail?series_id=7497071397525523518"
+      }
+     ],
+     "confidence_flag": "High · official platform synopsis states the love-gu control explicitly",
+     "note": "China. Adult married woman. Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated."
+    }
+   }
+  },
+  {
+   "id": 4317,
+   "title": "Stargate Origins",
+   "subtitle": "Film cut: Stargate Origins: Catherine",
+   "year": "2018",
+   "meta": "Web miniseries · United States · MGM / Stargate Command · 10 short episodes, re-edited as the 104-minute film “Stargate Origins: Catherine” · 13+",
+   "mechanism": "Memory wipe plus an implanted command (brainwashing)",
+   "confidence_flag": "Medium-high · Wikipedia and two episode guides agree; not watched. Catherine’s exact age is not stated (portrayed as a young adult).",
+   "summary": "In 1939 Catherine follows her father and a Nazi occultist through the Stargate to Abydos, where the Goa'uld Aset rules. In the final episode Aset forces Catherine and her father to their knees with her hand device, wipes their memories of Abydos, and implants in Catherine's mind the command to one day assemble a team and return to defeat Ra. Back on Earth she remembers nothing.",
+   "character": "Catherine Langford (Ellie Gall), a young adult woman in 1939",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "USA. Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Aset, a Goa'uld (alien parasite posing as a goddess)",
+   "method": "Goa'uld hand device (kara'kesh)",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Alien brainwashing and memory erasure of an adult woman, with an implanted command.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "scifi"
+   ],
+   "sources": [
+    {
+     "label": "Prime Video — Stargate Origins: Catherine (film cut)",
+     "url": "https://www.primevideo.com/detail/0IOMMVCK9WI1JM45VP5VIGM2TZ"
+    },
+    {
+     "label": "JustWatch — where to stream (Prime Video, Tubi free with ads, Hoopla)",
+     "url": "https://www.justwatch.com/us/movie/stargate-origins-catherine"
+    },
+    {
+     "label": "Wikipedia — Stargate Origins (plot: Aset wipes memories and brainwashes Catherine)",
+     "url": "https://en.wikipedia.org/wiki/Stargate_Origins"
+    },
+    {
+     "label": "Stargate Wiki — Aset (episode 10)",
+     "url": "https://www.en.stargatewiki.com/wiki/Aset"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:2": {
+     "title": "Stargate Origins",
+     "subtitle": "Film cut: Stargate Origins: Catherine",
+     "year": "2018",
+     "format": "tv",
+     "meta": "Web miniseries · United States · MGM / Stargate Command · 10 short episodes, re-edited as the 104-minute film “Stargate Origins: Catherine” · 13+",
+     "character": "Catherine Langford (Ellie Gall), a young adult woman in 1939",
+     "summary": "In 1939 Catherine follows her father and a Nazi occultist through the Stargate to Abydos, where the Goa'uld Aset rules. In the final episode Aset forces Catherine and her father to their knees with her hand device, wipes their memories of Abydos, and implants in Catherine's mind the command to one day assemble a team and return to defeat Ra. Back on Earth she remembers nothing.",
+     "hypnotist": "Aset, a Goa'uld (alien parasite posing as a goddess)",
+     "method": "Goa'uld hand device (kara'kesh)",
+     "mechanism": "Memory wipe plus an implanted command (brainwashing)",
+     "categories": [
+      "scifi"
+     ],
+     "fit": "core",
+     "fit_note": "Alien brainwashing and memory erasure of an adult woman, with an implanted command.",
+     "sources": [
+      {
+       "label": "Prime Video — Stargate Origins: Catherine (film cut)",
+       "url": "https://www.primevideo.com/detail/0IOMMVCK9WI1JM45VP5VIGM2TZ"
+      },
+      {
+       "label": "JustWatch — where to stream (Prime Video, Tubi free with ads, Hoopla)",
+       "url": "https://www.justwatch.com/us/movie/stargate-origins-catherine"
+      },
+      {
+       "label": "Wikipedia — Stargate Origins (plot: Aset wipes memories and brainwashes Catherine)",
+       "url": "https://en.wikipedia.org/wiki/Stargate_Origins"
+      },
+      {
+       "label": "Stargate Wiki — Aset (episode 10)",
+       "url": "https://www.en.stargatewiki.com/wiki/Aset"
+      }
+     ],
+     "confidence_flag": "Medium-high · Wikipedia and two episode guides agree; not watched. Catherine’s exact age is not stated (portrayed as a young adult).",
+     "note": "USA. Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated."
+    }
+   }
+  },
+  {
+   "id": 4318,
+   "title": "Tenko and the Guardians of the Magic",
+   "subtitle": "Episode 8 · “The Big Story”",
+   "year": "1995",
+   "meta": "Animated TV series · United States · Saban Entertainment · ep. 8 aired Nov 1995",
+   "mechanism": "Hypnotized into luring her boyfriend into a trap",
+   "confidence_flag": "Medium · Wikipedia, BCDB and a fan wiki agree; no current streaming page found (only UK DVD of eps 1–6)",
+   "summary": "Bolt starts dating Stacy Roberts, a reporter for the show The Big Story. The villain twins Jana and Jason ambush her in her apartment; she fights them off until Jason hypnotizes her with his Ruby Starfire Gem, and under his control she leads Bolt into a trap so they can steal his gem.",
+   "character": "Stacy Roberts, an adult TV news reporter",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "USA. Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Jason, villain twin who holds the Ruby Starfire Gem",
+   "method": "Ruby Gem “mesmer-disk” hypnosis",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Forced hypnosis of an adult woman by a human villain to make her obey.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "human",
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Tenko and the Guardians of the Magic (episode 8 summary)",
+     "url": "https://en.wikipedia.org/wiki/Tenko_and_the_Guardians_of_the_Magic"
+    },
+    {
+     "label": "BCDB — episode listing and synopsis",
+     "url": "https://www.bcdb.com/cartoons/2407-tenko-and-the-guardians-of-the-magic"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:3": {
+     "title": "Tenko and the Guardians of the Magic",
+     "subtitle": "Episode 8 · “The Big Story”",
+     "year": "1995",
+     "format": "tv",
+     "meta": "Animated TV series · United States · Saban Entertainment · ep. 8 aired Nov 1995",
+     "character": "Stacy Roberts, an adult TV news reporter",
+     "summary": "Bolt starts dating Stacy Roberts, a reporter for the show The Big Story. The villain twins Jana and Jason ambush her in her apartment; she fights them off until Jason hypnotizes her with his Ruby Starfire Gem, and under his control she leads Bolt into a trap so they can steal his gem.",
+     "hypnotist": "Jason, villain twin who holds the Ruby Starfire Gem",
+     "method": "Ruby Gem “mesmer-disk” hypnosis",
+     "mechanism": "Hypnotized into luring her boyfriend into a trap",
+     "categories": [
+      "human",
+      "forced-obedience"
+     ],
+     "fit": "core",
+     "fit_note": "Forced hypnosis of an adult woman by a human villain to make her obey.",
+     "sources": [
+      {
+       "label": "Wikipedia — Tenko and the Guardians of the Magic (episode 8 summary)",
+       "url": "https://en.wikipedia.org/wiki/Tenko_and_the_Guardians_of_the_Magic"
+      },
+      {
+       "label": "BCDB — episode listing and synopsis",
+       "url": "https://www.bcdb.com/cartoons/2407-tenko-and-the-guardians-of-the-magic"
+      }
+     ],
+     "confidence_flag": "Medium · Wikipedia, BCDB and a fan wiki agree; no current streaming page found (only UK DVD of eps 1–6)",
+     "note": "USA. Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated."
+    }
+   }
+  },
+  {
+   "id": 4319,
+   "title": "Hypnotic Trap",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "English vertical short drama · 30 episodes · LuminaReels app · year not confirmed",
+   "mechanism": "Hypnotic control of a traumatized woman under the guise of therapy",
+   "confidence_flag": "Medium · single synopsis from a listing aggregator; app page has no per-title web link; year approximate",
+   "summary": "A patient with dissociative identity disorder believes he is a psychologist and uses hypnosis to manipulate and torment a traumatized woman. Her friend pretends to be hypnotized to set a trap, uncovering that the 'doctor' is a split personality and that the friend is the real psychiatrist.",
+   "character": "A traumatized adult woman (unnamed in the synopsis)",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "A patient with DID posing as a psychologist",
+   "method": "Hypnosis (fake therapy)",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Actual hypnosis used against an adult woman in a fake-therapy setting.",
+   "adult": "yes",
+   "format": "vertical series",
+   "categories": [
+    "medical",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "Findrama — LuminaReels listing and synopsis (30 eps, English)",
+     "url": "https://findrama.ai/shows/hypnotic-trap-3wng7n"
+    },
+    {
+     "label": "LuminaReels app — Google Play",
+     "url": "https://play.google.com/store/apps/details?id=com.erashort.drama.shorts"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:4": {
+     "title": "Hypnotic Trap",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "English vertical short drama · 30 episodes · LuminaReels app · year not confirmed",
+     "character": "A traumatized adult woman (unnamed in the synopsis)",
+     "summary": "A patient with dissociative identity disorder believes he is a psychologist and uses hypnosis to manipulate and torment a traumatized woman. Her friend pretends to be hypnotized to set a trap, uncovering that the 'doctor' is a split personality and that the friend is the real psychiatrist.",
+     "hypnotist": "A patient with DID posing as a psychologist",
+     "method": "Hypnosis (fake therapy)",
+     "mechanism": "Hypnotic control of a traumatized woman under the guise of therapy",
+     "categories": [
+      "medical",
+      "other-control"
+     ],
+     "fit": "core",
+     "fit_note": "Actual hypnosis used against an adult woman in a fake-therapy setting.",
+     "sources": [
+      {
+       "label": "Findrama — LuminaReels listing and synopsis (30 eps, English)",
+       "url": "https://findrama.ai/shows/hypnotic-trap-3wng7n"
+      },
+      {
+       "label": "LuminaReels app — Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.erashort.drama.shorts"
+      }
+     ],
+     "confidence_flag": "Medium · single synopsis from a listing aggregator; app page has no per-title web link; year approximate",
+     "note": "Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated."
+    }
+   }
+  },
+  {
+   "id": 4320,
+   "title": "GAYUMA (Naniniwala Ka Ba sa Gayuma?)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Filipino YouTube original feature film · POTG Studio · ~81 min · uploaded 30 Oct 2026",
+   "mechanism": "Love potion that makes her return and love him",
+   "confidence_flag": "Medium · official upload description only; not watched",
+   "summary": "A man cannot accept that the woman he loves will not take him back, so he obtains a gayuma (love potion) said to make her love him forever once she drinks it. It works and she returns to him, but over time he notices something is wrong and realizes he cannot control the love he forced back.",
+   "character": "The man’s ex-girlfriend, an adult woman",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "Philippines. Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Her ex-boyfriend",
+   "method": "Gayuma (Filipino love potion)",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Magical love potion used on an adult woman by her ex; distinct from the other Gayuma titles already listed (Pilgrim Lovers 2011, Wish Ko Lang 2021, Maalaala Mo Kaya, Ipaglaban Mo).",
+   "adult": "yes",
+   "format": "movie",
+   "categories": [
+    "love",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — POTG Studio (official): GAYUMA Full Movie",
+     "url": "https://www.youtube.com/watch?v=xRUnQAb69Cs"
+    }
+   ],
+   "youtube_ids": [
+    "xRUnQAb69Cs"
+   ],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/xRUnQAb69Cs.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:5": {
+     "title": "GAYUMA (Naniniwala Ka Ba sa Gayuma?)",
+     "year": "2026",
+     "format": "movie",
+     "meta": "Filipino YouTube original feature film · POTG Studio · ~81 min · uploaded 30 Oct 2026",
+     "character": "The man’s ex-girlfriend, an adult woman",
+     "summary": "A man cannot accept that the woman he loves will not take him back, so he obtains a gayuma (love potion) said to make her love him forever once she drinks it. It works and she returns to him, but over time he notices something is wrong and realizes he cannot control the love he forced back.",
+     "hypnotist": "Her ex-boyfriend",
+     "method": "Gayuma (Filipino love potion)",
+     "mechanism": "Love potion that makes her return and love him",
+     "categories": [
+      "love",
+      "partner-control"
+     ],
+     "fit": "core",
+     "fit_note": "Magical love potion used on an adult woman by her ex; distinct from the other Gayuma titles already listed (Pilgrim Lovers 2011, Wish Ko Lang 2021, Maalaala Mo Kaya, Ipaglaban Mo).",
+     "sources": [
+      {
+       "label": "YouTube — POTG Studio (official): GAYUMA Full Movie",
+       "url": "https://www.youtube.com/watch?v=xRUnQAb69Cs"
+      }
+     ],
+     "confidence_flag": "Medium · official upload description only; not watched",
+     "note": "Philippines. Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated."
+    }
+   }
+  },
+  {
+   "id": 4321,
+   "title": "Red Herring",
+   "subtitle": "Season 1, Episode 3 · “Hypnotize”",
+   "year": "2021",
+   "meta": "Indie YouTube web series · United States · created by Bobby & Renee Peoples (The Peoples Network) · ~4 min episode · uploaded 29 May 2021",
+   "mechanism": "Hypnosis to recover repressed memories",
+   "confidence_flag": "Low-medium · single source (creator’s upload description); Amina’s age not stated",
+   "summary": "Amina undergoes hypnosis to recover repressed memories, but what surfaces is darker than expected and ties her more closely to the investigation.",
+   "character": "Amina, a woman linked to the investigation (age not stated)",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "USA. Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "Not named in the description",
+   "method": "Hypnotic regression",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Therapeutic/investigative hypnosis, not control; short indie episode.",
+   "adult": "not stated",
+   "format": "short",
+   "categories": [
+    "medical"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Bobby & Renee Peoples (official): Red Herring S1E3 “Hypnotize”",
+     "url": "https://www.youtube.com/watch?v=h1ayumJ5Q9A"
+    }
+   ],
+   "youtube_ids": [
+    "h1ayumJ5Q9A"
+   ],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/h1ayumJ5Q9A.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:6": {
+     "title": "Red Herring",
+     "subtitle": "Season 1, Episode 3 · “Hypnotize”",
+     "year": "2021",
+     "format": "short",
+     "meta": "Indie YouTube web series · United States · created by Bobby & Renee Peoples (The Peoples Network) · ~4 min episode · uploaded 29 May 2021",
+     "character": "Amina, a woman linked to the investigation (age not stated)",
+     "summary": "Amina undergoes hypnosis to recover repressed memories, but what surfaces is darker than expected and ties her more closely to the investigation.",
+     "hypnotist": "Not named in the description",
+     "method": "Hypnotic regression",
+     "mechanism": "Hypnosis to recover repressed memories",
+     "categories": [
+      "medical"
+     ],
+     "fit": "loose",
+     "fit_note": "Therapeutic/investigative hypnosis, not control; short indie episode.",
+     "adult": "not stated",
+     "sources": [
+      {
+       "label": "YouTube — Bobby & Renee Peoples (official): Red Herring S1E3 “Hypnotize”",
+       "url": "https://www.youtube.com/watch?v=h1ayumJ5Q9A"
+      }
+     ],
+     "confidence_flag": "Low-medium · single source (creator’s upload description); Amina’s age not stated",
+     "note": "USA. Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated."
+    }
+   }
+  },
+  {
+   "id": 4322,
+   "title": "Three Men, One Love Spell",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "English vertical short drama · 20 episodes · iDrama app (first 7 eps free) · year not confirmed",
+   "mechanism": "Magical curse meant to make her fall in love within seven days",
+   "confidence_flag": "Low · single aggregator synopsis; effect of the spell unclear",
+   "summary": "After her fiancé cheats on her, a woman discovers that one of his three friends has cursed her so she will fall in love with him within seven days. As she walks away, gifts and mysterious protectors appear while she works out which man is her guardian and which is dangerously obsessed.",
+   "character": "The betrayed fiancée, an adult woman (unnamed in the synopsis)",
+   "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+   "note": "Not Nigeria.",
+   "pregnancy_note": "Not stated.",
+   "hypnotist": "One of her fiancé’s three friends",
+   "method": "Love spell / curse",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Low confidence: the synopsis says she is cursed with a love spell, but does not say how far it takes hold.",
+   "adult": "yes",
+   "format": "vertical series",
+   "categories": [
+    "love",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "Findrama — iDrama listing and synopsis (20 eps)",
+     "url": "https://findrama.ai/shows/three-men-one-love-spell-bewtc1"
+    },
+    {
+     "label": "iDrama app — Google Play",
+     "url": "https://play.google.com/store/apps/details?id=com.gooddrama.idrama"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-dec06"
+   ],
+   "source_records": [
+    "deep-dec06:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-dec06:7": {
+     "title": "Three Men, One Love Spell",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "English vertical short drama · 20 episodes · iDrama app (first 7 eps free) · year not confirmed",
+     "character": "The betrayed fiancée, an adult woman (unnamed in the synopsis)",
+     "summary": "After her fiancé cheats on her, a woman discovers that one of his three friends has cursed her so she will fall in love with him within seven days. As she walks away, gifts and mysterious protectors appear while she works out which man is her guardian and which is dangerously obsessed.",
+     "hypnotist": "One of her fiancé’s three friends",
+     "method": "Love spell / curse",
+     "mechanism": "Magical curse meant to make her fall in love within seven days",
+     "categories": [
+      "love",
+      "fantasy"
+     ],
+     "fit": "loose",
+     "fit_note": "Low confidence: the synopsis says she is cursed with a love spell, but does not say how far it takes hold.",
+     "sources": [
+      {
+       "label": "Findrama — iDrama listing and synopsis (20 eps)",
+       "url": "https://findrama.ai/shows/three-men-one-love-spell-bewtc1"
+      },
+      {
+       "label": "iDrama app — Google Play",
+       "url": "https://play.google.com/store/apps/details?id=com.gooddrama.idrama"
+      }
+     ],
+     "confidence_flag": "Low · single aggregator synopsis; effect of the spell unclear",
+     "note": "Not Nigeria.",
+     "provenance": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026)",
+     "adult": "yes",
+     "pregnant_end": "not stated",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_note": "Not stated."
+    }
+   }
   }
  ],
  "sections": [
@@ -660356,7 +660978,8 @@ window.CATALOG = {
     "female-hypno-nov26",
     "muse-share-nov30",
     "muse-share-nov30-research",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -662888,6 +663511,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4322,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -662940,7 +663574,8 @@ window.CATALOG = {
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {
@@ -665733,7 +666368,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -667030,6 +667666,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4320,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -667064,7 +667711,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec06": null
    }
   },
   {
@@ -667954,7 +668602,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -673242,6 +673891,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4318,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -673294,7 +673954,8 @@ window.CATALOG = {
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {
@@ -673721,7 +674382,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "muse-share-nov30-research"
+    "muse-share-nov30-research",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -675836,6 +676498,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4316,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -675882,7 +676555,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "muse-share-nov30-research": null
+    "muse-share-nov30-research": null,
+    "deep-dec06": null
    }
   },
   {
@@ -678925,7 +679599,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -681694,6 +682369,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4316,
+       "from_source": "deep-dec06"
+      },
+      {
+       "id": 4320,
+       "from_source": "deep-dec06"
+      },
+      {
+       "id": 4322,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -681739,7 +682433,8 @@ window.CATALOG = {
     "forced-female-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {
@@ -684387,7 +685082,8 @@ window.CATALOG = {
     "deep-refresh-nov30b",
     "muse-share-nov30",
     "muse-share-nov30-research",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -686817,6 +687513,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4319,
+       "from_source": "deep-dec06"
+      },
+      {
+       "id": 4321,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -686884,7 +687595,8 @@ window.CATALOG = {
     "deep-refresh-nov30b": null,
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {
@@ -690402,7 +691114,8 @@ window.CATALOG = {
     "weekly-nov30",
     "muse-share-nov30",
     "muse-share-nov30-research",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -693740,6 +694453,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4319,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -693785,7 +694509,8 @@ window.CATALOG = {
     "weekly-nov30": null,
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {
@@ -704175,7 +704900,8 @@ window.CATALOG = {
     "partner-hypnosis-nov11",
     "husband-hypnosis-nov12",
     "fandom-hypnosis-nov26",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec06"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 9,
@@ -704189,7 +704915,8 @@ window.CATALOG = {
     "partner-hypnosis-nov11": null,
     "husband-hypnosis-nov12": null,
     "fandom-hypnosis-nov26": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec06": null
    },
    "groups": [
     {
@@ -704428,6 +705155,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypnosis-nov12"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4316,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ]
   },
@@ -704655,12 +705393,14 @@ window.CATALOG = {
    "from_sources": [
     "ig6qlxqxoxvcxla",
     "hypnosis-assault-loose",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-dec06"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 2,
     "hypnosis-assault-loose": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-dec06": null
    },
    "groups": [
     {
@@ -704708,6 +705448,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "hypnosis-assault-loose"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4316,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ]
   },
@@ -704960,7 +705711,8 @@ window.CATALOG = {
     "female-hypno-nov26",
     "deep-refresh-nov30",
     "muse-share-nov30",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -708948,6 +709700,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4317,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -708980,7 +709743,8 @@ window.CATALOG = {
     "female-hypno-nov26": null,
     "deep-refresh-nov30": null,
     "muse-share-nov30": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {
@@ -716610,7 +717374,8 @@ window.CATALOG = {
     "female-hypno-nov26",
     "muse-share-nov30",
     "muse-share-nov30-research",
-    "deep-dec01"
+    "deep-dec01",
+    "deep-dec06"
    ],
    "groups": [
     {
@@ -719685,6 +720450,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-dec01"
+    },
+    {
+     "title": "Deep search 6 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4318,
+       "from_source": "deep-dec06"
+      }
+     ],
+     "from_source": "deep-dec06"
     }
    ],
    "declared_count_by_source": {
@@ -719734,7 +720510,8 @@ window.CATALOG = {
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
-    "deep-dec01": null
+    "deep-dec01": null,
+    "deep-dec06": null
    }
   },
   {

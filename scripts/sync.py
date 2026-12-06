@@ -285,6 +285,8 @@ SOURCES = [
      "local": "sources/muse-share-nov30-research.json", "required": False},
     {"id": "deep-dec01", "label": "Deep search across every main-catalog category, grouped by theme (1 Dec 2026), all video media including YouTube, vertical and AI-generated works",
      "local": "sources/deep-dec01.json", "required": False},
+    {"id": "deep-dec06", "label": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026), all video media including YouTube, vertical and AI-generated works",
+     "local": "sources/deep-dec06.json", "required": False},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
