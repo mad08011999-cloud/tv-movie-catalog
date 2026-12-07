@@ -272,6 +272,7 @@ SOURCES = [
     {"id": "worldwide-hypnosis-discovery-nov25", "label": "Worldwide hypnosis discovery Nov 2026 (t66u–t68u) — Mahkum 2025, Komisarz Alex 2013, Hipnoza 1966 & 1987", "local": "sources/worldwide-hypnosis-discovery-nov25.json", "required": True},
     {"id": "widow-divorced-dec06", "label": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026)", "local": "sources/widow-divorced-dec06.json", "required": True},
     {"id": "widow-divorced-dec07", "label": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026)", "local": "sources/widow-divorced-dec07.json", "required": True},
+    {"id": "widow-divorced-dec07b", "label": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026)", "local": "sources/widow-divorced-dec07b.json", "required": True},
     {"id": "bed-hypnosis-nov26", "label": "Hypnotized in bed — all-media search (26 Nov 2026)", "local": "sources/bed-hypnosis-nov26.json", "required": True},
     {"id": "forced-female-hypnosis-nov26", "label": "Forced female hypnosis discovery Nov 2026 (t69u) — 4 titles: Shirokuro 2020, Goblin 2016, Sirr al-Amira 1949, حين ينقلب السحر على الساحر 2025", "local": "sources/forced-female-hypnosis-nov26.json", "required": True},
     {"id": "fandom-hypnosis-nov26", "label": "Themed TV Episodes wiki — hypnosis (26 Nov 2026)", "local": "sources/fandom-hypnosis-nov26.json", "required": True},

@@ -14743,6 +14743,19 @@ window.CATALOG = {
    "status": "local"
   },
   {
+   "id": "widow-divorced-dec07b",
+   "label": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/widow-divorced-dec07b.json",
+   "description": "Third pass (7 Dec 2026 PT): 1 new title and 3 existing cards tagged. Angles searched: soaps, detective shows, old films, vampire titles, the catalog re-mine and the on-disk crawls. The yield was low.",
+   "dropped": [],
+   "check": {
+    "raw_count": 4,
+    "ok": true
+   },
+   "status": "local"
+  },
+  {
    "id": "bed-hypnosis-nov26",
    "label": "Hypnotized in bed — all-media search (26 Nov 2026)",
    "kind": "local",
@@ -16345,6 +16358,7 @@ window.CATALOG = {
   "worldwide-hypnosis-discovery-nov25": 4,
   "widow-divorced-dec06": 19,
   "widow-divorced-dec07": 2,
+  "widow-divorced-dec07b": 4,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
@@ -16358,7 +16372,7 @@ window.CATALOG = {
   "deep-dec06": 7,
   "muse-import-dec06": 89
  },
- "raw_total": 8811,
+ "raw_total": 8815,
  "entry_count": 3906,
  "categories": [
   {
@@ -16491,7 +16505,7 @@ window.CATALOG = {
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 726
+   "entry_count": 727
   },
   {
    "key": "wife",
@@ -16533,7 +16547,7 @@ window.CATALOG = {
    "key": "crime",
    "label": "Hypnotized into crime",
    "legend_label": "Hypnotized into crime",
-   "entry_count": 200
+   "entry_count": 201
   },
   {
    "key": "royal-hypnosis",
@@ -16911,7 +16925,7 @@ window.CATALOG = {
    "key": "widow-divorcee",
    "label": "Widowed / divorced woman hypnotised or mind-controlled",
    "legend_label": "Widowed / divorced woman hypnotised or mind-controlled",
-   "entry_count": 39
+   "entry_count": 43
   },
   {
    "key": "exwife-control",
@@ -41724,11 +41738,22 @@ window.CATALOG = {
    "character": "",
    "provenance": "Wikipedia, IMDb, episode guides and entertainment press (research report, 29 Sep 2026).",
    "note": "",
+   "tags": [
+    "widow-divorced-dec07b",
+    "widow",
+    "divorced"
+   ],
+   "kids_status": "yes",
+   "kids_note": "Sons Cameron, Jake and Aiden from earlier relationships (Wikipedia character article).",
+   "kids_together": "no (Franco is dead)",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: Elizabeth Webber (Baldwin) has been a widow since her husband Franco Baldwin was murdered on 9 March 2021 (GH fandom wiki; Wikipedia: 'the marriage ends when he is killed'). She is also divorced several times (Lucky, Ric). In Sept–Oct 2022 Dr. Kevin Collins hypnotizes her to recover repressed memories (Soap Hub recap, 19 Sep 2022).",
    "format": "tv",
    "categories": [
     "medical",
     "family",
-    "another-man"
+    "another-man",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -41738,6 +41763,18 @@ window.CATALOG = {
     {
      "label": "Source",
      "url": "https://www.soapcentral.com/character/richard-lansing"
+    },
+    {
+     "label": "Soap Hub — GH recap 19 Sep 2022: Liz gets a shock under hypnosis",
+     "url": "https://soaphub.com/general-hospital/recaps-gh/gh-spoilers-recap-for-september-19-liz-gets-a-shock-under-hypnosis/"
+    },
+    {
+     "label": "General Hospital fandom — Elizabeth Baldwin (widowed March 2021)",
+     "url": "https://general-hospital.fandom.com/wiki/Elizabeth_Baldwin_(Rebecca_Herbst)"
+    },
+    {
+     "label": "Wikipedia — Elizabeth Webber",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Webber"
     },
     {
      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
@@ -41760,6 +41797,7 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "ig6qlxqxoxvcxla",
+    "widow-divorced-dec07b",
     "muse-share-nov30"
    ],
    "source_records": [
@@ -41769,6 +41807,7 @@ window.CATALOG = {
     "ig6qlxqxoxvcxla:412",
     "ig6qlxqxoxvcxla:413",
     "ig6qlxqxoxvcxla:731",
+    "widow-divorced-dec07b:2",
     "muse-share-nov30:313"
    ],
    "index_only": false,
@@ -41923,6 +41962,52 @@ window.CATALOG = {
      "matched_by": "title+year"
     },
     {
+     "rid": "widow-divorced-dec07b:2",
+     "source": "widow-divorced-dec07b",
+     "label": "General Hospital (2022)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "General Hospital",
+     "subtitle": "",
+     "year": "2022",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Soap Hub — GH recap 19 Sep 2022: Liz gets a shock under hypnosis",
+       "url": "https://soaphub.com/general-hospital/recaps-gh/gh-spoilers-recap-for-september-19-liz-gets-a-shock-under-hypnosis/"
+      },
+      {
+       "label": "General Hospital fandom — Elizabeth Baldwin (widowed March 2021)",
+       "url": "https://general-hospital.fandom.com/wiki/Elizabeth_Baldwin_(Rebecca_Herbst)"
+      },
+      {
+       "label": "Wikipedia — Elizabeth Webber",
+       "url": "https://en.wikipedia.org/wiki/Elizabeth_Webber"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07b",
+      "widow",
+      "divorced"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Sons Cameron, Jake and Aiden from earlier relationships (Wikipedia character article).",
+     "kids_together": "no (Franco is dead)",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Elizabeth Webber (Baldwin) has been a widow since her husband Franco Baldwin was murdered on 9 March 2021 (GH fandom wiki; Wikipedia: 'the marriage ends when he is killed'). She is also divorced several times (Lucky, Ric). In Sept–Oct 2022 Dr. Kevin Collins hypnotizes her to recover repressed memories (Soap Hub recap, 19 Sep 2022).",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:313",
      "source": "muse-share-nov30",
      "label": "General Hospital · ep 2022 (2022)",
@@ -42029,6 +42114,40 @@ window.CATALOG = {
      "group": "Catalog records",
      "confidence": "Cataloged",
      "note": ""
+    },
+    "widow-divorced-dec07b:2": {
+     "title": "General Hospital",
+     "year": "2022",
+     "match_title": "General Hospital",
+     "match_year": "2022",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Elizabeth Webber (Baldwin) has been a widow since her husband Franco Baldwin was murdered on 9 March 2021 (GH fandom wiki; Wikipedia: 'the marriage ends when he is killed'). She is also divorced several times (Lucky, Ric). In Sept–Oct 2022 Dr. Kevin Collins hypnotizes her to recover repressed memories (Soap Hub recap, 19 Sep 2022).",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_note": "Sons Cameron, Jake and Aiden from earlier relationships (Wikipedia character article).",
+     "kids_together": "no (Franco is dead)",
+     "sources": [
+      {
+       "label": "Soap Hub — GH recap 19 Sep 2022: Liz gets a shock under hypnosis",
+       "url": "https://soaphub.com/general-hospital/recaps-gh/gh-spoilers-recap-for-september-19-liz-gets-a-shock-under-hypnosis/"
+      },
+      {
+       "label": "General Hospital fandom — Elizabeth Baldwin (widowed March 2021)",
+       "url": "https://general-hospital.fandom.com/wiki/Elizabeth_Baldwin_(Rebecca_Herbst)"
+      },
+      {
+       "label": "Wikipedia — Elizabeth Webber",
+       "url": "https://en.wikipedia.org/wiki/Elizabeth_Webber"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07b",
+      "widow",
+      "divorced"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026 PT) — existing card tagged, not a new title"
     },
     "muse-share-nov30:313": {
      "title": "General Hospital",
@@ -89809,7 +89928,10 @@ window.CATALOG = {
     }
    ],
    "tags": [
-    "hypnotized by therapist"
+    "hypnotized by therapist",
+    "widow-divorced-dec07b",
+    "widow",
+    "divorced"
    ],
    "hypnotist": "psychiatrist Elliot Durbin, on mobster Carlo Hesser's orders",
    "gain_motive": [
@@ -89830,7 +89952,8 @@ window.CATALOG = {
     "adult-hypnosis",
     "mother",
     "crime",
-    "medical"
+    "medical",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -89850,6 +89973,18 @@ window.CATALOG = {
      "url": "https://en.wikipedia.org/wiki/Stephanie_Hobart"
     },
     {
+     "label": "Soap Central — OLTL recap, week of 28 Oct 1996 (“Elliott hypnotized Viki into wanting to kill Kevin”)",
+     "url": "https://www.soapcentral.com/one-life-to-live/recaps/1996/961028.php"
+    },
+    {
+     "label": "Wikipedia — Victoria Lord (1994 divorce, Sloan’s death)",
+     "url": "https://en.wikipedia.org/wiki/Victoria_Lord"
+    },
+    {
+     "label": "TV Guide — OLTL 45th anniversary timeline (1996 hypnosis plot)",
+     "url": "https://www.tvguide.com/news/one-life-to-live-45th-anniversary-best-worst-moments-timeline-1067783/"
+    },
+    {
      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
      "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
     },
@@ -89864,6 +89999,7 @@ window.CATALOG = {
     "ig6qlxqxoxvcxla",
     "mother-kids-hypnosis",
     "therapist-hypnosis-nov12",
+    "widow-divorced-dec07b",
     "muse-share-nov30"
    ],
    "source_records": [
@@ -89871,6 +90007,7 @@ window.CATALOG = {
     "ig6qlxqxoxvcxla:551",
     "mother-kids-hypnosis:32",
     "therapist-hypnosis-nov12:27",
+    "widow-divorced-dec07b:3",
     "muse-share-nov30:265"
    ],
    "index_only": false,
@@ -90044,6 +90181,52 @@ window.CATALOG = {
      "matched_by": "match_title"
     },
     {
+     "rid": "widow-divorced-dec07b:3",
+     "source": "widow-divorced-dec07b",
+     "label": "One Life to Live (1990s)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "One Life to Live",
+     "subtitle": "",
+     "year": "1990s",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Soap Central — OLTL recap, week of 28 Oct 1996 (“Elliott hypnotized Viki into wanting to kill Kevin”)",
+       "url": "https://www.soapcentral.com/one-life-to-live/recaps/1996/961028.php"
+      },
+      {
+       "label": "Wikipedia — Victoria Lord (1994 divorce, Sloan’s death)",
+       "url": "https://en.wikipedia.org/wiki/Victoria_Lord"
+      },
+      {
+       "label": "TV Guide — OLTL 45th anniversary timeline (1996 hypnosis plot)",
+       "url": "https://www.tvguide.com/news/one-life-to-live-45th-anniversary-best-worst-moments-timeline-1067783/"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07b",
+      "widow",
+      "divorced"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Sons Kevin and Joey (with Joe Riley) and daughter Jessica (with Clint).",
+     "kids_together": "no",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Wikipedia says Viki divorces Clint in 1994 and marries Sloan Carpenter, who dies soon after, so she is both divorced and widowed (her first husband Joe Riley also died earlier). In Oct 1996 Carlo Hesser has Dr. Elliot Durbin hypnotize her into wanting to kill her son Kevin (Soap Central recap, 28 Oct 1996; TV Guide). She meets Ben Davidson later and marries him in 2000.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:265",
      "source": "muse-share-nov30",
      "label": "One Life to Live (1990s)",
@@ -90203,6 +90386,40 @@ window.CATALOG = {
      "kids_together": "unknown",
      "fit_note": "Viki’s own psychiatrist is blackmailed into hypnotizing her. Therapeutic relationship; the motive is criminal, but the hypnotist is her psychiatrist.",
      "evidence": "Existing catalog synopsis with psychiatrist Elliot Durbin."
+    },
+    "widow-divorced-dec07b:3": {
+     "title": "One Life to Live",
+     "year": "1990s",
+     "match_title": "One Life to Live",
+     "match_year": "1990s",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Wikipedia says Viki divorces Clint in 1994 and marries Sloan Carpenter, who dies soon after, so she is both divorced and widowed (her first husband Joe Riley also died earlier). In Oct 1996 Carlo Hesser has Dr. Elliot Durbin hypnotize her into wanting to kill her son Kevin (Soap Central recap, 28 Oct 1996; TV Guide). She meets Ben Davidson later and marries him in 2000.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_note": "Sons Kevin and Joey (with Joe Riley) and daughter Jessica (with Clint).",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Soap Central — OLTL recap, week of 28 Oct 1996 (“Elliott hypnotized Viki into wanting to kill Kevin”)",
+       "url": "https://www.soapcentral.com/one-life-to-live/recaps/1996/961028.php"
+      },
+      {
+       "label": "Wikipedia — Victoria Lord (1994 divorce, Sloan’s death)",
+       "url": "https://en.wikipedia.org/wiki/Victoria_Lord"
+      },
+      {
+       "label": "TV Guide — OLTL 45th anniversary timeline (1996 hypnosis plot)",
+       "url": "https://www.tvguide.com/news/one-life-to-live-45th-anniversary-best-worst-moments-timeline-1067783/"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07b",
+      "widow",
+      "divorced"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026 PT) — existing card tagged, not a new title"
     },
     "muse-share-nov30:265": {
      "title": "One Life to Live",
@@ -293969,7 +294186,11 @@ window.CATALOG = {
     }
    ],
    "tags": [
-    "imdb-list-ls099930129"
+    "imdb-list-ls099930129",
+    "widow-divorced-dec07b",
+    "divorced",
+    "separated",
+    "divorcing"
    ],
    "hypnotist": "an old magician's post-hypnotic suggestion, triggered by her daughter Ramona",
    "gain_motive": [
@@ -293978,12 +294199,16 @@ window.CATALOG = {
    "method": "post-hypnotic trigger word ('Houseboat' / 'Boxcar')",
    "kids_status": "yes",
    "kids_note": "1: teenage daughter Ramona",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: Kimmy Gibbler is separated from Fernando when her daughter Ramona sets off her old 'Houseboat' hypnotic trigger (S1E5 'Mad Max'). Wikipedia calls Fernando 'Kimmy's ex-husband', and the episode list says he signs the divorce papers later in season 1. She was separated, not yet legally divorced, at the time. Medium-low confidence.",
    "child_witness": "Ramona says the trigger and watches her mother strut and cluck like a chicken, then says 'Boxcar' to wake her",
    "format": "tv",
    "categories": [
     "mother",
     "other-control",
-    "child-controller"
+    "child-controller",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -294001,6 +294226,10 @@ window.CATALOG = {
     {
      "label": "IMDb list 'Hypnotized Women in TV and Film' (sleep-71052) — listed: Andrea Barber: Fuller House (s1e5)",
      "url": "https://www.imdb.com/list/ls099930129/"
+    },
+    {
+     "label": "Wikipedia — Fuller House (Fernando, “Kimmy’s ex-husband”)",
+     "url": "https://en.wikipedia.org/wiki/Fuller_House_(TV_series)"
     }
    ],
    "youtube_ids": [],
@@ -294008,13 +294237,15 @@ window.CATALOG = {
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
     "mother-kids-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "widow-divorced-dec07b"
    ],
    "source_records": [
     "xla62ucxbx02u5:1265",
     "worldwide-hypnosis:380",
     "mother-kids-hypnosis:28",
-    "hypnosis-imdb-list-full-oct25:126"
+    "hypnosis-imdb-list-full-oct25:126",
+    "widow-divorced-dec07b:4"
    ],
    "index_only": false,
    "local_only": false,
@@ -294175,6 +294406,49 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "widow-divorced-dec07b:4",
+     "source": "widow-divorced-dec07b",
+     "label": "Fuller House (2016–2020)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Fuller House",
+     "subtitle": "",
+     "year": "2016–2020",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia — List of Fuller House episodes (separation; divorce papers signed)",
+       "url": "https://en.wikipedia.org/wiki/List_of_Fuller_House_episodes"
+      },
+      {
+       "label": "Wikipedia — Fuller House (Fernando, “Kimmy’s ex-husband”)",
+       "url": "https://en.wikipedia.org/wiki/Fuller_House_(TV_series)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07b",
+      "divorced",
+      "separated",
+      "divorcing"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Daughter Ramona (with Fernando).",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Kimmy Gibbler is separated from Fernando when her daughter Ramona sets off her old 'Houseboat' hypnotic trigger (S1E5 'Mad Max'). Wikipedia calls Fernando 'Kimmy's ex-husband', and the episode list says he signs the divorce papers later in season 1. She was separated, not yet legally divorced, at the time. Medium-low confidence.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -294300,6 +294574,37 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "widow-divorced-dec07b:4": {
+     "title": "Fuller House",
+     "year": "2016–2020",
+     "match_title": "Fuller House",
+     "match_year": "2016–2020",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Kimmy Gibbler is separated from Fernando when her daughter Ramona sets off her old 'Houseboat' hypnotic trigger (S1E5 'Mad Max'). Wikipedia calls Fernando 'Kimmy's ex-husband', and the episode list says he signs the divorce papers later in season 1. She was separated, not yet legally divorced, at the time. Medium-low confidence.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_note": "Daughter Ramona (with Fernando).",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Wikipedia — List of Fuller House episodes (separation; divorce papers signed)",
+       "url": "https://en.wikipedia.org/wiki/List_of_Fuller_House_episodes"
+      },
+      {
+       "label": "Wikipedia — Fuller House (Fernando, “Kimmy’s ex-husband”)",
+       "url": "https://en.wikipedia.org/wiki/Fuller_House_(TV_series)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07b",
+      "divorced",
+      "separated",
+      "divorcing"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026 PT) — existing card tagged, not a new title"
     }
    }
   },
@@ -577485,37 +577790,154 @@ window.CATALOG = {
    "pregnancy_note": "not stated in the plot summary",
    "tags": [
     "deep-oct25",
-    "wikipedia-plot"
+    "wikipedia-plot",
+    "widow-divorced-dec07b",
+    "widow",
+    "silent film",
+    "serial",
+    "female hypnotist"
    ],
+   "hypnotist": "Madame d’Alba, a fake psychic who belongs to the Vampires crime gang (female)",
+   "method": "Hypnosis during a psychic consultation, with a post-hypnotic order",
    "kids_status": "not stated",
+   "kids_note": "Not stated.",
    "kids_together": "not stated",
    "married": "not stated",
    "pregnant_end": "not stated",
    "pregnant_end_note": "the plot summary does not mention a pregnancy, children or marital status",
    "evidence": "Wikipedia plot summary (en edition, page \"Les Vampires\")",
+   "fit_note": "Wikipedia: 'Augustine Charlet, widow of the poisoned concierge … Madame d’Alba, a Vampire, hypnotises Augustine and instructs her to unlock the door.' The 'Vampires' are a criminal gang, not literal vampires. In episode 6 Moréno hypnotizes his maid Laura, who is not described as widowed.",
+   "adult": "yes",
    "already_married": "not stated",
    "format": "movie",
    "categories": [
-    "forced-obedience"
+    "forced-obedience",
+    "widow-divorcee",
+    "crime",
+    "human"
    ],
    "sources": [
     {
      "label": "Wikipedia — plot summary",
      "url": "https://en.wikipedia.org/wiki/Les_Vampires"
+    },
+    {
+     "label": "Internet Archive — Les Vampires (1915), full serial, free streaming",
+     "url": "https://archive.org/details/LesVampires1915DirectedByLouisFeuillade"
+    },
+    {
+     "label": "La Cinémathèque française — Les Vampires, épisode 10 : Les Noces sanglantes",
+     "url": "https://www.cinematheque.fr/film/les-vampires-les-noces-sanglantes-99087"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "hypnosis-deep-oct25"
+    "hypnosis-deep-oct25",
+    "widow-divorced-dec07b"
    ],
    "source_records": [
-    "hypnosis-deep-oct25:3"
+    "hypnosis-deep-oct25:3",
+    "widow-divorced-dec07b:1"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "hypnosis-deep-oct25:3",
+    "source": "hypnosis-deep-oct25",
+    "label": "Les Vampires (1915)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Les Vampires",
+    "subtitle": "",
+    "year": "1915",
+    "meta": "Wikipedia en · movie",
+    "summary": "The gang leader hypnotises his maid Laura, dresses her as Irma Vep and makes her hand over a map and write a false confession.",
+    "character": "Laura (the maid)",
+    "note": "",
+    "mechanism": "hypnosis by the gang leader",
+    "confidence_flag": "high for the hypnosis / mind-control event (plot summary); marital, kids and pregnancy status not stated",
+    "categories": [
+     "forced-obedience"
+    ],
+    "sources": [
+     {
+      "label": "Wikipedia — plot summary",
+      "url": "https://en.wikipedia.org/wiki/Les_Vampires"
+     }
+    ],
+    "pregnancy_note": "not stated in the plot summary",
+    "tags": [
+     "deep-oct25",
+     "wikipedia-plot"
+    ],
+    "kids_status": "not stated",
+    "kids_together": "not stated",
+    "married": "not stated",
+    "pregnant_end": "not stated",
+    "pregnant_end_note": "the plot summary does not mention a pregnancy, children or marital status",
+    "evidence": "Wikipedia plot summary (en edition, page \"Les Vampires\")",
+    "already_married": "not stated",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec07b:1",
+     "source": "widow-divorced-dec07b",
+     "label": "Les Vampires · Episode 10 “Les Noces sanglantes” (The Terrible Wedding) (1915–16)",
+     "identifiers": [
+      "subtitle",
+      "year/date"
+     ],
+     "title": "Les Vampires",
+     "subtitle": "Episode 10 “Les Noces sanglantes” (The Terrible Wedding)",
+     "year": "1915–16",
+     "meta": "Silent film serial · France · Gaumont · dir. Louis Feuillade · 10 episodes (ep. 10 released 1916)",
+     "summary": "Augustine, widow of the concierge whom the Vampires gang poisoned, is now chambermaid to Philippe and Jane Guérande. Still haunted by her husband's death, she consults the psychic Madame d’Alba, who is secretly one of the Vampires. Madame d’Alba hypnotizes her and tells her to unlock Philippe's apartment door at 2 a.m., and in a trance she does it, letting the gang in to gas the couple. Mazamette sees her and stops the attack. The gang later captures Augustine, and she is rescued in the final raid. In the end she accepts Mazamette's marriage proposal.",
+     "character": "Augustine Charlet, widow of the poisoned concierge",
+     "note": "France. Adult woman. Non-explicit.",
+     "mechanism": "Hypnotic command to unlock a door at 2 a.m.",
+     "confidence_flag": "High · Wikipedia episode synopsis names her as a widow and describes the hypnosis; the film is free to watch on the Internet Archive",
+     "categories": [
+      "widow-divorcee",
+      "crime",
+      "forced-obedience",
+      "human"
+     ],
+     "sources": [
+      {
+       "label": "Internet Archive — Les Vampires (1915), full serial, free streaming",
+       "url": "https://archive.org/details/LesVampires1915DirectedByLouisFeuillade"
+      },
+      {
+       "label": "Wikipedia — Les Vampires, Episode 10 plot",
+       "url": "https://en.wikipedia.org/wiki/Les_Vampires"
+      },
+      {
+       "label": "La Cinémathèque française — Les Vampires, épisode 10 : Les Noces sanglantes",
+       "url": "https://www.cinematheque.fr/film/les-vampires-les-noces-sanglantes-99087"
+      }
+     ],
+     "pregnancy_note": "Not stated.",
+     "tags": [
+      "widow-divorced-dec07b",
+      "widow",
+      "silent film",
+      "serial",
+      "female hypnotist"
+     ],
+     "hypnotist": "Madame d’Alba, a fake psychic who belongs to the Vampires crime gang (female)",
+     "method": "Hypnosis during a psychic consultation, with a post-hypnotic order",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Wikipedia: 'Augustine Charlet, widow of the poisoned concierge … Madame d’Alba, a Vampire, hypnotises Augustine and instructs her to unlock the door.' The 'Vampires' are a criminal gang, not literal vampires. In episode 6 Moréno hypnotizes his maid Laura, who is not described as widowed.",
+     "adult": "yes",
+     "distinct_story": true
+    }
+   ],
    "raw": {
     "hypnosis-deep-oct25:3": {
      "title": "Les Vampires",
@@ -577548,6 +577970,57 @@ window.CATALOG = {
      "evidence": "Wikipedia plot summary (en edition, page \"Les Vampires\")",
      "confidence_flag": "high for the hypnosis / mind-control event (plot summary); marital, kids and pregnancy status not stated",
      "provenance": "Found via a full-text Wikipedia crawl for hypnosis / brainwashing plot terms, 25 Oct 2026 PT"
+    },
+    "widow-divorced-dec07b:1": {
+     "standalone": true,
+     "title": "Les Vampires",
+     "subtitle": "Episode 10 “Les Noces sanglantes” (The Terrible Wedding)",
+     "year": "1915–16",
+     "format": "movie",
+     "meta": "Silent film serial · France · Gaumont · dir. Louis Feuillade · 10 episodes (ep. 10 released 1916)",
+     "character": "Augustine Charlet, widow of the poisoned concierge",
+     "summary": "Augustine, widow of the concierge whom the Vampires gang poisoned, is now chambermaid to Philippe and Jane Guérande. Still haunted by her husband's death, she consults the psychic Madame d’Alba, who is secretly one of the Vampires. Madame d’Alba hypnotizes her and tells her to unlock Philippe's apartment door at 2 a.m., and in a trance she does it, letting the gang in to gas the couple. Mazamette sees her and stops the attack. The gang later captures Augustine, and she is rescued in the final raid. In the end she accepts Mazamette's marriage proposal.",
+     "hypnotist": "Madame d’Alba, a fake psychic who belongs to the Vampires crime gang (female)",
+     "method": "Hypnosis during a psychic consultation, with a post-hypnotic order",
+     "mechanism": "Hypnotic command to unlock a door at 2 a.m.",
+     "categories": [
+      "widow-divorcee",
+      "crime",
+      "forced-obedience",
+      "human"
+     ],
+     "fit": "core",
+     "fit_note": "Wikipedia: 'Augustine Charlet, widow of the poisoned concierge … Madame d’Alba, a Vampire, hypnotises Augustine and instructs her to unlock the door.' The 'Vampires' are a criminal gang, not literal vampires. In episode 6 Moréno hypnotizes his maid Laura, who is not described as widowed.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Internet Archive — Les Vampires (1915), full serial, free streaming",
+       "url": "https://archive.org/details/LesVampires1915DirectedByLouisFeuillade"
+      },
+      {
+       "label": "Wikipedia — Les Vampires, Episode 10 plot",
+       "url": "https://en.wikipedia.org/wiki/Les_Vampires"
+      },
+      {
+       "label": "La Cinémathèque française — Les Vampires, épisode 10 : Les Noces sanglantes",
+       "url": "https://www.cinematheque.fr/film/les-vampires-les-noces-sanglantes-99087"
+      }
+     ],
+     "confidence_flag": "High · Wikipedia episode synopsis names her as a widow and describes the hypnosis; the film is free to watch on the Internet Archive",
+     "tags": [
+      "widow-divorced-dec07b",
+      "widow",
+      "silent film",
+      "serial",
+      "female hypnotist"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026 PT)",
+     "adult": "yes",
+     "note": "France. Adult woman. Non-explicit."
     }
    }
   },
@@ -680409,6 +680882,7 @@ window.CATALOG = {
     "partner-hypnosis-nov11",
     "hypnotic-healing-similar-nov25",
     "widow-divorced-dec06",
+    "widow-divorced-dec07b",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
@@ -685576,6 +686050,10 @@ window.CATALOG = {
       {
        "id": 4203,
        "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 3422,
+       "from_source": "widow-divorced-dec07b"
       }
      ],
      "from_source": "widow-divorced-dec06"
@@ -685801,6 +686279,7 @@ window.CATALOG = {
     "partner-hypnosis-nov11": null,
     "hypnotic-healing-similar-nov25": null,
     "widow-divorced-dec06": null,
+    "widow-divorced-dec07b": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
@@ -689716,6 +690195,7 @@ window.CATALOG = {
     "deep-refresh-nov19-pregnant-partner",
     "worldwide-hypnosis-discovery-nov25",
     "widow-divorced-dec06",
+    "widow-divorced-dec07b",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "weekly-nov30",
@@ -690894,6 +691374,10 @@ window.CATALOG = {
       {
        "id": 4203,
        "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 3422,
+       "from_source": "widow-divorced-dec07b"
       }
      ],
      "from_source": "widow-divorced-dec06"
@@ -691043,6 +691527,7 @@ window.CATALOG = {
     "deep-refresh-nov19-pregnant-partner": null,
     "worldwide-hypnosis-discovery-nov25": null,
     "widow-divorced-dec06": null,
+    "widow-divorced-dec07b": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "weekly-nov30": null,
@@ -729689,6 +730174,7 @@ window.CATALOG = {
     "widow-hypnotized-marriage-nov19",
     "widow-divorced-dec06",
     "widow-divorced-dec07",
+    "widow-divorced-dec07b",
     "muse-share-nov30",
     "muse-import-dec06"
    ],
@@ -729703,6 +730189,7 @@ window.CATALOG = {
     "widow-hypnotized-marriage-nov19": null,
     "widow-divorced-dec06": null,
     "widow-divorced-dec07": null,
+    "widow-divorced-dec07b": null,
     "muse-share-nov30": null,
     "muse-import-dec06": null
    },
@@ -729831,6 +730318,14 @@ window.CATALOG = {
        "from_source": "widow-divorced-dec07"
       },
       {
+       "id": 1254,
+       "from_source": "widow-divorced-dec07b"
+      },
+      {
+       "id": 73,
+       "from_source": "widow-divorced-dec07b"
+      },
+      {
        "id": 4206,
        "from_source": "widow-divorced-dec07"
       },
@@ -729855,6 +730350,10 @@ window.CATALOG = {
        "from_source": "widow-divorced-dec06"
       },
       {
+       "id": 3422,
+       "from_source": "widow-divorced-dec07b"
+      },
+      {
        "id": 4204,
        "from_source": "widow-divorced-dec06"
       },
@@ -729865,6 +730364,10 @@ window.CATALOG = {
       {
        "id": 44,
        "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 241,
+       "from_source": "widow-divorced-dec07b"
       },
       {
        "id": 1734,
@@ -729976,6 +730479,7 @@ window.CATALOG = {
     "deep-refresh-nov19-b",
     "female-hypnosis-nov25",
     "widow-divorced-dec06",
+    "widow-divorced-dec07b",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
@@ -733184,6 +733688,7 @@ window.CATALOG = {
     "deep-refresh-nov19-b": null,
     "female-hypnosis-nov25": null,
     "widow-divorced-dec06": null,
+    "widow-divorced-dec07b": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,

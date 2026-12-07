@@ -2707,6 +2707,13 @@
      "matched_by": "title+year"
     },
     {
+     "rid": "widow-divorced-dec07b:2",
+     "title": "General Hospital",
+     "subtitle": "",
+     "year": "2022",
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:313",
      "title": "General Hospital",
      "subtitle": "ep 2022",
@@ -8720,6 +8727,13 @@
     },
     {
      "rid": "therapist-hypnosis-nov12:27",
+     "title": "One Life to Live",
+     "subtitle": "",
+     "year": "1990s",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "widow-divorced-dec07b:3",
      "title": "One Life to Live",
      "subtitle": "",
      "year": "1990s",
@@ -32420,6 +32434,13 @@
      "subtitle": "",
      "year": "2016–2020",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "widow-divorced-dec07b:4",
+     "title": "Fuller House",
+     "subtitle": "",
+     "year": "2016–2020",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -55920,6 +55941,25 @@
    ]
   },
   {
+   "kept_id": 3422,
+   "kept": "Les Vampires (1915)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "hypnosis-deep-oct25:3",
+     "title": "Les Vampires",
+     "subtitle": "",
+     "year": "1915"
+    },
+    {
+     "rid": "widow-divorced-dec07b:1",
+     "title": "Les Vampires",
+     "subtitle": "Episode 10 “Les Noces sanglantes” (The Terrible Wedding)",
+     "year": "1915–16"
+    }
+   ]
+  },
+  {
    "kept_id": 3437,
    "kept": "Inland Empire (2006)",
    "scope": "cross-source",
@@ -60963,6 +61003,7 @@
   "worldwide-hypnosis-discovery-nov25": 4,
   "widow-divorced-dec06": 19,
   "widow-divorced-dec07": 2,
+  "widow-divorced-dec07b": 4,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
@@ -60978,7 +61019,7 @@
  },
  "entry_count_after_dedupe": 3906,
  "within_source_groups": 4,
- "cross_source_groups": 2087,
+ "cross_source_groups": 2088,
  "index_only_records": 2,
  "local_only_records": 1789,
  "deleted_count": 365
