@@ -14730,6 +14730,19 @@ window.CATALOG = {
    "status": "local"
   },
   {
+   "id": "widow-divorced-dec07",
+   "label": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/widow-divorced-dec07.json",
+   "description": "Second all-media pass (7 Dec 2026 PT) for widowed or divorced adult women who are hypnotized or spell-bound. It adds 1 new title and tags 1 existing card. Searches in 14 languages turned up little else that qualifies.",
+   "dropped": [],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
+  },
+  {
    "id": "bed-hypnosis-nov26",
    "label": "Hypnotized in bed — all-media search (26 Nov 2026)",
    "kind": "local",
@@ -16331,6 +16344,7 @@ window.CATALOG = {
   "partner-hypnosis-discovery-t64u": 1,
   "worldwide-hypnosis-discovery-nov25": 4,
   "widow-divorced-dec06": 19,
+  "widow-divorced-dec07": 2,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
@@ -16344,8 +16358,8 @@ window.CATALOG = {
   "deep-dec06": 7,
   "muse-import-dec06": 89
  },
- "raw_total": 8809,
- "entry_count": 3905,
+ "raw_total": 8811,
+ "entry_count": 3906,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -16591,7 +16605,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 485
+   "entry_count": 486
   },
   {
    "key": "parents-sleeping",
@@ -16897,7 +16911,7 @@ window.CATALOG = {
    "key": "widow-divorcee",
    "label": "Widowed / divorced woman hypnotised or mind-controlled",
    "legend_label": "Widowed / divorced woman hypnotised or mind-controlled",
-   "entry_count": 37
+   "entry_count": 39
   },
   {
    "key": "exwife-control",
@@ -442500,28 +442514,110 @@ window.CATALOG = {
    "character": "",
    "provenance": "Hypnotized-to-love worldwide max sweep, 01 Oct 2026",
    "note": "Outcome facts: hypnosis-to-win-back scheme is the verified plot point; whether the ending confirms reconciliation is unconfirmed. Pregnancy outcome: unknown.",
+   "tags": [
+    "widow-divorced-dec07",
+    "divorced",
+    "low confidence"
+   ],
+   "kids_status": "none stated",
+   "kids_note": "Not stated; Wikipedia says she longed to start a family.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: Wikipedia says Anita leaves magician Tony ('The Great Arturo') and gets a divorce in Reno. The card's cede.com synopsis says he schemes to win back his ex-wife through hypnosis. Wikipedia's plot does not mention hypnosis, so this is low-confidence.",
    "format": "movie",
    "categories": [
-    "love"
+    "love",
+    "widow-divorcee"
    ],
    "sources": [
     {
      "label": "cede.com synopsis",
      "url": "https://www.cede.com/en/movies/eternally-yours-1939-b-w-unrated-10049911"
+    },
+    {
+     "label": "Wikipedia — Eternally Yours (1939): divorce in Reno",
+     "url": "https://en.wikipedia.org/wiki/Eternally_Yours_(film)"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "xla62ucxbx02u5"
+    "xla62ucxbx02u5",
+    "widow-divorced-dec07"
    ],
    "source_records": [
-    "xla62ucxbx02u5:1993"
+    "xla62ucxbx02u5:1993",
+    "widow-divorced-dec07:2"
    ],
    "index_only": false,
    "local_only": false,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:1993",
+    "source": "xla62ucxbx02u5",
+    "label": "Eternally Yours (1939)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Eternally Yours",
+    "subtitle": "",
+    "year": "1939",
+    "meta": "Film · United States · English",
+    "summary": "Stage magician 'The Great Arturo' schemes to win back his ex-wife Anita through hypnosis plus a death-defying final act.",
+    "character": "",
+    "note": "Outcome facts: hypnosis-to-win-back scheme is the verified plot point; whether the ending confirms reconciliation is unconfirmed. Pregnancy outcome: unknown.",
+    "mechanism": "Stage hypnosis",
+    "confidence_flag": "Low-medium · single synopsis line; reconciliation ending not confirmed",
+    "categories": [
+     "love"
+    ],
+    "sources": [
+     {
+      "label": "cede.com synopsis",
+      "url": "https://www.cede.com/en/movies/eternally-yours-1939-b-w-unrated-10049911"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec07:2",
+     "source": "widow-divorced-dec07",
+     "label": "Eternally Yours (1939)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Eternally Yours",
+     "subtitle": "",
+     "year": "1939",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia — Eternally Yours (1939): divorce in Reno",
+       "url": "https://en.wikipedia.org/wiki/Eternally_Yours_(film)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07",
+      "divorced",
+      "low confidence"
+     ],
+     "kids_status": "none stated",
+     "kids_note": "Not stated; Wikipedia says she longed to start a family.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Wikipedia says Anita leaves magician Tony ('The Great Arturo') and gets a divorce in Reno. The card's cede.com synopsis says he schemes to win back his ex-wife through hypnosis. Wikipedia's plot does not mention hypnosis, so this is low-confidence.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "xla62ucxbx02u5:1993": {
      "t": "Eternally Yours",
@@ -442543,6 +442639,32 @@ window.CATALOG = {
       "love"
      ],
      "loveSweep": true
+    },
+    "widow-divorced-dec07:2": {
+     "title": "Eternally Yours",
+     "year": "1939",
+     "match_title": "Eternally Yours",
+     "match_year": "1939",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Wikipedia says Anita leaves magician Tony ('The Great Arturo') and gets a divorce in Reno. The card's cede.com synopsis says he schemes to win back his ex-wife through hypnosis. Wikipedia's plot does not mention hypnosis, so this is low-confidence.",
+     "pregnant_end": "not stated",
+     "kids_status": "none stated",
+     "kids_note": "Not stated; Wikipedia says she longed to start a family.",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Wikipedia — Eternally Yours (1939): divorce in Reno",
+       "url": "https://en.wikipedia.org/wiki/Eternally_Yours_(film)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec07",
+      "divorced",
+      "low confidence"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026 PT) — existing card tagged, not a new title"
     }
    }
   },
@@ -641120,6 +641242,133 @@ window.CATALOG = {
   },
   {
    "id": 4206,
+   "title": "I'm Sorry Kang Nam-gu (아임쏘리 강남구) / I'm Sorry But I Love You",
+   "subtitle": "Episode 21 (hypnosis reveal)",
+   "year": "2016",
+   "meta": "TV series (daily drama) · South Korea · SBS · Dec 2016 – Jun 2017 · 120 episodes",
+   "mechanism": "Hypnosis used to distort her memory",
+   "confidence_flag": "Medium · Korean news report names the hypnosis; divorce timing is from synopses; she may still have been legally married when hypnotized",
+   "summary": "Orphan Jung Mo-ah marries Park Do-hoon, who then finds out he is the son of a rich family, dumps her and marries Cha Young-hwa. Do-hoon's birth mother Hong Myung-sook (Cha Hwa-yeon) hypnotizes Mo-ah at a massage shop to distort her memories; in episode 21 Mo-ah realizes her memory is false and discovers she was hypnotized. Myung-sook also pushes through the divorce of Mo-ah and Do-hoon, and later gets it finalized fraudulently using a stand-in and a forged seal while Mo-ah lies unconscious in hospital.",
+   "character": "Jung Mo-ah (Kim Min-seo)",
+   "provenance": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026 PT)",
+   "note": "South Korea. Adult woman. Non-explicit melodrama.",
+   "pregnancy_note": "Not stated in the cited sources.",
+   "tags": [
+    "widow-divorced-dec07",
+    "divorced",
+    "divorcing",
+    "K-drama",
+    "daily drama"
+   ],
+   "hypnotist": "Hong Myung-sook (Cha Hwa-yeon), her mother-in-law",
+   "method": "Hypnotism (최면술) at a massage shop",
+   "kids_status": "not stated",
+   "kids_note": "Not stated in the cited sources.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Mo-ah is the wife Do-hoon abandoned, and the story pushes her into a divorce (Newspim ep 21; BS TV Tokyo ep 18 synopsis: the divorce is finalized fraudulently). The sources describe the divorce being arranged around the time of the hypnosis, so she was probably still legally married when hypnotized. Tagged 'divorced' with 'divorcing'.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "widow-divorcee",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "KOCOWA+ — I'm Sorry, I Love You (streaming page)",
+     "url": "https://www.kocowa.com/en_us/season/21137/im-sorry-i-love-you"
+    },
+    {
+     "label": "Apple TV — I'm Sorry, But I Love You (available on Wavve)",
+     "url": "https://tv.apple.com/kr/show/im-sorry-but-i-love-you/umc.cmc.4y7bjok4g8njgvl3by96lgbgc?l=en"
+    },
+    {
+     "label": "Newspim (17 Jan 2017) — ep 21: Mo-ah learns Cha Hwa-yeon hypnotized her",
+     "url": "https://www.newspim.com/news/view/20170117000031"
+    },
+    {
+     "label": "BS TV Tokyo — episode 18 synopsis (fraudulent divorce)",
+     "url": "https://www.bs-tvtokyo.co.jp/sorry/story/story18.html"
+    },
+    {
+     "label": "AsianWiki — plot and cast",
+     "url": "https://asianwiki.com/I'm_Sorry_But_I_Love_You_(Korean_Drama)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "widow-divorced-dec07"
+   ],
+   "source_records": [
+    "widow-divorced-dec07:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "widow-divorced-dec07:1": {
+     "standalone": true,
+     "title": "I'm Sorry Kang Nam-gu (아임쏘리 강남구) / I'm Sorry But I Love You",
+     "subtitle": "Episode 21 (hypnosis reveal)",
+     "year": "2016",
+     "format": "tv",
+     "meta": "TV series (daily drama) · South Korea · SBS · Dec 2016 – Jun 2017 · 120 episodes",
+     "character": "Jung Mo-ah (Kim Min-seo)",
+     "summary": "Orphan Jung Mo-ah marries Park Do-hoon, who then finds out he is the son of a rich family, dumps her and marries Cha Young-hwa. Do-hoon's birth mother Hong Myung-sook (Cha Hwa-yeon) hypnotizes Mo-ah at a massage shop to distort her memories; in episode 21 Mo-ah realizes her memory is false and discovers she was hypnotized. Myung-sook also pushes through the divorce of Mo-ah and Do-hoon, and later gets it finalized fraudulently using a stand-in and a forged seal while Mo-ah lies unconscious in hospital.",
+     "hypnotist": "Hong Myung-sook (Cha Hwa-yeon), her mother-in-law",
+     "method": "Hypnotism (최면술) at a massage shop",
+     "mechanism": "Hypnosis used to distort her memory",
+     "categories": [
+      "widow-divorcee",
+      "other-control"
+     ],
+     "fit": "core",
+     "fit_note": "Mo-ah is the wife Do-hoon abandoned, and the story pushes her into a divorce (Newspim ep 21; BS TV Tokyo ep 18 synopsis: the divorce is finalized fraudulently). The sources describe the divorce being arranged around the time of the hypnosis, so she was probably still legally married when hypnotized. Tagged 'divorced' with 'divorcing'.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated in the cited sources.",
+     "kids_status": "not stated",
+     "kids_note": "Not stated in the cited sources.",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "KOCOWA+ — I'm Sorry, I Love You (streaming page)",
+       "url": "https://www.kocowa.com/en_us/season/21137/im-sorry-i-love-you"
+      },
+      {
+       "label": "Apple TV — I'm Sorry, But I Love You (available on Wavve)",
+       "url": "https://tv.apple.com/kr/show/im-sorry-but-i-love-you/umc.cmc.4y7bjok4g8njgvl3by96lgbgc?l=en"
+      },
+      {
+       "label": "Newspim (17 Jan 2017) — ep 21: Mo-ah learns Cha Hwa-yeon hypnotized her",
+       "url": "https://www.newspim.com/news/view/20170117000031"
+      },
+      {
+       "label": "BS TV Tokyo — episode 18 synopsis (fraudulent divorce)",
+       "url": "https://www.bs-tvtokyo.co.jp/sorry/story/story18.html"
+      },
+      {
+       "label": "AsianWiki — plot and cast",
+       "url": "https://asianwiki.com/I'm_Sorry_But_I_Love_You_(Korean_Drama)"
+      }
+     ],
+     "confidence_flag": "Medium · Korean news report names the hypnosis; divorce timing is from synopses; she may still have been legally married when hypnotized",
+     "tags": [
+      "widow-divorced-dec07",
+      "divorced",
+      "divorcing",
+      "K-drama",
+      "daily drama"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026 PT)",
+     "adult": "yes",
+     "note": "South Korea. Adult woman. Non-explicit melodrama."
+    }
+   }
+  },
+  {
+   "id": 4207,
    "title": "シロでもクロでもない世界で、パンダは笑う。",
    "subtitle": "",
    "year": "2020",
@@ -641267,7 +641516,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4207,
+   "id": 4208,
    "title": "Goblin / 쓸쓸하고 찬란하神-도깨비",
    "subtitle": "",
    "year": "2016",
@@ -641400,7 +641649,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4208,
+   "id": 4209,
    "title": "Sirr al-Amira / سر الأميرة",
    "subtitle": "",
    "year": "1949",
@@ -641526,7 +641775,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4209,
+   "id": 4210,
    "title": "حين ينقلب السحر على الساحر",
    "subtitle": "",
    "year": "2025",
@@ -641683,7 +641932,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4210,
+   "id": 4211,
    "title": "Private Secretary — \"The Eyes Have It\"",
    "subtitle": "",
    "year": "1953",
@@ -641797,7 +642046,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4211,
+   "id": 4212,
    "title": "Topper — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1953",
@@ -641909,7 +642158,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4212,
+   "id": 4213,
    "title": "Duffy's Tavern — \"Archie the Hypnotist\"",
    "subtitle": "",
    "year": "1954",
@@ -642011,7 +642260,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4213,
+   "id": 4214,
    "title": "Judge Roy Bean — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1956",
@@ -642115,7 +642364,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4214,
+   "id": 4215,
    "title": "One Step Beyond — \"Ordeal on Locust Street\"",
    "subtitle": "",
    "year": "1959",
@@ -642219,7 +642468,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4215,
+   "id": 4216,
    "title": "The Flintstones — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1961",
@@ -642331,7 +642580,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4216,
+   "id": 4217,
    "title": "Pete and Gladys — \"Uncle Paul's Insurance\"",
    "subtitle": "",
    "year": "1961",
@@ -642431,7 +642680,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4217,
+   "id": 4218,
    "title": "Ensign O'Toole — \"Operation: Hypnosis\"",
    "subtitle": "",
    "year": "1962",
@@ -642531,7 +642780,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4218,
+   "id": 4219,
    "title": "Mister Ed — \"Working Wives\"",
    "subtitle": "",
    "year": "1963",
@@ -642631,7 +642880,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4219,
+   "id": 4220,
    "title": "The Bill Dana Show — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1963",
@@ -642723,7 +642972,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4220,
+   "id": 4221,
    "title": "The Flintstones — \"Sleep On, Sweet Fred\"",
    "subtitle": "",
    "year": "1963",
@@ -642843,7 +643092,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4221,
+   "id": 4222,
    "title": "The Jack Benny Program — \"The Cat Burglar\"",
    "subtitle": "",
    "year": "1964",
@@ -642939,7 +643188,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4222,
+   "id": 4223,
    "title": "The Invaders — \"Condition: Red\"",
    "subtitle": "",
    "year": "1967",
@@ -643049,7 +643298,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4223,
+   "id": 4224,
    "title": "The Monkees — \"The Frodis Caper\" (aka \"Mijacogeo\")",
    "subtitle": "",
    "year": "1968",
@@ -643147,7 +643396,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4224,
+   "id": 4225,
    "title": "Chico and the Man — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1976",
@@ -643239,7 +643488,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4225,
+   "id": 4226,
    "title": "Buck Rogers in the 25th Century — \"Space Rockers\"",
    "subtitle": "",
    "year": "1980",
@@ -643351,7 +643600,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4226,
+   "id": 4227,
    "title": "Hulk Hogan's Rock 'n' Wrestling — \"Rowdy Roddy Reforms / Three Little Hulks\"",
    "subtitle": "",
    "year": "1986",
@@ -643463,7 +643712,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4227,
+   "id": 4228,
    "title": "My Secret Identity — \"Trading Places\"",
    "subtitle": "",
    "year": "1990",
@@ -643585,7 +643834,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4228,
+   "id": 4229,
    "title": "Magpakailanman: \"Mag-asawa, Ginayuma\"",
    "subtitle": "",
    "year": "2023",
@@ -643714,7 +643963,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4229,
+   "id": 4230,
    "title": "Diam Diam Menyusun Rencana Bergerak Salah Semua",
    "subtitle": "",
    "year": "2025",
@@ -643833,7 +644082,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4230,
+   "id": 4231,
    "title": "FTV Hidayah: \"Penjahat Hipnotis\"",
    "subtitle": "",
    "year": "",
@@ -643935,7 +644184,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4231,
+   "id": 4232,
    "title": "Jodoh Wasiat Bapak: \"Gendam Si Tukang Cuci Keliling\"",
    "subtitle": "",
    "year": "",
@@ -644026,7 +644275,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4232,
+   "id": 4233,
    "title": "He-Man and She-Ra: The Secret of the Sword",
    "subtitle": "",
    "year": "1985",
@@ -644140,7 +644389,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4233,
+   "id": 4234,
    "title": "Magical Project S",
    "subtitle": "Episode 16 “Team Lovely Madams” (鮮烈!人妻隊)",
    "year": "1997",
@@ -644261,7 +644510,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4234,
+   "id": 4235,
    "title": "Batwoman — \"Pick Your Poison\"",
    "subtitle": "",
    "year": "2021",
@@ -644389,7 +644638,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4235,
+   "id": 4236,
    "title": "Melrose Place — \"Dead Men Don't Shut Up\"",
    "subtitle": "",
    "year": "1999",
@@ -644509,7 +644758,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4236,
+   "id": 4237,
    "title": "General Hospital",
    "subtitle": "March 2012 · Kate Howard / Connie Falconeri hypnosis sessions with Dr. Ewen Keenan",
    "year": "2012",
@@ -644639,7 +644888,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4237,
+   "id": 4238,
    "title": "102 Dalmatians",
    "subtitle": "",
    "year": "2000",
@@ -644743,7 +644992,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4238,
+   "id": 4239,
    "title": "Yesterday's Children",
    "subtitle": "",
    "year": "2000",
@@ -644853,7 +645102,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4239,
+   "id": 4240,
    "title": "A Sleeping Memory",
    "subtitle": "",
    "year": "1917",
@@ -644959,7 +645208,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4240,
+   "id": 4241,
    "title": "The Law According to Lidia Poët",
    "subtitle": "Season 3 Episode 4",
    "year": "2026",
@@ -645075,7 +645324,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4241,
+   "id": 4242,
    "title": "Shrimaan Shrimati Phir Se",
    "subtitle": "Episode 36 “The Cristal Chain”",
    "year": "2018",
@@ -645188,7 +645437,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4242,
+   "id": 4243,
    "title": "Chronique de la jungle",
    "subtitle": "",
    "year": "2015",
@@ -645289,7 +645538,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4243,
+   "id": 4244,
    "title": "3 Con la muerte en los tacones",
    "subtitle": "",
    "year": "2025",
@@ -645383,7 +645632,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4244,
+   "id": 4245,
    "title": "Super Psychic Policeman Chojo (超巡！超条先輩) — Episode 8 \"The Kid-Eliminating Senior Patrolman / The Chaperone Senior Patrolman\" (子供狩り巡査長／見守り巡査長) (Nao Ippongi)",
    "subtitle": "",
    "year": "2026",
@@ -645528,7 +645777,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4245,
+   "id": 4246,
    "title": "Past Life",
    "subtitle": "",
    "year": "2026",
@@ -645649,7 +645898,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4246,
+   "id": 4247,
    "title": "The Oracle",
    "subtitle": "",
    "year": "2026",
@@ -645738,7 +645987,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4247,
+   "id": 4248,
    "title": "Hypnosuggestion",
    "subtitle": "",
    "year": "2023",
@@ -645839,7 +646088,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4248,
+   "id": 4249,
    "title": "Hypnotica",
    "subtitle": "",
    "year": "2023",
@@ -645944,7 +646193,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4249,
+   "id": 4250,
    "title": "Frankie & Alice",
    "subtitle": "",
    "year": "2010",
@@ -646031,7 +646280,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4250,
+   "id": 4251,
    "title": "Intruders",
    "subtitle": "",
    "year": "1992",
@@ -646112,7 +646361,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4251,
+   "id": 4252,
    "title": "The UFO Incident",
    "subtitle": "",
    "year": "1975",
@@ -646195,7 +646444,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4252,
+   "id": 4253,
    "title": "Super Sex",
    "subtitle": "",
    "year": "1986",
@@ -646279,7 +646528,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4253,
+   "id": 4254,
    "title": "Buffy the Vampire Slayer — “Something Blue”",
    "subtitle": "",
    "year": "1999",
@@ -646363,7 +646612,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4254,
+   "id": 4255,
    "title": "9 mois ferme",
    "subtitle": "",
    "year": "2013",
@@ -646450,7 +646699,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4255,
+   "id": 4256,
    "title": "Joséphine s'arrondit",
    "subtitle": "",
    "year": "2016",
@@ -646529,7 +646778,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4256,
+   "id": 4257,
    "title": "Junior",
    "subtitle": "",
    "year": "1994",
@@ -646618,7 +646867,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4257,
+   "id": 4258,
    "title": "Neuf mois",
    "subtitle": "",
    "year": "1994",
@@ -646697,7 +646946,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4258,
+   "id": 4259,
    "title": "Telle mère, telle fille",
    "subtitle": "",
    "year": "2017",
@@ -646776,7 +647025,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4259,
+   "id": 4260,
    "title": "Vaterfreuden",
    "subtitle": "",
    "year": "2014",
@@ -646855,7 +647104,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4260,
+   "id": 4261,
    "title": "Nö",
    "subtitle": "",
    "year": "2021",
@@ -646936,7 +647185,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4261,
+   "id": 4262,
    "title": "Snatched",
    "subtitle": "",
    "year": "2018",
@@ -647025,7 +647274,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4262,
+   "id": 4263,
    "title": "Unplanned",
    "subtitle": "",
    "year": "2019",
@@ -647108,7 +647357,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4263,
+   "id": 4264,
    "title": "The Good Doctor",
    "subtitle": "",
    "year": "2023",
@@ -647179,7 +647428,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4264,
+   "id": 4265,
    "title": "House, M.D.",
    "subtitle": "",
    "year": "2004",
@@ -647250,7 +647499,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4265,
+   "id": 4266,
    "title": "New Amsterdam",
    "subtitle": "",
    "year": "2022",
@@ -647321,7 +647570,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4266,
+   "id": 4267,
    "title": "Parks and Recreation",
    "subtitle": "",
    "year": "2014",
@@ -647392,7 +647641,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4267,
+   "id": 4268,
    "title": "When the Stars Gossip",
    "subtitle": "",
    "year": "2025",
@@ -647455,7 +647704,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4268,
+   "id": 4269,
    "title": "Woori the Virgin",
    "subtitle": "",
    "year": "2022",
@@ -647518,7 +647767,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4269,
+   "id": 4270,
    "title": "Kızılcık Şerbeti (One Love)",
    "subtitle": "",
    "year": "2022-",
@@ -647720,7 +647969,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4270,
+   "id": 4271,
    "title": "Kumkuma Puvvu",
    "subtitle": "",
    "year": "2016-2024",
@@ -647892,7 +648141,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4271,
+   "id": 4272,
    "title": "La Malquerida",
    "subtitle": "",
    "year": "2014",
@@ -648084,7 +648333,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4272,
+   "id": 4273,
    "title": "Love (ft. Marriage and Divorce) Season 3",
    "subtitle": "Season 3, Episode 16 (finale) · Lee Si-eun / Seo Ban",
    "year": "2022 (S3)",
@@ -648269,7 +648518,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4273,
+   "id": 4274,
    "title": "Mundo de Fieras",
    "subtitle": "",
    "year": "2006-2007",
@@ -648453,7 +648702,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4274,
+   "id": 4275,
    "title": "Oohalu Gusagusalade",
    "subtitle": "",
    "year": "2021-2024",
@@ -648645,7 +648894,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4275,
+   "id": 4276,
    "title": "Silsila Badalte Rishton Ka",
    "subtitle": "",
    "year": "2018-2019",
@@ -648817,7 +649066,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4276,
+   "id": 4277,
    "title": "Al fondo hay sitio",
    "subtitle": "",
    "year": "2009",
@@ -648888,7 +649137,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4277,
+   "id": 4278,
    "title": "Avenida Brasil",
    "subtitle": "",
    "year": "2012",
@@ -648967,7 +649216,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4278,
+   "id": 4279,
    "title": "Cheias de Charme",
    "subtitle": "",
    "year": "2012",
@@ -649054,7 +649303,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4279,
+   "id": 4280,
    "title": "Fuego ardiente",
    "subtitle": "",
    "year": "2021",
@@ -649125,7 +649374,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4280,
+   "id": 4281,
    "title": "Perdona nuestros pecados",
    "subtitle": "",
    "year": "2023",
@@ -649196,7 +649445,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4281,
+   "id": 4282,
    "title": "Quererlo todo",
    "subtitle": "",
    "year": "2020",
@@ -649267,7 +649516,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4282,
+   "id": 4283,
    "title": "Terra e Paixão",
    "subtitle": "",
    "year": "2023",
@@ -649354,7 +649603,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4283,
+   "id": 4284,
    "title": "Gute Zeiten, schlechte Zeiten (GZSZ)",
    "subtitle": "",
    "year": "1992",
@@ -649425,7 +649674,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4284,
+   "id": 4285,
    "title": "¿Qué le pasa a mi familia?",
    "subtitle": "",
    "year": "2021",
@@ -649496,7 +649745,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4285,
+   "id": 4286,
    "title": "S.O.S me estoy enamorando",
    "subtitle": "",
    "year": "2021",
@@ -649567,7 +649816,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4286,
+   "id": 4287,
    "title": "Verdades Ocultas",
    "subtitle": "",
    "year": "2017",
@@ -649646,7 +649895,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4287,
+   "id": 4288,
    "title": "Bahar",
    "subtitle": "",
    "year": "2025",
@@ -649727,7 +649976,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4288,
+   "id": 4289,
    "title": "Ordinace v růžové zahradě",
    "subtitle": "",
    "year": "2005",
@@ -649798,7 +650047,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4289,
+   "id": 4290,
    "title": "Resident Playbook (언젠가는 슬기로울 전공의생활)",
    "subtitle": "",
    "year": "2025",
@@ -649869,7 +650118,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4290,
+   "id": 4291,
    "title": "Salatut elämät",
    "subtitle": "",
    "year": "1999",
@@ -649940,7 +650189,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4291,
+   "id": 4292,
    "title": "Женский доктор (Female Doctor)",
    "subtitle": "",
    "year": "2012",
@@ -650019,7 +650268,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4292,
+   "id": 4293,
    "title": "Тест на беременность (Pregnancy Test)",
    "subtitle": "",
    "year": "2014",
@@ -650098,7 +650347,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4293,
+   "id": 4294,
    "title": "Envidiosa",
    "subtitle": "",
    "year": "2024",
@@ -650177,7 +650426,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4294,
+   "id": 4295,
    "title": "Esaret (Redemption)",
    "subtitle": "",
    "year": "2025",
@@ -650250,7 +650499,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4295,
+   "id": 4296,
    "title": "Fated to Love You (운명처럼 널 사랑해)",
    "subtitle": "",
    "year": "2014",
@@ -650323,7 +650572,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4296,
+   "id": 4297,
    "title": "Gentefied",
    "subtitle": "",
    "year": "2020",
@@ -650402,7 +650651,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4297,
+   "id": 4298,
    "title": "La mexicana y el güero",
    "subtitle": "",
    "year": "2020",
@@ -650473,7 +650722,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4298,
+   "id": 4299,
    "title": "La suerte de Loli",
    "subtitle": "",
    "year": "2021",
@@ -650544,7 +650793,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4299,
+   "id": 4300,
    "title": "Pituca sin Lucas",
    "subtitle": "",
    "year": "2014",
@@ -650615,7 +650864,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4300,
+   "id": 4301,
    "title": "The Real Has Come! (진짜가 나타났다!)",
    "subtitle": "",
    "year": "2023",
@@ -650702,7 +650951,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4301,
+   "id": 4302,
    "title": "The Resident",
    "subtitle": "",
    "year": "2021",
@@ -650773,7 +651022,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4302,
+   "id": 4303,
    "title": "Todas as Flores",
    "subtitle": "",
    "year": "2022",
@@ -650844,7 +651093,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4303,
+   "id": 4304,
    "title": "M jak miłość",
    "subtitle": "",
    "year": "2000–",
@@ -650925,7 +651174,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4304,
+   "id": 4305,
    "title": "Sybil",
    "subtitle": "",
    "year": "2008",
@@ -651005,7 +651254,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4305,
+   "id": 4306,
    "title": "Take Off",
    "subtitle": "",
    "year": "2017",
@@ -651083,7 +651332,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4306,
+   "id": 4307,
    "title": "Beyond Belief: Fact or Fiction",
    "subtitle": "“Who Was I” · S04E04",
    "year": "2002",
@@ -651163,7 +651412,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4307,
+   "id": 4308,
    "title": "Plus belle la vie, encore plus belle",
    "subtitle": "Episode 478 · 4 December 2025 · Ariane / Djawad ultrasound",
    "year": "2024–",
@@ -651236,7 +651485,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4308,
+   "id": 4309,
    "title": "Third Person (ถ้อยรัก...คำลวง)",
    "subtitle": "",
    "year": "2026",
@@ -651341,7 +651590,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4309,
+   "id": 4310,
    "title": "Survive Girls 2 (女たちの最終形態 第二幕 サバイブ＃２)",
    "subtitle": "Segment “Hypnosis” (催眠)",
    "year": "2006",
@@ -651447,7 +651696,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4310,
+   "id": 4311,
    "title": "The Treatment of Betty Lou",
    "subtitle": "",
    "year": "2025",
@@ -651523,7 +651772,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4311,
+   "id": 4312,
    "title": "Mobile Fighter G Gundam (機動武闘伝Gガンダム)",
    "subtitle": "Episode 14 · “Shocking! Shining Finger Defeated!” (衝撃! シャイニング・フィンガー敗れたり)",
    "year": "1994",
@@ -651610,7 +651859,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4312,
+   "id": 4313,
    "title": "Kamen Rider Ex-Aid (仮面ライダーエグゼイド)",
    "subtitle": "Episode 24 · “Embracing Ambitions, Go Together!” (大志を抱いてgo together！)",
    "year": "2017",
@@ -651703,7 +651952,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4313,
+   "id": 4314,
    "title": "Stargate Atlantis — “Irresistible”",
    "subtitle": "Season 3, Episode 3",
    "year": "2006",
@@ -651798,7 +652047,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4314,
+   "id": 4315,
    "title": "Batwoman — “Time Off for Good Behavior”",
    "subtitle": "Season 2, Episode 10",
    "year": "2021",
@@ -651893,7 +652142,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4315,
+   "id": 4316,
    "title": "Angel — “Shiny Happy People”",
    "subtitle": "Season 4, Episode 18",
    "year": "2003",
@@ -651988,7 +652237,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4316,
+   "id": 4317,
    "title": "Veronika",
    "subtitle": "Season 1, Episode 4 · “The Hypnosis”",
    "year": "2024",
@@ -652087,7 +652336,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4317,
+   "id": 4318,
    "title": "He Tried to Hypnotize Me—Now I Love His Rival",
    "subtitle": "",
    "year": "",
@@ -652163,7 +652412,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4318,
+   "id": 4319,
    "title": "Backlash (反噬)",
    "subtitle": "",
    "year": "2025",
@@ -652246,7 +652495,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4319,
+   "id": 4320,
    "title": "Stargate Origins",
    "subtitle": "Film cut: Stargate Origins: Catherine",
    "year": "2018",
@@ -652348,7 +652597,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4320,
+   "id": 4321,
    "title": "Tenko and the Guardians of the Magic",
    "subtitle": "Episode 8 · “The Big Story”",
    "year": "1995",
@@ -652436,7 +652685,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4321,
+   "id": 4322,
    "title": "Hypnotic Trap",
    "subtitle": "",
    "year": "2025",
@@ -652523,7 +652772,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4322,
+   "id": 4323,
    "title": "GAYUMA (Naniniwala Ka Ba sa Gayuma?)",
    "subtitle": "",
    "year": "2026",
@@ -652604,7 +652853,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4323,
+   "id": 4324,
    "title": "Red Herring",
    "subtitle": "Season 1, Episode 3 · “Hypnotize”",
    "year": "2021",
@@ -652684,7 +652933,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4324,
+   "id": 4325,
    "title": "Three Men, One Love Spell",
    "subtitle": "",
    "year": "2025",
@@ -652771,7 +653020,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4325,
+   "id": 4326,
    "title": "The Doctors — Althea Davis / Dr Raymond Geller",
    "subtitle": "",
    "year": "1969",
@@ -652876,7 +653125,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4326,
+   "id": 4327,
    "title": "…And You're Back in the Room",
    "subtitle": "",
    "year": "2015",
@@ -652964,7 +653213,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4327,
+   "id": 4328,
    "title": "A Beautiful Belly",
    "subtitle": "",
    "year": "2011",
@@ -653066,7 +653315,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4328,
+   "id": 4329,
    "title": "A Deadly Adoption",
    "subtitle": "",
    "year": "2015",
@@ -653178,7 +653427,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4329,
+   "id": 4330,
    "title": "A Deadly Surrogacy / The Baby Swindler",
    "subtitle": "",
    "year": "2023",
@@ -653280,7 +653529,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4330,
+   "id": 4331,
    "title": "A Double Life / Double vie",
    "subtitle": "",
    "year": "1912",
@@ -653376,7 +653625,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4331,
+   "id": 4332,
    "title": "A Streetcar Named Desire",
    "subtitle": "",
    "year": "1951",
@@ -653486,7 +653735,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4332,
+   "id": 4333,
    "title": "A Surrogate's Nightmare",
    "subtitle": "",
    "year": "2017",
@@ -653588,7 +653837,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4333,
+   "id": 4334,
    "title": "Aswang",
    "subtitle": "",
    "year": "1994",
@@ -653700,7 +653949,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4334,
+   "id": 4335,
    "title": "Babes",
    "subtitle": "",
    "year": "2024",
@@ -653810,7 +654059,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4335,
+   "id": 4336,
    "title": "Baby Blue",
    "subtitle": "",
    "year": "2023",
@@ -653925,7 +654174,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4336,
+   "id": 4337,
    "title": "Baby Done",
    "subtitle": "",
    "year": "2020",
@@ -654035,7 +654284,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4337,
+   "id": 4338,
    "title": "Bed Rest",
    "subtitle": "",
    "year": "2022",
@@ -654145,7 +654394,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4338,
+   "id": 4339,
    "title": "Blood Donors",
    "subtitle": "",
    "year": "2010",
@@ -654246,7 +654495,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4339,
+   "id": 4340,
    "title": "Breathe",
    "subtitle": "",
    "year": "2011",
@@ -654358,7 +654607,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4340,
+   "id": 4341,
    "title": "Çocuk / The Boy",
    "subtitle": "",
    "year": "2019–20",
@@ -654462,7 +654711,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4341,
+   "id": 4342,
    "title": "Demon Resurrection",
    "subtitle": "",
    "year": "2008",
@@ -654568,7 +654817,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4342,
+   "id": 4343,
    "title": "Delivery: The Beast Within",
    "subtitle": "",
    "year": "2013",
@@ -654672,7 +654921,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4343,
+   "id": 4344,
    "title": "Doosri Dulhan",
    "subtitle": "",
    "year": "2001",
@@ -654776,7 +655025,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4344,
+   "id": 4345,
    "title": "Eva Revisited",
    "subtitle": "",
    "year": "2023",
@@ -654873,7 +655122,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4345,
+   "id": 4346,
    "title": "Female Vampire / La Comtesse noire",
    "subtitle": "",
    "year": "1973",
@@ -654980,7 +655229,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4346,
+   "id": 4347,
    "title": "Gamera vs. Zigra",
    "subtitle": "",
    "year": "1971",
@@ -655085,7 +655334,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4347,
+   "id": 4348,
    "title": "Grace",
    "subtitle": "",
    "year": "2009",
@@ -655195,7 +655444,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4348,
+   "id": 4349,
    "title": "He Demanded a DNA Test While I Was Pregnant With His Baby",
    "subtitle": "",
    "year": "2026",
@@ -655301,7 +655550,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4349,
+   "id": 4350,
    "title": "Hypno Fucked 1",
    "subtitle": "",
    "year": "2005",
@@ -655389,7 +655638,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4350,
+   "id": 4351,
    "title": "Hypnotic Sensations",
    "subtitle": "",
    "year": "1985",
@@ -655488,7 +655737,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4351,
+   "id": 4352,
    "title": "I'm Preggo!",
    "subtitle": "",
    "year": "2024",
@@ -655574,7 +655823,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4352,
+   "id": 4353,
    "title": "It Ends With Us",
    "subtitle": "",
    "year": "2024",
@@ -655686,7 +655935,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4353,
+   "id": 4354,
    "title": "Jayeshbhai Jordaar",
    "subtitle": "",
    "year": "2022",
@@ -655798,7 +656047,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4354,
+   "id": 4355,
    "title": "Kinda Pregnant",
    "subtitle": "",
    "year": "2025",
@@ -655910,7 +656159,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4355,
+   "id": 4356,
    "title": "La vida en un hilo / Life on a Thread",
    "subtitle": "",
    "year": "1945",
@@ -656015,7 +656264,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4356,
+   "id": 4357,
    "title": "Labor Pains",
    "subtitle": "",
    "year": "2009",
@@ -656127,7 +656376,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4357,
+   "id": 4358,
    "title": "Love Slaves",
    "subtitle": "",
    "year": "1976",
@@ -656228,7 +656477,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4358,
+   "id": 4359,
    "title": "Love's Magnet",
    "subtitle": "",
    "year": "1914",
@@ -656318,7 +656567,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4359,
+   "id": 4360,
    "title": "Mesmerist and Country Couple",
    "subtitle": "",
    "year": "1899",
@@ -656415,7 +656664,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4360,
+   "id": 4361,
    "title": "Micki & Maude",
    "subtitle": "",
    "year": "1984",
@@ -656509,7 +656758,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4361,
+   "id": 4362,
    "title": "Mixed Blessings",
    "subtitle": "",
    "year": "1995",
@@ -656621,7 +656870,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4362,
+   "id": 4363,
    "title": "Nightmare / Marerittet",
    "subtitle": "",
    "year": "2022",
@@ -656725,7 +656974,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4363,
+   "id": 4364,
    "title": "No Choice",
    "subtitle": "",
    "year": "2025",
@@ -656835,7 +657084,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4364,
+   "id": 4365,
    "title": "20 Weeks",
    "subtitle": "",
    "year": "2017",
@@ -656947,7 +657196,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4365,
+   "id": 4366,
    "title": "Preggoland",
    "subtitle": "",
    "year": "2014",
@@ -657059,7 +657308,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4366,
+   "id": 4367,
    "title": "Remarried: Twins After Being Cast Off",
    "subtitle": "",
    "year": "2026",
@@ -657169,7 +657418,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4367,
+   "id": 4368,
    "title": "Saint, Devil and Woman",
    "subtitle": "",
    "year": "1916",
@@ -657266,7 +657515,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4368,
+   "id": 4369,
    "title": "She's Having a Baby",
    "subtitle": "",
    "year": "1988",
@@ -657376,7 +657625,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4369,
+   "id": 4370,
    "title": "Sleep / Jam",
    "subtitle": "",
    "year": "2023",
@@ -657486,7 +657735,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4370,
+   "id": 4371,
    "title": "Spectrophilia",
    "subtitle": "",
    "year": "2024",
@@ -657574,7 +657823,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4371,
+   "id": 4372,
    "title": "Still Born",
    "subtitle": "",
    "year": "2011",
@@ -657662,7 +657911,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4372,
+   "id": 4373,
    "title": "Sweet Evil / Final Vendetta",
    "subtitle": "",
    "year": "1996",
@@ -657772,7 +658021,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4373,
+   "id": 4374,
    "title": "Temple of the White Elephant",
    "subtitle": "",
    "year": "1964",
@@ -657877,7 +658126,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4374,
+   "id": 4375,
    "title": "Ten Months / Sib-gae-wol",
    "subtitle": "",
    "year": "2021",
@@ -657979,7 +658228,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4375,
+   "id": 4376,
    "title": "The Baby My Husband Lied About",
    "subtitle": "",
    "year": "2025",
@@ -658085,7 +658334,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4376,
+   "id": 4377,
    "title": "The Catlins",
    "subtitle": "",
    "year": "1983",
@@ -658176,7 +658425,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4377,
+   "id": 4378,
    "title": "The Hypnotherapist",
    "subtitle": "",
    "year": "2002",
@@ -658273,7 +658522,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4378,
+   "id": 4379,
    "title": "The Love Captive",
    "subtitle": "",
    "year": "1934",
@@ -658384,7 +658633,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4379,
+   "id": 4380,
    "title": "The Pumpkin Eater",
    "subtitle": "",
    "year": "1964",
@@ -658494,7 +658743,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4380,
+   "id": 4381,
    "title": "The Rape After / Yin Zhong",
    "subtitle": "",
    "year": "1984",
@@ -658601,7 +658850,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4381,
+   "id": 4382,
    "title": "The Secret Life of a Celebrity Surrogate",
    "subtitle": "",
    "year": "2020",
@@ -658703,7 +658952,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4382,
+   "id": 4383,
    "title": "The Session",
    "subtitle": "",
    "year": "2013",
@@ -658808,7 +659057,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4383,
+   "id": 4384,
    "title": "The Seventh Sign",
    "subtitle": "",
    "year": "1988",
@@ -658918,7 +659167,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4384,
+   "id": 4385,
    "title": "The Way of the Gun",
    "subtitle": "",
    "year": "2000",
@@ -659028,7 +659277,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4385,
+   "id": 4386,
    "title": "Un bebé de París",
    "subtitle": "",
    "year": "1941",
@@ -659140,7 +659389,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4386,
+   "id": 4387,
    "title": "VAGU-239",
    "subtitle": "",
    "year": "2021",
@@ -659243,7 +659492,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4387,
+   "id": 4388,
    "title": "Reaching for the Moon",
    "subtitle": "",
    "year": "1930",
@@ -659348,7 +659597,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4388,
+   "id": 4389,
    "title": "Juju Factory",
    "subtitle": "",
    "year": "2006",
@@ -659450,7 +659699,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4389,
+   "id": 4390,
    "title": "Christmas on Cherry Lane",
    "subtitle": "",
    "year": "2023",
@@ -659552,7 +659801,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4390,
+   "id": 4391,
    "title": "Deck the Halls on Cherry Lane",
    "subtitle": "",
    "year": "2024",
@@ -659654,7 +659903,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4391,
+   "id": 4392,
    "title": "Hell Baby",
    "subtitle": "",
    "year": "2013",
@@ -659768,7 +660017,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4392,
+   "id": 4393,
    "title": "The Surrogacy Trap",
    "subtitle": "",
    "year": "2012",
@@ -659870,7 +660119,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4393,
+   "id": 4394,
    "title": "The Sinister Surrogate",
    "subtitle": "",
    "year": "2018",
@@ -659972,7 +660221,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4394,
+   "id": 4395,
    "title": "Sorority Surrogate",
    "subtitle": "",
    "year": "2014",
@@ -660074,7 +660323,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4395,
+   "id": 4396,
    "title": "Child Under a Leaf",
    "subtitle": "",
    "year": "1974",
@@ -660184,7 +660433,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4396,
+   "id": 4397,
    "title": "Parents",
    "subtitle": "",
    "year": "1988",
@@ -660289,7 +660538,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4397,
+   "id": 4398,
    "title": "VAGU-241",
    "subtitle": "",
    "year": "2021",
@@ -660390,7 +660639,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4398,
+   "id": 4399,
    "title": "VAGU-247",
    "subtitle": "",
    "year": "2022",
@@ -660491,7 +660740,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4399,
+   "id": 4400,
    "title": "SORA-649",
    "subtitle": "",
    "year": "2026",
@@ -660590,7 +660839,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4400,
+   "id": 4401,
    "title": "Hera Purple",
    "subtitle": "",
    "year": "2001",
@@ -660691,7 +660940,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4401,
+   "id": 4402,
    "title": "Her Naughty Eyes",
    "subtitle": "",
    "year": "1916",
@@ -660779,7 +661028,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4402,
+   "id": 4403,
    "title": "Dark Romances Vol. 1",
    "subtitle": "",
    "year": "1990",
@@ -660878,7 +661127,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4403,
+   "id": 4404,
    "title": "Rosemary Is Pregnant Again",
    "subtitle": "",
    "year": "1969",
@@ -660966,7 +661215,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4404,
+   "id": 4405,
    "title": "Brothers & Sisters",
    "subtitle": "",
    "year": "2007",
@@ -661053,7 +661302,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4405,
+   "id": 4406,
    "title": "Tenali Rama",
    "subtitle": "",
    "year": "2025",
@@ -661167,7 +661416,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4406,
+   "id": 4407,
    "title": "Everybody Loves Raymond",
    "subtitle": "",
    "year": "2004",
@@ -661255,7 +661504,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4407,
+   "id": 4408,
    "title": "NANA",
    "subtitle": "",
    "year": "2006",
@@ -661361,7 +661610,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4408,
+   "id": 4409,
    "title": "Private Life",
    "subtitle": "",
    "year": "2018",
@@ -661473,7 +661722,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4409,
+   "id": 4410,
    "title": "Unborn",
    "subtitle": "",
    "year": "2022",
@@ -661577,7 +661826,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4410,
+   "id": 4411,
    "title": "The Surrogate",
    "subtitle": "",
    "year": "2013",
@@ -661679,7 +661928,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4411,
+   "id": 4412,
    "title": "The Surrogate",
    "subtitle": "",
    "year": "1995",
@@ -661789,7 +662038,7 @@ window.CATALOG = {
    }
   },
   {
-   "id": 4412,
+   "id": 4413,
    "title": "The Hypnotist",
    "subtitle": "",
    "year": "2001",
@@ -662555,11 +662804,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4340,
+       "id": 4341,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4361,
+       "id": 4362,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -662596,7 +662845,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4261,
+       "id": 4262,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -667621,7 +667870,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4252,
+       "id": 4253,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -667632,7 +667881,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4309,
+       "id": 4310,
        "from_source": "deep-dec01"
       }
      ],
@@ -667643,15 +667892,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4345,
+       "id": 4346,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4400,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4349,
+       "id": 4401,
        "from_source": "muse-import-dec06"
       },
       {
@@ -667659,27 +667904,31 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4357,
+       "id": 4351,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4359,
+       "id": 4358,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4399,
+       "id": 4360,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4386,
+       "id": 4400,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4397,
+       "id": 4387,
        "from_source": "muse-import-dec06"
       },
       {
        "id": 4398,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4399,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -668647,7 +668896,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4406,
+       "id": 4407,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -668933,6 +669182,38 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
+       "id": 4220,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4225,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4213,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4218,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4221,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4216,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4227,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4222,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
        "id": 4219,
        "from_source": "fandom-hypnosis-nov26"
       },
@@ -668941,47 +669222,15 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4212,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
        "id": 4217,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4220,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4215,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4226,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4221,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4218,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4223,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4216,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4210,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
        "id": 4211,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4212,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -668991,10 +669240,6 @@ window.CATALOG = {
      "title": "Muse share import 30 Nov 2026 — new titles",
      "notes": [],
      "items": [
-      {
-       "id": 4254,
-       "from_source": "muse-share-nov30"
-      },
       {
        "id": 4255,
        "from_source": "muse-share-nov30"
@@ -669008,15 +669253,19 @@ window.CATALOG = {
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4260,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4258,
        "from_source": "muse-share-nov30"
       },
       {
+       "id": 4261,
+       "from_source": "muse-share-nov30"
+      },
+      {
        "id": 4259,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4260,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -669038,31 +669287,31 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4326,
+       "id": 4327,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4328,
+       "id": 4329,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4401,
+       "id": 4402,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4354,
+       "id": 4355,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4356,
+       "id": 4357,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4365,
+       "id": 4366,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4385,
+       "id": 4386,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -669108,10 +669357,6 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4276,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4277,
        "from_source": "muse-share-nov30"
       },
@@ -669132,11 +669377,15 @@ window.CATALOG = {
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4261,
+       "id": 4282,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4282,
+       "id": 4262,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4283,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -669162,23 +669411,23 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4328,
+       "id": 4329,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4354,
+       "id": 4355,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4356,
+       "id": 4357,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4365,
+       "id": 4366,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4385,
+       "id": 4386,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -669835,11 +670084,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4341,
+       "id": 4342,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4373,
+       "id": 4374,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -670802,7 +671051,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4232,
+       "id": 4233,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -670872,27 +671121,27 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4402,
+       "id": 4403,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4341,
+       "id": 4342,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4391,
+       "id": 4392,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4400,
+       "id": 4401,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4380,
+       "id": 4381,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4367,
+       "id": 4368,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -671582,7 +671831,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4239,
+       "id": 4240,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -671620,7 +671869,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4309,
+       "id": 4310,
        "from_source": "deep-dec01"
       }
      ],
@@ -672281,7 +672530,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4225,
+       "id": 4226,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -672289,15 +672538,15 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4222,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
        "id": 4223,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4227,
+       "id": 4224,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4228,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -672312,7 +672561,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4247,
+       "id": 4248,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -672338,11 +672587,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4314,
+       "id": 4315,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4313,
+       "id": 4314,
        "from_source": "deep-dec01"
       }
      ],
@@ -674903,7 +675152,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4207,
+       "id": 4208,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -674914,7 +675163,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4214,
+       "id": 4215,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -674925,15 +675174,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4243,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4232,
+       "id": 4244,
        "from_source": "female-hypno-nov26"
       },
       {
        "id": 4233,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4234,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -674944,7 +675193,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4253,
+       "id": 4254,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -674974,7 +675223,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4315,
+       "id": 4316,
        "from_source": "deep-dec01"
       }
      ],
@@ -674985,7 +675234,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4324,
+       "id": 4325,
        "from_source": "deep-dec06"
       }
      ],
@@ -676479,7 +676728,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4326,
+       "id": 4327,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -677779,7 +678028,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4241,
+       "id": 4242,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -677805,11 +678054,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4343,
+       "id": 4344,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4405,
+       "id": 4406,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -679134,7 +679383,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4209,
+       "id": 4210,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -679149,7 +679398,7 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4241,
+       "id": 4242,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -679171,7 +679420,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4322,
+       "id": 4323,
        "from_source": "deep-dec06"
       }
      ],
@@ -679182,11 +679431,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4338,
+       "id": 4339,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4330,
+       "id": 4331,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -679675,19 +679924,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4283,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4260,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4266,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4284,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4261,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4267,
        "from_source": "muse-share-nov30"
       },
       {
@@ -679696,6 +679941,10 @@ window.CATALOG = {
       },
       {
        "id": 4286,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4287,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -679729,7 +679978,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4307,
+       "id": 4308,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -679740,19 +679989,19 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4335,
+       "id": 4336,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4348,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4352,
+       "id": 4349,
        "from_source": "muse-import-dec06"
       },
       {
        "id": 4353,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4354,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -679941,7 +680190,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4252,
+       "id": 4253,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -680022,15 +680271,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4287,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4263,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4288,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4264,
        "from_source": "muse-share-nov30"
       },
       {
@@ -680047,6 +680292,10 @@ window.CATALOG = {
       },
       {
        "id": 4292,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4293,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -680080,7 +680329,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4307,
+       "id": 4308,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -680091,15 +680340,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4364,
+       "id": 4365,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4339,
+       "id": 4340,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4404,
+       "id": 4405,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -685336,11 +685585,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4208,
+       "id": 4209,
        "from_source": "forced-female-hypnosis-nov26"
       },
       {
-       "id": 4206,
+       "id": 4207,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -685351,15 +685600,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4225,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4212,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4221,
+       "id": 4226,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -685367,11 +685608,19 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4223,
+       "id": 4222,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4210,
+       "id": 4214,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4224,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4211,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -685379,7 +685628,7 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4211,
+       "id": 4212,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -685390,11 +685639,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4234,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4229,
+       "id": 4235,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -685403,6 +685648,10 @@ window.CATALOG = {
       },
       {
        "id": 4231,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4232,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -685456,11 +685705,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4314,
+       "id": 4315,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4312,
+       "id": 4313,
        "from_source": "deep-dec01"
       }
      ],
@@ -685471,7 +685720,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4320,
+       "id": 4321,
        "from_source": "deep-dec06"
       }
      ],
@@ -685482,15 +685731,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4376,
-       "from_source": "muse-import-dec06"
-      },
-      {
        "id": 4377,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4412,
        "from_source": "muse-import-dec06"
       },
       {
@@ -685498,7 +685739,15 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4358,
+       "id": 4413,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4379,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4359,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -685911,7 +686160,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4308,
+       "id": 4309,
        "from_source": "deep-dec01"
       }
      ],
@@ -688067,7 +688316,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4209,
+       "id": 4210,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -688078,7 +688327,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4241,
+       "id": 4242,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -688108,7 +688357,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4318,
+       "id": 4319,
        "from_source": "deep-dec06"
       }
      ],
@@ -688119,7 +688368,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4330,
+       "id": 4331,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -688558,7 +688807,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4239,
+       "id": 4240,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -689201,7 +689450,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4253,
+       "id": 4254,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -689227,15 +689476,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4386,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4397,
+       "id": 4387,
        "from_source": "muse-import-dec06"
       },
       {
        "id": 4398,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4399,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -690658,7 +690907,7 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4221,
+       "id": 4222,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -690669,11 +690918,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4242,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4229,
+       "id": 4243,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -690682,6 +690927,10 @@ window.CATALOG = {
       },
       {
        "id": 4231,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4232,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -690692,7 +690941,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4245,
+       "id": 4246,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -690738,15 +690987,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4330,
+       "id": 4331,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4357,
+       "id": 4358,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4405,
+       "id": 4406,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -691307,6 +691556,12 @@ window.CATALOG = {
         "Hypnotized to love",
         "Stage hypnosis",
         "Low-medium · single synopsis line; reconciliation ending not confirmed"
+       ],
+       "sources": [
+        {
+         "label": "cede.com synopsis",
+         "url": "https://www.cede.com/en/movies/eternally-yours-1939-b-w-unrated-10049911"
+        }
        ],
        "provenance": "Source basis: Hypnotized-to-love worldwide max sweep, 01 Oct 2026",
        "entry_note": "Note: Outcome facts: hypnosis-to-win-back scheme is the verified plot point; whether the ending confirms reconciliation is unconfirmed. Pregnancy outcome: unknown.",
@@ -693974,7 +694229,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4209,
+       "id": 4210,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -693989,11 +694244,11 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4229,
+       "id": 4230,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4228,
+       "id": 4229,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -694004,7 +694259,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4253,
+       "id": 4254,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -694054,11 +694309,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4317,
+       "id": 4318,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4313,
+       "id": 4314,
        "from_source": "deep-dec01"
       }
      ],
@@ -694069,15 +694324,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4318,
+       "id": 4319,
        "from_source": "deep-dec06"
       },
       {
-       "id": 4322,
+       "id": 4323,
        "from_source": "deep-dec06"
       },
       {
-       "id": 4324,
+       "id": 4325,
        "from_source": "deep-dec06"
       }
      ],
@@ -694088,15 +694343,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4401,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4377,
+       "id": 4402,
        "from_source": "muse-import-dec06"
       },
       {
        "id": 4378,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4379,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -694862,7 +695117,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4242,
+       "id": 4243,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -696717,7 +696972,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4242,
+       "id": 4243,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -699027,15 +699282,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4213,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4227,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
        "id": 4214,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4228,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4215,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -699046,7 +699301,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
+       "id": 4238,
+       "from_source": "female-hypno-nov26"
+      },
+      {
        "id": 4237,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4241,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -699054,15 +699317,7 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4240,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4235,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4238,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -699073,15 +699328,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
+       "id": 4248,
+       "from_source": "deep-refresh-nov30"
+      },
+      {
        "id": 4247,
        "from_source": "deep-refresh-nov30"
       },
       {
        "id": 4246,
-       "from_source": "deep-refresh-nov30"
-      },
-      {
-       "id": 4245,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -699092,7 +699347,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4248,
+       "id": 4249,
        "from_source": "deep-refresh-nov30b"
       }
      ],
@@ -699103,19 +699358,19 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4249,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4250,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4252,
+       "id": 4251,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4251,
+       "id": 4253,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4252,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -699204,7 +699459,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4304,
+       "id": 4305,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -699215,15 +699470,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4308,
+       "id": 4309,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4310,
+       "id": 4311,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4316,
+       "id": 4317,
        "from_source": "deep-dec01"
       }
      ],
@@ -699234,11 +699489,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4321,
+       "id": 4322,
        "from_source": "deep-dec06"
       },
       {
-       "id": 4323,
+       "id": 4324,
        "from_source": "deep-dec06"
       }
      ],
@@ -699249,27 +699504,19 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4325,
+       "id": 4326,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4330,
+       "id": 4331,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4344,
+       "id": 4345,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4400,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4377,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4350,
+       "id": 4401,
        "from_source": "muse-import-dec06"
       },
       {
@@ -699277,11 +699524,19 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4382,
+       "id": 4351,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4386,
+       "id": 4379,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4383,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4387,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -700814,7 +701069,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4227,
+       "id": 4228,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -700825,15 +701080,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4230,
-       "from_source": "female-hypno-nov26"
-      },
-      {
        "id": 4231,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4233,
+       "id": 4232,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4234,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -700841,7 +701096,7 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4238,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -700875,7 +701130,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4316,
+       "id": 4317,
        "from_source": "deep-dec01"
       }
      ],
@@ -702868,6 +703123,7 @@ window.CATALOG = {
     "deep-refresh-nov19",
     "female-hypnosis-nov25",
     "widow-divorced-dec06",
+    "widow-divorced-dec07",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
@@ -706102,6 +706358,10 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
+       "id": 4206,
+       "from_source": "widow-divorced-dec07"
+      },
+      {
        "id": 4204,
        "from_source": "widow-divorced-dec06"
       }
@@ -706113,7 +706373,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4207,
+       "id": 4208,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -706128,19 +706388,19 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4213,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4227,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
        "id": 4214,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4210,
+       "id": 4228,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4215,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4211,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -706151,23 +706411,23 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4237,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4234,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4236,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4240,
+       "id": 4238,
        "from_source": "female-hypno-nov26"
       },
       {
        "id": 4235,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4237,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4241,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4236,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -706178,7 +706438,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4244,
+       "id": 4245,
        "from_source": "weekly-nov30"
       }
      ],
@@ -706216,11 +706476,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4315,
+       "id": 4316,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4311,
+       "id": 4312,
        "from_source": "deep-dec01"
       }
      ],
@@ -706231,7 +706491,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4321,
+       "id": 4322,
        "from_source": "deep-dec06"
       }
      ],
@@ -706242,19 +706502,19 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4402,
+       "id": 4403,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4377,
+       "id": 4378,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4412,
+       "id": 4413,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4358,
+       "id": 4359,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -706299,6 +706559,7 @@ window.CATALOG = {
     "deep-refresh-nov19": null,
     "female-hypnosis-nov25": null,
     "widow-divorced-dec06": null,
+    "widow-divorced-dec07": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
@@ -706495,7 +706756,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4396,
+       "id": 4397,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -706774,7 +707035,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4306,
+       "id": 4307,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -706849,11 +707110,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4264,
+       "id": 4265,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4265,
+       "id": 4266,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -706875,15 +707136,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4375,
+       "id": 4376,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4348,
+       "id": 4349,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4407,
+       "id": 4408,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -706980,7 +707241,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4360,
+       "id": 4361,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -709281,7 +709542,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4238,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -709303,11 +709564,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4364,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4334,
+       "id": 4365,
        "from_source": "muse-import-dec06"
       },
       {
@@ -709319,27 +709576,27 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4375,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4327,
-       "from_source": "muse-import-dec06"
-      },
-      {
        "id": 4337,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4339,
+       "id": 4376,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4342,
+       "id": 4328,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4347,
+       "id": 4338,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4340,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4343,
        "from_source": "muse-import-dec06"
       },
       {
@@ -709347,7 +709604,7 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4352,
+       "id": 4349,
        "from_source": "muse-import-dec06"
       },
       {
@@ -709355,15 +709612,15 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4388,
+       "id": 4354,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4407,
+       "id": 4389,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4362,
+       "id": 4408,
        "from_source": "muse-import-dec06"
       },
       {
@@ -709371,15 +709628,15 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4403,
+       "id": 4364,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4383,
+       "id": 4404,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4368,
+       "id": 4384,
        "from_source": "muse-import-dec06"
       },
       {
@@ -709391,15 +709648,19 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4331,
+       "id": 4371,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4374,
+       "id": 4332,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4409,
+       "id": 4375,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4410,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -710889,7 +711150,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4351,
+       "id": 4352,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -711033,11 +711294,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4389,
+       "id": 4390,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4390,
+       "id": 4391,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -712911,7 +713172,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4371,
+       "id": 4372,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -713158,7 +713419,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4370,
+       "id": 4371,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -716207,7 +716468,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4333,
+       "id": 4334,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4343,
        "from_source": "muse-import-dec06"
       },
       {
@@ -716215,23 +716480,19 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4341,
+       "id": 4392,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4391,
+       "id": 4363,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4362,
+       "id": 4381,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4380,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4409,
+       "id": 4410,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -717224,7 +717485,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4318,
+       "id": 4319,
        "from_source": "deep-dec06"
       }
      ],
@@ -717235,11 +717496,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4330,
+       "id": 4331,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4412,
+       "id": 4413,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -717534,7 +717795,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4318,
+       "id": 4319,
        "from_source": "deep-dec06"
       }
      ],
@@ -717545,7 +717806,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4387,
+       "id": 4388,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -717600,7 +717861,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4391,
+       "id": 4392,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -717690,10 +717951,6 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4293,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4294,
        "from_source": "muse-share-nov30"
       },
@@ -717714,11 +717971,11 @@ window.CATALOG = {
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4303,
+       "id": 4299,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4299,
+       "id": 4304,
        "from_source": "muse-share-nov30"
       },
       {
@@ -717734,7 +717991,11 @@ window.CATALOG = {
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4262,
+       "id": 4303,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4263,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -717784,15 +718045,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4404,
+       "id": 4405,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4340,
+       "id": 4341,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4361,
+       "id": 4362,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -721738,15 +721999,15 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4225,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4222,
+       "id": 4226,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
        "id": 4223,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4224,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -721772,7 +722033,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4247,
+       "id": 4248,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -721783,11 +722044,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4250,
+       "id": 4251,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4251,
+       "id": 4252,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -721821,7 +722082,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4311,
+       "id": 4312,
        "from_source": "deep-dec01"
       }
      ],
@@ -721832,7 +722093,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4319,
+       "id": 4320,
        "from_source": "deep-dec06"
       }
      ],
@@ -721843,7 +722104,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4346,
+       "id": 4347,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -724638,11 +724899,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4267,
+       "id": 4268,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4268,
+       "id": 4269,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -724664,23 +724925,19 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4375,
+       "id": 4376,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4329,
+       "id": 4330,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4408,
+       "id": 4409,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4381,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4393,
+       "id": 4382,
        "from_source": "muse-import-dec06"
       },
       {
@@ -724688,7 +724945,15 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4392,
+       "id": 4395,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4393,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4412,
        "from_source": "muse-import-dec06"
       },
       {
@@ -724696,19 +724961,15 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4410,
+       "id": 4333,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4332,
+       "id": 4373,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4372,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4384,
+       "id": 4385,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -725566,7 +725827,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4228,
+       "id": 4229,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -728856,19 +729117,19 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4333,
+       "id": 4334,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4338,
+       "id": 4339,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4343,
+       "id": 4344,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4345,
+       "id": 4346,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -729315,15 +729576,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4270,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4269,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4271,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4270,
        "from_source": "muse-share-nov30"
       },
       {
@@ -729331,11 +729588,11 @@ window.CATALOG = {
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4303,
+       "id": 4273,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4273,
+       "id": 4304,
        "from_source": "muse-share-nov30"
       },
       {
@@ -729344,6 +729601,10 @@ window.CATALOG = {
       },
       {
        "id": 4275,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4276,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -729389,7 +729650,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4305,
+       "id": 4306,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -729400,11 +729661,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4379,
+       "id": 4380,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4366,
+       "id": 4367,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -729427,6 +729688,7 @@ window.CATALOG = {
     "deep-refresh-nov13",
     "widow-hypnotized-marriage-nov19",
     "widow-divorced-dec06",
+    "widow-divorced-dec07",
     "muse-share-nov30",
     "muse-import-dec06"
    ],
@@ -729440,6 +729702,7 @@ window.CATALOG = {
     "deep-refresh-nov13": null,
     "widow-hypnotized-marriage-nov19": null,
     "widow-divorced-dec06": null,
+    "widow-divorced-dec07": null,
     "muse-share-nov30": null,
     "muse-import-dec06": null
    },
@@ -729564,6 +729827,14 @@ window.CATALOG = {
        "from_source": "widow-divorced-dec06"
       },
       {
+       "id": 1978,
+       "from_source": "widow-divorced-dec07"
+      },
+      {
+       "id": 4206,
+       "from_source": "widow-divorced-dec07"
+      },
+      {
        "id": 4041,
        "from_source": "widow-divorced-dec06"
       },
@@ -729642,7 +729913,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4355,
+       "id": 4356,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -732653,11 +732924,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4208,
+       "id": 4209,
        "from_source": "forced-female-hypnosis-nov26"
       },
       {
-       "id": 4206,
+       "id": 4207,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -732676,7 +732947,7 @@ window.CATALOG = {
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4210,
+       "id": 4211,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -732687,15 +732958,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4243,
+       "id": 4244,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4234,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4232,
+       "id": 4235,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -732703,7 +732970,11 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4239,
+       "id": 4234,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4240,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -732793,7 +733064,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4309,
+       "id": 4310,
        "from_source": "deep-dec01"
       }
      ],
@@ -732804,7 +733075,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4320,
+       "id": 4321,
        "from_source": "deep-dec06"
       }
      ],
@@ -732815,19 +733086,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4338,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4376,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4330,
-       "from_source": "muse-import-dec06"
-      },
-      {
-       "id": 4349,
+       "id": 4339,
        "from_source": "muse-import-dec06"
       },
       {
@@ -732835,7 +733094,11 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4412,
+       "id": 4331,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4350,
        "from_source": "muse-import-dec06"
       },
       {
@@ -732843,7 +733106,11 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4357,
+       "id": 4413,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4379,
        "from_source": "muse-import-dec06"
       },
       {
@@ -732851,19 +733118,23 @@ window.CATALOG = {
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4399,
+       "id": 4359,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4386,
+       "id": 4400,
        "from_source": "muse-import-dec06"
       },
       {
-       "id": 4397,
+       "id": 4387,
        "from_source": "muse-import-dec06"
       },
       {
        "id": 4398,
+       "from_source": "muse-import-dec06"
+      },
+      {
+       "id": 4399,
        "from_source": "muse-import-dec06"
       }
      ],
@@ -733933,11 +734204,11 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4233,
+       "id": 4234,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4228,
+       "id": 4229,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -733945,7 +734216,7 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4238,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -733956,7 +734227,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4316,
+       "id": 4317,
        "from_source": "deep-dec01"
       }
      ],
@@ -735871,7 +736142,7 @@ window.CATALOG = {
      "notes": [],
      "items": [
       {
-       "id": 4395,
+       "id": 4396,
        "from_source": "muse-import-dec06"
       }
      ],

@@ -1,0 +1,95 @@
+{
+ "id": "widow-divorced-dec07",
+ "label": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026 PT)",
+ "group_title": "Widowed or divorced woman hypnotized / mind-controlled",
+ "description": "Second all-media pass (7 Dec 2026 PT) for widowed or divorced adult women who are hypnotized or spell-bound. It adds 1 new title and tags 1 existing card. Searches in 14 languages turned up little else that qualifies.",
+ "category_labels": {
+  "widow-divorcee": "Widowed / divorced woman hypnotised or mind-controlled"
+ },
+ "records": [
+  {
+   "standalone": true,
+   "title": "I'm Sorry Kang Nam-gu (아임쏘리 강남구) / I'm Sorry But I Love You",
+   "subtitle": "Episode 21 (hypnosis reveal)",
+   "year": "2016",
+   "format": "tv",
+   "meta": "TV series (daily drama) · South Korea · SBS · Dec 2016 – Jun 2017 · 120 episodes",
+   "character": "Jung Mo-ah (Kim Min-seo)",
+   "summary": "Orphan Jung Mo-ah marries Park Do-hoon, who then finds out he is the son of a rich family, dumps her and marries Cha Young-hwa. Do-hoon's birth mother Hong Myung-sook (Cha Hwa-yeon) hypnotizes Mo-ah at a massage shop to distort her memories; in episode 21 Mo-ah realizes her memory is false and discovers she was hypnotized. Myung-sook also pushes through the divorce of Mo-ah and Do-hoon, and later gets it finalized fraudulently using a stand-in and a forged seal while Mo-ah lies unconscious in hospital.",
+   "hypnotist": "Hong Myung-sook (Cha Hwa-yeon), her mother-in-law",
+   "method": "Hypnotism (최면술) at a massage shop",
+   "mechanism": "Hypnosis used to distort her memory",
+   "categories": [
+    "widow-divorcee",
+    "other-control"
+   ],
+   "fit": "core",
+   "fit_note": "Mo-ah is the wife Do-hoon abandoned, and the story pushes her into a divorce (Newspim ep 21; BS TV Tokyo ep 18 synopsis: the divorce is finalized fraudulently). The sources describe the divorce being arranged around the time of the hypnosis, so she was probably still legally married when hypnotized. Tagged 'divorced' with 'divorcing'.",
+   "pregnant_end": "not stated",
+   "pregnancy_note": "Not stated in the cited sources.",
+   "kids_status": "not stated",
+   "kids_note": "Not stated in the cited sources.",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "KOCOWA+ — I'm Sorry, I Love You (streaming page)",
+     "url": "https://www.kocowa.com/en_us/season/21137/im-sorry-i-love-you"
+    },
+    {
+     "label": "Apple TV — I'm Sorry, But I Love You (available on Wavve)",
+     "url": "https://tv.apple.com/kr/show/im-sorry-but-i-love-you/umc.cmc.4y7bjok4g8njgvl3by96lgbgc?l=en"
+    },
+    {
+     "label": "Newspim (17 Jan 2017) — ep 21: Mo-ah learns Cha Hwa-yeon hypnotized her",
+     "url": "https://www.newspim.com/news/view/20170117000031"
+    },
+    {
+     "label": "BS TV Tokyo — episode 18 synopsis (fraudulent divorce)",
+     "url": "https://www.bs-tvtokyo.co.jp/sorry/story/story18.html"
+    },
+    {
+     "label": "AsianWiki — plot and cast",
+     "url": "https://asianwiki.com/I'm_Sorry_But_I_Love_You_(Korean_Drama)"
+    }
+   ],
+   "confidence_flag": "Medium · Korean news report names the hypnosis; divorce timing is from synopses; she may still have been legally married when hypnotized",
+   "tags": [
+    "widow-divorced-dec07",
+    "divorced",
+    "divorcing",
+    "K-drama",
+    "daily drama"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026 PT)",
+   "adult": "yes",
+   "note": "South Korea. Adult woman. Non-explicit melodrama."
+  },
+  {
+   "title": "Eternally Yours",
+   "year": "1939",
+   "match_title": "Eternally Yours",
+   "match_year": "1939",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Wikipedia says Anita leaves magician Tony ('The Great Arturo') and gets a divorce in Reno. The card's cede.com synopsis says he schemes to win back his ex-wife through hypnosis. Wikipedia's plot does not mention hypnosis, so this is low-confidence.",
+   "pregnant_end": "not stated",
+   "kids_status": "none stated",
+   "kids_note": "Not stated; Wikipedia says she longed to start a family.",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Wikipedia — Eternally Yours (1939): divorce in Reno",
+     "url": "https://en.wikipedia.org/wiki/Eternally_Yours_(film)"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec07",
+    "divorced",
+    "low confidence"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026 PT) — existing card tagged, not a new title"
+  }
+ ],
+ "dropped": []
+}
