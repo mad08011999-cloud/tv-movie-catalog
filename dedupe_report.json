@@ -2321,6 +2321,13 @@
      "matched_by": "match_title"
     },
     {
+     "rid": "stepfather-mother-dec07b:1",
+     "title": "El maleficio",
+     "subtitle": "",
+     "year": "1983–84",
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:283",
      "title": "El maleficio",
      "subtitle": "",
@@ -61026,6 +61033,7 @@
   "widow-divorced-dec07b": 4,
   "married-marriage-pregnancy-dec07": 2,
   "stepfather-mother-dec07": 1,
+  "stepfather-mother-dec07b": 1,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,

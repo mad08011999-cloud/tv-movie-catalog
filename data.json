@@ -14782,6 +14782,19 @@
    "status": "local"
   },
   {
+   "id": "stepfather-mother-dec07b",
+   "label": "Stepfather controls mother through magic — second pass (7 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/stepfather-mother-dec07b.json",
+   "description": "Second pass (7 Dec 2026 PT), widened to cover control of the mother by her new husband or partner through black magic, love spells, potions, charms, vashikaran, gu, pelet or gayuma. Yield was very low: 0 new titles and 1 existing card re-checked and tagged (El maleficio 1983–84).",
+   "dropped": [],
+   "check": {
+    "raw_count": 1,
+    "ok": true
+   },
+   "status": "local"
+  },
+  {
    "id": "bed-hypnosis-nov26",
    "label": "Hypnotized in bed — all-media search (26 Nov 2026)",
    "kind": "local",
@@ -16387,6 +16400,7 @@
   "widow-divorced-dec07b": 4,
   "married-marriage-pregnancy-dec07": 2,
   "stepfather-mother-dec07": 1,
+  "stepfather-mother-dec07b": 1,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
@@ -16400,7 +16414,7 @@
   "deep-dec06": 7,
   "muse-import-dec06": 89
  },
- "raw_total": 8818,
+ "raw_total": 8819,
  "entry_count": 3908,
  "categories": [
   {
@@ -16929,7 +16943,7 @@
    "key": "tantrik",
    "label": "Tantrik / black-magic control",
    "legend_label": "Tantrik / black-magic control",
-   "entry_count": 77
+   "entry_count": 78
   },
   {
    "key": "vampire",
@@ -38430,10 +38444,15 @@
    "character": "Beatriz de Martino — mother of Vicky and Juanito; controlled by current husband Enrique de Martino, their stepfather",
    "provenance": "Wikipedia, IMDb, episode guides and entertainment press (research report, 29 Sep 2026). · ViX official episode guides: episode 101 says Beatriz asks Enrique for a divorce and he tries to hypnotize her; episode 21 says Enrique has Beatriz under his influence in Acapulco.",
    "note": "",
+   "pregnancy_note": "Not stated for Beatriz in the synopses or ViX episode guides checked; no child with Enrique is mentioned.",
    "tags": [
     "loose fit",
     "widow-divorced-dec06",
-    "widow"
+    "widow",
+    "stepfather-mother-dec07b",
+    "stepfather controls mother",
+    "black magic",
+    "kids before"
    ],
    "kids_status": "yes",
    "kids_note": "Beatriz is the widowed mother of Vicky and Juanito before she marries Enrique",
@@ -38453,7 +38472,8 @@
     "mother",
     "hypnotised-mother-marriage",
     "hypnotized-marriage",
-    "widow-divorcee"
+    "widow-divorcee",
+    "tantrik"
    ],
    "sources": [
     {
@@ -38481,6 +38501,18 @@
      "url": "https://www.imdb.com/title/tt0214356"
     },
     {
+     "label": "ViX — El maleficio 1983, capítulo 21 ('Enrique tiene bajo su influjo en Acapulco a Beatriz'), free to stream",
+     "url": "https://vix.com/es-es/detail/video-4449566"
+    },
+    {
+     "label": "ViX — El maleficio 1983, capítulo 26 (Enrique uses his 'poder satánico')",
+     "url": "https://vix.com/es-es/detail/video-4449573"
+    },
+    {
+     "label": "Univision — El Maleficio de Ernesto Alonso ya está en ViX (plot: sorcerer stepfather)",
+     "url": "https://www.univision.com/shows/novelas/el-maleficio-de-ernesto-alonso-la-telenovela-que-rompio-esquemas-esta-en-vix"
+    },
+    {
      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
      "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
     },
@@ -38495,6 +38527,7 @@
     "ig6qlxqxoxvcxla",
     "hypnotized-marriage",
     "widow-divorced-dec06",
+    "stepfather-mother-dec07b",
     "muse-share-nov30"
    ],
    "source_records": [
@@ -38509,6 +38542,7 @@
     "ig6qlxqxoxvcxla:772",
     "hypnotized-marriage:34",
     "widow-divorced-dec06:19",
+    "stepfather-mother-dec07b:1",
     "muse-share-nov30:283"
    ],
    "index_only": false,
@@ -38865,6 +38899,60 @@
      "matched_by": "match_title"
     },
     {
+     "rid": "stepfather-mother-dec07b:1",
+     "source": "stepfather-mother-dec07b",
+     "label": "El maleficio (1983–84)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "El maleficio",
+     "subtitle": "",
+     "year": "1983–84",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "mom-partner-control",
+      "tantrik"
+     ],
+     "sources": [
+      {
+       "label": "ViX — El maleficio 1983, capítulo 21 ('Enrique tiene bajo su influjo en Acapulco a Beatriz'), free to stream",
+       "url": "https://vix.com/es-es/detail/video-4449566"
+      },
+      {
+       "label": "ViX — El maleficio 1983, capítulo 26 (Enrique uses his 'poder satánico')",
+       "url": "https://vix.com/es-es/detail/video-4449573"
+      },
+      {
+       "label": "Wikipedia (es) — El maleficio: Enrique is a sorcerer; Juanito's 'padrastro'",
+       "url": "https://es.wikipedia.org/wiki/El_maleficio"
+      },
+      {
+       "label": "Univision — El Maleficio de Ernesto Alonso ya está en ViX (plot: sorcerer stepfather)",
+       "url": "https://www.univision.com/shows/novelas/el-maleficio-de-ernesto-alonso-la-telenovela-que-rompio-esquemas-esta-en-vix"
+      }
+     ],
+     "pregnancy_note": "Not stated for Beatriz in the synopses or ViX episode guides checked; no child with Enrique is mentioned.",
+     "tags": [
+      "stepfather-mother-dec07b",
+      "stepfather controls mother",
+      "black magic",
+      "loose fit",
+      "kids before"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Two children from her first marriage, Vicky and Juanito (Juan); Enrique is their stepfather.",
+     "kids_together": "not stated (none mentioned)",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card re-checked and tagged (stepfather controls mother through black magic, loose fit): widowed mother Beatriz marries Enrique de Martino, a sorcerer who made his fortune through black magic and worships the demon Bael. Sources call him her children's stepfather ('padrastro', Spanish Wikipedia and Univision). ViX's official guide to episode 21 says 'Enrique tiene bajo su influjo en Acapulco a Beatriz' (he has Beatriz under his influence); episode 20 says she accepts his proposal 'de inmediato' after breaking off an earlier engagement, and episode 26 says he uses his 'poder satánico' around her. No source describes a specific spell, potion or trance cast on her, so this stays a low-confidence magic-influence lead.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:283",
      "source": "muse-share-nov30",
      "label": "El maleficio (1983–84)",
@@ -39139,6 +39227,48 @@
      ],
      "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
      "kids_note": "Yes — Vicky and Juanito."
+    },
+    "stepfather-mother-dec07b:1": {
+     "title": "El maleficio",
+     "year": "1983–84",
+     "match_title": "El maleficio",
+     "match_year": "1983–84",
+     "categories": [
+      "mom-partner-control",
+      "tantrik"
+     ],
+     "fit_note": "Existing card re-checked and tagged (stepfather controls mother through black magic, loose fit): widowed mother Beatriz marries Enrique de Martino, a sorcerer who made his fortune through black magic and worships the demon Bael. Sources call him her children's stepfather ('padrastro', Spanish Wikipedia and Univision). ViX's official guide to episode 21 says 'Enrique tiene bajo su influjo en Acapulco a Beatriz' (he has Beatriz under his influence); episode 20 says she accepts his proposal 'de inmediato' after breaking off an earlier engagement, and episode 26 says he uses his 'poder satánico' around her. No source describes a specific spell, potion or trance cast on her, so this stays a low-confidence magic-influence lead.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated for Beatriz in the synopses or ViX episode guides checked; no child with Enrique is mentioned.",
+     "kids_status": "yes",
+     "kids_note": "Two children from her first marriage, Vicky and Juanito (Juan); Enrique is their stepfather.",
+     "kids_together": "not stated (none mentioned)",
+     "sources": [
+      {
+       "label": "ViX — El maleficio 1983, capítulo 21 ('Enrique tiene bajo su influjo en Acapulco a Beatriz'), free to stream",
+       "url": "https://vix.com/es-es/detail/video-4449566"
+      },
+      {
+       "label": "ViX — El maleficio 1983, capítulo 26 (Enrique uses his 'poder satánico')",
+       "url": "https://vix.com/es-es/detail/video-4449573"
+      },
+      {
+       "label": "Wikipedia (es) — El maleficio: Enrique is a sorcerer; Juanito's 'padrastro'",
+       "url": "https://es.wikipedia.org/wiki/El_maleficio"
+      },
+      {
+       "label": "Univision — El Maleficio de Ernesto Alonso ya está en ViX (plot: sorcerer stepfather)",
+       "url": "https://www.univision.com/shows/novelas/el-maleficio-de-ernesto-alonso-la-telenovela-que-rompio-esquemas-esta-en-vix"
+      }
+     ],
+     "tags": [
+      "stepfather-mother-dec07b",
+      "stepfather controls mother",
+      "black magic",
+      "loose fit",
+      "kids before"
+     ],
+     "provenance": "Stepfather controls mother through magic — second pass (7 Dec 2026 PT) — existing card tagged, not a new title"
     },
     "muse-share-nov30:283": {
      "title": "El maleficio",
@@ -700539,6 +700669,7 @@
     "ig6qlxqxoxvcxla",
     "partner-hypnosis-nov19b",
     "stepfather-mother-dec07",
+    "stepfather-mother-dec07b",
     "muse-share-nov30"
    ],
    "groups": [
@@ -700618,6 +700749,7 @@
     "ig6qlxqxoxvcxla": 1,
     "partner-hypnosis-nov19b": null,
     "stepfather-mother-dec07": null,
+    "stepfather-mother-dec07b": null,
     "muse-share-nov30": null
    }
   },
@@ -726064,6 +726196,7 @@
     "vashikaran-nov11",
     "deep-refresh-nov11",
     "wife-hypno-partner-nov25",
+    "stepfather-mother-dec07b",
     "female-hypno-nov26",
     "muse-share-nov30"
    ],
@@ -726744,6 +726877,17 @@
      "from_source": "wife-hypno-partner-nov25"
     },
     {
+     "title": "Mother controlled by her new husband / partner (stepfather) — magic",
+     "notes": [],
+     "items": [
+      {
+       "id": 62,
+       "from_source": "stepfather-mother-dec07b"
+      }
+     ],
+     "from_source": "stepfather-mother-dec07b"
+    },
+    {
      "title": "Adult woman hypnotized (by a partner, villain, criminal, doctor, sorceress or charm), including forced hypnosis",
      "notes": [],
      "items": [
@@ -726793,6 +726937,7 @@
     "vashikaran-nov11": null,
     "deep-refresh-nov11": null,
     "wife-hypno-partner-nov25": null,
+    "stepfather-mother-dec07b": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null
    }

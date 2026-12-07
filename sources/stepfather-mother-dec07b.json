@@ -1,0 +1,51 @@
+{
+ "id": "stepfather-mother-dec07b",
+ "label": "Stepfather controls mother through magic / spells — second pass (7 Dec 2026 PT)",
+ "group_title": "Mother controlled by her new husband / partner (stepfather) — magic",
+ "description": "Second pass (7 Dec 2026 PT), widened to cover control of the mother by her new husband or partner through black magic, love spells, potions, charms, vashikaran, gu, pelet or gayuma. Yield was very low: 0 new titles and 1 existing card re-checked and tagged (El maleficio 1983–84).",
+ "records": [
+  {
+   "title": "El maleficio",
+   "year": "1983–84",
+   "match_title": "El maleficio",
+   "match_year": "1983–84",
+   "categories": [
+    "mom-partner-control",
+    "tantrik"
+   ],
+   "fit_note": "Existing card re-checked and tagged (stepfather controls mother through black magic, loose fit): widowed mother Beatriz marries Enrique de Martino, a sorcerer who made his fortune through black magic and worships the demon Bael. Sources call him her children's stepfather ('padrastro', Spanish Wikipedia and Univision). ViX's official guide to episode 21 says 'Enrique tiene bajo su influjo en Acapulco a Beatriz' (he has Beatriz under his influence); episode 20 says she accepts his proposal 'de inmediato' after breaking off an earlier engagement, and episode 26 says he uses his 'poder satánico' around her. No source describes a specific spell, potion or trance cast on her, so this stays a low-confidence magic-influence lead.",
+   "pregnant_end": "not stated",
+   "pregnancy_note": "Not stated for Beatriz in the synopses or ViX episode guides checked; no child with Enrique is mentioned.",
+   "kids_status": "yes",
+   "kids_note": "Two children from her first marriage, Vicky and Juanito (Juan); Enrique is their stepfather.",
+   "kids_together": "not stated (none mentioned)",
+   "sources": [
+    {
+     "label": "ViX — El maleficio 1983, capítulo 21 ('Enrique tiene bajo su influjo en Acapulco a Beatriz'), free to stream",
+     "url": "https://vix.com/es-es/detail/video-4449566"
+    },
+    {
+     "label": "ViX — El maleficio 1983, capítulo 26 (Enrique uses his 'poder satánico')",
+     "url": "https://vix.com/es-es/detail/video-4449573"
+    },
+    {
+     "label": "Wikipedia (es) — El maleficio: Enrique is a sorcerer; Juanito's 'padrastro'",
+     "url": "https://es.wikipedia.org/wiki/El_maleficio"
+    },
+    {
+     "label": "Univision — El Maleficio de Ernesto Alonso ya está en ViX (plot: sorcerer stepfather)",
+     "url": "https://www.univision.com/shows/novelas/el-maleficio-de-ernesto-alonso-la-telenovela-que-rompio-esquemas-esta-en-vix"
+    }
+   ],
+   "tags": [
+    "stepfather-mother-dec07b",
+    "stepfather controls mother",
+    "black magic",
+    "loose fit",
+    "kids before"
+   ],
+   "provenance": "Stepfather controls mother through magic — second pass (7 Dec 2026 PT) — existing card tagged, not a new title"
+  }
+ ],
+ "dropped": []
+}
