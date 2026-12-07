@@ -60952,12 +60952,13 @@
   "muse-share-nov30": 726,
   "muse-share-nov30-research": 32,
   "deep-dec01": 10,
-  "deep-dec06": 7
+  "deep-dec06": 7,
+  "muse-import-dec06": 89
  },
- "entry_count_after_dedupe": 3817,
+ "entry_count_after_dedupe": 3905,
  "within_source_groups": 4,
  "cross_source_groups": 2086,
  "index_only_records": 2,
- "local_only_records": 1700,
+ "local_only_records": 1788,
  "deleted_count": 365
 }
