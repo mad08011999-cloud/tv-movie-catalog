@@ -274,6 +274,7 @@ SOURCES = [
     {"id": "widow-divorced-dec07", "label": "Widowed / divorced woman hypnotized — second pass (7 Dec 2026)", "local": "sources/widow-divorced-dec07.json", "required": True},
     {"id": "widow-divorced-dec07b", "label": "Widowed / divorced woman hypnotized — third pass (7 Dec 2026)", "local": "sources/widow-divorced-dec07b.json", "required": True},
     {"id": "married-marriage-pregnancy-dec07", "label": "Married / hypnotized into marriage / hypnotized pregnancy — all-media pass (7 Dec 2026)", "local": "sources/married-marriage-pregnancy-dec07.json", "required": True},
+    {"id": "stepfather-mother-dec07", "label": "Stepfather hypnotizes / controls mother — all-media pass (7 Dec 2026)", "local": "sources/stepfather-mother-dec07.json", "required": True},
     {"id": "bed-hypnosis-nov26", "label": "Hypnotized in bed — all-media search (26 Nov 2026)", "local": "sources/bed-hypnosis-nov26.json", "required": True},
     {"id": "forced-female-hypnosis-nov26", "label": "Forced female hypnosis discovery Nov 2026 (t69u) — 4 titles: Shirokuro 2020, Goblin 2016, Sirr al-Amira 1949, حين ينقلب السحر على الساحر 2025", "local": "sources/forced-female-hypnosis-nov26.json", "required": True},
     {"id": "fandom-hypnosis-nov26", "label": "Themed TV Episodes wiki — hypnosis (26 Nov 2026)", "local": "sources/fandom-hypnosis-nov26.json", "required": True},

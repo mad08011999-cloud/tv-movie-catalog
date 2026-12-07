@@ -14769,6 +14769,19 @@ window.CATALOG = {
    "status": "local"
   },
   {
+   "id": "stepfather-mother-dec07",
+   "label": "Stepfather hypnotizes / controls mother — all-media pass (7 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/stepfather-mother-dec07.json",
+   "description": "All-media pass (7 Dec 2026 PT) for titles where the mother's new husband or partner, the kids' stepfather, actually hypnotizes her. Spells, potions, black magic and plain manipulation were left out. Yield was very low: 0 new titles and 1 existing card tagged.",
+   "dropped": [],
+   "check": {
+    "raw_count": 1,
+    "ok": true
+   },
+   "status": "local"
+  },
+  {
    "id": "bed-hypnosis-nov26",
    "label": "Hypnotized in bed — all-media search (26 Nov 2026)",
    "kind": "local",
@@ -16373,6 +16386,7 @@ window.CATALOG = {
   "widow-divorced-dec07": 2,
   "widow-divorced-dec07b": 4,
   "married-marriage-pregnancy-dec07": 2,
+  "stepfather-mother-dec07": 1,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
@@ -16386,7 +16400,7 @@ window.CATALOG = {
   "deep-dec06": 7,
   "muse-import-dec06": 89
  },
- "raw_total": 8817,
+ "raw_total": 8818,
  "entry_count": 3908,
  "categories": [
   {
@@ -16609,7 +16623,7 @@ window.CATALOG = {
    "key": "mom-partner-control",
    "label": "Mother controlled by current husband / boyfriend",
    "legend_label": "Mother controlled by current husband / boyfriend",
-   "entry_count": 2
+   "entry_count": 3
   },
   {
    "key": "mother",
@@ -578134,37 +578148,139 @@ window.CATALOG = {
    "pregnancy_note": "not stated in the plot summary",
    "tags": [
     "deep-oct25",
-    "wikipedia-plot"
+    "wikipedia-plot",
+    "stepfather-mother-dec07",
+    "stepfather hypnotizes mother",
+    "kids before"
    ],
    "kids_status": "not stated",
+   "kids_note": "Mrs. Emerson (the hypnotized mother) already had a daughter, Dorothy, by her husband Dr. Emerson; she took the little girl with her when she left under Balzamo's influence.",
    "kids_together": "not stated",
    "married": "not stated",
    "pregnant_end": "not stated",
    "pregnant_end_note": "the plot summary does not mention a pregnancy, children or marital status",
    "evidence": "Wikipedia plot summary (en edition, page \"The Case of Becky\")",
+   "fit_note": "Existing card tagged (stepfather hypnotizes mother): the AFI Catalog synopsis says the travelling magician-hypnotist Balzamo 'takes Mrs. Emerson away with him in a state of hypnotic subjection'; the 1912 Billboard review of the source play says she 'had come under the influence of a hypnotist and taking her little daughter with her, ran away with him'. Wikipedia calls Dorothy 'the step-daughter of ... Professor Balzamo'. Actual hypnosis of the adult mother by the man who becomes the child's stepfather. The mother dies years later; the film then follows her adult daughter Dorothy. Low-medium confidence: lost-then-recovered silent film, plot taken from catalog synopses, not watched.",
    "already_married": "not stated",
    "format": "movie",
    "categories": [
-    "forced-obedience"
+    "forced-obedience",
+    "mom-partner-control"
    ],
    "sources": [
     {
      "label": "Wikipedia — plot summary",
      "url": "https://en.wikipedia.org/wiki/The_Case_of_Becky"
+    },
+    {
+     "label": "AFI Catalog — The Case of Becky (1921) synopsis: Balzamo takes Mrs. Emerson away 'in a state of hypnotic subjection'",
+     "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/3221"
+    },
+    {
+     "label": "Internet Archive — The Billboard, 12 Oct 1912, review of the source play (mother ran away with the hypnotist, taking her little daughter)",
+     "url": "https://archive.org/stream/sim_billboard_1912-10-12_24_44/sim_billboard_1912-10-12_24_44_djvu.txt"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "hypnosis-deep-oct25"
+    "hypnosis-deep-oct25",
+    "stepfather-mother-dec07"
    ],
    "source_records": [
-    "hypnosis-deep-oct25:6"
+    "hypnosis-deep-oct25:6",
+    "stepfather-mother-dec07:1"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "hypnosis-deep-oct25:6",
+    "source": "hypnosis-deep-oct25",
+    "label": "The Case of Becky (1921)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "The Case of Becky",
+    "subtitle": "",
+    "year": "1921",
+    "meta": "Wikipedia en · movie",
+    "summary": "Dorothy is her stepfather's long-time hypnosis subject; under hypnosis her evil alter ego Becky takes over.",
+    "character": "Dorothy Stone",
+    "note": "",
+    "mechanism": "stage hypnosis by her stepfather Professor Balzamo",
+    "confidence_flag": "high for the hypnosis / mind-control event (plot summary); marital, kids and pregnancy status not stated",
+    "categories": [
+     "forced-obedience"
+    ],
+    "sources": [
+     {
+      "label": "Wikipedia — plot summary",
+      "url": "https://en.wikipedia.org/wiki/The_Case_of_Becky"
+     }
+    ],
+    "pregnancy_note": "not stated in the plot summary",
+    "tags": [
+     "deep-oct25",
+     "wikipedia-plot"
+    ],
+    "kids_status": "not stated",
+    "kids_together": "not stated",
+    "married": "not stated",
+    "pregnant_end": "not stated",
+    "pregnant_end_note": "the plot summary does not mention a pregnancy, children or marital status",
+    "evidence": "Wikipedia plot summary (en edition, page \"The Case of Becky\")",
+    "already_married": "not stated",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "stepfather-mother-dec07:1",
+     "source": "stepfather-mother-dec07",
+     "label": "The Case of Becky (1921)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "The Case of Becky",
+     "subtitle": "",
+     "year": "1921",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "mom-partner-control"
+     ],
+     "sources": [
+      {
+       "label": "AFI Catalog — The Case of Becky (1921) synopsis: Balzamo takes Mrs. Emerson away 'in a state of hypnotic subjection'",
+       "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/3221"
+      },
+      {
+       "label": "Wikipedia — The Case of Becky (1921): Dorothy is 'the step-daughter of ... Professor Balzamo'",
+       "url": "https://en.wikipedia.org/wiki/The_Case_of_Becky"
+      },
+      {
+       "label": "Internet Archive — The Billboard, 12 Oct 1912, review of the source play (mother ran away with the hypnotist, taking her little daughter)",
+       "url": "https://archive.org/stream/sim_billboard_1912-10-12_24_44/sim_billboard_1912-10-12_24_44_djvu.txt"
+      }
+     ],
+     "pregnancy_note": "Not stated in the 1921 sources. Mrs. Emerson dies 'within a few months' (play review) / 'years later' (AFI 1921) and is not described as pregnant by Balzamo. (The AFI synopsis of the separate 1915 version calls Dorothy 'a victim of pre-natal influences', which only hints that the mother was under hypnotic influence while carrying Dr. Emerson's child; not stated for this card.)",
+     "tags": [
+      "stepfather-mother-dec07",
+      "stepfather hypnotizes mother",
+      "kids before"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Mrs. Emerson (the hypnotized mother) already had a daughter, Dorothy, by her husband Dr. Emerson; she took the little girl with her when she left under Balzamo's influence.",
+     "kids_together": "not stated (none mentioned with Balzamo)",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged (stepfather hypnotizes mother): the AFI Catalog synopsis says the travelling magician-hypnotist Balzamo 'takes Mrs. Emerson away with him in a state of hypnotic subjection'; the 1912 Billboard review of the source play says she 'had come under the influence of a hypnotist and taking her little daughter with her, ran away with him'. Wikipedia calls Dorothy 'the step-daughter of ... Professor Balzamo'. Actual hypnosis of the adult mother by the man who becomes the child's stepfather. The mother dies years later; the film then follows her adult daughter Dorothy. Low-medium confidence: lost-then-recovered silent film, plot taken from catalog synopses, not watched.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "hypnosis-deep-oct25:6": {
      "title": "The Case of Becky",
@@ -578197,6 +578313,41 @@ window.CATALOG = {
      "evidence": "Wikipedia plot summary (en edition, page \"The Case of Becky\")",
      "confidence_flag": "high for the hypnosis / mind-control event (plot summary); marital, kids and pregnancy status not stated",
      "provenance": "Found via a full-text Wikipedia crawl for hypnosis / brainwashing plot terms, 25 Oct 2026 PT"
+    },
+    "stepfather-mother-dec07:1": {
+     "title": "The Case of Becky",
+     "year": "1921",
+     "match_title": "The Case of Becky",
+     "match_year": "1921",
+     "categories": [
+      "mom-partner-control"
+     ],
+     "fit_note": "Existing card tagged (stepfather hypnotizes mother): the AFI Catalog synopsis says the travelling magician-hypnotist Balzamo 'takes Mrs. Emerson away with him in a state of hypnotic subjection'; the 1912 Billboard review of the source play says she 'had come under the influence of a hypnotist and taking her little daughter with her, ran away with him'. Wikipedia calls Dorothy 'the step-daughter of ... Professor Balzamo'. Actual hypnosis of the adult mother by the man who becomes the child's stepfather. The mother dies years later; the film then follows her adult daughter Dorothy. Low-medium confidence: lost-then-recovered silent film, plot taken from catalog synopses, not watched.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated in the 1921 sources. Mrs. Emerson dies 'within a few months' (play review) / 'years later' (AFI 1921) and is not described as pregnant by Balzamo. (The AFI synopsis of the separate 1915 version calls Dorothy 'a victim of pre-natal influences', which only hints that the mother was under hypnotic influence while carrying Dr. Emerson's child; not stated for this card.)",
+     "kids_status": "yes",
+     "kids_note": "Mrs. Emerson (the hypnotized mother) already had a daughter, Dorothy, by her husband Dr. Emerson; she took the little girl with her when she left under Balzamo's influence.",
+     "kids_together": "not stated (none mentioned with Balzamo)",
+     "sources": [
+      {
+       "label": "AFI Catalog — The Case of Becky (1921) synopsis: Balzamo takes Mrs. Emerson away 'in a state of hypnotic subjection'",
+       "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/3221"
+      },
+      {
+       "label": "Wikipedia — The Case of Becky (1921): Dorothy is 'the step-daughter of ... Professor Balzamo'",
+       "url": "https://en.wikipedia.org/wiki/The_Case_of_Becky"
+      },
+      {
+       "label": "Internet Archive — The Billboard, 12 Oct 1912, review of the source play (mother ran away with the hypnotist, taking her little daughter)",
+       "url": "https://archive.org/stream/sim_billboard_1912-10-12_24_44/sim_billboard_1912-10-12_24_44_djvu.txt"
+      }
+     ],
+     "tags": [
+      "stepfather-mother-dec07",
+      "stepfather hypnotizes mother",
+      "kids before"
+     ],
+     "provenance": "Stepfather hypnotizes / controls mother — all-media pass (7 Dec 2026 PT) — existing card tagged, not a new title"
     }
    }
   },
@@ -700387,6 +700538,7 @@ window.CATALOG = {
     "xla62ucxbx02u5",
     "ig6qlxqxoxvcxla",
     "partner-hypnosis-nov19b",
+    "stepfather-mother-dec07",
     "muse-share-nov30"
    ],
    "groups": [
@@ -700449,11 +700601,23 @@ window.CATALOG = {
       }
      ],
      "from_source": "partner-hypnosis-nov19b"
+    },
+    {
+     "title": "Mother hypnotized by her new husband / partner (stepfather)",
+     "notes": [],
+     "items": [
+      {
+       "id": 3425,
+       "from_source": "stepfather-mother-dec07"
+      }
+     ],
+     "from_source": "stepfather-mother-dec07"
     }
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 1,
     "partner-hypnosis-nov19b": null,
+    "stepfather-mother-dec07": null,
     "muse-share-nov30": null
    }
   },
