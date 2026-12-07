@@ -2,7 +2,7 @@ window.CATALOG = {
  "source": {
   "kicker": "DELETED FROM THE HYPNOSIS CATALOG",
   "description": "Cards removed from the main hypnosis catalog because they are not actual hypnosis. IDs are kept and do not shift. These records are excluded on every sync so they do not return in the main list, counts, or filters.",
-  "snapshot_label": "Deleted-list snapshot: 2026-12-06",
+  "snapshot_label": "Deleted-list snapshot: 2026-12-07",
   "snapshot_breakdowns": [
    {
     "html": "<b>137</b> movie"
@@ -280,7 +280,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "medical",
    "legend_label": "medical",
-   "entry_count": 14
+   "entry_count": 15
   },
   {
    "key": "evil-female",
@@ -24150,25 +24150,130 @@ window.CATALOG = {
    "character": "Dr. Marlena Evans (Deidre Hall)",
    "provenance": "Worldwide female-hypnosis pregnancy/kids sweep, 15–16 Oct 2026 · vector B",
    "note": "",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "Pregnancy / children: unknown; sources silent.",
+   "tags": [
+    "episode/arc card — distinct from existing series cards"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "3 outside source(s) + Muse.ai share. Plot fields taken from the Muse record's researched note (which cites TV Meg · 2 Aug 2022 update, Soap Central · 13 Sep 2024 recap); not independently re-read except where Wikipedia/Letterboxd intro confirmed title/year/plot basics.",
+   "fit_note": "Episode/arc card (2 Aug 2022 session; a second session 13 Sep 2024 comes from Soap Central per Muse, not re-opened). Not covered by existing DOOL cards.",
    "format": "tv",
    "categories": [
     "possession-no-hypnosis",
     "occult",
-    "spirit"
+    "spirit",
+    "medical"
    ],
-   "sources": [],
+   "sources": [
+    {
+     "label": "SheKnows — DOOL recap: Rex is Sarah’s alibi (2 Aug 2022)",
+     "url": "https://soaps.sheknows.com/days-of-our-lives/recaps/640677/days-of-our-lives-rex-sarah-alibi-rolf-resurrect-stefan/"
+    },
+    {
+     "label": "TV Season Spoilers — DOOL recap 2 Aug 2022",
+     "url": "https://www.tvseasonspoilers.com/days-of-our-lives-spoilers/days-of-our-lives-recap-for-august-2-2022/"
+    },
+    {
+     "label": "TVMEG — DOOL update 2 Aug 2022",
+     "url": "https://tvmeg.com/index.php/2022/08/02/days-update-tuesday-august-2-2022/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 6 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
    "youtube_ids": [],
    "from_sources": [
-    "xla62ucxbx02u5"
+    "xla62ucxbx02u5",
+    "muse-import-dec06"
    ],
    "source_records": [
-    "xla62ucxbx02u5:2208"
+    "xla62ucxbx02u5:2208",
+    "muse-import-dec06:81"
    ],
    "index_only": false,
    "local_only": false,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:2208",
+    "source": "xla62ucxbx02u5",
+    "label": "Days of Our Lives · Marlena's possession returns (2021-2022)",
+    "identifiers": [
+     "subtitle",
+     "year/date"
+    ],
+    "title": "Days of Our Lives",
+    "subtitle": "Marlena's possession returns",
+    "year": "2021-2022",
+    "meta": "Soap opera · US · English",
+    "summary": "Dr. Marlena Evans (Deidre Hall) → The devil (supernatural); coerced via possessed Doug Williams. Nearly three decades after the original, the devil returns to reclaim Marlena, first possessing Doug Williams and threatening him to coerce her consent. Possessed Marlena (glowing yellow eyes) again menaces Salem from December 2021 through October 2022. No pregnancy beat; her adult children and marriage to John Black continue around the arc.",
+    "character": "Dr. Marlena Evans (Deidre Hall)",
+    "note": "",
+    "mechanism": "Demonic possession redux: the devil tortures Marlena's patient Doug Williams until she lets it back in; yellow-eyes sign returns.",
+    "confidence_flag": "HIGH",
+    "categories": [
+     "occult",
+     "spirit"
+    ],
+    "sources": [],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "muse-import-dec06:81",
+     "source": "muse-import-dec06",
+     "label": "Days of Our Lives — Sarah Horton / Dr Marlena Evans (2022)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Days of Our Lives — Sarah Horton / Dr Marlena Evans",
+     "subtitle": "",
+     "year": "2022",
+     "meta": "Soap opera · United States · English · NBC / Peacock",
+     "summary": "Sarah Horton seeks out psychiatrist Dr Marlena Evans. In 2022 she is hypnotized to recall the night she feared she had killed Abigail, and remembers Rex, her alibi. In 2024 she is hypnotized again to identify a hit-and-run driver: she sees the face but cannot name it.",
+     "character": "Sarah Horton",
+     "note": "",
+     "mechanism": "Therapeutic hypnosis recovering witnessed events",
+     "confidence_flag": "Medium · 2+ outside sources + Muse",
+     "categories": [
+      "medical"
+     ],
+     "sources": [
+      {
+       "label": "SheKnows — DOOL recap: Rex is Sarah’s alibi (2 Aug 2022)",
+       "url": "https://soaps.sheknows.com/days-of-our-lives/recaps/640677/days-of-our-lives-rex-sarah-alibi-rolf-resurrect-stefan/"
+      },
+      {
+       "label": "TV Season Spoilers — DOOL recap 2 Aug 2022",
+       "url": "https://www.tvseasonspoilers.com/days-of-our-lives-spoilers/days-of-our-lives-recap-for-august-2-2022/"
+      },
+      {
+       "label": "TVMEG — DOOL update 2 Aug 2022",
+       "url": "https://tvmeg.com/index.php/2022/08/02/days-update-tuesday-august-2-2022/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 6 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "pregnancy_outcome": "Unknown (sources do not say)",
+     "pregnancy_note": "Pregnancy / children: unknown; sources silent.",
+     "tags": [
+      "episode/arc card — distinct from existing series cards"
+     ],
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "pregnant_end": "not stated",
+     "evidence": "3 outside source(s) + Muse.ai share. Plot fields taken from the Muse record's researched note (which cites TV Meg · 2 Aug 2022 update, Soap Central · 13 Sep 2024 recap); not independently re-read except where Wikipedia/Letterboxd intro confirmed title/year/plot basics.",
+     "fit_note": "Episode/arc card (2 Aug 2022 session; a second session 13 Sep 2024 comes from Soap Central per Muse, not re-opened). Not covered by existing DOOL cards.",
+     "distinct_story": true,
+     "matched_by": "alias"
+    }
+   ],
    "raw": {
     "xla62ucxbx02u5:2208": {
      "t": "Days of Our Lives",
@@ -24188,12 +24293,56 @@ window.CATALOG = {
      "ka": "no",
      "kb": "yes (Sami, Eric, Belle — adults by this arc)",
      "prov": "Worldwide female-hypnosis pregnancy/kids sweep, 15–16 Oct 2026 · vector B"
+    },
+    "muse-import-dec06:81": {
+     "title": "Days of Our Lives — Sarah Horton / Dr Marlena Evans",
+     "year": "2022",
+     "format": "tv",
+     "meta": "Soap opera · United States · English · NBC / Peacock",
+     "categories": [
+      "medical"
+     ],
+     "tags": [
+      "episode/arc card — distinct from existing series cards"
+     ],
+     "fit_note": "Episode/arc card (2 Aug 2022 session; a second session 13 Sep 2024 comes from Soap Central per Muse, not re-opened). Not covered by existing DOOL cards.",
+     "character": "Sarah Horton",
+     "summary": "Sarah Horton seeks out psychiatrist Dr Marlena Evans. In 2022 she is hypnotized to recall the night she feared she had killed Abigail, and remembers Rex, her alibi. In 2024 she is hypnotized again to identify a hit-and-run driver: she sees the face but cannot name it.",
+     "mechanism": "Therapeutic hypnosis recovering witnessed events",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (sources do not say)",
+     "pregnancy_note": "Pregnancy / children: unknown; sources silent.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "SheKnows — DOOL recap: Rex is Sarah’s alibi (2 Aug 2022)",
+       "url": "https://soaps.sheknows.com/days-of-our-lives/recaps/640677/days-of-our-lives-rex-sarah-alibi-rolf-resurrect-stefan/"
+      },
+      {
+       "label": "TV Season Spoilers — DOOL recap 2 Aug 2022",
+       "url": "https://www.tvseasonspoilers.com/days-of-our-lives-spoilers/days-of-our-lives-recap-for-august-2-2022/"
+      },
+      {
+       "label": "TVMEG — DOOL update 2 Aug 2022",
+       "url": "https://tvmeg.com/index.php/2022/08/02/days-update-tuesday-august-2-2022/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 6 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source(s) + Muse.ai share. Plot fields taken from the Muse record's researched note (which cites TV Meg · 2 Aug 2022 update, Soap Central · 13 Sep 2024 recap); not independently re-read except where Wikipedia/Letterboxd intro confirmed title/year/plot basics.",
+     "confidence_flag": "Medium · 2+ outside sources + Muse",
+     "provenance": "Muse.ai share import, 6 Dec 2026 PT",
+     "muse_index": 245
     }
    },
    "removal_reason": "ghost/spirit/demonic possession, no hypnosis",
    "original_categories": [
     "occult",
-    "spirit"
+    "spirit",
+    "medical"
    ]
   },
   {
@@ -46346,6 +46495,9 @@ window.CATALOG = {
       },
       {
        "id": 286
+      },
+      {
+       "id": 2188
       },
       {
        "id": 3244
