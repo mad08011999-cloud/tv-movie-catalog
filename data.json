@@ -14717,6 +14717,19 @@
    "status": "local"
   },
   {
+   "id": "widow-divorced-dec06",
+   "label": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/widow-divorced-dec06.json",
+   "description": "All-media pass (6 Dec 2026 PT) for adult women who are widowed or divorced when they are hypnotized, spell-bound or vampire-controlled. 2 new titles; existing cards whose sources state the woman is a widow or divorcee are tagged into this category rather than duplicated. Excluded: possession, mind manipulation or gaslighting without hypnosis, minors, men-only control, games, Nigeria, Deleted-list titles.",
+   "dropped": [],
+   "check": {
+    "raw_count": 19,
+    "ok": true
+   },
+   "status": "local"
+  },
+  {
    "id": "bed-hypnosis-nov26",
    "label": "Hypnotized in bed — all-media search (26 Nov 2026)",
    "kind": "local",
@@ -16068,6 +16081,7 @@
   "wife-hypno-partner-nov25": 8,
   "partner-hypnosis-discovery-t64u": 1,
   "worldwide-hypnosis-discovery-nov25": 4,
+  "widow-divorced-dec06": 19,
   "bed-hypnosis-nov26": 30,
   "forced-female-hypnosis-nov26": 4,
   "fandom-hypnosis-nov26": 21,
@@ -16080,8 +16094,8 @@
   "deep-dec01": 10,
   "deep-dec06": 7
  },
- "raw_total": 8701,
- "entry_count": 3815,
+ "raw_total": 8720,
+ "entry_count": 3817,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -16117,7 +16131,7 @@
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 57
+   "entry_count": 58
   },
   {
    "key": "index-61",
@@ -16189,7 +16203,7 @@
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 336
+   "entry_count": 337
   },
   {
    "key": "index-56",
@@ -16213,7 +16227,7 @@
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 720
+   "entry_count": 721
   },
   {
    "key": "wife",
@@ -16255,7 +16269,7 @@
    "key": "crime",
    "label": "Hypnotized into crime",
    "legend_label": "Hypnotized into crime",
-   "entry_count": 196
+   "entry_count": 197
   },
   {
    "key": "royal-hypnosis",
@@ -16327,7 +16341,7 @@
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 480
+   "entry_count": 481
   },
   {
    "key": "parents-sleeping",
@@ -16513,7 +16527,7 @@
    "key": "index-49",
    "label": "Rich woman hypnotized — money / inheritance / fraud",
    "legend_label": "Rich woman hypnotized — money / inheritance / fraud",
-   "entry_count": 34
+   "entry_count": 35
   },
   {
    "key": "index-52",
@@ -16633,7 +16647,7 @@
    "key": "widow-divorcee",
    "label": "Widowed / divorced woman hypnotised or mind-controlled",
    "legend_label": "Widowed / divorced woman hypnotised or mind-controlled",
-   "entry_count": 17
+   "entry_count": 36
   },
   {
    "key": "exwife-control",
@@ -27989,7 +28003,9 @@
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
    "tags": [
-    "loose fit"
+    "loose fit",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "hypnotist": "piano teacher Dr. Terwilliker (in Bart's dream)",
    "gain_motive": [
@@ -27999,6 +28015,8 @@
    "method": "hypnosis",
    "kids_status": "yes",
    "kids_note": "1: son Bart Collins; she is a widow",
+   "kids_together": "no",
+   "pregnant_end": "no",
    "fit_note": "In a dream, Dr. Terwilliker hypnotises Heloise into becoming his bride-to-be; the boy stops the wedding.",
    "child_witness": "Bart sees his mother as Terwilliker's hypnotized assistant and bride-to-be and, with plumber Zabladowski, frees her",
    "format": "movie",
@@ -28006,7 +28024,8 @@
     "love",
     "mother",
     "fantasy",
-    "hypnotized-marriage"
+    "hypnotized-marriage",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -28028,6 +28047,10 @@
     {
      "label": "TV Tropes: Hypnotize the Captive",
      "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HypnotizeTheCaptive"
+    },
+    {
+     "label": "Common Sense Media — review (widowed single mom)",
+     "url": "https://www.commonsensemedia.org/movie-reviews/the-5000-fingers-of-dr-t"
     }
    ],
    "youtube_ids": [],
@@ -28035,13 +28058,15 @@
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
     "mother-kids-hypnosis",
-    "hypnotized-marriage"
+    "hypnotized-marriage",
+    "widow-divorced-dec06"
    ],
    "source_records": [
     "xla62ucxbx02u5:35",
     "worldwide-hypnosis:879",
     "mother-kids-hypnosis:3",
-    "hypnotized-marriage:28"
+    "hypnotized-marriage:28",
+    "widow-divorced-dec06:4"
    ],
    "index_only": false,
    "local_only": false,
@@ -28222,6 +28247,47 @@
      "fit_note": "In a dream, Dr. Terwilliker hypnotises Heloise into becoming his bride-to-be; the boy stops the wedding.",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "widow-divorced-dec06:4",
+     "source": "widow-divorced-dec06",
+     "label": "The 5,000 Fingers of Dr. T (1953)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "The 5,000 Fingers of Dr. T",
+     "subtitle": "",
+     "year": "1953",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block — The 5,000 Fingers of Dr. T.",
+       "url": "https://mentalblock.miraheze.org/wiki/The_5%2C000_Fingers_of_Dr._T."
+      },
+      {
+       "label": "Common Sense Media — review (widowed single mom)",
+       "url": "https://www.commonsensemedia.org/movie-reviews/the-5000-fingers-of-dr-t"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — her son Bart.",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "fit_note": "Existing card tagged: Bart lives with his widowed mother Heloise (Mental Block; Common Sense Media “widowed single mom”), whom Dr. Terwilliker hypnotizes into becoming his assistant and bride-to-be in Bart’s dream.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -28364,6 +28430,35 @@
      "tags": [
       "loose fit"
      ]
+    },
+    "widow-divorced-dec06:4": {
+     "title": "The 5,000 Fingers of Dr. T",
+     "year": "1953",
+     "match_title": "The 5,000 Fingers of Dr. T",
+     "match_year": "1953",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Bart lives with his widowed mother Heloise (Mental Block; Common Sense Media “widowed single mom”), whom Dr. Terwilliker hypnotizes into becoming his assistant and bride-to-be in Bart’s dream.",
+     "pregnant_end": "no",
+     "kids_status": "yes",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Mental Block — The 5,000 Fingers of Dr. T.",
+       "url": "https://mentalblock.miraheze.org/wiki/The_5%2C000_Fingers_of_Dr._T."
+      },
+      {
+       "label": "Common Sense Media — review (widowed single mom)",
+       "url": "https://www.commonsensemedia.org/movie-reviews/the-5000-fingers-of-dr-t"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — her son Bart."
     }
    },
    "watch_links": [
@@ -31326,7 +31421,9 @@
     }
    ],
    "tags": [
-    "loose fit"
+    "loose fit",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "kids_status": "not stated",
    "kids_together": "not stated",
@@ -31341,7 +31438,8 @@
     "adult-hypnosis",
     "cheat-control",
     "human",
-    "index-50"
+    "index-50",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -31383,6 +31481,18 @@
     {
      "label": "Tubi: Murder, She Wrote 'Death Casts a Spell'",
      "url": "https://tubitv.com/tv-shows/200209503/s01-e11-death-casts-a-spell"
+    },
+    {
+     "label": "IMDb — “Death Casts a Spell” plot",
+     "url": "https://www.imdb.com/title/tt0653494/plotsummary/"
+    },
+    {
+     "label": "Mental Block — Murder, She Wrote (Jessica widowed)",
+     "url": "https://mentalblock.miraheze.org/wiki/Murder,_She_Wrote"
+    },
+    {
+     "label": "Apple TV — Death Casts a Spell",
+     "url": "https://tv.apple.com/us/episode/death-casts-a-spell/umc.cmc.574vt1yjqxv3xjeelz73ekf2v?showId=umc.cmc.6fst6udjg27pzomvs0zjsyvxy"
     }
    ],
    "youtube_ids": [],
@@ -31391,14 +31501,16 @@
     "worldwide-hypnosis",
     "older-man-hypnosis",
     "hypnosis-assault-loose",
-    "streaming-oct15"
+    "streaming-oct15",
+    "widow-divorced-dec06"
    ],
    "source_records": [
     "xla62ucxbx02u5:44",
     "worldwide-hypnosis:618",
     "older-man-hypnosis:7",
     "hypnosis-assault-loose:7",
-    "streaming-oct15:46"
+    "streaming-oct15:46",
+    "widow-divorced-dec06:3"
    ],
    "index_only": false,
    "local_only": false,
@@ -31666,6 +31778,51 @@
      "pregnant_end": "not stated",
      "distinct_story": false,
      "matched_by": "same title+year"
+    },
+    {
+     "rid": "widow-divorced-dec06:3",
+     "source": "widow-divorced-dec06",
+     "label": "Murder, She Wrote (1984)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Murder, She Wrote",
+     "subtitle": "",
+     "year": "1984",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "IMDb — “Death Casts a Spell” plot",
+       "url": "https://www.imdb.com/title/tt0653494/plotsummary/"
+      },
+      {
+       "label": "Mental Block — Murder, She Wrote (Jessica widowed)",
+       "url": "https://mentalblock.miraheze.org/wiki/Murder,_She_Wrote"
+      },
+      {
+       "label": "Apple TV — Death Casts a Spell",
+       "url": "https://tv.apple.com/us/episode/death-casts-a-spell/umc.cmc.574vt1yjqxv3xjeelz73ekf2v?showId=umc.cmc.6fst6udjg27pzomvs0zjsyvxy"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "Not stated in the cited sources.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: series lead Jessica Fletcher is a widow (Mental Block: “a widowed and retired English teacher”). In “Death Casts a Spell” Dr. Yambert hypnotizes Jessica (IMDb: he “proves hypnosis works even on her”; TV Tropes: he makes her act drunk).",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -31877,6 +32034,39 @@
      "catalog_ids": [
       44
      ]
+    },
+    "widow-divorced-dec06:3": {
+     "title": "Murder, She Wrote",
+     "year": "1984",
+     "match_title": "Murder, She Wrote",
+     "match_year": "1984",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: series lead Jessica Fletcher is a widow (Mental Block: “a widowed and retired English teacher”). In “Death Casts a Spell” Dr. Yambert hypnotizes Jessica (IMDb: he “proves hypnosis works even on her”; TV Tropes: he makes her act drunk).",
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "IMDb — “Death Casts a Spell” plot",
+       "url": "https://www.imdb.com/title/tt0653494/plotsummary/"
+      },
+      {
+       "label": "Mental Block — Murder, She Wrote (Jessica widowed)",
+       "url": "https://mentalblock.miraheze.org/wiki/Murder,_She_Wrote"
+      },
+      {
+       "label": "Apple TV — Death Casts a Spell",
+       "url": "https://tv.apple.com/us/episode/death-casts-a-spell/umc.cmc.574vt1yjqxv3xjeelz73ekf2v?showId=umc.cmc.6fst6udjg27pzomvs0zjsyvxy"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Not stated in the cited sources."
     },
     "streaming-oct15:46": {
      "standalone": true,
@@ -36720,6 +36910,10 @@
    "note": "",
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "no pregnancy for her in the cited plot sources",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
    "hypnotist": "her husband Ribadier",
    "gain_motive": [
     "sex",
@@ -36730,6 +36924,7 @@
    "kids_note": "none in Feydeau's plot",
    "kids_together": "not stated",
    "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
    "already_married": "yes",
    "already_married_note": "Yes — husband: Ribadier (wife Angèle)",
    "format": "tv",
@@ -36738,7 +36933,8 @@
     "partner-control",
     "cheat-control",
     "index-50",
-    "wife-hypnotized"
+    "wife-hypnotized",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -36748,6 +36944,10 @@
     {
      "label": "DVD Critiques",
      "url": "http://www.dvdcritiques.com/Dvd/3964"
+    },
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
     },
     {
      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
@@ -36764,6 +36964,7 @@
     "ig6qlxqxoxvcxla",
     "rich-wife-hypnosis",
     "wife-hypnosis-oct15",
+    "widow-divorced-dec06",
     "muse-share-nov30"
    ],
    "source_records": [
@@ -36771,6 +36972,7 @@
     "ig6qlxqxoxvcxla:306",
     "rich-wife-hypnosis:12",
     "wife-hypnosis-oct15:9",
+    "widow-divorced-dec06:5",
     "muse-share-nov30:288"
    ],
    "index_only": false,
@@ -36908,6 +37110,43 @@
      "matched_by": "match_title"
     },
     {
+     "rid": "widow-divorced-dec06:5",
+     "source": "widow-divorced-dec06",
+     "label": "Le Système Ribadier (1975)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Le Système Ribadier",
+     "subtitle": "",
+     "year": "1975",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "no",
+     "kids_note": "No children mentioned in the play plot.",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:288",
      "source": "muse-share-nov30",
      "label": "Le Système Ribadier (1975)",
@@ -37029,6 +37268,31 @@
      "already_married_note": "Yes — husband: Ribadier (wife Angèle)",
      "pregnant_end": "not stated",
      "kids_together": "not stated"
+    },
+    "widow-divorced-dec06:5": {
+     "title": "Le Système Ribadier",
+     "year": "1975",
+     "match_title": "Le Système Ribadier",
+     "match_year": "1975",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "No children mentioned in the play plot."
     },
     "muse-share-nov30:288": {
      "title": "Le Système Ribadier",
@@ -37861,10 +38125,14 @@
    "provenance": "Wikipedia, IMDb, episode guides and entertainment press (research report, 29 Sep 2026). · ViX official episode guides: episode 101 says Beatriz asks Enrique for a divorce and he tries to hypnotize her; episode 21 says Enrique has Beatriz under his influence in Acapulco.",
    "note": "",
    "tags": [
-    "loose fit"
+    "loose fit",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "kids_status": "yes",
    "kids_note": "Beatriz is the widowed mother of Vicky and Juanito before she marries Enrique",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
    "fit_note": "Loose fit: the sorcerer husband holds her \"under his influence\" (ViX guide), but available sources do not prove the sorcery overrides her will; kept as a spell-marriage lead.",
    "already_married": "no",
    "already_married_note": "widow when she marries the sorcerer Enrique de Martino",
@@ -37878,7 +38146,8 @@
     "spirit",
     "mother",
     "hypnotised-mother-marriage",
-    "hypnotized-marriage"
+    "hypnotized-marriage",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -37919,6 +38188,7 @@
     "xla62ucxbx02u5",
     "ig6qlxqxoxvcxla",
     "hypnotized-marriage",
+    "widow-divorced-dec06",
     "muse-share-nov30"
    ],
    "source_records": [
@@ -37932,6 +38202,7 @@
     "ig6qlxqxoxvcxla:665",
     "ig6qlxqxoxvcxla:772",
     "hypnotized-marriage:34",
+    "widow-divorced-dec06:19",
     "muse-share-nov30:283"
    ],
    "index_only": false,
@@ -38250,6 +38521,44 @@
      "matched_by": "match_title"
     },
     {
+     "rid": "widow-divorced-dec06:19",
+     "source": "widow-divorced-dec06",
+     "label": "El maleficio (1983–84)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "El maleficio",
+     "subtitle": "",
+     "year": "1983–84",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "ViX — El maleficio",
+       "url": "https://vix.com/es-es/detail/video-4449575"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — Vicky and Juanito.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged (loose fit): widowed mother Beatriz marries sorcerer Enrique de Martino, who has her “bajo su influjo”; sources do not prove direct hypnosis.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:283",
      "source": "muse-share-nov30",
      "label": "El maleficio (1983–84)",
@@ -38498,6 +38807,32 @@
      "tags": [
       "loose fit"
      ]
+    },
+    "widow-divorced-dec06:19": {
+     "title": "El maleficio",
+     "year": "1983–84",
+     "match_title": "El maleficio",
+     "match_year": "1983–84",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged (loose fit): widowed mother Beatriz marries sorcerer Enrique de Martino, who has her “bajo su influjo”; sources do not prove direct hypnosis.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "ViX — El maleficio",
+       "url": "https://vix.com/es-es/detail/video-4449575"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — Vicky and Juanito."
     },
     "muse-share-nov30:283": {
      "title": "El maleficio",
@@ -97427,11 +97762,21 @@
    "note": "",
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "kids_status": "yes",
+   "kids_note": "Yes — six children from her first marriage.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: historian Carmem Maura is a widow with six children who marries widower Captain Jonas; vampire Count Vladymir uses his powers on her (Mental Block).",
    "format": "tv",
    "categories": [
     "vampire",
     "adult-hypnosis",
-    "human"
+    "human",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -97447,6 +97792,10 @@
      "url": "https://en.wikipedia.org/wiki/Vamp_%28TV_series%29"
     },
     {
+     "label": "Mental Block — Vamp (soap opera)",
+     "url": "https://mentalblock.miraheze.org/wiki/Vamp_(Soap_Opera)"
+    },
+    {
      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
      "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
     }
@@ -97456,12 +97805,14 @@
     "xla62ucxbx02u5",
     "ig6qlxqxoxvcxla",
     "worldwide-hypnosis",
+    "widow-divorced-dec06",
     "muse-share-nov30"
    ],
    "source_records": [
     "xla62ucxbx02u5:270",
     "ig6qlxqxoxvcxla:22",
     "worldwide-hypnosis:1026",
+    "widow-divorced-dec06:13",
     "muse-share-nov30:90"
    ],
    "index_only": false,
@@ -97568,6 +97919,43 @@
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": true,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "widow-divorced-dec06:13",
+     "source": "widow-divorced-dec06",
+     "label": "Vamp (1991–92)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Vamp",
+     "subtitle": "",
+     "year": "1991–92",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block — Vamp (soap opera)",
+       "url": "https://mentalblock.miraheze.org/wiki/Vamp_(Soap_Opera)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — six children from her first marriage.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: historian Carmem Maura is a widow with six children who marries widower Captain Jonas; vampire Count Vladymir uses his powers on her (Mental Block).",
+     "distinct_story": false,
+     "matched_by": "match_title"
     },
     {
      "rid": "muse-share-nov30:90",
@@ -97682,6 +98070,31 @@
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "widow-divorced-dec06:13": {
+     "title": "Vamp",
+     "year": "1991–92",
+     "match_title": "Vamp",
+     "match_year": "1991–92",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: historian Carmem Maura is a widow with six children who marries widower Captain Jonas; vampire Count Vladymir uses his powers on her (Mental Block).",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Mental Block — Vamp (soap opera)",
+       "url": "https://mentalblock.miraheze.org/wiki/Vamp_(Soap_Opera)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — six children from her first marriage."
     },
     "muse-share-nov30:90": {
      "title": "Vamp",
@@ -181043,16 +181456,33 @@
    "note": "",
    "pregnancy_outcome": "unknown",
    "pregnancy_note": "Not verifiable from the sources checked (Oct 2026).",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
    "kids_status": "unknown",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: a playboy has the sorcerer cast a love spell on a wealthy widow (Luo Yin); it lasts a single night (hkcinema review). She then uses the sorcerer herself.",
    "format": "movie",
    "categories": [
     "adult-hypnosis",
-    "love"
+    "love",
+    "widow-divorcee"
    ],
    "sources": [
     {
      "label": "Cool Ass Cinema",
      "url": "http://www.coolasscinema.com/2019/05/black-magic-1975-review.html"
+    },
+    {
+     "label": "hkcinema.ru — Black Magic (降头, 1975) review",
+     "url": "https://en.hkcinema.ru/filmarticle/1053"
+    },
+    {
+     "label": "Wikipedia — Black Magic (1975 film)",
+     "url": "https://en.wikipedia.org/wiki/Black_Magic_(1975_film)"
     },
     {
      "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 30 Nov 2026",
@@ -181068,12 +181498,14 @@
     "xla62ucxbx02u5",
     "ig6qlxqxoxvcxla",
     "kr-cn-hypnosis",
+    "widow-divorced-dec06",
     "muse-share-nov30"
    ],
    "source_records": [
     "xla62ucxbx02u5:741",
     "ig6qlxqxoxvcxla:209",
     "kr-cn-hypnosis:21",
+    "widow-divorced-dec06:17",
     "muse-share-nov30:341"
    ],
    "index_only": false,
@@ -181158,6 +181590,47 @@
      "matched_by": "match_title"
     },
     {
+     "rid": "widow-divorced-dec06:17",
+     "source": "widow-divorced-dec06",
+     "label": "Black Magic (1975)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Black Magic",
+     "subtitle": "",
+     "year": "1975",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "hkcinema.ru — Black Magic (降头, 1975) review",
+       "url": "https://en.hkcinema.ru/filmarticle/1053"
+      },
+      {
+       "label": "Wikipedia — Black Magic (1975 film)",
+       "url": "https://en.wikipedia.org/wiki/Black_Magic_(1975_film)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: a playboy has the sorcerer cast a love spell on a wealthy widow (Luo Yin); it lasts a single night (hkcinema review). She then uses the sorcerer herself.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
+    {
      "rid": "muse-share-nov30:341",
      "source": "muse-share-nov30",
      "label": "Black Magic (1975)",
@@ -181232,6 +181705,35 @@
      "kids_status": "unknown",
      "provenance": "Korean/Chinese/TW/HK female-hypnosis pass, 15 Oct 2026 PT (adults only; non-explicit notes)",
      "note": ""
+    },
+    "widow-divorced-dec06:17": {
+     "title": "Black Magic",
+     "year": "1975",
+     "match_title": "Black Magic",
+     "match_year": "1975",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: a playboy has the sorcerer cast a love spell on a wealthy widow (Luo Yin); it lasts a single night (hkcinema review). She then uses the sorcerer herself.",
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "hkcinema.ru — Black Magic (降头, 1975) review",
+       "url": "https://en.hkcinema.ru/filmarticle/1053"
+      },
+      {
+       "label": "Wikipedia — Black Magic (1975 film)",
+       "url": "https://en.wikipedia.org/wiki/Black_Magic_(1975_film)"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title"
     },
     "muse-share-nov30:341": {
      "title": "Black Magic",
@@ -214582,10 +215084,19 @@
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced"
+   ],
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: in “Psychoanalysis Errors” (S1E5) Vera Suvorova is accused of trying to kill her ex-husband; the psychoanalyst Vetrov had hypnotized her to stage the attempt (Mental Block).",
    "format": "tv",
    "categories": [
     "medical",
-    "crime"
+    "crime",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -214596,11 +215107,13 @@
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "widow-divorced-dec06"
    ],
    "source_records": [
     "xla62ucxbx02u5:888",
-    "worldwide-hypnosis:46"
+    "worldwide-hypnosis:46",
+    "widow-divorced-dec06:12"
    ],
    "index_only": false,
    "local_only": false,
@@ -214664,6 +215177,42 @@
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "widow-divorced-dec06:12",
+     "source": "widow-divorced-dec06",
+     "label": "Advokatessy (2010)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Advokatessy",
+     "subtitle": "",
+     "year": "2010",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block — Advokatessy (Psychoanalysis Errors)",
+       "url": "https://mentalblock.miraheze.org/wiki/Advokatessy"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced"
+     ],
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: in “Psychoanalysis Errors” (S1E5) Vera Suvorova is accused of trying to kill her ex-husband; the psychoanalyst Vetrov had hypnotized her to stage the attempt (Mental Block).",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -214709,6 +215258,30 @@
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "widow-divorced-dec06:12": {
+     "title": "Advokatessy",
+     "year": "2010",
+     "match_title": "Advokatessy",
+     "match_year": "2010",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: in “Psychoanalysis Errors” (S1E5) Vera Suvorova is accused of trying to kill her ex-husband; the psychoanalyst Vetrov had hypnotized her to stage the attempt (Mental Block).",
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Mental Block — Advokatessy (Psychoanalysis Errors)",
+       "url": "https://mentalblock.miraheze.org/wiki/Advokatessy"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title"
     }
    }
   },
@@ -228892,9 +229465,25 @@
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+   "episodes": [
+    {
+     "episode": "S7E10 “Memory of a Nightmare”",
+     "gist": "Widowed Betty Jones is hypnotized to recover a lost memory"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: Betty Jones is the widowed daughter-in-law (her husband Hal was murdered). In “Memory of a Nightmare” (S7E10) Betty goes under hypnosis to recall the crash that killed her friend.",
    "format": "tv",
    "categories": [
-    "human"
+    "human",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -228909,11 +229498,13 @@
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "widow-divorced-dec06"
    ],
    "source_records": [
     "xla62ucxbx02u5:962",
-    "worldwide-hypnosis:89"
+    "worldwide-hypnosis:89",
+    "widow-divorced-dec06:14"
    ],
    "index_only": false,
    "local_only": false,
@@ -228983,6 +229574,49 @@
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "widow-divorced-dec06:14",
+     "source": "widow-divorced-dec06",
+     "label": "Barnaby Jones (1973–1980)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Barnaby Jones",
+     "subtitle": "",
+     "year": "1973–1980",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block — Barnaby Jones (Memory of a Nightmare)",
+       "url": "https://mentalblock.miraheze.org/wiki/Barnaby_Jones"
+      }
+     ],
+     "episodes": [
+      {
+       "episode": "S7E10 “Memory of a Nightmare”",
+       "gist": "Widowed Betty Jones is hypnotized to recover a lost memory"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Betty Jones is the widowed daughter-in-law (her husband Hal was murdered). In “Memory of a Nightmare” (S7E10) Betty goes under hypnosis to recall the crash that killed her friend.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -229034,6 +229668,37 @@
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "widow-divorced-dec06:14": {
+     "title": "Barnaby Jones",
+     "year": "1973–1980",
+     "match_title": "Barnaby Jones",
+     "match_year": "1973–1980",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Betty Jones is the widowed daughter-in-law (her husband Hal was murdered). In “Memory of a Nightmare” (S7E10) Betty goes under hypnosis to recall the crash that killed her friend.",
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Mental Block — Barnaby Jones (Memory of a Nightmare)",
+       "url": "https://mentalblock.miraheze.org/wiki/Barnaby_Jones"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "episodes": [
+      {
+       "episode": "S7E10 “Memory of a Nightmare”",
+       "gist": "Widowed Betty Jones is hypnotized to recover a lost memory"
+      }
+     ]
     }
    }
   },
@@ -392807,9 +393472,20 @@
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced",
+    "loose fit"
+   ],
+   "kids_status": "yes",
+   "kids_note": "Yes — sons Philip and Jamie.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: Amanda King is a divorced housewife with two sons (Wikipedia). In “Playing Possum” she undergoes hypnosis to recall a conversation.",
    "format": "tv",
    "categories": [
-    "human"
+    "human",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -392824,11 +393500,13 @@
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "widow-divorced-dec06"
    ],
    "source_records": [
     "xla62ucxbx02u5:1748",
-    "worldwide-hypnosis:750"
+    "worldwide-hypnosis:750",
+    "widow-divorced-dec06:15"
    ],
    "index_only": false,
    "local_only": false,
@@ -392898,6 +393576,44 @@
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "widow-divorced-dec06:15",
+     "source": "widow-divorced-dec06",
+     "label": "Scarecrow and Mrs. King (1983–1987)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Scarecrow and Mrs. King",
+     "subtitle": "",
+     "year": "1983–1987",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia — Scarecrow and Mrs. King (divorced housewife Amanda King)",
+       "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced",
+      "loose fit"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — sons Philip and Jamie.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Amanda King is a divorced housewife with two sons (Wikipedia). In “Playing Possum” she undergoes hypnosis to recall a conversation.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -392949,6 +393665,32 @@
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "widow-divorced-dec06:15": {
+     "title": "Scarecrow and Mrs. King",
+     "year": "1983–1987",
+     "match_title": "Scarecrow and Mrs. King",
+     "match_year": "1983–1987",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Amanda King is a divorced housewife with two sons (Wikipedia). In “Playing Possum” she undergoes hypnosis to recall a conversation.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Wikipedia — Scarecrow and Mrs. King (divorced housewife Amanda King)",
+       "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced",
+      "loose fit"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — sons Philip and Jamie."
     }
    }
   },
@@ -465999,9 +466741,19 @@
    "character": "Radha",
    "provenance": "Added with the source-reported ambiguity intact in the 9 Oct 2026 Indian female-hypnosis platform sweep.",
    "note": "Mechanism deliberately remains ambiguous: supernatural spell versus trauma-induced psychosis in Dr. Kulkarni’s explanation. Included on the story’s black-magic framing. Pregnancy is not stated. Radha arrives with daughter Saie, but the plot reveals Saie is not Radha’s biological daughter.",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "kids_status": "yes",
+   "kids_note": "Yes — a daughter.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Existing card tagged: Radha returns to her ancestral home as a widowed adult with her daughter and again falls under the black-magic “jarann” spell.",
    "format": "movie",
    "categories": [
-    "tantrik"
+    "tantrik",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -466024,10 +466776,12 @@
    "youtube_ids": [],
    "from_sources": [
     "ig6qlxqxoxvcxla",
+    "widow-divorced-dec06",
     "muse-share-nov30"
    ],
    "source_records": [
     "ig6qlxqxoxvcxla:178",
+    "widow-divorced-dec06:10",
     "muse-share-nov30:578"
    ],
    "index_only": false,
@@ -466070,6 +466824,43 @@
     "index_title": "Jarann"
    },
    "merged_from": [
+    {
+     "rid": "widow-divorced-dec06:10",
+     "source": "widow-divorced-dec06",
+     "label": "Jarann (2025)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Jarann",
+     "subtitle": "",
+     "year": "2025",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia — Jarann",
+       "url": "https://en.wikipedia.org/wiki/Jarann"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — a daughter.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Radha returns to her ancestral home as a widowed adult with her daughter and again falls under the black-magic “jarann” spell.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    },
     {
      "rid": "muse-share-nov30:578",
      "source": "muse-share-nov30",
@@ -466148,6 +466939,31 @@
       ],
       "provenance": "Added with the source-reported ambiguity intact in the 9 Oct 2026 Indian female-hypnosis platform sweep."
      }
+    },
+    "widow-divorced-dec06:10": {
+     "title": "Jarann",
+     "year": "2025",
+     "match_title": "Jarann",
+     "match_year": "2025",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Radha returns to her ancestral home as a widowed adult with her daughter and again falls under the black-magic “jarann” spell.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Wikipedia — Jarann",
+       "url": "https://en.wikipedia.org/wiki/Jarann"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — a daughter."
     },
     "muse-share-nov30:578": {
      "title": "Jarann",
@@ -569844,7 +570660,9 @@
    "pregnancy_note": "No pregnancy in this episode/arc.",
    "tags": [
     "deep-oct24",
-    "loose fit"
+    "loose fit",
+    "widow-divorced-dec06",
+    "divorced"
    ],
    "hypnotist": "Spy handler / Soviet contact (hypnosis to recall a conversation)",
    "gain_motive": [
@@ -569857,31 +570675,123 @@
    "kids_together_note": "No child with Lee in the series.",
    "pregnant_end": "no",
    "evidence": "single source — Mental Block wiki episode summary",
+   "fit_note": "Existing card tagged: Amanda King, a divorced housewife with two sons (Wikipedia), undergoes hypnosis to recall an important conversation.",
    "already_married": "no",
    "already_married_note": "no (divorced at this point in the series)",
    "format": "tv",
    "categories": [
     "medical",
-    "crime"
+    "crime",
+    "widow-divorcee"
    ],
    "sources": [
     {
      "label": "Mental Block wiki: Scarecrow and Mrs. King (episode summary with screencap captions)",
      "url": "https://mentalblock.miraheze.org/wiki/Scarecrow_and_Mrs._King"
+    },
+    {
+     "label": "Wikipedia — Scarecrow and Mrs. King",
+     "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "deep-oct24"
+    "deep-oct24",
+    "widow-divorced-dec06"
    ],
    "source_records": [
-    "deep-oct24:4"
+    "deep-oct24:4",
+    "widow-divorced-dec06:16"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "deep-oct24:4",
+    "source": "deep-oct24",
+    "label": "Scarecrow and Mrs. King — \"Playing Possum\" (1983)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Scarecrow and Mrs. King — \"Playing Possum\"",
+    "subtitle": "",
+    "year": "1983",
+    "meta": "TV episode · USA (CBS) · S2E10 · Scarecrow and Mrs. King",
+    "summary": "While Billy is missing and a nuclear plot looms, Amanda undergoes hypnosis to recall the details of an important conversation and falls into a trance.",
+    "character": "Amanda King",
+    "note": "Loose fit: therapeutic hypnosis, not coercion.",
+    "mechanism": "Hypnosis",
+    "confidence_flag": "loose fit",
+    "categories": [
+     "medical",
+     "crime"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki: Scarecrow and Mrs. King (episode summary with screencap captions)",
+      "url": "https://mentalblock.miraheze.org/wiki/Scarecrow_and_Mrs._King"
+     }
+    ],
+    "pregnancy_note": "No pregnancy in this episode/arc.",
+    "tags": [
+     "deep-oct24",
+     "loose fit"
+    ],
+    "hypnotist": "Spy handler / Soviet contact (hypnosis to recall a conversation)",
+    "gain_motive": [
+     "other (memory recovery)"
+    ],
+    "method": "Hypnosis to recall a key conversation",
+    "kids_status": "yes",
+    "kids_note": "Amanda has two sons (Philip and Jamie).",
+    "kids_together": "no",
+    "kids_together_note": "No child with Lee in the series.",
+    "pregnant_end": "no",
+    "evidence": "single source — Mental Block wiki episode summary",
+    "already_married": "no",
+    "already_married_note": "no (divorced at this point in the series)",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec06:16",
+     "source": "widow-divorced-dec06",
+     "label": "Scarecrow and Mrs. King — \"Playing Possum\" (1983)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Scarecrow and Mrs. King — \"Playing Possum\"",
+     "subtitle": "",
+     "year": "1983",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia — Scarecrow and Mrs. King",
+       "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced",
+      "loose fit"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — sons Philip and Jamie.",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "fit_note": "Existing card tagged: Amanda King, a divorced housewife with two sons (Wikipedia), undergoes hypnosis to recall an important conversation.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "deep-oct24:4": {
      "title": "Scarecrow and Mrs. King — \"Playing Possum\"",
@@ -569923,6 +570833,32 @@
      "confidence_flag": "loose fit",
      "note": "Loose fit: therapeutic hypnosis, not coercion.",
      "standalone": true
+    },
+    "widow-divorced-dec06:16": {
+     "title": "Scarecrow and Mrs. King — \"Playing Possum\"",
+     "year": "1983",
+     "match_title": "Scarecrow and Mrs. King — \"Playing Possum\"",
+     "match_year": "1983",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Amanda King, a divorced housewife with two sons (Wikipedia), undergoes hypnosis to recall an important conversation.",
+     "pregnant_end": "no",
+     "kids_status": "yes",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Wikipedia — Scarecrow and Mrs. King",
+       "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced",
+      "loose fit"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — sons Philip and Jamie."
     }
    }
   },
@@ -579933,18 +580869,25 @@
    "tags": [
     "deep-oct25",
     "wikipedia-plot",
-    "bestsimilar-hypnosis-6496"
+    "bestsimilar-hypnosis-6496",
+    "widow-divorced-dec06",
+    "divorced",
+    "loose fit",
+    "divorcing"
    ],
    "kids_status": "not stated",
+   "kids_note": "Yes — two sons with Richard (AFI).",
    "kids_together": "not stated",
    "married": "not stated",
    "pregnant_end": "not stated",
    "pregnant_end_note": "the plot summary does not mention a pregnancy, children or marital status",
    "evidence": "Wikipedia plot summary (en edition, page \"Divorce American Style\")",
+   "fit_note": "Existing card tagged (loose fit): on the eve of her divorce becoming final, Barbara Harmon is hypnotized by nightclub hypnotist Pat Collins and told to kiss her true love; she kisses Richard and the divorce is called off. She is divorcing, not yet divorced.",
    "already_married": "not stated",
    "format": "movie",
    "categories": [
-    "forced-obedience"
+    "forced-obedience",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -579958,16 +580901,22 @@
     {
      "label": "BestSimilar tag: hypnosis",
      "url": "https://bestsimilar.com/tag/6496-hypnosis"
+    },
+    {
+     "label": "AFI Catalog — Divorce American Style",
+     "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/21515"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
     "hypnosis-deep-oct25",
-    "hypnosis-bestsimilar-nov5"
+    "hypnosis-bestsimilar-nov5",
+    "widow-divorced-dec06"
    ],
    "source_records": [
     "hypnosis-deep-oct25:53",
-    "hypnosis-bestsimilar-nov5:155"
+    "hypnosis-bestsimilar-nov5:155",
+    "widow-divorced-dec06:18"
    ],
    "index_only": false,
    "local_only": true,
@@ -580044,6 +580993,45 @@
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "widow-divorced-dec06:18",
+     "source": "widow-divorced-dec06",
+     "label": "Divorce American Style (1967)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Divorce American Style",
+     "subtitle": "",
+     "year": "1967",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "AFI Catalog — Divorce American Style",
+       "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/21515"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced",
+      "loose fit",
+      "divorcing"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — two sons with Richard (AFI).",
+     "kids_together": "yes",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged (loose fit): on the eve of her divorce becoming final, Barbara Harmon is hypnotized by nightclub hypnotist Pat Collins and told to kiss her true love; she kisses Richard and the divorce is called off. She is divorcing, not yet divorced.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -580100,6 +581088,33 @@
       "bestsimilar-hypnosis-6496"
      ],
      "provenance": "BestSimilar tag 6496-hypnosis import, 5 Nov 2026 PT; source link only on existing catalog card"
+    },
+    "widow-divorced-dec06:18": {
+     "title": "Divorce American Style",
+     "year": "1967",
+     "match_title": "Divorce American Style",
+     "match_year": "1967",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged (loose fit): on the eve of her divorce becoming final, Barbara Harmon is hypnotized by nightclub hypnotist Pat Collins and told to kiss her true love; she kisses Richard and the divorce is called off. She is divorcing, not yet divorced.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_together": "yes",
+     "sources": [
+      {
+       "label": "AFI Catalog — Divorce American Style",
+       "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/21515"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced",
+      "loose fit",
+      "divorcing"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — two sons with Richard (AFI)."
     }
    }
   },
@@ -628355,7 +629370,9 @@
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for Angèle in the cited plot sources (RAI listing, Montesano site, play plot, collection synopsis).",
    "tags": [
-    "hypnotized by partner/husband"
+    "hypnotized by partner/husband",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "hypnotist": "her second husband, Eugène Ribadier",
    "kids_status": "no",
@@ -628372,7 +629389,8 @@
     "wife",
     "partner-control",
     "wife-hypnotized",
-    "cheat-control"
+    "cheat-control",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -628394,20 +629412,124 @@
     {
      "label": "Wikipedia — Le Système Ribadier (play plot)",
      "url": "https://en.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+    },
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "partner-hypnosis-nov11"
+    "partner-hypnosis-nov11",
+    "widow-divorced-dec06"
    ],
    "source_records": [
-    "partner-hypnosis-nov11:1"
+    "partner-hypnosis-nov11:1",
+    "widow-divorced-dec06:6"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "partner-hypnosis-nov11:1",
+    "source": "partner-hypnosis-nov11",
+    "label": "Il sistema Ribadier (1974)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Il sistema Ribadier",
+    "subtitle": "",
+    "year": "1974",
+    "meta": "Italian TV theatre film · RAI Secondo Programma, 8 Feb 1974 · Italian · dir. Vittorio Sindoni · 88 min",
+    "summary": "RAI television version of the 1892 Feydeau–Hennequin farce, made for broadcast. Jealous Angèle, already deceived by her late first husband, watches her second husband closely. Ribadier uses his gift of hypnotism to put her to sleep whenever he leaves for an affair, then wakes her on his return. He unwisely teaches the waking cue to his friend Thommereux (Enrico Montesano), who uses it to confess his love; Angèle later turns the system back on Ribadier. The couple reconcile; no pregnancy or children are mentioned in the cited plot sources.",
+    "character": "Angèle / Angela (Isabella Biagini), second wife of Eugène Ribadier (Antonio Casagrande); widow of M. Robineau",
+    "note": "",
+    "mechanism": "Literal hypnosis (the 'Ribadier system'): he puts her into a hypnotic sleep and wakes her with a secret cue",
+    "confidence_flag": "",
+    "categories": [
+     "wife",
+     "partner-control",
+     "wife-hypnotized",
+     "cheat-control"
+    ],
+    "sources": [
+     {
+      "label": "RAI Teche — Teatro 1973–1974",
+      "url": "https://www.teche.rai.it/teatro-1973-1974/"
+     },
+     {
+      "label": "Enrico Montesano official site — Il sistema Ribadier (1974)",
+      "url": "https://www.enricomontesano.com/televisione_bck/"
+     },
+     {
+      "label": "Collection synopsis (plot)",
+      "url": "http://www.zabot.it/films/details/81323.html"
+     },
+     {
+      "label": "IMDb",
+      "url": "https://www.imdb.com/title/tt34541089/"
+     },
+     {
+      "label": "Wikipedia — Le Système Ribadier (play plot)",
+      "url": "https://en.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for Angèle in the cited plot sources (RAI listing, Montesano site, play plot, collection synopsis).",
+    "tags": [
+     "hypnotized by partner/husband"
+    ],
+    "hypnotist": "her second husband, Eugène Ribadier",
+    "kids_status": "no",
+    "kids_note": "No children of Angèle’s are mentioned in the cited plot sources (she is introduced as a childless widow of Robineau).",
+    "kids_together": "no",
+    "kids_together_note": "The play and this television version end with a reconciliation; no child of the couple is mentioned.",
+    "pregnant_end": "no",
+    "evidence": "RAI Teche broadcast listing (8 Feb 1974, Sindoni, Casagrande/Biagini/Montesano) + Montesano official TV page (made for television) + collection plot that restates the Feydeau system + English Wikipedia play plot.",
+    "fit_note": "Adult married woman hypnotized by her own husband so he can leave the house to have affairs.",
+    "already_married": "yes",
+    "already_married_note": "Yes — she is married to Ribadier (her second husband) when he hypnotizes her; she is the widow of M. Robineau",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec06:6",
+     "source": "widow-divorced-dec06",
+     "label": "Il sistema Ribadier (1974)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Il sistema Ribadier",
+     "subtitle": "",
+     "year": "1974",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "no",
+     "kids_note": "No children mentioned in the play plot.",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "partner-hypnosis-nov11:1": {
      "title": "Il sistema Ribadier",
@@ -628462,6 +629584,31 @@
        "url": "https://en.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
       }
      ]
+    },
+    "widow-divorced-dec06:6": {
+     "title": "Il sistema Ribadier",
+     "year": "1974",
+     "match_title": "Il sistema Ribadier",
+     "match_year": "1974",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "No children mentioned in the play plot."
     }
    }
   },
@@ -628480,7 +629627,9 @@
    "pregnancy_outcome": "not pregnant",
    "pregnancy_note": "No pregnancy for Angèle in the France 5 / FranceTvPro synopsis or in the play’s cited plot.",
    "tags": [
-    "hypnotized by partner/husband"
+    "hypnotized by partner/husband",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "hypnotist": "her second husband, Eugène Ribadier",
    "kids_status": "no",
@@ -628497,7 +629646,8 @@
     "wife",
     "partner-control",
     "wife-hypnotized",
-    "cheat-control"
+    "cheat-control",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -628511,20 +629661,116 @@
     {
      "label": "Wikipedia — Le Système Ribadier (play plot)",
      "url": "https://en.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+    },
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "partner-hypnosis-nov11"
+    "partner-hypnosis-nov11",
+    "widow-divorced-dec06"
    ],
    "source_records": [
-    "partner-hypnosis-nov11:2"
+    "partner-hypnosis-nov11:2",
+    "widow-divorced-dec06:7"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "partner-hypnosis-nov11:2",
+    "source": "partner-hypnosis-nov11",
+    "label": "Le Système Ribadier — Au théâtre chez soi (2020)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Le Système Ribadier — Au théâtre chez soi",
+    "subtitle": "",
+    "year": "2020",
+    "meta": "France 5 filmed Comédie-Française production · broadcast 31 May 2020, 20:50 · French · dir. Zabou Breitman · Laurent Lafitte as Ribadier, Julie Sicard as Angèle",
+    "summary": "France 5’s 'Au théâtre chez soi' broadcast of the Comédie-Française staging of Feydeau and Hennequin’s 1892 farce, directed by Zabou Breitman. Each time Ribadier wants to join a mistress he hypnotizes his jealous wife Angèle — 'look into my eyes' — leaves her asleep, and wakes her on his return. The system is threatened when Thommereux (Laurent Stocker), in love with Angèle, arrives from Batavia. Same family outcomes as the play: no pregnancy or children are mentioned in the cited broadcast and plot sources.",
+    "character": "Angèle Ribadier (Julie Sicard), second wife of Eugène Ribadier (Laurent Lafitte)",
+    "note": "",
+    "mechanism": "Literal hypnosis: eye-to-eye induction and a secret waking cue (the 'Ribadier system')",
+    "confidence_flag": "",
+    "categories": [
+     "wife",
+     "partner-control",
+     "wife-hypnotized",
+     "cheat-control"
+    ],
+    "sources": [
+     {
+      "label": "FranceTvPro press release, 12 May 2020",
+      "url": "https://www.francetvpro.fr/contenu-de-presse/181525"
+     },
+     {
+      "label": "Coulisses TV — France 5 listing, 31 May 2020",
+      "url": "https://www.coulisses-tv.fr/index.php/divertissements/item/14302-%E2%80%9Cau-th%C3%A9%C3%A2tre-chez-soi%E2%80%9D-%C2%AB-le-systeme-ribadier-%C2%BB-de-feydeau-ce-dimanche-31-mai-sur-france-5"
+     },
+     {
+      "label": "Wikipedia — Le Système Ribadier (play plot)",
+      "url": "https://en.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for Angèle in the France 5 / FranceTvPro synopsis or in the play’s cited plot.",
+    "tags": [
+     "hypnotized by partner/husband"
+    ],
+    "hypnotist": "her second husband, Eugène Ribadier",
+    "kids_status": "no",
+    "kids_note": "No children of Angèle’s are mentioned in the cited broadcast or play-plot sources.",
+    "kids_together": "no",
+    "kids_together_note": "No child of the couple is mentioned; the farce ends on a marital reconciliation.",
+    "pregnant_end": "no",
+    "evidence": "FranceTvPro press release + Coulisses TV listing (date, channel, cast, and the hypnosis-for-affairs plot) + Wikipedia play plot.",
+    "fit_note": "Adult wife hypnotized by her own husband so he can slip out to see his mistresses. Distinct 2020 France 5 / Comédie-Française screen production, not the 1964 Granada or 1975 Au théâtre ce soir versions already in the catalog.",
+    "already_married": "yes",
+    "already_married_note": "Yes — Angèle is married to Ribadier (her second husband) when he hypnotizes her",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec06:7",
+     "source": "widow-divorced-dec06",
+     "label": "Le Système Ribadier — Au théâtre chez soi (2020)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Le Système Ribadier — Au théâtre chez soi",
+     "subtitle": "",
+     "year": "2020",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "no",
+     "kids_note": "No children mentioned in the play plot.",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "partner-hypnosis-nov11:2": {
      "title": "Le Système Ribadier — Au théâtre chez soi",
@@ -628571,6 +629817,31 @@
        "url": "https://en.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
       }
      ]
+    },
+    "widow-divorced-dec06:7": {
+     "title": "Le Système Ribadier — Au théâtre chez soi",
+     "year": "2020",
+     "match_title": "Le Système Ribadier — Au théâtre chez soi",
+     "match_year": "2020",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "No children mentioned in the play plot."
     }
    }
   },
@@ -638241,7 +639512,9 @@
    "tags": [
     "Original title: Le Système Ribadier",
     "Alias: The Ribadier System",
-    "Alias: Le système Ribadier (Paris Première, 2008)"
+    "Alias: Le système Ribadier (Paris Première, 2008)",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "hypnotist": "her second husband, Eugène Ribadier (Bruno Solo)",
    "kids_status": "unknown",
@@ -638260,7 +639533,8 @@
     "wife",
     "partner-control",
     "cheat-control",
-    "wife-hypnotized"
+    "wife-hypnotized",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -638274,20 +639548,118 @@
     {
      "label": "Captain Watch — Le Système Ribadier (2008), 1h38, director Vitold Krysinsky, French release 30 Sep 2008; plot and full cast (Bruno Solo, Léa Drucker, etc.); stage director Christian Bujeau",
      "url": "https://www.captainwatch.com/film/369625/le-systeme-ribadier"
+    },
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "partner-hypnosis-discovery-t64u"
+    "partner-hypnosis-discovery-t64u",
+    "widow-divorced-dec06"
    ],
    "source_records": [
-    "partner-hypnosis-discovery-t64u:1"
+    "partner-hypnosis-discovery-t64u:1",
+    "widow-divorced-dec06:8"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "partner-hypnosis-discovery-t64u:1",
+    "source": "partner-hypnosis-discovery-t64u",
+    "label": "Le Système Ribadier (2008)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Le Système Ribadier",
+    "subtitle": "",
+    "year": "2008",
+    "meta": "TV theatre / filmed stage production · Paris Première first broadcast 13 Dec 2008, 20:50 · Théâtre Montparnasse staging by Christian Bujeau · film director Vitold Krysinsky · 1h38 · France · French",
+    "summary": "In this 2008 Paris Première captation of the 1892 Feydeau–Hennequin farce, Eugène Ribadier, Angèle's second husband, uses hypnosis to put his jealous wife to sleep whenever he leaves for an affair, and wakes her when he comes back. The supposedly foolproof system breaks down. Broadcast complete on Paris Première on 13 Dec 2008 at 20:50, with Bruno Solo as Ribadier, Léa Drucker as Angèle, and Jean-Noël Brouté as Aristide Thommereux.",
+    "character": "Angèle Ribadier (Léa Drucker), an adult woman, widow of Robineau and wife of Eugène Ribadier",
+    "note": "Family outcomes (existing children, ending pregnancy, kids together, NEW birth) are UNKNOWN. The cited broadcast listings and plot synopses do not mention children or pregnancy; absence of mention is not a no. Do not treat this as a duplicate of the 1964, 1974, 1975, or 2020 productions.",
+    "mechanism": "Literal hypnosis (the 'Ribadier system'): he puts her into a hypnotic sleep by looking into her eyes, then wakes her with a secret cue on his return",
+    "confidence_flag": "High: same-day Paris Première listings (Premiere.fr, 8 Dec 2008; LeBlogTVNews, 13 Dec 2008) plus a public bibliographic/plot page (Captain Watch) naming director, runtime, and full cast.",
+    "categories": [
+     "wife",
+     "partner-control",
+     "cheat-control",
+     "wife-hypnotized"
+    ],
+    "sources": [
+     {
+      "label": "Premiere.fr, 8 Dec 2008 — Paris Première will broadcast the play on Saturday 13 Dec at 20:50, with Léa Drucker, Bruno Solo and Jean-Noël Brouté",
+      "url": "https://www.premiere.fr/Tele/Paris-Premiere-la-piece-de-Bruno-Solo-et-Lea-Drucker-le-13-decembre"
+     },
+     {
+      "label": "LeBlogTVNews, 13 Dec 2008 — first broadcast that evening at 20:50; plot: Ribadier hypnotizes his jealous wife so he can keep affairs; complete captation with Bruno Solo, Léa Drucker, Jean-Noël Brouté, Fabienne Galula",
+      "url": "https://www.leblogtvnews.com/article-25209150.html"
+     },
+     {
+      "label": "Captain Watch — Le Système Ribadier (2008), 1h38, director Vitold Krysinsky, French release 30 Sep 2008; plot and full cast (Bruno Solo, Léa Drucker, etc.); stage director Christian Bujeau",
+      "url": "https://www.captainwatch.com/film/369625/le-systeme-ribadier"
+     }
+    ],
+    "tags": [
+     "Original title: Le Système Ribadier",
+     "Alias: The Ribadier System",
+     "Alias: Le système Ribadier (Paris Première, 2008)"
+    ],
+    "hypnotist": "her second husband, Eugène Ribadier (Bruno Solo)",
+    "kids_status": "unknown",
+    "kids_note": "Existing children before the story UNKNOWN; silence is not no. Angèle is described as a widow remarried to Ribadier; no source checked this pass mentions a child.",
+    "kids_together": "unknown",
+    "kids_together_note": "Couple children at ending UNKNOWN; NEW birth by ending UNKNOWN. Silence is not no.",
+    "pregnant_end": "unknown",
+    "pregnant_end_note": "UNKNOWN: no affirmative ending-pregnancy evidence; absence of mention is not a no.",
+    "fit_note": "LITERAL HYPNOSIS by the husband. This is a distinct televised captation from the catalog's already-listed versions: Paris 1900: Feydeau (1964), Il sistema Ribadier (1974), Le Système Ribadier (1975, Au théâtre ce soir), and Le Système Ribadier — Au théâtre chez soi (2020). Identity is exact title + year (2008), not a numeric ID.",
+    "rating": "Not stated",
+    "adult": "yes",
+    "existing_kids": "unknown",
+    "content_label": "Theatrical farce (non-explicit)",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec06:8",
+     "source": "widow-divorced-dec06",
+     "label": "Le Système Ribadier (2008)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Le Système Ribadier",
+     "subtitle": "",
+     "year": "2008",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "no",
+     "kids_note": "No children mentioned in the play plot.",
+     "kids_together": "no",
+     "pregnant_end": "no",
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "partner-hypnosis-discovery-t64u:1": {
      "title": "Le Système Ribadier",
@@ -638348,6 +639720,31 @@
       "Alias: The Ribadier System",
       "Alias: Le système Ribadier (Paris Première, 2008)"
      ]
+    },
+    "widow-divorced-dec06:8": {
+     "title": "Le Système Ribadier",
+     "year": "2008",
+     "match_title": "Le Système Ribadier",
+     "match_year": "2008",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+       "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "No children mentioned in the play plot."
     }
    }
   },
@@ -638376,7 +639773,9 @@
     "Alias: Mahkum",
     "Alias: محکوم",
     "Alias: Mahkoom",
-    "Alias: The Condemned (Filimo, 2025)"
+    "Alias: The Condemned (Filimo, 2025)",
+    "widow-divorced-dec06",
+    "widow"
    ],
    "hypnotist": "Khosrow Shahabi (Kourosh Tahami), a therapist and the psychologist of her son, who later becomes romantically involved with her",
    "kids_status": "yes",
@@ -638393,7 +639792,8 @@
    "format": "tv",
    "categories": [
     "medical",
-    "doctor-gain"
+    "doctor-gain",
+    "widow-divorcee"
    ],
    "sources": [
     {
@@ -638411,16 +639811,118 @@
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis-discovery-nov25"
+    "worldwide-hypnosis-discovery-nov25",
+    "widow-divorced-dec06"
    ],
    "source_records": [
-    "worldwide-hypnosis-discovery-nov25:1"
+    "worldwide-hypnosis-discovery-nov25:1",
+    "widow-divorced-dec06:9"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis-discovery-nov25:1",
+    "source": "worldwide-hypnosis-discovery-nov25",
+    "label": "Mahkum / محکوم (2025)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Mahkum / محکوم",
+    "subtitle": "",
+    "year": "2025",
+    "meta": "Streaming drama series · Filimo · dir. Siamak Mardaneh · writer Mehran Mahdavian · producer Mohammad Reza Mansouri · 1 season, 22 episodes · released 12 Shahrivar 1404 – 8 Bahman 1404 (3 Sep 2025 – 28 Jan 2026) · Iran · Persian",
+    "summary": "Nasrin Armand, a prosecutor and widow, is trying to rebuild life for herself and her son Mahyar. In episode 1 her son's therapist, Khosrow Shahabi, takes her to the Caspian shore and insists on hypnotizing her. After she agrees and closes her eyes, he says he will enter her unconscious and take her five years ahead. Public plot pages establish that she already has a son; they do not confirm pregnancy or a child with Khosrow by the end of the 22-episode season.",
+    "character": "Nasrin Armand (Sareh Bayat), an adult widow and prosecutor (dadyar), mother of Mahyar",
+    "note": "Kids from before: YES — son Mahyar (Younes Haran-Af), established on the Persian Wikipedia series page. Pregnancy during or at the end: UNKNOWN (absence of mention is not no). Children with Khosrow, or a NEW birth by the ending: UNKNOWN, never no. Season 1 premiered 3 Sep 2025 and ended 28 Jan 2026 (America/Los_Angeles).",
+    "mechanism": "Literal hypnosis: in episode 1 Khosrow insists on hypnotizing Nasrin by the sea to make her feel better; she eventually agrees and closes her eyes; he says he will enter her unconscious and take her five years into the future.",
+    "confidence_flag": "High: Persian Wikipedia (credits, 22 episodes, premiere/end dates, Nasrin as widow with a son) plus Ensaf News (episode 1 sea-side hypnosis, 23 Shahrivar 1404).",
+    "categories": [
+     "medical",
+     "doctor-gain"
+    ],
+    "sources": [
+     {
+      "label": "Persian Wikipedia — محکوم (مجموعه نمایش خانگی): Filimo series, dir. Siamak Mardaneh, 1 season / 22 episodes, released 12 Shahrivar–8 Bahman 1404; Sareh Bayat as Nasrin Armand, a prosecutor who after losing her husband tries to rebuild life for herself and her son; Younes Haran-Af as Mahyar; Kourosh Tahami as Khosrow Shahabi",
+      "url": "https://fa.wikipedia.org/wiki/%D9%85%D8%AD%DA%A9%D9%88%D9%85_(%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87_%D9%86%D9%85%D8%A7%DB%8C%D8%B4_%D8%AE%D8%A7%D9%86%DA%AF%DB%8C)"
+     },
+     {
+      "label": "Ensaf News, 23 Shahrivar 1404 — episode 1: therapist Khosrow insists on hypnotizing Nasrin by the sea; she finally agrees and closes her eyes; he says he will enter her unconscious and take her five years into the future",
+      "url": "https://ensafnews.com/609523/%d8%aa%d8%b1%d8%a7%d9%be%db%8c%d8%b3%d8%aa%d9%90-%d8%af%db%8c%d9%88%d8%a7%d9%86%d9%87-%d8%af%d8%b1-%d8%b3%d8%b1%db%8c%d8%a7%d9%84-%d9%85%d8%ad%da%a9%d9%88%d9%85-%da%a9%d8%af%d8%a7%d9%85/"
+     },
+     {
+      "label": "Filimo title page — سریال محکوم, official streaming listing for the series (id 161602)",
+      "url": "https://www.filimo.com/m/161602/%D9%85%D8%AD%DA%A9%D9%88%D9%85"
+     }
+    ],
+    "episodes": [
+     {
+      "episode": "Episode 1",
+      "air_date": "2025-09-03",
+      "gist": "At the sea, therapist Khosrow Shahabi insists on hypnotizing widow Nasrin Armand to make her feel better; she agrees and closes her eyes; he says he will enter her unconscious and take her five years into the future (Ensaf News).",
+      "number_verified": true
+     }
+    ],
+    "tags": [
+     "Original title: محکوم",
+     "Alias: Mahkum",
+     "Alias: محکوم",
+     "Alias: Mahkoom",
+     "Alias: The Condemned (Filimo, 2025)"
+    ],
+    "hypnotist": "Khosrow Shahabi (Kourosh Tahami), a therapist and the psychologist of her son, who later becomes romantically involved with her",
+    "kids_status": "yes",
+    "kids_note": "YES: Nasrin already has a son, Mahyar, from before the story (with her late husband). That is plot-based, not inferred from the word widow alone.",
+    "kids_together": "unknown",
+    "kids_together_note": "Children with the hypnotist, and any NEW birth by the ending, are UNKNOWN. Silence is not no. She already has Mahyar from the earlier marriage.",
+    "pregnant_end": "unknown",
+    "pregnant_end_note": "UNKNOWN: cited sources do not confirm pregnancy at the end of season 1; absence of mention is not a no.",
+    "fit_note": "LITERAL HYPNOSIS of an adult woman by her son's therapist (hypnotist can be anyone). Distinct from already-cataloged Iranian titles such as Khane sabz (1994). Identity is exact title + year (2025). Existing categories only: medical, doctor-gain.",
+    "rating": "Not stated",
+    "adult": "yes",
+    "existing_kids": "yes",
+    "content_label": "Social/crime drama (non-explicit)",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "widow-divorced-dec06:9",
+     "source": "widow-divorced-dec06",
+     "label": "Mahkum / محکوم (2025)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Mahkum / محکوم",
+     "subtitle": "",
+     "year": "2025",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "Filimo — محکوم (streaming)",
+       "url": "https://www.filimo.com/m/161602/%D9%85%D8%AD%DA%A9%D9%88%D9%85"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "kids_status": "yes",
+     "kids_note": "Yes — son Mahyar.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card tagged: Nasrin Armand is a widow and prosecutor with a son; her son’s therapist Khosrow insists on hypnotizing her in episode 1.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis-discovery-nov25:1": {
      "title": "Mahkum / محکوم",
@@ -638490,6 +639992,31 @@
       "Alias: Mahkoom",
       "Alias: The Condemned (Filimo, 2025)"
      ]
+    },
+    "widow-divorced-dec06:9": {
+     "title": "Mahkum / محکوم",
+     "year": "2025",
+     "match_title": "Mahkum / محکوم",
+     "match_year": "2025",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: Nasrin Armand is a widow and prosecutor with a son; her son’s therapist Khosrow insists on hypnotizing her in episode 1.",
+     "pregnant_end": "not stated",
+     "kids_status": "yes",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Filimo — محکوم (streaming)",
+       "url": "https://www.filimo.com/m/161602/%D9%85%D8%AD%DA%A9%D9%88%D9%85"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+     "kids_note": "Yes — son Mahyar."
     }
    }
   },
@@ -638857,6 +640384,492 @@
   },
   {
    "id": 4203,
+   "title": "Charlie’s Angels — “The Séance”",
+   "subtitle": "Season 1, Episode 12",
+   "year": "1976",
+   "meta": "TV episode · United States · ABC · aired Dec 1976 · 47 min",
+   "mechanism": "Hypnotic trance used to rob widows and to program Kelly",
+   "confidence_flag": "High · official Apple TV synopsis, IMDb summary and Mental Block scene log agree",
+   "summary": "A spirited rich widow believes her dead husband runs her business affairs from beyond the grave through the medium Madame Dorian, and her jewels keep vanishing. The medium’s assistant Terrence has been hypnotizing rich widows to steal from them; the widow is hypnotized over a phone call and steals her own jewels in a trance. Kelly poses as a wealthy widow, is hypnotized to reveal her finances, and is programmed to attack Jill before the scheme is broken.",
+   "character": "Mrs. Rodeheaver, a wealthy widow (and later Kelly Garrett, who goes undercover posing as a rich Texan widow)",
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT)",
+   "note": "United States. Adult women.",
+   "pregnancy_note": "Not stated.",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "hypnotist": "Terrence (René Auberjonois), the medium’s crooked assistant",
+   "method": "Hypnosis, including a trigger over the telephone",
+   "kids_status": "not stated",
+   "kids_note": "Not stated for the widow.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "The real victim is a rich widow hypnotized for her jewels (Apple TV synopsis: “rich widows… are hypnotized”). Kelly is not a real widow; she only poses as one.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "widow-divorcee",
+    "index-49",
+    "crime",
+    "forced-obedience",
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "Apple TV — Charlie’s Angels S1 E12 “The Séance” (streaming page)",
+     "url": "https://tv.apple.com/us/episode/the-seance/umc.cmc.1pl4tvjhu7ovbprgpcthgim0k?showId=umc.cmc.4nv5ieqc7idl8oghdqy100vbq"
+    },
+    {
+     "label": "IMDb — “The Seance” (1976): “Rich widows and widowers are hypnotized…”",
+     "url": "https://www.imdb.com/title/tt0539260/"
+    },
+    {
+     "label": "Mental Block wiki — Charlie’s Angels (The Seance)",
+     "url": "https://mentalblock.miraheze.org/wiki/Charlie%27s_Angels"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "widow-divorced-dec06"
+   ],
+   "source_records": [
+    "widow-divorced-dec06:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "widow-divorced-dec06:1": {
+     "title": "Charlie’s Angels — “The Séance”",
+     "subtitle": "Season 1, Episode 12",
+     "year": "1976",
+     "format": "tv",
+     "standalone": true,
+     "meta": "TV episode · United States · ABC · aired Dec 1976 · 47 min",
+     "character": "Mrs. Rodeheaver, a wealthy widow (and later Kelly Garrett, who goes undercover posing as a rich Texan widow)",
+     "summary": "A spirited rich widow believes her dead husband runs her business affairs from beyond the grave through the medium Madame Dorian, and her jewels keep vanishing. The medium’s assistant Terrence has been hypnotizing rich widows to steal from them; the widow is hypnotized over a phone call and steals her own jewels in a trance. Kelly poses as a wealthy widow, is hypnotized to reveal her finances, and is programmed to attack Jill before the scheme is broken.",
+     "hypnotist": "Terrence (René Auberjonois), the medium’s crooked assistant",
+     "method": "Hypnosis, including a trigger over the telephone",
+     "mechanism": "Hypnotic trance used to rob widows and to program Kelly",
+     "categories": [
+      "widow-divorcee",
+      "index-49",
+      "crime",
+      "forced-obedience",
+      "human"
+     ],
+     "fit": "core",
+     "fit_note": "The real victim is a rich widow hypnotized for her jewels (Apple TV synopsis: “rich widows… are hypnotized”). Kelly is not a real widow; she only poses as one.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated.",
+     "kids_status": "not stated",
+     "kids_note": "Not stated for the widow.",
+     "kids_together": "not stated",
+     "sources": [
+      {
+       "label": "Apple TV — Charlie’s Angels S1 E12 “The Séance” (streaming page)",
+       "url": "https://tv.apple.com/us/episode/the-seance/umc.cmc.1pl4tvjhu7ovbprgpcthgim0k?showId=umc.cmc.4nv5ieqc7idl8oghdqy100vbq"
+      },
+      {
+       "label": "IMDb — “The Seance” (1976): “Rich widows and widowers are hypnotized…”",
+       "url": "https://www.imdb.com/title/tt0539260/"
+      },
+      {
+       "label": "Mental Block wiki — Charlie’s Angels (The Seance)",
+       "url": "https://mentalblock.miraheze.org/wiki/Charlie%27s_Angels"
+      }
+     ],
+     "confidence_flag": "High · official Apple TV synopsis, IMDb summary and Mental Block scene log agree",
+     "tags": [
+      "widow-divorced-dec06",
+      "widow"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT)",
+     "adult": "yes",
+     "note": "United States. Adult women."
+    }
+   }
+  },
+  {
+   "id": 4204,
+   "title": "The Lucy Show — “Lucy and Pat Collins”",
+   "subtitle": "Season 5, Episode 11",
+   "year": "1966",
+   "meta": "TV sitcom episode · United States · CBS · aired 28 Nov 1966 · 25 min",
+   "mechanism": "Comic hypnotic trance during a nightclub act",
+   "confidence_flag": "High · streaming synopsis, episode-notes blog and Wikipedia premise agree",
+   "summary": "Lucy takes her insomniac boss Mr. Mooney to the nightclub act of “hip hypnotist” Pat Collins (playing herself). Lucy and Mooney volunteer and are hypnotized on stage, imitating washing machines and coffee pots and turning into Laurel and Hardy.",
+   "character": "Lucy Carmichael (Lucille Ball), a widow",
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT)",
+   "note": "United States. Adult woman.",
+   "pregnancy_note": "No pregnancy in the episode synopses.",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
+   "hypnotist": "Pat Collins (herself), a nightclub hypnotist, inside the fictional episode",
+   "method": "Stage hypnosis",
+   "kids_status": "yes",
+   "kids_note": "Yes — the series premise gives widow Lucy two children, Chris and Jerry (Wikipedia); references to the children were later dropped.",
+   "kids_together": "no",
+   "pregnant_end": "no",
+   "fit_note": "Loose fit: a scripted sitcom episode (not a recording of a real stage show); Lucy volunteers and it is played for comedy. Wikipedia’s premise states Lucy Carmichael is a widow with two children.",
+   "adult": "yes",
+   "format": "tv",
+   "categories": [
+    "widow-divorcee",
+    "other-control",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "Pluto TV — The Lucy Show S5 E11 “Lucy and Pat Collins” (free streaming)",
+     "url": "https://pluto.tv/us/shows/4800034/episode/5b16c8bc35dae092e02e183b/"
+    },
+    {
+     "label": "Roku Channel — The Lucy Show S5:E11",
+     "url": "https://app.roku.com/details/b5acfbee1cff53f69eaa344ab9e4ee6c/the-lucy-show-s5-e11-lucy-and-pat-collins"
+    },
+    {
+     "label": "Papermoon Loves Lucy — episode notes (Lucy and Mooney hypnotized)",
+     "url": "https://papermoonloveslucy.com/2017/06/22/lucy-and-pat-collins/"
+    },
+    {
+     "label": "Wikipedia — The Lucy Show (premise: widow Lucy Carmichael)",
+     "url": "https://en.wikipedia.org/wiki/The_Lucy_Show"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "widow-divorced-dec06"
+   ],
+   "source_records": [
+    "widow-divorced-dec06:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "widow-divorced-dec06:2": {
+     "title": "The Lucy Show — “Lucy and Pat Collins”",
+     "subtitle": "Season 5, Episode 11",
+     "year": "1966",
+     "format": "tv",
+     "standalone": true,
+     "meta": "TV sitcom episode · United States · CBS · aired 28 Nov 1966 · 25 min",
+     "character": "Lucy Carmichael (Lucille Ball), a widow",
+     "summary": "Lucy takes her insomniac boss Mr. Mooney to the nightclub act of “hip hypnotist” Pat Collins (playing herself). Lucy and Mooney volunteer and are hypnotized on stage, imitating washing machines and coffee pots and turning into Laurel and Hardy.",
+     "hypnotist": "Pat Collins (herself), a nightclub hypnotist, inside the fictional episode",
+     "method": "Stage hypnosis",
+     "mechanism": "Comic hypnotic trance during a nightclub act",
+     "categories": [
+      "widow-divorcee",
+      "other-control",
+      "index-62"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: a scripted sitcom episode (not a recording of a real stage show); Lucy volunteers and it is played for comedy. Wikipedia’s premise states Lucy Carmichael is a widow with two children.",
+     "pregnant_end": "no",
+     "pregnancy_note": "No pregnancy in the episode synopses.",
+     "kids_status": "yes",
+     "kids_note": "Yes — the series premise gives widow Lucy two children, Chris and Jerry (Wikipedia); references to the children were later dropped.",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Pluto TV — The Lucy Show S5 E11 “Lucy and Pat Collins” (free streaming)",
+       "url": "https://pluto.tv/us/shows/4800034/episode/5b16c8bc35dae092e02e183b/"
+      },
+      {
+       "label": "Roku Channel — The Lucy Show S5:E11",
+       "url": "https://app.roku.com/details/b5acfbee1cff53f69eaa344ab9e4ee6c/the-lucy-show-s5-e11-lucy-and-pat-collins"
+      },
+      {
+       "label": "Papermoon Loves Lucy — episode notes (Lucy and Mooney hypnotized)",
+       "url": "https://papermoonloveslucy.com/2017/06/22/lucy-and-pat-collins/"
+      },
+      {
+       "label": "Wikipedia — The Lucy Show (premise: widow Lucy Carmichael)",
+       "url": "https://en.wikipedia.org/wiki/The_Lucy_Show"
+      }
+     ],
+     "confidence_flag": "High · streaming synopsis, episode-notes blog and Wikipedia premise agree",
+     "tags": [
+      "widow-divorced-dec06",
+      "widow",
+      "loose fit"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT)",
+     "adult": "yes",
+     "note": "United States. Adult woman."
+    }
+   }
+  },
+  {
+   "id": 4205,
+   "title": "Babylon 5",
+   "subtitle": "“Soul Mates” (S2E7)",
+   "year": "1994",
+   "meta": "TV series episode · United States · English · PTEN · aired 14 Dec 1994 (S2E7) · written by Peter David",
+   "mechanism": "Empathic/telepathic compulsion by her ex-husband",
+   "confidence_flag": "high",
+   "summary": "Talia's ex-husband Matt Stoner arrives on the station. The Psi Corps had pushed the two telepaths into marriage to produce powerful children; the marriage failed. Matt offers to free her from the Corps by removing her telepathy. Sheridan and Garibaldi find he still works for the Corps and has become an empath who can influence minds. When Talia refuses, he uses the power to make her fall for him and agree to leave with him; Garibaldi knocks him out, freeing her.",
+   "character": "Talia Winters (Andrea Thompson), commercial telepath; her ex-husband Matthew Stoner (Keith Szarabajka)",
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "note": "Controller: her ex-husband, by empathic/telepathic compulsion (forced). Loose fit: psychic will-override rather than classic hypnosis.",
+   "pregnancy_outcome": "not pregnant",
+   "episodes": [
+    {
+     "episode": "S2E7 “Soul Mates” (14 Dec 1994)",
+     "air_date": "1994-12-14",
+     "gist": "Ex-husband uses his empathic power to make Talia fall for him and agree to leave (Mental Block; Babylon Project wiki; A.V. Club).",
+     "number_verified": true
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced",
+    "loose fit"
+   ],
+   "kids_status": "no",
+   "kids_note": "None.",
+   "kids_together": "no",
+   "kids_together_note": "The Corps wanted children from the marriage; none were born.",
+   "married": "yes",
+   "married_note": "Previously married to Matt (an arranged Psi Corps marriage); divorced. She rejects him at the end.",
+   "pregnant_end": "no",
+   "evidence": "4 sources.",
+   "fit_note": "Existing card tagged: in “Soul Mates” Talia Winters’ ex-husband Matt Stoner, now an empath, uses his power to make her fall for him and agree to leave with him.",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "widow-divorcee",
+    "partner-control",
+    "scifi",
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "Babylon 5 wiki — Soul Mates",
+     "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
+    },
+    {
+     "label": "Mental Block — Babylon 5",
+     "url": "https://mentalblock.miraheze.org/wiki/Babylon_5"
+    },
+    {
+     "label": "A.V. Club — 'A Race Through Dark Places'/'Soul Mates'",
+     "url": "https://www.avclub.com/babylon-5-a-race-through-dark-places-soul-mates-1798176391"
+    },
+    {
+     "label": "TV Tropes recap — Soul Mates",
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Babylon5S02E07SoulMates"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "widow-divorced-dec06",
+    "female-hypno-nov26"
+   ],
+   "source_records": [
+    "widow-divorced-dec06:11",
+    "female-hypno-nov26:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": {
+    "rid": "widow-divorced-dec06:11",
+    "source": "widow-divorced-dec06",
+    "label": "Babylon 5 (1994)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Babylon 5",
+    "subtitle": "",
+    "year": "1994",
+    "meta": "",
+    "summary": "",
+    "character": "",
+    "note": "",
+    "mechanism": "",
+    "confidence_flag": "",
+    "categories": [
+     "widow-divorcee"
+    ],
+    "sources": [
+     {
+      "label": "Babylon 5 wiki — Soul Mates",
+      "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
+     }
+    ],
+    "tags": [
+     "widow-divorced-dec06",
+     "divorced"
+    ],
+    "kids_status": "no",
+    "kids_together": "no",
+    "pregnant_end": "no",
+    "fit_note": "Existing card tagged: in “Soul Mates” Talia Winters’ ex-husband Matt Stoner, now an empath, uses his power to make her fall for him and agree to leave with him.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "female-hypno-nov26:7",
+     "source": "female-hypno-nov26",
+     "label": "Babylon 5 · “Soul Mates” (S2E7) (1994)",
+     "identifiers": [
+      "subtitle",
+      "year/date"
+     ],
+     "title": "Babylon 5",
+     "subtitle": "“Soul Mates” (S2E7)",
+     "year": "1994",
+     "meta": "TV series episode · United States · English · PTEN · aired 14 Dec 1994 (S2E7) · written by Peter David",
+     "summary": "Talia's ex-husband Matt Stoner arrives on the station. The Psi Corps had pushed the two telepaths into marriage to produce powerful children; the marriage failed. Matt offers to free her from the Corps by removing her telepathy. Sheridan and Garibaldi find he still works for the Corps and has become an empath who can influence minds. When Talia refuses, he uses the power to make her fall for him and agree to leave with him; Garibaldi knocks him out, freeing her.",
+     "character": "Talia Winters (Andrea Thompson), commercial telepath; her ex-husband Matthew Stoner (Keith Szarabajka)",
+     "note": "Controller: her ex-husband, by empathic/telepathic compulsion (forced). Loose fit: psychic will-override rather than classic hypnosis.",
+     "mechanism": "Empathic/telepathic compulsion by her ex-husband",
+     "confidence_flag": "high",
+     "categories": [
+      "partner-control",
+      "scifi",
+      "love"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block — Babylon 5",
+       "url": "https://mentalblock.miraheze.org/wiki/Babylon_5"
+      },
+      {
+       "label": "The Babylon Project (fandom) — Soul Mates",
+       "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
+      },
+      {
+       "label": "A.V. Club — 'A Race Through Dark Places'/'Soul Mates'",
+       "url": "https://www.avclub.com/babylon-5-a-race-through-dark-places-soul-mates-1798176391"
+      },
+      {
+       "label": "TV Tropes recap — Soul Mates",
+       "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Babylon5S02E07SoulMates"
+      }
+     ],
+     "pregnancy_outcome": "not pregnant",
+     "episodes": [
+      {
+       "episode": "S2E7 “Soul Mates” (14 Dec 1994)",
+       "air_date": "1994-12-14",
+       "gist": "Ex-husband uses his empathic power to make Talia fall for him and agree to leave (Mental Block; Babylon Project wiki; A.V. Club).",
+       "number_verified": true
+      }
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "kids_status": "no",
+     "kids_note": "None.",
+     "kids_together": "no",
+     "kids_together_note": "The Corps wanted children from the marriage; none were born.",
+     "married": "yes",
+     "married_note": "Previously married to Matt (an arranged Psi Corps marriage); divorced. She rejects him at the end.",
+     "pregnant_end": "no",
+     "evidence": "4 sources.",
+     "adult": "no",
+     "distinct_story": false,
+     "matched_by": "title+year"
+    }
+   ],
+   "raw": {
+    "widow-divorced-dec06:11": {
+     "title": "Babylon 5",
+     "year": "1994",
+     "match_title": "Babylon 5",
+     "match_year": "1994",
+     "categories": [
+      "widow-divorcee"
+     ],
+     "fit_note": "Existing card tagged: in “Soul Mates” Talia Winters’ ex-husband Matt Stoner, now an empath, uses his power to make her fall for him and agree to leave with him.",
+     "pregnant_end": "no",
+     "kids_status": "no",
+     "kids_together": "no",
+     "sources": [
+      {
+       "label": "Babylon 5 wiki — Soul Mates",
+       "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
+      }
+     ],
+     "tags": [
+      "widow-divorced-dec06",
+      "divorced"
+     ],
+     "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title"
+    },
+    "female-hypno-nov26:7": {
+     "title": "Babylon 5",
+     "year": "1994",
+     "format": "tv",
+     "subtitle": "“Soul Mates” (S2E7)",
+     "meta": "TV series episode · United States · English · PTEN · aired 14 Dec 1994 (S2E7) · written by Peter David",
+     "character": "Talia Winters (Andrea Thompson), commercial telepath; her ex-husband Matthew Stoner (Keith Szarabajka)",
+     "summary": "Talia's ex-husband Matt Stoner arrives on the station. The Psi Corps had pushed the two telepaths into marriage to produce powerful children; the marriage failed. Matt offers to free her from the Corps by removing her telepathy. Sheridan and Garibaldi find he still works for the Corps and has become an empath who can influence minds. When Talia refuses, he uses the power to make her fall for him and agree to leave with him; Garibaldi knocks him out, freeing her.",
+     "note": "Controller: her ex-husband, by empathic/telepathic compulsion (forced). Loose fit: psychic will-override rather than classic hypnosis.",
+     "mechanism": "Empathic/telepathic compulsion by her ex-husband",
+     "episodes": [
+      {
+       "episode": "S2E7 “Soul Mates” (14 Dec 1994)",
+       "air_date": "1994-12-14",
+       "gist": "Ex-husband uses his empathic power to make Talia fall for him and agree to leave (Mental Block; Babylon Project wiki; A.V. Club).",
+       "number_verified": true
+      }
+     ],
+     "kids_together": "no",
+     "kids_together_note": "The Corps wanted children from the marriage; none were born.",
+     "kids_status": "no",
+     "kids_note": "None.",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "not pregnant",
+     "married": "yes",
+     "married_note": "Previously married to Matt (an arranged Psi Corps marriage); divorced. She rejects him at the end.",
+     "sources": [
+      {
+       "label": "Mental Block — Babylon 5",
+       "url": "https://mentalblock.miraheze.org/wiki/Babylon_5"
+      },
+      {
+       "label": "The Babylon Project (fandom) — Soul Mates",
+       "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
+      },
+      {
+       "label": "A.V. Club — 'A Race Through Dark Places'/'Soul Mates'",
+       "url": "https://www.avclub.com/babylon-5-a-race-through-dark-places-soul-mates-1798176391"
+      },
+      {
+       "label": "TV Tropes recap — Soul Mates",
+       "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Babylon5S02E07SoulMates"
+      }
+     ],
+     "evidence": "4 sources.",
+     "confidence_flag": "high",
+     "tags": [
+      "loose fit"
+     ],
+     "categories": [
+      "partner-control",
+      "scifi",
+      "love"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized (by anyone, incl. forced) — Philippines & Indonesia first, then worldwide; 26 Nov 2026 PT (literal hypnosis/trance/spell-trance; manipulation, gaslighting, brainwashing-by-talk and possession excluded; adults only; non-explicit notes; user requests t88u + t91u)"
+    }
+   }
+  },
+  {
+   "id": 4206,
    "title": "シロでもクロでもない世界で、パンダは笑う。",
    "subtitle": "",
    "year": "2020",
@@ -639004,7 +641017,7 @@
    }
   },
   {
-   "id": 4204,
+   "id": 4207,
    "title": "Goblin / 쓸쓸하고 찬란하神-도깨비",
    "subtitle": "",
    "year": "2016",
@@ -639137,7 +641150,7 @@
    }
   },
   {
-   "id": 4205,
+   "id": 4208,
    "title": "Sirr al-Amira / سر الأميرة",
    "subtitle": "",
    "year": "1949",
@@ -639263,7 +641276,7 @@
    }
   },
   {
-   "id": 4206,
+   "id": 4209,
    "title": "حين ينقلب السحر على الساحر",
    "subtitle": "",
    "year": "2025",
@@ -639420,7 +641433,7 @@
    }
   },
   {
-   "id": 4207,
+   "id": 4210,
    "title": "Private Secretary — \"The Eyes Have It\"",
    "subtitle": "",
    "year": "1953",
@@ -639534,7 +641547,7 @@
    }
   },
   {
-   "id": 4208,
+   "id": 4211,
    "title": "Topper — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1953",
@@ -639646,7 +641659,7 @@
    }
   },
   {
-   "id": 4209,
+   "id": 4212,
    "title": "Duffy's Tavern — \"Archie the Hypnotist\"",
    "subtitle": "",
    "year": "1954",
@@ -639748,7 +641761,7 @@
    }
   },
   {
-   "id": 4210,
+   "id": 4213,
    "title": "Judge Roy Bean — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1956",
@@ -639852,7 +641865,7 @@
    }
   },
   {
-   "id": 4211,
+   "id": 4214,
    "title": "One Step Beyond — \"Ordeal on Locust Street\"",
    "subtitle": "",
    "year": "1959",
@@ -639956,7 +641969,7 @@
    }
   },
   {
-   "id": 4212,
+   "id": 4215,
    "title": "The Flintstones — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1961",
@@ -640068,7 +642081,7 @@
    }
   },
   {
-   "id": 4213,
+   "id": 4216,
    "title": "Pete and Gladys — \"Uncle Paul's Insurance\"",
    "subtitle": "",
    "year": "1961",
@@ -640168,7 +642181,7 @@
    }
   },
   {
-   "id": 4214,
+   "id": 4217,
    "title": "Ensign O'Toole — \"Operation: Hypnosis\"",
    "subtitle": "",
    "year": "1962",
@@ -640268,7 +642281,7 @@
    }
   },
   {
-   "id": 4215,
+   "id": 4218,
    "title": "Mister Ed — \"Working Wives\"",
    "subtitle": "",
    "year": "1963",
@@ -640368,7 +642381,7 @@
    }
   },
   {
-   "id": 4216,
+   "id": 4219,
    "title": "The Bill Dana Show — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1963",
@@ -640460,7 +642473,7 @@
    }
   },
   {
-   "id": 4217,
+   "id": 4220,
    "title": "The Flintstones — \"Sleep On, Sweet Fred\"",
    "subtitle": "",
    "year": "1963",
@@ -640580,7 +642593,7 @@
    }
   },
   {
-   "id": 4218,
+   "id": 4221,
    "title": "The Jack Benny Program — \"The Cat Burglar\"",
    "subtitle": "",
    "year": "1964",
@@ -640676,7 +642689,7 @@
    }
   },
   {
-   "id": 4219,
+   "id": 4222,
    "title": "The Invaders — \"Condition: Red\"",
    "subtitle": "",
    "year": "1967",
@@ -640786,7 +642799,7 @@
    }
   },
   {
-   "id": 4220,
+   "id": 4223,
    "title": "The Monkees — \"The Frodis Caper\" (aka \"Mijacogeo\")",
    "subtitle": "",
    "year": "1968",
@@ -640884,7 +642897,7 @@
    }
   },
   {
-   "id": 4221,
+   "id": 4224,
    "title": "Chico and the Man — \"The Hypnotist\"",
    "subtitle": "",
    "year": "1976",
@@ -640976,7 +642989,7 @@
    }
   },
   {
-   "id": 4222,
+   "id": 4225,
    "title": "Buck Rogers in the 25th Century — \"Space Rockers\"",
    "subtitle": "",
    "year": "1980",
@@ -641088,7 +643101,7 @@
    }
   },
   {
-   "id": 4223,
+   "id": 4226,
    "title": "Hulk Hogan's Rock 'n' Wrestling — \"Rowdy Roddy Reforms / Three Little Hulks\"",
    "subtitle": "",
    "year": "1986",
@@ -641200,7 +643213,7 @@
    }
   },
   {
-   "id": 4224,
+   "id": 4227,
    "title": "My Secret Identity — \"Trading Places\"",
    "subtitle": "",
    "year": "1990",
@@ -641322,7 +643335,7 @@
    }
   },
   {
-   "id": 4225,
+   "id": 4228,
    "title": "Magpakailanman: \"Mag-asawa, Ginayuma\"",
    "subtitle": "",
    "year": "2023",
@@ -641451,7 +643464,7 @@
    }
   },
   {
-   "id": 4226,
+   "id": 4229,
    "title": "Diam Diam Menyusun Rencana Bergerak Salah Semua",
    "subtitle": "",
    "year": "2025",
@@ -641570,7 +643583,7 @@
    }
   },
   {
-   "id": 4227,
+   "id": 4230,
    "title": "FTV Hidayah: \"Penjahat Hipnotis\"",
    "subtitle": "",
    "year": "",
@@ -641672,7 +643685,7 @@
    }
   },
   {
-   "id": 4228,
+   "id": 4231,
    "title": "Jodoh Wasiat Bapak: \"Gendam Si Tukang Cuci Keliling\"",
    "subtitle": "",
    "year": "",
@@ -641763,7 +643776,7 @@
    }
   },
   {
-   "id": 4229,
+   "id": 4232,
    "title": "He-Man and She-Ra: The Secret of the Sword",
    "subtitle": "",
    "year": "1985",
@@ -641877,136 +643890,7 @@
    }
   },
   {
-   "id": 4230,
-   "title": "Babylon 5",
-   "subtitle": "“Soul Mates” (S2E7)",
-   "year": "1994",
-   "meta": "TV series episode · United States · English · PTEN · aired 14 Dec 1994 (S2E7) · written by Peter David",
-   "mechanism": "Empathic/telepathic compulsion by her ex-husband",
-   "confidence_flag": "high",
-   "summary": "Talia's ex-husband Matt Stoner arrives on the station. The Psi Corps had pushed the two telepaths into marriage to produce powerful children; the marriage failed. Matt offers to free her from the Corps by removing her telepathy. Sheridan and Garibaldi find he still works for the Corps and has become an empath who can influence minds. When Talia refuses, he uses the power to make her fall for him and agree to leave with him; Garibaldi knocks him out, freeing her.",
-   "character": "Talia Winters (Andrea Thompson), commercial telepath; her ex-husband Matthew Stoner (Keith Szarabajka)",
-   "provenance": "Adult female hypnotized (by anyone, incl. forced) — Philippines & Indonesia first, then worldwide; 26 Nov 2026 PT (literal hypnosis/trance/spell-trance; manipulation, gaslighting, brainwashing-by-talk and possession excluded; adults only; non-explicit notes; user requests t88u + t91u)",
-   "note": "Controller: her ex-husband, by empathic/telepathic compulsion (forced). Loose fit: psychic will-override rather than classic hypnosis.",
-   "pregnancy_outcome": "not pregnant",
-   "episodes": [
-    {
-     "episode": "S2E7 “Soul Mates” (14 Dec 1994)",
-     "air_date": "1994-12-14",
-     "gist": "Ex-husband uses his empathic power to make Talia fall for him and agree to leave (Mental Block; Babylon Project wiki; A.V. Club).",
-     "number_verified": true
-    }
-   ],
-   "tags": [
-    "loose fit"
-   ],
-   "kids_status": "no",
-   "kids_note": "None.",
-   "kids_together": "no",
-   "kids_together_note": "The Corps wanted children from the marriage; none were born.",
-   "married": "yes",
-   "married_note": "Previously married to Matt (an arranged Psi Corps marriage); divorced. She rejects him at the end.",
-   "pregnant_end": "no",
-   "evidence": "4 sources.",
-   "adult": "no",
-   "format": "tv",
-   "categories": [
-    "partner-control",
-    "scifi",
-    "love"
-   ],
-   "sources": [
-    {
-     "label": "Mental Block — Babylon 5",
-     "url": "https://mentalblock.miraheze.org/wiki/Babylon_5"
-    },
-    {
-     "label": "The Babylon Project (fandom) — Soul Mates",
-     "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
-    },
-    {
-     "label": "A.V. Club — 'A Race Through Dark Places'/'Soul Mates'",
-     "url": "https://www.avclub.com/babylon-5-a-race-through-dark-places-soul-mates-1798176391"
-    },
-    {
-     "label": "TV Tropes recap — Soul Mates",
-     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Babylon5S02E07SoulMates"
-    }
-   ],
-   "youtube_ids": [],
-   "from_sources": [
-    "female-hypno-nov26"
-   ],
-   "source_records": [
-    "female-hypno-nov26:7"
-   ],
-   "index_only": false,
-   "local_only": true,
-   "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
-   "raw": {
-    "female-hypno-nov26:7": {
-     "title": "Babylon 5",
-     "year": "1994",
-     "format": "tv",
-     "subtitle": "“Soul Mates” (S2E7)",
-     "meta": "TV series episode · United States · English · PTEN · aired 14 Dec 1994 (S2E7) · written by Peter David",
-     "character": "Talia Winters (Andrea Thompson), commercial telepath; her ex-husband Matthew Stoner (Keith Szarabajka)",
-     "summary": "Talia's ex-husband Matt Stoner arrives on the station. The Psi Corps had pushed the two telepaths into marriage to produce powerful children; the marriage failed. Matt offers to free her from the Corps by removing her telepathy. Sheridan and Garibaldi find he still works for the Corps and has become an empath who can influence minds. When Talia refuses, he uses the power to make her fall for him and agree to leave with him; Garibaldi knocks him out, freeing her.",
-     "note": "Controller: her ex-husband, by empathic/telepathic compulsion (forced). Loose fit: psychic will-override rather than classic hypnosis.",
-     "mechanism": "Empathic/telepathic compulsion by her ex-husband",
-     "episodes": [
-      {
-       "episode": "S2E7 “Soul Mates” (14 Dec 1994)",
-       "air_date": "1994-12-14",
-       "gist": "Ex-husband uses his empathic power to make Talia fall for him and agree to leave (Mental Block; Babylon Project wiki; A.V. Club).",
-       "number_verified": true
-      }
-     ],
-     "kids_together": "no",
-     "kids_together_note": "The Corps wanted children from the marriage; none were born.",
-     "kids_status": "no",
-     "kids_note": "None.",
-     "pregnant_end": "no",
-     "pregnancy_outcome": "not pregnant",
-     "married": "yes",
-     "married_note": "Previously married to Matt (an arranged Psi Corps marriage); divorced. She rejects him at the end.",
-     "sources": [
-      {
-       "label": "Mental Block — Babylon 5",
-       "url": "https://mentalblock.miraheze.org/wiki/Babylon_5"
-      },
-      {
-       "label": "The Babylon Project (fandom) — Soul Mates",
-       "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
-      },
-      {
-       "label": "A.V. Club — 'A Race Through Dark Places'/'Soul Mates'",
-       "url": "https://www.avclub.com/babylon-5-a-race-through-dark-places-soul-mates-1798176391"
-      },
-      {
-       "label": "TV Tropes recap — Soul Mates",
-       "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Babylon5S02E07SoulMates"
-      }
-     ],
-     "evidence": "4 sources.",
-     "confidence_flag": "high",
-     "tags": [
-      "loose fit"
-     ],
-     "categories": [
-      "partner-control",
-      "scifi",
-      "love"
-     ],
-     "adult": "no",
-     "provenance": "Adult female hypnotized (by anyone, incl. forced) — Philippines & Indonesia first, then worldwide; 26 Nov 2026 PT (literal hypnosis/trance/spell-trance; manipulation, gaslighting, brainwashing-by-talk and possession excluded; adults only; non-explicit notes; user requests t88u + t91u)"
-    }
-   }
-  },
-  {
-   "id": 4231,
+   "id": 4233,
    "title": "Magical Project S",
    "subtitle": "Episode 16 “Team Lovely Madams” (鮮烈!人妻隊)",
    "year": "1997",
@@ -642127,7 +644011,7 @@
    }
   },
   {
-   "id": 4232,
+   "id": 4234,
    "title": "Batwoman — \"Pick Your Poison\"",
    "subtitle": "",
    "year": "2021",
@@ -642255,7 +644139,7 @@
    }
   },
   {
-   "id": 4233,
+   "id": 4235,
    "title": "Melrose Place — \"Dead Men Don't Shut Up\"",
    "subtitle": "",
    "year": "1999",
@@ -642375,7 +644259,7 @@
    }
   },
   {
-   "id": 4234,
+   "id": 4236,
    "title": "General Hospital",
    "subtitle": "March 2012 · Kate Howard / Connie Falconeri hypnosis sessions with Dr. Ewen Keenan",
    "year": "2012",
@@ -642505,7 +644389,7 @@
    }
   },
   {
-   "id": 4235,
+   "id": 4237,
    "title": "102 Dalmatians",
    "subtitle": "",
    "year": "2000",
@@ -642609,7 +644493,7 @@
    }
   },
   {
-   "id": 4236,
+   "id": 4238,
    "title": "Yesterday's Children",
    "subtitle": "",
    "year": "2000",
@@ -642719,7 +644603,7 @@
    }
   },
   {
-   "id": 4237,
+   "id": 4239,
    "title": "A Sleeping Memory",
    "subtitle": "",
    "year": "1917",
@@ -642825,7 +644709,7 @@
    }
   },
   {
-   "id": 4238,
+   "id": 4240,
    "title": "The Law According to Lidia Poët",
    "subtitle": "Season 3 Episode 4",
    "year": "2026",
@@ -642941,7 +644825,7 @@
    }
   },
   {
-   "id": 4239,
+   "id": 4241,
    "title": "Shrimaan Shrimati Phir Se",
    "subtitle": "Episode 36 “The Cristal Chain”",
    "year": "2018",
@@ -643054,7 +644938,7 @@
    }
   },
   {
-   "id": 4240,
+   "id": 4242,
    "title": "Chronique de la jungle",
    "subtitle": "",
    "year": "2015",
@@ -643155,7 +645039,7 @@
    }
   },
   {
-   "id": 4241,
+   "id": 4243,
    "title": "3 Con la muerte en los tacones",
    "subtitle": "",
    "year": "2025",
@@ -643249,7 +645133,7 @@
    }
   },
   {
-   "id": 4242,
+   "id": 4244,
    "title": "Super Psychic Policeman Chojo (超巡！超条先輩) — Episode 8 \"The Kid-Eliminating Senior Patrolman / The Chaperone Senior Patrolman\" (子供狩り巡査長／見守り巡査長) (Nao Ippongi)",
    "subtitle": "",
    "year": "2026",
@@ -643394,7 +645278,7 @@
    }
   },
   {
-   "id": 4243,
+   "id": 4245,
    "title": "Past Life",
    "subtitle": "",
    "year": "2026",
@@ -643515,7 +645399,7 @@
    }
   },
   {
-   "id": 4244,
+   "id": 4246,
    "title": "The Oracle",
    "subtitle": "",
    "year": "2026",
@@ -643604,7 +645488,7 @@
    }
   },
   {
-   "id": 4245,
+   "id": 4247,
    "title": "Hypnosuggestion",
    "subtitle": "",
    "year": "2023",
@@ -643705,7 +645589,7 @@
    }
   },
   {
-   "id": 4246,
+   "id": 4248,
    "title": "Hypnotica",
    "subtitle": "",
    "year": "2023",
@@ -643810,7 +645694,7 @@
    }
   },
   {
-   "id": 4247,
+   "id": 4249,
    "title": "Frankie & Alice",
    "subtitle": "",
    "year": "2010",
@@ -643897,7 +645781,7 @@
    }
   },
   {
-   "id": 4248,
+   "id": 4250,
    "title": "Intruders",
    "subtitle": "",
    "year": "1992",
@@ -643978,7 +645862,7 @@
    }
   },
   {
-   "id": 4249,
+   "id": 4251,
    "title": "The UFO Incident",
    "subtitle": "",
    "year": "1975",
@@ -644061,7 +645945,7 @@
    }
   },
   {
-   "id": 4250,
+   "id": 4252,
    "title": "Super Sex",
    "subtitle": "",
    "year": "1986",
@@ -644145,7 +646029,7 @@
    }
   },
   {
-   "id": 4251,
+   "id": 4253,
    "title": "Buffy the Vampire Slayer — “Something Blue”",
    "subtitle": "",
    "year": "1999",
@@ -644229,7 +646113,7 @@
    }
   },
   {
-   "id": 4252,
+   "id": 4254,
    "title": "9 mois ferme",
    "subtitle": "",
    "year": "2013",
@@ -644316,7 +646200,7 @@
    }
   },
   {
-   "id": 4253,
+   "id": 4255,
    "title": "Joséphine s'arrondit",
    "subtitle": "",
    "year": "2016",
@@ -644395,7 +646279,7 @@
    }
   },
   {
-   "id": 4254,
+   "id": 4256,
    "title": "Junior",
    "subtitle": "",
    "year": "1994",
@@ -644484,7 +646368,7 @@
    }
   },
   {
-   "id": 4255,
+   "id": 4257,
    "title": "Neuf mois",
    "subtitle": "",
    "year": "1994",
@@ -644563,7 +646447,7 @@
    }
   },
   {
-   "id": 4256,
+   "id": 4258,
    "title": "Telle mère, telle fille",
    "subtitle": "",
    "year": "2017",
@@ -644642,7 +646526,7 @@
    }
   },
   {
-   "id": 4257,
+   "id": 4259,
    "title": "Vaterfreuden",
    "subtitle": "",
    "year": "2014",
@@ -644721,7 +646605,7 @@
    }
   },
   {
-   "id": 4258,
+   "id": 4260,
    "title": "Nö",
    "subtitle": "",
    "year": "2021",
@@ -644802,7 +646686,7 @@
    }
   },
   {
-   "id": 4259,
+   "id": 4261,
    "title": "Snatched",
    "subtitle": "",
    "year": "2018",
@@ -644891,7 +646775,7 @@
    }
   },
   {
-   "id": 4260,
+   "id": 4262,
    "title": "Unplanned",
    "subtitle": "",
    "year": "2019",
@@ -644974,7 +646858,7 @@
    }
   },
   {
-   "id": 4261,
+   "id": 4263,
    "title": "The Good Doctor",
    "subtitle": "",
    "year": "2023",
@@ -645045,7 +646929,7 @@
    }
   },
   {
-   "id": 4262,
+   "id": 4264,
    "title": "House, M.D.",
    "subtitle": "",
    "year": "2004",
@@ -645116,7 +647000,7 @@
    }
   },
   {
-   "id": 4263,
+   "id": 4265,
    "title": "New Amsterdam",
    "subtitle": "",
    "year": "2022",
@@ -645187,7 +647071,7 @@
    }
   },
   {
-   "id": 4264,
+   "id": 4266,
    "title": "Parks and Recreation",
    "subtitle": "",
    "year": "2014",
@@ -645258,7 +647142,7 @@
    }
   },
   {
-   "id": 4265,
+   "id": 4267,
    "title": "When the Stars Gossip",
    "subtitle": "",
    "year": "2025",
@@ -645321,7 +647205,7 @@
    }
   },
   {
-   "id": 4266,
+   "id": 4268,
    "title": "Woori the Virgin",
    "subtitle": "",
    "year": "2022",
@@ -645384,7 +647268,7 @@
    }
   },
   {
-   "id": 4267,
+   "id": 4269,
    "title": "Kızılcık Şerbeti (One Love)",
    "subtitle": "",
    "year": "2022-",
@@ -645586,7 +647470,7 @@
    }
   },
   {
-   "id": 4268,
+   "id": 4270,
    "title": "Kumkuma Puvvu",
    "subtitle": "",
    "year": "2016-2024",
@@ -645758,7 +647642,7 @@
    }
   },
   {
-   "id": 4269,
+   "id": 4271,
    "title": "La Malquerida",
    "subtitle": "",
    "year": "2014",
@@ -645950,7 +647834,7 @@
    }
   },
   {
-   "id": 4270,
+   "id": 4272,
    "title": "Love (ft. Marriage and Divorce) Season 3",
    "subtitle": "Season 3, Episode 16 (finale) · Lee Si-eun / Seo Ban",
    "year": "2022 (S3)",
@@ -646135,7 +648019,7 @@
    }
   },
   {
-   "id": 4271,
+   "id": 4273,
    "title": "Mundo de Fieras",
    "subtitle": "",
    "year": "2006-2007",
@@ -646319,7 +648203,7 @@
    }
   },
   {
-   "id": 4272,
+   "id": 4274,
    "title": "Oohalu Gusagusalade",
    "subtitle": "",
    "year": "2021-2024",
@@ -646511,7 +648395,7 @@
    }
   },
   {
-   "id": 4273,
+   "id": 4275,
    "title": "Silsila Badalte Rishton Ka",
    "subtitle": "",
    "year": "2018-2019",
@@ -646683,7 +648567,7 @@
    }
   },
   {
-   "id": 4274,
+   "id": 4276,
    "title": "Al fondo hay sitio",
    "subtitle": "",
    "year": "2009",
@@ -646754,7 +648638,7 @@
    }
   },
   {
-   "id": 4275,
+   "id": 4277,
    "title": "Avenida Brasil",
    "subtitle": "",
    "year": "2012",
@@ -646833,7 +648717,7 @@
    }
   },
   {
-   "id": 4276,
+   "id": 4278,
    "title": "Cheias de Charme",
    "subtitle": "",
    "year": "2012",
@@ -646920,7 +648804,7 @@
    }
   },
   {
-   "id": 4277,
+   "id": 4279,
    "title": "Fuego ardiente",
    "subtitle": "",
    "year": "2021",
@@ -646991,7 +648875,7 @@
    }
   },
   {
-   "id": 4278,
+   "id": 4280,
    "title": "Perdona nuestros pecados",
    "subtitle": "",
    "year": "2023",
@@ -647062,7 +648946,7 @@
    }
   },
   {
-   "id": 4279,
+   "id": 4281,
    "title": "Quererlo todo",
    "subtitle": "",
    "year": "2020",
@@ -647133,7 +649017,7 @@
    }
   },
   {
-   "id": 4280,
+   "id": 4282,
    "title": "Terra e Paixão",
    "subtitle": "",
    "year": "2023",
@@ -647220,7 +649104,7 @@
    }
   },
   {
-   "id": 4281,
+   "id": 4283,
    "title": "Gute Zeiten, schlechte Zeiten (GZSZ)",
    "subtitle": "",
    "year": "1992",
@@ -647291,7 +649175,7 @@
    }
   },
   {
-   "id": 4282,
+   "id": 4284,
    "title": "¿Qué le pasa a mi familia?",
    "subtitle": "",
    "year": "2021",
@@ -647362,7 +649246,7 @@
    }
   },
   {
-   "id": 4283,
+   "id": 4285,
    "title": "S.O.S me estoy enamorando",
    "subtitle": "",
    "year": "2021",
@@ -647433,7 +649317,7 @@
    }
   },
   {
-   "id": 4284,
+   "id": 4286,
    "title": "Verdades Ocultas",
    "subtitle": "",
    "year": "2017",
@@ -647512,7 +649396,7 @@
    }
   },
   {
-   "id": 4285,
+   "id": 4287,
    "title": "Bahar",
    "subtitle": "",
    "year": "2025",
@@ -647593,7 +649477,7 @@
    }
   },
   {
-   "id": 4286,
+   "id": 4288,
    "title": "Ordinace v růžové zahradě",
    "subtitle": "",
    "year": "2005",
@@ -647664,7 +649548,7 @@
    }
   },
   {
-   "id": 4287,
+   "id": 4289,
    "title": "Resident Playbook (언젠가는 슬기로울 전공의생활)",
    "subtitle": "",
    "year": "2025",
@@ -647735,7 +649619,7 @@
    }
   },
   {
-   "id": 4288,
+   "id": 4290,
    "title": "Salatut elämät",
    "subtitle": "",
    "year": "1999",
@@ -647806,7 +649690,7 @@
    }
   },
   {
-   "id": 4289,
+   "id": 4291,
    "title": "Женский доктор (Female Doctor)",
    "subtitle": "",
    "year": "2012",
@@ -647885,7 +649769,7 @@
    }
   },
   {
-   "id": 4290,
+   "id": 4292,
    "title": "Тест на беременность (Pregnancy Test)",
    "subtitle": "",
    "year": "2014",
@@ -647964,7 +649848,7 @@
    }
   },
   {
-   "id": 4291,
+   "id": 4293,
    "title": "Envidiosa",
    "subtitle": "",
    "year": "2024",
@@ -648043,7 +649927,7 @@
    }
   },
   {
-   "id": 4292,
+   "id": 4294,
    "title": "Esaret (Redemption)",
    "subtitle": "",
    "year": "2025",
@@ -648116,7 +650000,7 @@
    }
   },
   {
-   "id": 4293,
+   "id": 4295,
    "title": "Fated to Love You (운명처럼 널 사랑해)",
    "subtitle": "",
    "year": "2014",
@@ -648189,7 +650073,7 @@
    }
   },
   {
-   "id": 4294,
+   "id": 4296,
    "title": "Gentefied",
    "subtitle": "",
    "year": "2020",
@@ -648268,7 +650152,7 @@
    }
   },
   {
-   "id": 4295,
+   "id": 4297,
    "title": "La mexicana y el güero",
    "subtitle": "",
    "year": "2020",
@@ -648339,7 +650223,7 @@
    }
   },
   {
-   "id": 4296,
+   "id": 4298,
    "title": "La suerte de Loli",
    "subtitle": "",
    "year": "2021",
@@ -648410,7 +650294,7 @@
    }
   },
   {
-   "id": 4297,
+   "id": 4299,
    "title": "Pituca sin Lucas",
    "subtitle": "",
    "year": "2014",
@@ -648481,7 +650365,7 @@
    }
   },
   {
-   "id": 4298,
+   "id": 4300,
    "title": "The Real Has Come! (진짜가 나타났다!)",
    "subtitle": "",
    "year": "2023",
@@ -648568,7 +650452,7 @@
    }
   },
   {
-   "id": 4299,
+   "id": 4301,
    "title": "The Resident",
    "subtitle": "",
    "year": "2021",
@@ -648639,7 +650523,7 @@
    }
   },
   {
-   "id": 4300,
+   "id": 4302,
    "title": "Todas as Flores",
    "subtitle": "",
    "year": "2022",
@@ -648710,7 +650594,7 @@
    }
   },
   {
-   "id": 4301,
+   "id": 4303,
    "title": "M jak miłość",
    "subtitle": "",
    "year": "2000–",
@@ -648791,7 +650675,7 @@
    }
   },
   {
-   "id": 4302,
+   "id": 4304,
    "title": "Sybil",
    "subtitle": "",
    "year": "2008",
@@ -648871,7 +650755,7 @@
    }
   },
   {
-   "id": 4303,
+   "id": 4305,
    "title": "Take Off",
    "subtitle": "",
    "year": "2017",
@@ -648949,7 +650833,7 @@
    }
   },
   {
-   "id": 4304,
+   "id": 4306,
    "title": "Beyond Belief: Fact or Fiction",
    "subtitle": "“Who Was I” · S04E04",
    "year": "2002",
@@ -649029,7 +650913,7 @@
    }
   },
   {
-   "id": 4305,
+   "id": 4307,
    "title": "Plus belle la vie, encore plus belle",
    "subtitle": "Episode 478 · 4 December 2025 · Ariane / Djawad ultrasound",
    "year": "2024–",
@@ -649102,7 +650986,7 @@
    }
   },
   {
-   "id": 4306,
+   "id": 4308,
    "title": "Third Person (ถ้อยรัก...คำลวง)",
    "subtitle": "",
    "year": "2026",
@@ -649207,7 +651091,7 @@
    }
   },
   {
-   "id": 4307,
+   "id": 4309,
    "title": "Survive Girls 2 (女たちの最終形態 第二幕 サバイブ＃２)",
    "subtitle": "Segment “Hypnosis” (催眠)",
    "year": "2006",
@@ -649313,7 +651197,7 @@
    }
   },
   {
-   "id": 4308,
+   "id": 4310,
    "title": "The Treatment of Betty Lou",
    "subtitle": "",
    "year": "2025",
@@ -649389,7 +651273,7 @@
    }
   },
   {
-   "id": 4309,
+   "id": 4311,
    "title": "Mobile Fighter G Gundam (機動武闘伝Gガンダム)",
    "subtitle": "Episode 14 · “Shocking! Shining Finger Defeated!” (衝撃! シャイニング・フィンガー敗れたり)",
    "year": "1994",
@@ -649476,7 +651360,7 @@
    }
   },
   {
-   "id": 4310,
+   "id": 4312,
    "title": "Kamen Rider Ex-Aid (仮面ライダーエグゼイド)",
    "subtitle": "Episode 24 · “Embracing Ambitions, Go Together!” (大志を抱いてgo together！)",
    "year": "2017",
@@ -649569,7 +651453,7 @@
    }
   },
   {
-   "id": 4311,
+   "id": 4313,
    "title": "Stargate Atlantis — “Irresistible”",
    "subtitle": "Season 3, Episode 3",
    "year": "2006",
@@ -649664,7 +651548,7 @@
    }
   },
   {
-   "id": 4312,
+   "id": 4314,
    "title": "Batwoman — “Time Off for Good Behavior”",
    "subtitle": "Season 2, Episode 10",
    "year": "2021",
@@ -649759,7 +651643,7 @@
    }
   },
   {
-   "id": 4313,
+   "id": 4315,
    "title": "Angel — “Shiny Happy People”",
    "subtitle": "Season 4, Episode 18",
    "year": "2003",
@@ -649854,7 +651738,7 @@
    }
   },
   {
-   "id": 4314,
+   "id": 4316,
    "title": "Veronika",
    "subtitle": "Season 1, Episode 4 · “The Hypnosis”",
    "year": "2024",
@@ -649953,7 +651837,7 @@
    }
   },
   {
-   "id": 4315,
+   "id": 4317,
    "title": "He Tried to Hypnotize Me—Now I Love His Rival",
    "subtitle": "",
    "year": "",
@@ -650029,7 +651913,7 @@
    }
   },
   {
-   "id": 4316,
+   "id": 4318,
    "title": "Backlash (反噬)",
    "subtitle": "",
    "year": "2025",
@@ -650112,7 +651996,7 @@
    }
   },
   {
-   "id": 4317,
+   "id": 4319,
    "title": "Stargate Origins",
    "subtitle": "Film cut: Stargate Origins: Catherine",
    "year": "2018",
@@ -650214,7 +652098,7 @@
    }
   },
   {
-   "id": 4318,
+   "id": 4320,
    "title": "Tenko and the Guardians of the Magic",
    "subtitle": "Episode 8 · “The Big Story”",
    "year": "1995",
@@ -650302,7 +652186,7 @@
    }
   },
   {
-   "id": 4319,
+   "id": 4321,
    "title": "Hypnotic Trap",
    "subtitle": "",
    "year": "2025",
@@ -650389,7 +652273,7 @@
    }
   },
   {
-   "id": 4320,
+   "id": 4322,
    "title": "GAYUMA (Naniniwala Ka Ba sa Gayuma?)",
    "subtitle": "",
    "year": "2026",
@@ -650470,7 +652354,7 @@
    }
   },
   {
-   "id": 4321,
+   "id": 4323,
    "title": "Red Herring",
    "subtitle": "Season 1, Episode 3 · “Hypnotize”",
    "year": "2021",
@@ -650550,7 +652434,7 @@
    }
   },
   {
-   "id": 4322,
+   "id": 4324,
    "title": "Three Men, One Love Spell",
    "subtitle": "",
    "year": "2025",
@@ -651319,7 +653203,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4259,
+       "id": 4261,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -656343,7 +658227,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4250,
+       "id": 4252,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -656354,7 +658238,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4307,
+       "id": 4309,
        "from_source": "deep-dec01"
       }
      ],
@@ -657341,6 +659225,7 @@
     "deep-oct24",
     "vashikaran-nov11",
     "hypnosis-nov11",
+    "widow-divorced-dec06",
     "fandom-hypnosis-nov26",
     "muse-share-nov30"
    ],
@@ -657356,6 +659241,7 @@
     "deep-oct24": null,
     "vashikaran-nov11": null,
     "hypnosis-nov11": null,
+    "widow-divorced-dec06": null,
     "fandom-hypnosis-nov26": null,
     "muse-share-nov30": null
    },
@@ -657575,27 +659461,26 @@
      "from_source": "hypnosis-nov11"
     },
     {
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
+     "notes": [],
+     "items": [
+      {
+       "id": 4204,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
      "title": "Television episodes from the Themed TV Episodes wiki hypnosis list (Nov 26)",
      "notes": [],
      "items": [
       {
-       "id": 4216,
+       "id": 4219,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4221,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4209,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4214,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4217,
+       "id": 4224,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -657603,15 +659488,7 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4223,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4218,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4215,
+       "id": 4217,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -657619,15 +659496,35 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4213,
+       "id": 4215,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4207,
+       "id": 4226,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4208,
+       "id": 4221,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4218,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4223,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4216,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4210,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4211,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -657638,14 +659535,6 @@
      "notes": [],
      "items": [
       {
-       "id": 4252,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4253,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4254,
        "from_source": "muse-share-nov30"
       },
@@ -657654,15 +659543,23 @@
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4258,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4256,
        "from_source": "muse-share-nov30"
       },
       {
        "id": 4257,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4260,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4258,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4259,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -657717,14 +659614,6 @@
      "notes": [],
      "items": [
       {
-       "id": 4274,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4275,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4276,
        "from_source": "muse-share-nov30"
       },
@@ -657741,11 +659630,19 @@
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4259,
+       "id": 4280,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4280,
+       "id": 4281,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4261,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4282,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -659366,7 +661263,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4229,
+       "id": 4232,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -660114,7 +662011,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4237,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -660152,7 +662049,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4307,
+       "id": 4309,
        "from_source": "deep-dec01"
       }
      ],
@@ -660813,7 +662710,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4222,
+       "id": 4225,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -660821,15 +662718,15 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4219,
+       "id": 4222,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4220,
+       "id": 4223,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4224,
+       "id": 4227,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -660844,7 +662741,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4245,
+       "id": 4247,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -660870,11 +662767,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4312,
+       "id": 4314,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4311,
+       "id": 4313,
        "from_source": "deep-dec01"
       }
      ],
@@ -663435,7 +665332,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4204,
+       "id": 4207,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -663446,7 +665343,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4211,
+       "id": 4214,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -663457,15 +665354,15 @@
      "notes": [],
      "items": [
       {
-       "id": 4241,
+       "id": 4243,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4229,
+       "id": 4232,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4231,
+       "id": 4233,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -663476,7 +665373,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4251,
+       "id": 4253,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -663506,7 +665403,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4313,
+       "id": 4315,
        "from_source": "deep-dec01"
       }
      ],
@@ -663517,7 +665414,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4322,
+       "id": 4324,
        "from_source": "deep-dec06"
       }
      ],
@@ -666296,7 +668193,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4239,
+       "id": 4241,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -667635,7 +669532,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4206,
+       "id": 4209,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -667646,11 +669543,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4230,
+       "id": 4205,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4239,
+       "id": 4241,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -667672,7 +669569,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4320,
+       "id": 4322,
        "from_source": "deep-dec06"
       }
      ],
@@ -668158,27 +670055,27 @@
      "notes": [],
      "items": [
       {
-       "id": 4281,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4258,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4264,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4282,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4283,
        "from_source": "muse-share-nov30"
       },
       {
+       "id": 4260,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4266,
+       "from_source": "muse-share-nov30"
+      },
+      {
        "id": 4284,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4285,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4286,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -668212,7 +670109,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4305,
+       "id": 4307,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -668401,7 +670298,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4250,
+       "id": 4252,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -668480,19 +670377,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4285,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4261,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4286,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4287,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4263,
        "from_source": "muse-share-nov30"
       },
       {
@@ -668505,6 +670394,14 @@
       },
       {
        "id": 4290,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4291,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4292,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -668538,7 +670435,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4305,
+       "id": 4307,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -668598,6 +670495,7 @@
     "saimin-sweep-nov11",
     "partner-hypnosis-nov11",
     "hypnotic-healing-similar-nov25",
+    "widow-divorced-dec06",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
@@ -673758,15 +675656,26 @@
      "from_source": "hypnotic-healing-similar-nov25"
     },
     {
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
+     "notes": [],
+     "items": [
+      {
+       "id": 4203,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
      "title": "Forced female hypnosis discovery, 26 Nov 2026 (t69u)",
      "notes": [],
      "items": [
       {
-       "id": 4205,
+       "id": 4208,
        "from_source": "forced-female-hypnosis-nov26"
       },
       {
-       "id": 4203,
+       "id": 4206,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -673777,15 +675686,23 @@
      "notes": [],
      "items": [
       {
-       "id": 4222,
+       "id": 4225,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4209,
+       "id": 4212,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4218,
+       "id": 4221,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4213,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4223,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -673793,19 +675710,11 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4220,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4207,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
        "id": 11,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4208,
+       "id": 4211,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -673816,19 +675725,19 @@
      "notes": [],
      "items": [
       {
-       "id": 4232,
+       "id": 4234,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4226,
+       "id": 4229,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4227,
+       "id": 4230,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4228,
+       "id": 4231,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -673882,11 +675791,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4312,
+       "id": 4314,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4310,
+       "id": 4312,
        "from_source": "deep-dec01"
       }
      ],
@@ -673897,7 +675806,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4318,
+       "id": 4320,
        "from_source": "deep-dec06"
       }
      ],
@@ -673950,6 +675859,7 @@
     "saimin-sweep-nov11": null,
     "partner-hypnosis-nov11": null,
     "hypnotic-healing-similar-nov25": null,
+    "widow-divorced-dec06": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
@@ -674308,7 +676218,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4306,
+       "id": 4308,
        "from_source": "deep-dec01"
       }
      ],
@@ -676463,7 +678373,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4206,
+       "id": 4209,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -676474,7 +678384,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4239,
+       "id": 4241,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -676504,7 +678414,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4316,
+       "id": 4318,
        "from_source": "deep-dec06"
       }
      ],
@@ -676942,7 +678852,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4237,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -677584,7 +679494,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4251,
+       "id": 4253,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -677829,6 +679739,7 @@
     "deep-refresh-nov19",
     "deep-refresh-nov19-pregnant-partner",
     "worldwide-hypnosis-discovery-nov25",
+    "widow-divorced-dec06",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
     "weekly-nov30",
@@ -679000,6 +680911,17 @@
      "from_source": "worldwide-hypnosis-discovery-nov25"
     },
     {
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
+     "notes": [],
+     "items": [
+      {
+       "id": 4203,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
      "title": "Television episodes from the Themed TV Episodes wiki hypnosis list (Nov 26)",
      "notes": [],
      "items": [
@@ -679008,7 +680930,7 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4218,
+       "id": 4221,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -679019,19 +680941,19 @@
      "notes": [],
      "items": [
       {
-       "id": 4240,
+       "id": 4242,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4226,
+       "id": 4229,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4227,
+       "id": 4230,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4228,
+       "id": 4231,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -679042,7 +680964,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4243,
+       "id": 4245,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -679124,6 +681046,7 @@
     "deep-refresh-nov19": null,
     "deep-refresh-nov19-pregnant-partner": null,
     "worldwide-hypnosis-discovery-nov25": null,
+    "widow-divorced-dec06": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
     "weekly-nov30": null,
@@ -679820,6 +681743,28 @@
         "Mother with child hypnotized / mind-controlled",
         "Fantasy enchantment",
         "Literal hypnosis"
+       ],
+       "sources": [
+        {
+         "label": "The Arts Desk",
+         "url": "https://theartsdesk.com/film/dvdblu-ray-5000-fingers-dr-t"
+        },
+        {
+         "label": "Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/The_5,000_Fingers_of_Dr._T."
+        },
+        {
+         "label": "Mental Block wiki",
+         "url": "https://mentalblock.miraheze.org/wiki/The_5%2C000_Fingers_of_Dr._T."
+        },
+        {
+         "label": "Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/The_5%2C000_Fingers_of_Dr._T."
+        },
+        {
+         "label": "TV Tropes: Hypnotize the Captive",
+         "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/HypnotizeTheCaptive"
+        }
        ],
        "from_source": "xla62ucxbx02u5"
       },
@@ -682280,7 +684225,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4206,
+       "id": 4209,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -682291,15 +684236,15 @@
      "notes": [],
      "items": [
       {
-       "id": 4230,
+       "id": 4205,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4226,
+       "id": 4229,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4225,
+       "id": 4228,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -682310,7 +684255,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4251,
+       "id": 4253,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -682360,11 +684305,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4315,
+       "id": 4317,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4311,
+       "id": 4313,
        "from_source": "deep-dec01"
       }
      ],
@@ -682375,15 +684320,15 @@
      "notes": [],
      "items": [
       {
-       "id": 4316,
-       "from_source": "deep-dec06"
-      },
-      {
-       "id": 4320,
+       "id": 4318,
        "from_source": "deep-dec06"
       },
       {
        "id": 4322,
+       "from_source": "deep-dec06"
+      },
+      {
+       "id": 4324,
        "from_source": "deep-dec06"
       }
      ],
@@ -683148,7 +685093,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4240,
+       "id": 4242,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -685003,7 +686948,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4240,
+       "id": 4242,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -687312,15 +689257,15 @@
      "notes": [],
      "items": [
       {
-       "id": 4210,
+       "id": 4213,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4224,
+       "id": 4227,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4211,
+       "id": 4214,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -687331,23 +689276,23 @@
      "notes": [],
      "items": [
       {
-       "id": 4235,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4234,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4238,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4233,
+       "id": 4237,
        "from_source": "female-hypno-nov26"
       },
       {
        "id": 4236,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4240,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4235,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4238,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -687358,15 +689303,15 @@
      "notes": [],
      "items": [
       {
+       "id": 4247,
+       "from_source": "deep-refresh-nov30"
+      },
+      {
+       "id": 4246,
+       "from_source": "deep-refresh-nov30"
+      },
+      {
        "id": 4245,
-       "from_source": "deep-refresh-nov30"
-      },
-      {
-       "id": 4244,
-       "from_source": "deep-refresh-nov30"
-      },
-      {
-       "id": 4243,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -687377,7 +689322,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4246,
+       "id": 4248,
        "from_source": "deep-refresh-nov30b"
       }
      ],
@@ -687388,11 +689333,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4247,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4248,
+       "id": 4249,
        "from_source": "muse-share-nov30"
       },
       {
@@ -687400,7 +689341,11 @@
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4249,
+       "id": 4252,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4251,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -687489,7 +689434,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4302,
+       "id": 4304,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -687500,15 +689445,15 @@
      "notes": [],
      "items": [
       {
-       "id": 4306,
-       "from_source": "deep-dec01"
-      },
-      {
        "id": 4308,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4314,
+       "id": 4310,
+       "from_source": "deep-dec01"
+      },
+      {
+       "id": 4316,
        "from_source": "deep-dec01"
       }
      ],
@@ -687519,11 +689464,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4319,
+       "id": 4321,
        "from_source": "deep-dec06"
       },
       {
-       "id": 4321,
+       "id": 4323,
        "from_source": "deep-dec06"
       }
      ],
@@ -689055,7 +691000,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4224,
+       "id": 4227,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -689066,11 +691011,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4227,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4228,
+       "id": 4230,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -689078,11 +691019,15 @@
        "from_source": "female-hypno-nov26"
       },
       {
+       "id": 4233,
+       "from_source": "female-hypno-nov26"
+      },
+      {
        "id": 1928,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4236,
+       "id": 4238,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -689116,7 +691061,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4314,
+       "id": 4316,
        "from_source": "deep-dec01"
       }
      ],
@@ -691108,6 +693053,7 @@
     "saimin-sweep-nov11",
     "deep-refresh-nov19",
     "female-hypnosis-nov25",
+    "widow-divorced-dec06",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
@@ -694337,11 +696283,22 @@
      "from_source": "deep-refresh-nov19"
     },
     {
-     "title": "Forced female hypnosis discovery, 26 Nov 2026 (t69u)",
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
      "notes": [],
      "items": [
       {
        "id": 4204,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
+     "title": "Forced female hypnosis discovery, 26 Nov 2026 (t69u)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4207,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -694356,19 +696313,19 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
+       "id": 4213,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4227,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
+       "id": 4214,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
        "id": 4210,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4224,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4211,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4207,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -694379,11 +696336,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4235,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4232,
+       "id": 4237,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -694391,11 +696344,15 @@
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4238,
+       "id": 4236,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4233,
+       "id": 4240,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4235,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -694406,7 +696363,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4242,
+       "id": 4244,
        "from_source": "weekly-nov30"
       }
      ],
@@ -694444,11 +696401,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4313,
+       "id": 4315,
        "from_source": "deep-dec01"
       },
       {
-       "id": 4309,
+       "id": 4311,
        "from_source": "deep-dec01"
       }
      ],
@@ -694459,7 +696416,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4319,
+       "id": 4321,
        "from_source": "deep-dec06"
       }
      ],
@@ -694503,6 +696460,7 @@
     "saimin-sweep-nov11": null,
     "deep-refresh-nov19": null,
     "female-hypnosis-nov25": null,
+    "widow-divorced-dec06": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
@@ -694964,7 +696922,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4304,
+       "id": 4306,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -695037,11 +696995,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4262,
+       "id": 4264,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4263,
+       "id": 4265,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -697435,7 +699393,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4236,
+       "id": 4238,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -704899,6 +706857,7 @@
     "pdf-hypnosis-sweeps-nov08",
     "partner-hypnosis-nov11",
     "husband-hypnosis-nov12",
+    "widow-divorced-dec06",
     "fandom-hypnosis-nov26",
     "muse-share-nov30",
     "deep-dec06"
@@ -704914,6 +706873,7 @@
     "pdf-hypnosis-sweeps-nov08": null,
     "partner-hypnosis-nov11": null,
     "husband-hypnosis-nov12": null,
+    "widow-divorced-dec06": null,
     "fandom-hypnosis-nov26": null,
     "muse-share-nov30": null,
     "deep-dec06": null
@@ -705157,11 +707117,22 @@
      "from_source": "husband-hypnosis-nov12"
     },
     {
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
+     "notes": [],
+     "items": [
+      {
+       "id": 4203,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
      "title": "Deep search 6 Dec 2026",
      "notes": [],
      "items": [
       {
-       "id": 4316,
+       "id": 4318,
        "from_source": "deep-dec06"
       }
      ],
@@ -705454,7 +707425,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4316,
+       "id": 4318,
        "from_source": "deep-dec06"
       }
      ],
@@ -705584,14 +707555,6 @@
      "notes": [],
      "items": [
       {
-       "id": 4291,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4292,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4293,
        "from_source": "muse-share-nov30"
       },
@@ -705608,15 +707571,15 @@
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4301,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4297,
        "from_source": "muse-share-nov30"
       },
       {
        "id": 4298,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4303,
        "from_source": "muse-share-nov30"
       },
       {
@@ -705628,7 +707591,15 @@
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4260,
+       "id": 4301,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4302,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4262,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -709612,15 +711583,15 @@
      "notes": [],
      "items": [
       {
+       "id": 4225,
+       "from_source": "fandom-hypnosis-nov26"
+      },
+      {
        "id": 4222,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4219,
-       "from_source": "fandom-hypnosis-nov26"
-      },
-      {
-       "id": 4220,
+       "id": 4223,
        "from_source": "fandom-hypnosis-nov26"
       },
       {
@@ -709635,7 +711606,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4230,
+       "id": 4205,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -709646,7 +711617,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4245,
+       "id": 4247,
        "from_source": "deep-refresh-nov30"
       }
      ],
@@ -709657,11 +711628,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4248,
+       "id": 4250,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4249,
+       "id": 4251,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -709695,7 +711666,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4309,
+       "id": 4311,
        "from_source": "deep-dec01"
       }
      ],
@@ -709706,7 +711677,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4317,
+       "id": 4319,
        "from_source": "deep-dec06"
       }
      ],
@@ -712498,11 +714469,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4265,
+       "id": 4267,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4266,
+       "id": 4268,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -713371,7 +715342,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4225,
+       "id": 4228,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -717093,23 +719064,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4268,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4267,
-       "from_source": "muse-share-nov30"
-      },
-      {
-       "id": 4269,
-       "from_source": "muse-share-nov30"
-      },
-      {
        "id": 4270,
        "from_source": "muse-share-nov30"
       },
       {
-       "id": 4301,
+       "id": 4269,
        "from_source": "muse-share-nov30"
       },
       {
@@ -717121,7 +719080,19 @@
        "from_source": "muse-share-nov30"
       },
       {
+       "id": 4303,
+       "from_source": "muse-share-nov30"
+      },
+      {
        "id": 4273,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4274,
+       "from_source": "muse-share-nov30"
+      },
+      {
+       "id": 4275,
        "from_source": "muse-share-nov30"
       }
      ],
@@ -717167,7 +719138,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4303,
+       "id": 4305,
        "from_source": "muse-share-nov30-research"
       }
      ],
@@ -717189,6 +719160,7 @@
     "deep-refresh-nov04",
     "deep-refresh-nov13",
     "widow-hypnotized-marriage-nov19",
+    "widow-divorced-dec06",
     "muse-share-nov30"
    ],
    "declared_count_by_source": {
@@ -717200,6 +719172,7 @@
     "deep-refresh-nov04": null,
     "deep-refresh-nov13": null,
     "widow-hypnotized-marriage-nov19": null,
+    "widow-divorced-dec06": null,
     "muse-share-nov30": null
    },
    "groups": [
@@ -717287,6 +719260,89 @@
      "from_source": "deep-refresh-nov13"
     },
     {
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
+     "notes": [],
+     "items": [
+      {
+       "id": 35,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 878,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4205,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 951,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 736,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4203,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 3472,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 62,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4041,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 2264,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 59,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4198,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4042,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4204,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 4199,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 44,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 1734,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 3360,
+       "from_source": "widow-divorced-dec06"
+      },
+      {
+       "id": 269,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
      "title": "Muse share import 30 Nov 2026 — merge into existing IDs",
      "notes": [],
      "items": [
@@ -717369,6 +719425,7 @@
     "deep-refresh-nov19",
     "deep-refresh-nov19-b",
     "female-hypnosis-nov25",
+    "widow-divorced-dec06",
     "forced-female-hypnosis-nov26",
     "fandom-hypnosis-nov26",
     "female-hypno-nov26",
@@ -720301,15 +722358,26 @@
      "from_source": "husband-hypnosis-nov12"
     },
     {
+     "title": "Widowed or divorced woman hypnotized / mind-controlled",
+     "notes": [],
+     "items": [
+      {
+       "id": 4203,
+       "from_source": "widow-divorced-dec06"
+      }
+     ],
+     "from_source": "widow-divorced-dec06"
+    },
+    {
      "title": "Forced female hypnosis discovery, 26 Nov 2026 (t69u)",
      "notes": [],
      "items": [
       {
-       "id": 4205,
+       "id": 4208,
        "from_source": "forced-female-hypnosis-nov26"
       },
       {
-       "id": 4203,
+       "id": 4206,
        "from_source": "forced-female-hypnosis-nov26"
       }
      ],
@@ -720328,7 +722396,7 @@
        "from_source": "fandom-hypnosis-nov26"
       },
       {
-       "id": 4207,
+       "id": 4210,
        "from_source": "fandom-hypnosis-nov26"
       }
      ],
@@ -720339,7 +722407,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4241,
+       "id": 4243,
+       "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 4234,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -720347,15 +722419,11 @@
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4229,
+       "id": 4233,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4231,
-       "from_source": "female-hypno-nov26"
-      },
-      {
-       "id": 4237,
+       "id": 4239,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -720445,7 +722513,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4307,
+       "id": 4309,
        "from_source": "deep-dec01"
       }
      ],
@@ -720456,7 +722524,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4318,
+       "id": 4320,
        "from_source": "deep-dec06"
       }
      ],
@@ -720505,6 +722573,7 @@
     "deep-refresh-nov19": null,
     "deep-refresh-nov19-b": null,
     "female-hypnosis-nov25": null,
+    "widow-divorced-dec06": null,
     "forced-female-hypnosis-nov26": null,
     "fandom-hypnosis-nov26": null,
     "female-hypno-nov26": null,
@@ -721524,11 +723593,11 @@
      "notes": [],
      "items": [
       {
-       "id": 4231,
+       "id": 4233,
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4225,
+       "id": 4228,
        "from_source": "female-hypno-nov26"
       },
       {
@@ -721536,7 +723605,7 @@
        "from_source": "female-hypno-nov26"
       },
       {
-       "id": 4236,
+       "id": 4238,
        "from_source": "female-hypno-nov26"
       }
      ],
@@ -721547,7 +723616,7 @@
      "notes": [],
      "items": [
       {
-       "id": 4314,
+       "id": 4316,
        "from_source": "deep-dec01"
       }
      ],

@@ -1,0 +1,563 @@
+{
+ "id": "widow-divorced-dec06",
+ "label": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026)",
+ "group_title": "Widowed or divorced woman hypnotized / mind-controlled",
+ "description": "All-media pass (6 Dec 2026 PT) for adult women who are widowed or divorced when they are hypnotized, spell-bound or vampire-controlled. 2 new titles; existing cards whose sources state the woman is a widow or divorcee are tagged into this category rather than duplicated. Excluded: possession, mind manipulation or gaslighting without hypnosis, minors, men-only control, games, Nigeria, Deleted-list titles.",
+ "category_labels": {
+  "widow-divorcee": "Widowed / divorced woman hypnotised or mind-controlled"
+ },
+ "records": [
+  {
+   "title": "Charlie’s Angels — “The Séance”",
+   "subtitle": "Season 1, Episode 12",
+   "year": "1976",
+   "format": "tv",
+   "standalone": true,
+   "meta": "TV episode · United States · ABC · aired Dec 1976 · 47 min",
+   "character": "Mrs. Rodeheaver, a wealthy widow (and later Kelly Garrett, who goes undercover posing as a rich Texan widow)",
+   "summary": "A spirited rich widow believes her dead husband runs her business affairs from beyond the grave through the medium Madame Dorian, and her jewels keep vanishing. The medium’s assistant Terrence has been hypnotizing rich widows to steal from them; the widow is hypnotized over a phone call and steals her own jewels in a trance. Kelly poses as a wealthy widow, is hypnotized to reveal her finances, and is programmed to attack Jill before the scheme is broken.",
+   "hypnotist": "Terrence (René Auberjonois), the medium’s crooked assistant",
+   "method": "Hypnosis, including a trigger over the telephone",
+   "mechanism": "Hypnotic trance used to rob widows and to program Kelly",
+   "categories": [
+    "widow-divorcee",
+    "index-49",
+    "crime",
+    "forced-obedience",
+    "human"
+   ],
+   "fit": "core",
+   "fit_note": "The real victim is a rich widow hypnotized for her jewels (Apple TV synopsis: “rich widows… are hypnotized”). Kelly is not a real widow; she only poses as one.",
+   "pregnant_end": "not stated",
+   "pregnancy_note": "Not stated.",
+   "kids_status": "not stated",
+   "kids_note": "Not stated for the widow.",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Apple TV — Charlie’s Angels S1 E12 “The Séance” (streaming page)",
+     "url": "https://tv.apple.com/us/episode/the-seance/umc.cmc.1pl4tvjhu7ovbprgpcthgim0k?showId=umc.cmc.4nv5ieqc7idl8oghdqy100vbq"
+    },
+    {
+     "label": "IMDb — “The Seance” (1976): “Rich widows and widowers are hypnotized…”",
+     "url": "https://www.imdb.com/title/tt0539260/"
+    },
+    {
+     "label": "Mental Block wiki — Charlie’s Angels (The Seance)",
+     "url": "https://mentalblock.miraheze.org/wiki/Charlie%27s_Angels"
+    }
+   ],
+   "confidence_flag": "High · official Apple TV synopsis, IMDb summary and Mental Block scene log agree",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT)",
+   "adult": "yes",
+   "note": "United States. Adult women."
+  },
+  {
+   "title": "The Lucy Show — “Lucy and Pat Collins”",
+   "subtitle": "Season 5, Episode 11",
+   "year": "1966",
+   "format": "tv",
+   "standalone": true,
+   "meta": "TV sitcom episode · United States · CBS · aired 28 Nov 1966 · 25 min",
+   "character": "Lucy Carmichael (Lucille Ball), a widow",
+   "summary": "Lucy takes her insomniac boss Mr. Mooney to the nightclub act of “hip hypnotist” Pat Collins (playing herself). Lucy and Mooney volunteer and are hypnotized on stage, imitating washing machines and coffee pots and turning into Laurel and Hardy.",
+   "hypnotist": "Pat Collins (herself), a nightclub hypnotist, inside the fictional episode",
+   "method": "Stage hypnosis",
+   "mechanism": "Comic hypnotic trance during a nightclub act",
+   "categories": [
+    "widow-divorcee",
+    "other-control",
+    "index-62"
+   ],
+   "fit": "loose",
+   "fit_note": "Loose fit: a scripted sitcom episode (not a recording of a real stage show); Lucy volunteers and it is played for comedy. Wikipedia’s premise states Lucy Carmichael is a widow with two children.",
+   "pregnant_end": "no",
+   "pregnancy_note": "No pregnancy in the episode synopses.",
+   "kids_status": "yes",
+   "kids_note": "Yes — the series premise gives widow Lucy two children, Chris and Jerry (Wikipedia); references to the children were later dropped.",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Pluto TV — The Lucy Show S5 E11 “Lucy and Pat Collins” (free streaming)",
+     "url": "https://pluto.tv/us/shows/4800034/episode/5b16c8bc35dae092e02e183b/"
+    },
+    {
+     "label": "Roku Channel — The Lucy Show S5:E11",
+     "url": "https://app.roku.com/details/b5acfbee1cff53f69eaa344ab9e4ee6c/the-lucy-show-s5-e11-lucy-and-pat-collins"
+    },
+    {
+     "label": "Papermoon Loves Lucy — episode notes (Lucy and Mooney hypnotized)",
+     "url": "https://papermoonloveslucy.com/2017/06/22/lucy-and-pat-collins/"
+    },
+    {
+     "label": "Wikipedia — The Lucy Show (premise: widow Lucy Carmichael)",
+     "url": "https://en.wikipedia.org/wiki/The_Lucy_Show"
+    }
+   ],
+   "confidence_flag": "High · streaming synopsis, episode-notes blog and Wikipedia premise agree",
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT)",
+   "adult": "yes",
+   "note": "United States. Adult woman."
+  },
+  {
+   "title": "Murder, She Wrote",
+   "year": "1984",
+   "match_title": "Murder, She Wrote",
+   "match_year": "1984",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: series lead Jessica Fletcher is a widow (Mental Block: “a widowed and retired English teacher”). In “Death Casts a Spell” Dr. Yambert hypnotizes Jessica (IMDb: he “proves hypnosis works even on her”; TV Tropes: he makes her act drunk).",
+   "pregnant_end": "not stated",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "IMDb — “Death Casts a Spell” plot",
+     "url": "https://www.imdb.com/title/tt0653494/plotsummary/"
+    },
+    {
+     "label": "Mental Block — Murder, She Wrote (Jessica widowed)",
+     "url": "https://mentalblock.miraheze.org/wiki/Murder,_She_Wrote"
+    },
+    {
+     "label": "Apple TV — Death Casts a Spell",
+     "url": "https://tv.apple.com/us/episode/death-casts-a-spell/umc.cmc.574vt1yjqxv3xjeelz73ekf2v?showId=umc.cmc.6fst6udjg27pzomvs0zjsyvxy"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Not stated in the cited sources."
+  },
+  {
+   "title": "The 5,000 Fingers of Dr. T",
+   "year": "1953",
+   "match_title": "The 5,000 Fingers of Dr. T",
+   "match_year": "1953",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Bart lives with his widowed mother Heloise (Mental Block; Common Sense Media “widowed single mom”), whom Dr. Terwilliker hypnotizes into becoming his assistant and bride-to-be in Bart’s dream.",
+   "pregnant_end": "no",
+   "kids_status": "yes",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Mental Block — The 5,000 Fingers of Dr. T.",
+     "url": "https://mentalblock.miraheze.org/wiki/The_5%2C000_Fingers_of_Dr._T."
+    },
+    {
+     "label": "Common Sense Media — review (widowed single mom)",
+     "url": "https://www.commonsensemedia.org/movie-reviews/the-5000-fingers-of-dr-t"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — her son Bart."
+  },
+  {
+   "title": "Le Système Ribadier",
+   "year": "1975",
+   "match_title": "Le Système Ribadier",
+   "match_year": "1975",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "No children mentioned in the play plot."
+  },
+  {
+   "title": "Il sistema Ribadier",
+   "year": "1974",
+   "match_title": "Il sistema Ribadier",
+   "match_year": "1974",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "No children mentioned in the play plot."
+  },
+  {
+   "title": "Le Système Ribadier — Au théâtre chez soi",
+   "year": "2020",
+   "match_title": "Le Système Ribadier — Au théâtre chez soi",
+   "match_year": "2020",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "No children mentioned in the play plot."
+  },
+  {
+   "title": "Le Système Ribadier",
+   "year": "2008",
+   "match_title": "Le Système Ribadier",
+   "match_year": "2008",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: in Feydeau and Hennequin’s play Angèle is the widow of Robineau (“veuve de sieur Robineau”) and Ribadier’s second wife; he hypnotizes her to sleep whenever he goes off to an affair.",
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Wikipédia (fr) — Le Système Ribadier (résumé: Angèle, veuve de Robineau)",
+     "url": "https://fr.wikipedia.org/wiki/Le_Syst%C3%A8me_Ribadier"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "No children mentioned in the play plot."
+  },
+  {
+   "title": "Mahkum / محکوم",
+   "year": "2025",
+   "match_title": "Mahkum / محکوم",
+   "match_year": "2025",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Nasrin Armand is a widow and prosecutor with a son; her son’s therapist Khosrow insists on hypnotizing her in episode 1.",
+   "pregnant_end": "not stated",
+   "kids_status": "yes",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Filimo — محکوم (streaming)",
+     "url": "https://www.filimo.com/m/161602/%D9%85%D8%AD%DA%A9%D9%88%D9%85"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — son Mahyar."
+  },
+  {
+   "title": "Jarann",
+   "year": "2025",
+   "match_title": "Jarann",
+   "match_year": "2025",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Radha returns to her ancestral home as a widowed adult with her daughter and again falls under the black-magic “jarann” spell.",
+   "pregnant_end": "not stated",
+   "kids_status": "yes",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Wikipedia — Jarann",
+     "url": "https://en.wikipedia.org/wiki/Jarann"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — a daughter."
+  },
+  {
+   "title": "Babylon 5",
+   "year": "1994",
+   "match_title": "Babylon 5",
+   "match_year": "1994",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: in “Soul Mates” Talia Winters’ ex-husband Matt Stoner, now an empath, uses his power to make her fall for him and agree to leave with him.",
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Babylon 5 wiki — Soul Mates",
+     "url": "https://babylon5.fandom.com/wiki/Soul_Mates"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title"
+  },
+  {
+   "title": "Advokatessy",
+   "year": "2010",
+   "match_title": "Advokatessy",
+   "match_year": "2010",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: in “Psychoanalysis Errors” (S1E5) Vera Suvorova is accused of trying to kill her ex-husband; the psychoanalyst Vetrov had hypnotized her to stage the attempt (Mental Block).",
+   "pregnant_end": "not stated",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Mental Block — Advokatessy (Psychoanalysis Errors)",
+     "url": "https://mentalblock.miraheze.org/wiki/Advokatessy"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title"
+  },
+  {
+   "title": "Vamp",
+   "year": "1991–92",
+   "match_title": "Vamp",
+   "match_year": "1991–92",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: historian Carmem Maura is a widow with six children who marries widower Captain Jonas; vampire Count Vladymir uses his powers on her (Mental Block).",
+   "pregnant_end": "not stated",
+   "kids_status": "yes",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Mental Block — Vamp (soap opera)",
+     "url": "https://mentalblock.miraheze.org/wiki/Vamp_(Soap_Opera)"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — six children from her first marriage."
+  },
+  {
+   "title": "Barnaby Jones",
+   "year": "1973–1980",
+   "match_title": "Barnaby Jones",
+   "match_year": "1973–1980",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Betty Jones is the widowed daughter-in-law (her husband Hal was murdered). In “Memory of a Nightmare” (S7E10) Betty goes under hypnosis to recall the crash that killed her friend.",
+   "pregnant_end": "not stated",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Mental Block — Barnaby Jones (Memory of a Nightmare)",
+     "url": "https://mentalblock.miraheze.org/wiki/Barnaby_Jones"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "episodes": [
+    {
+     "episode": "S7E10 “Memory of a Nightmare”",
+     "gist": "Widowed Betty Jones is hypnotized to recover a lost memory"
+    }
+   ]
+  },
+  {
+   "title": "Scarecrow and Mrs. King",
+   "year": "1983–1987",
+   "match_title": "Scarecrow and Mrs. King",
+   "match_year": "1983–1987",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Amanda King is a divorced housewife with two sons (Wikipedia). In “Playing Possum” she undergoes hypnosis to recall a conversation.",
+   "pregnant_end": "not stated",
+   "kids_status": "yes",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "Wikipedia — Scarecrow and Mrs. King (divorced housewife Amanda King)",
+     "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced",
+    "loose fit"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — sons Philip and Jamie."
+  },
+  {
+   "title": "Scarecrow and Mrs. King — \"Playing Possum\"",
+   "year": "1983",
+   "match_title": "Scarecrow and Mrs. King — \"Playing Possum\"",
+   "match_year": "1983",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: Amanda King, a divorced housewife with two sons (Wikipedia), undergoes hypnosis to recall an important conversation.",
+   "pregnant_end": "no",
+   "kids_status": "yes",
+   "kids_together": "no",
+   "sources": [
+    {
+     "label": "Wikipedia — Scarecrow and Mrs. King",
+     "url": "https://en.wikipedia.org/wiki/Scarecrow_and_Mrs._King"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced",
+    "loose fit"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — sons Philip and Jamie."
+  },
+  {
+   "title": "Black Magic",
+   "year": "1975",
+   "match_title": "Black Magic",
+   "match_year": "1975",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged: a playboy has the sorcerer cast a love spell on a wealthy widow (Luo Yin); it lasts a single night (hkcinema review). She then uses the sorcerer herself.",
+   "pregnant_end": "not stated",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "hkcinema.ru — Black Magic (降头, 1975) review",
+     "url": "https://en.hkcinema.ru/filmarticle/1053"
+    },
+    {
+     "label": "Wikipedia — Black Magic (1975 film)",
+     "url": "https://en.wikipedia.org/wiki/Black_Magic_(1975_film)"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title"
+  },
+  {
+   "title": "Divorce American Style",
+   "year": "1967",
+   "match_title": "Divorce American Style",
+   "match_year": "1967",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged (loose fit): on the eve of her divorce becoming final, Barbara Harmon is hypnotized by nightclub hypnotist Pat Collins and told to kiss her true love; she kisses Richard and the divorce is called off. She is divorcing, not yet divorced.",
+   "pregnant_end": "not stated",
+   "kids_status": "yes",
+   "kids_together": "yes",
+   "sources": [
+    {
+     "label": "AFI Catalog — Divorce American Style",
+     "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/21515"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "divorced",
+    "loose fit",
+    "divorcing"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — two sons with Richard (AFI)."
+  },
+  {
+   "title": "El maleficio",
+   "year": "1983–84",
+   "match_title": "El maleficio",
+   "match_year": "1983–84",
+   "categories": [
+    "widow-divorcee"
+   ],
+   "fit_note": "Existing card tagged (loose fit): widowed mother Beatriz marries sorcerer Enrique de Martino, who has her “bajo su influjo”; sources do not prove direct hypnosis.",
+   "pregnant_end": "not stated",
+   "kids_status": "yes",
+   "kids_together": "not stated",
+   "sources": [
+    {
+     "label": "ViX — El maleficio",
+     "url": "https://vix.com/es-es/detail/video-4449575"
+    }
+   ],
+   "tags": [
+    "widow-divorced-dec06",
+    "widow",
+    "loose fit"
+   ],
+   "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
+   "kids_note": "Yes — Vicky and Juanito."
+  }
+ ],
+ "dropped": []
+}
