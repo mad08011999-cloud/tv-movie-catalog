@@ -22954,6 +22954,13 @@
      "subtitle": "",
      "year": "1997",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:1",
+     "title": "101 Dalmatians",
+     "subtitle": "",
+     "year": "1997",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -23163,6 +23170,13 @@
      "subtitle": "",
      "year": "2012",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:2",
+     "title": "666 Park Avenue",
+     "subtitle": "",
+     "year": "2012",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -23324,6 +23338,13 @@
      "subtitle": "",
      "year": "1966–1967",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:3",
+     "title": "Adam Adamant Lives!",
+     "subtitle": "",
+     "year": "1966–1967",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -23875,6 +23896,13 @@
      "subtitle": "",
      "year": "1994",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:4",
+     "title": "The Alienist",
+     "subtitle": "",
+     "year": "1994",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -24197,6 +24225,13 @@
      "subtitle": "",
      "year": "2025",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:5",
+     "title": "Ambrogio: The First Vampire",
+     "subtitle": "",
+     "year": "2025",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -25298,6 +25333,13 @@
      "subtitle": "",
      "year": "1997",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:6",
+     "title": "Batman & Robin",
+     "subtitle": "",
+     "year": "1997",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -25567,6 +25609,13 @@
      "subtitle": "",
      "year": "1930",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:7",
+     "title": "Betty Boop",
+     "subtitle": "",
+     "year": "1930",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -26138,6 +26187,13 @@
      "subtitle": "",
      "year": "None",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:8",
+     "title": "Blood Scarab",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -26501,6 +26557,13 @@
      "subtitle": "",
      "year": "2004",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:9",
+     "title": "Brandy and Mr. Whiskers",
+     "subtitle": "",
+     "year": "2004",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -27712,6 +27775,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:10",
+     "title": "Combo Niños",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -28169,6 +28239,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:11",
+     "title": "Curados de espanto",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -28310,6 +28387,13 @@
      "subtitle": "",
      "year": "1995",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:12",
+     "title": "Cyborg Cop III",
+     "subtitle": "",
+     "year": "1995",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -28377,6 +28461,13 @@
      "subtitle": "",
      "year": "2011–2013",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:13",
+     "title": "Dan Vs.",
+     "subtitle": "",
+     "year": "2011–2013",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -28766,6 +28857,13 @@
      "subtitle": "",
      "year": "2003",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:14",
+     "title": "Dasha Vasileva",
+     "subtitle": "",
+     "year": "2003",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -30636,6 +30734,13 @@
      "subtitle": "",
      "year": "1984",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:15",
+     "title": "Drunken Fist",
+     "subtitle": "",
+     "year": "1984",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -30656,6 +30761,13 @@
      "subtitle": "",
      "year": "1999",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:16",
+     "title": "Dual Parallel",
+     "subtitle": "",
+     "year": "1999",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -30676,6 +30788,13 @@
      "subtitle": "",
      "year": "1994–1999",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:17",
+     "title": "Due South",
+     "subtitle": "",
+     "year": "1994–1999",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -32528,6 +32647,13 @@
      "subtitle": "",
      "year": "2010",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:18",
+     "title": "G. I. Joe: Renegades",
+     "subtitle": "",
+     "year": "2010",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -32695,6 +32821,13 @@
      "subtitle": "",
      "year": "2005",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:19",
+     "title": "Garo",
+     "subtitle": "",
+     "year": "2005",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -32873,6 +33006,13 @@
     },
     {
      "rid": "muse-share-nov30:512",
+     "title": "George of the Jungle 2",
+     "subtitle": "",
+     "year": "2003",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:20",
      "title": "George of the Jungle 2",
      "subtitle": "",
      "year": "2003",
@@ -33582,6 +33722,13 @@
      "subtitle": "",
      "year": "1982–1983",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:21",
+     "title": "Gyakuten! Ippatsuman",
+     "subtitle": "",
+     "year": "1982–1983",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -34605,6 +34752,13 @@
      "subtitle": "",
      "year": "1977",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:22",
+     "title": "Hunter",
+     "subtitle": "",
+     "year": "1977",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -34652,6 +34806,13 @@
      "subtitle": "",
      "year": "2018",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:23",
+     "title": "Hypnotic Induction",
+     "subtitle": "",
+     "year": "2018",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -34695,6 +34856,13 @@
     },
     {
      "rid": "bed-hypnosis-nov26:3",
+     "title": "I Love My President Though He’s A Psycho",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:24",
      "title": "I Love My President Though He’s A Psycho",
      "subtitle": "",
      "year": "",
@@ -36707,6 +36875,13 @@
      "subtitle": "",
      "year": "2018",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:25",
+     "title": "Krypton",
+     "subtitle": "",
+     "year": "2018",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -36902,6 +37077,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:26",
+     "title": "La CQ",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -37197,6 +37379,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:27",
+     "title": "Lamput",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -37780,6 +37969,13 @@
     },
     {
      "rid": "wife-hypnosis-oct15:56",
+     "title": "Los Ladrones van a la Oficina",
+     "subtitle": "",
+     "year": "1993",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:28",
      "title": "Los Ladrones van a la Oficina",
      "subtitle": "",
      "year": "1993",
@@ -38701,6 +38897,13 @@
      "subtitle": "",
      "year": "1994–1995",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:29",
+     "title": "M.A.N.T.I.S.",
+     "subtitle": "",
+     "year": "1994–1995",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -39091,6 +39294,13 @@
      "subtitle": "",
      "year": "1978",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:30",
+     "title": "Message from Space: Galactic Wars",
+     "subtitle": "",
+     "year": "1978",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -39151,6 +39361,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:31",
+     "title": "Mighty Magiswords",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -39248,6 +39465,13 @@
     },
     {
      "rid": "hypnosis-imdb-list-full-oct25:347",
+     "title": "Mindstorm",
+     "subtitle": "",
+     "year": "2001",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:32",
      "title": "Mindstorm",
      "subtitle": "",
      "year": "2001",
@@ -39708,6 +39932,13 @@
      "subtitle": "",
      "year": "2014",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:33",
+     "title": "Mr. Peabody & Sherman",
+     "subtitle": "",
+     "year": "2014",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -40972,6 +41203,13 @@
      "subtitle": "",
      "year": "2019",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:34",
+     "title": "Oba Nisa",
+     "subtitle": "",
+     "year": "2019",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -41348,6 +41586,13 @@
      "subtitle": "",
      "year": "1995",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:35",
+     "title": "The Outer Limits",
+     "subtitle": "",
+     "year": "1995",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -41692,6 +41937,13 @@
      "subtitle": "",
      "year": "2017",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:36",
+     "title": "Paula Peril And The Hidden City",
+     "subtitle": "",
+     "year": "2017",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -41895,6 +42147,13 @@
      "subtitle": "",
      "year": "1993",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:37",
+     "title": "Pinky and the Brain",
+     "subtitle": "",
+     "year": "1993",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -41976,6 +42235,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:38",
+     "title": "Pixcodelics",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -42057,6 +42323,13 @@
      "subtitle": "",
      "year": "1963",
      "matched_by": "same title+year"
+    },
+    {
+     "rid": "plotfill-dec08:39",
+     "title": "Please, Don't Touch Me",
+     "subtitle": "",
+     "year": "1963",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -42171,6 +42444,13 @@
      "subtitle": "",
      "year": "2017",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:40",
+     "title": "Porters",
+     "subtitle": "",
+     "year": "2017",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -43890,6 +44170,13 @@
      "subtitle": "",
      "year": "1983–1987",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:41",
+     "title": "Scarecrow and Mrs. King",
+     "subtitle": "",
+     "year": "1983–1987",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -45032,6 +45319,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:42",
+     "title": "Skimo",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -48290,6 +48584,13 @@
      "subtitle": "",
      "year": "1998–2002",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:43",
+     "title": "V.I.P.",
+     "subtitle": "",
+     "year": "1998–2002",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -48444,6 +48745,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:44",
+     "title": "Walter Melon",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -51579,6 +51887,26 @@
    ]
   },
   {
+   "kept_id": 2311,
+   "kept": "Aida (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:33",
+     "title": "Aida",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:45",
+     "title": "Aida",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
    "kept_id": 2314,
    "kept": "Alien Presence (2009)",
    "scope": "cross-source",
@@ -51612,6 +51940,26 @@
     {
      "rid": "hypnosis-imdb-list-full-oct25:390",
      "title": "Austin & Ally",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2322,
+   "kept": "Carrossel (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:147",
+     "title": "Carrossel",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:46",
+     "title": "Carrossel",
      "subtitle": "",
      "year": "",
      "matched_by": "match_title"
@@ -51685,6 +52033,26 @@
     {
      "rid": "hypnosis-bestsimilar-nov5:4",
      "title": "Chaotic Ana",
+     "subtitle": "",
+     "year": "2007",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2333,
+   "kept": "Con la muerte en los tacones (2007)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:197",
+     "title": "Con la muerte en los tacones",
+     "subtitle": "",
+     "year": "2007"
+    },
+    {
+     "rid": "plotfill-dec08:47",
+     "title": "Con la muerte en los tacones",
      "subtitle": "",
      "year": "2007",
      "matched_by": "match_title"
@@ -51766,6 +52134,26 @@
    ]
   },
   {
+   "kept_id": 2339,
+   "kept": "Dennou Boukenki Webdiver (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:250",
+     "title": "Dennou Boukenki Webdiver",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:48",
+     "title": "Dennou Boukenki Webdiver",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
    "kept_id": 2341,
    "kept": "Detective Anna (2016–2017)",
    "scope": "cross-source",
@@ -51801,6 +52189,26 @@
      "title": "DC's Legends of Tomorrow",
      "subtitle": "",
      "year": "2016–2022",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2347,
+   "kept": "Doctor Satan Versus Black Magic (1968)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:282",
+     "title": "Doctor Satan Versus Black Magic",
+     "subtitle": "",
+     "year": "1968"
+    },
+    {
+     "rid": "plotfill-dec08:49",
+     "title": "Doctor Satan Versus Black Magic",
+     "subtitle": "",
+     "year": "1968",
      "matched_by": "match_title"
     }
    ]
@@ -51873,6 +52281,26 @@
    ]
   },
   {
+   "kept_id": 2361,
+   "kept": "Futari wa Pretty Cure (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:374",
+     "title": "Futari wa Pretty Cure",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:50",
+     "title": "Futari wa Pretty Cure",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
    "kept_id": 2362,
    "kept": "Gawayn (no year)",
    "scope": "cross-source",
@@ -51913,6 +52341,26 @@
    ]
   },
   {
+   "kept_id": 2367,
+   "kept": "Hermosilla y Quintanilla (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:422",
+     "title": "Hermosilla y Quintanilla",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:51",
+     "title": "Hermosilla y Quintanilla",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
    "kept_id": 2369,
    "kept": "I Married A Monster (no year)",
    "scope": "cross-source",
@@ -51926,6 +52374,66 @@
     {
      "rid": "hypnosis-imdb-list-full-oct25:467",
      "title": "I Married A Monster",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2374,
+   "kept": "La Pelu (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:507",
+     "title": "La Pelu",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:52",
+     "title": "La Pelu",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2375,
+   "kept": "La Traicion (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:532",
+     "title": "La Traicion",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:53",
+     "title": "La Traicion",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2377,
+   "kept": "Los Fabu (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:538",
+     "title": "Los Fabu",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:54",
+     "title": "Los Fabu",
      "subtitle": "",
      "year": "",
      "matched_by": "match_title"
@@ -51989,6 +52497,53 @@
      "subtitle": "",
      "year": "1967",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:55",
+     "title": "Mars Needs Women",
+     "subtitle": "",
+     "year": "1967",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2386,
+   "kept": "Magnum, PI (1980–1988)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:572",
+     "title": "Magnum, PI",
+     "subtitle": "",
+     "year": "1980–1988"
+    },
+    {
+     "rid": "plotfill-dec08:56",
+     "title": "Magnum, PI",
+     "subtitle": "",
+     "year": "1980–1988",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2393,
+   "kept": "Phantom Quest Corp. (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:658",
+     "title": "Phantom Quest Corp.",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:57",
+     "title": "Phantom Quest Corp.",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -52036,6 +52591,13 @@
      "subtitle": "",
      "year": "",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:58",
+     "title": "Prova de Amor",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -52075,6 +52637,33 @@
      "title": "Psych-Hunter",
      "subtitle": "",
      "year": "2020",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:59",
+     "title": "Psych-Hunter",
+     "subtitle": "",
+     "year": "2020",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2407,
+   "kept": "Romeo! (2003–2006)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:730",
+     "title": "Romeo!",
+     "subtitle": "",
+     "year": "2003–2006"
+    },
+    {
+     "rid": "plotfill-dec08:60",
+     "title": "Romeo!",
+     "subtitle": "",
+     "year": "2003–2006",
      "matched_by": "match_title"
     }
    ]
@@ -52160,6 +52749,26 @@
    ]
   },
   {
+   "kept_id": 2419,
+   "kept": "Susana y Mariano (no year)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "worldwide-hypnosis:817",
+     "title": "Susana y Mariano",
+     "subtitle": "",
+     "year": ""
+    },
+    {
+     "rid": "plotfill-dec08:61",
+     "title": "Susana y Mariano",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
    "kept_id": 2420,
    "kept": "Super Models (1999)",
    "scope": "cross-source",
@@ -52176,6 +52785,13 @@
      "subtitle": "“Smoke and Mirrors” (ep. 22) · “Mind of Models” (ep. 24)",
      "year": "1997–99",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:62",
+     "title": "Super Models",
+     "subtitle": "",
+     "year": "1999",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -61045,11 +61661,12 @@
   "muse-share-nov30-research": 32,
   "deep-dec01": 10,
   "deep-dec06": 7,
-  "muse-import-dec06": 89
+  "muse-import-dec06": 89,
+  "plotfill-dec08": 62
  },
  "entry_count_after_dedupe": 3908,
  "within_source_groups": 4,
- "cross_source_groups": 2089,
+ "cross_source_groups": 2103,
  "index_only_records": 2,
  "local_only_records": 1791,
  "deleted_count": 365

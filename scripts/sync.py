@@ -294,6 +294,7 @@ SOURCES = [
     {"id": "deep-dec06", "label": "Deep search across every main-catalog category, grouped by theme (6 Dec 2026), all video media including YouTube, vertical and AI-generated works",
      "local": "sources/deep-dec06.json", "required": False},    {"id": "muse-import-dec06", "label": "Muse.ai ig6qlxqxoxvcxla share import (6 Dec 2026): titles on the live share not yet in the catalog",
      "local": "sources/muse-import-dec06.json", "required": True},
+    {"id": "plotfill-dec08", "label": "Plot-line fill for cards with missing or placeholder plots (8 Dec 2026)", "local": "sources/plotfill-dec08.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

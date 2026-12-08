@@ -16268,6 +16268,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "plotfill-dec08",
+   "label": "Plot-line fill for cards with missing or placeholder plots (8 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/plotfill-dec08.json",
+   "description": "Fills the plot line of existing main-catalog cards whose summary was empty, a placeholder ('To Add', 'Is a ... TV show', generic Mental Block listing text) or a truncated title. Each plot line is written only from the card's own cited sources (mainly the Mental Block wiki episode/scene log) and says who is hypnotized or controlled, by whom, how, and why the card fits its categories. No categories, cards or Deleted-list entries are changed.",
+   "dropped": [],
+   "check": {
+    "raw_count": 62,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -16412,9 +16425,10 @@ window.CATALOG = {
   "muse-share-nov30-research": 32,
   "deep-dec01": 10,
   "deep-dec06": 7,
-  "muse-import-dec06": 89
+  "muse-import-dec06": 89,
+  "plotfill-dec08": 62
  },
- "raw_total": 8819,
+ "raw_total": 8881,
  "entry_count": 3908,
  "categories": [
   {
@@ -211229,7 +211243,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "101 Dalmatians is a 1997 animated series created by Disney.",
+   "summary": "Season 2, ep. 47 “DeVil-Age Elder”: the Dearlys wander into a cursed village that reappears every hundred years; a witch's spell hypnotizes everyone inside into blissful zombies until Spot breaks the spell. Listed for the spell-induced trance on the adult women (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -211252,11 +211266,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:863",
-    "worldwide-hypnosis:6"
+    "worldwide-hypnosis:6",
+    "plotfill-dec08:1"
    ],
    "index_only": false,
    "local_only": false,
@@ -211326,6 +211342,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:1",
+     "source": "plotfill-dec08",
+     "label": "101 Dalmatians (1997)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "101 Dalmatians",
+     "subtitle": "",
+     "year": "1997",
+     "meta": "",
+     "summary": "Season 2, ep. 47 “DeVil-Age Elder”: the Dearlys wander into a cursed village that reappears every hundred years; a witch's spell hypnotizes everyone inside into blissful zombies until Spot breaks the spell. Listed for the spell-induced trance on the adult women (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/101_Dalmatians_%281997_animated_series%29"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -211377,6 +211419,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:1": {
+     "title": "101 Dalmatians",
+     "year": "1997",
+     "match_title": "101 Dalmatians",
+     "match_year": "1997",
+     "format": "tv",
+     "categories": [],
+     "summary": "Season 2, ep. 47 “DeVil-Age Elder”: the Dearlys wander into a cursed village that reappears every hundred years; a witch's spell hypnotizes everyone inside into blissful zombies until Spot breaks the spell. Listed for the spell-induced trance on the adult women (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/101_Dalmatians_%281997_animated_series%29"
+      }
+     ],
+     "plotfill_card_id": 854
     }
    }
   },
@@ -212874,7 +212935,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "666 Park Avenue is an American supernatural drama television series.",
+   "summary": "Ep. 9 “Hypnos”: the mysterious Maris Elder (Whoopi Goldberg) hypnotizes Jane Van Veen, who falls into a trance that links her past to The Drake building and to what happened to Sasha Doran. Listed for the woman put under hypnosis by another person (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -212905,12 +212966,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:872",
     "worldwide-hypnosis:19",
-    "hypnosis-imdb-list-full-oct25:345"
+    "hypnosis-imdb-list-full-oct25:345",
+    "plotfill-dec08:2"
    ],
    "index_only": false,
    "local_only": false,
@@ -213009,6 +213072,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:2",
+     "source": "plotfill-dec08",
+     "label": "666 Park Avenue (2012)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "666 Park Avenue",
+     "subtitle": "",
+     "year": "2012",
+     "meta": "",
+     "summary": "Ep. 9 “Hypnos”: the mysterious Maris Elder (Whoopi Goldberg) hypnotizes Jane Van Veen, who falls into a trance that links her past to The Drake building and to what happened to Sasha Doran. Listed for the woman put under hypnosis by another person (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/666_Park_Avenue"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -213078,6 +213167,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "plotfill-dec08:2": {
+     "title": "666 Park Avenue",
+     "year": "2012",
+     "match_title": "666 Park Avenue",
+     "match_year": "2012",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 9 “Hypnos”: the mysterious Maris Elder (Whoopi Goldberg) hypnotizes Jane Van Veen, who falls into a trance that links her past to The Drake building and to what happened to Sasha Doran. Listed for the woman put under hypnosis by another person (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/666_Park_Avenue"
+      }
+     ],
+     "plotfill_card_id": 863
     }
    }
   },
@@ -214278,7 +214386,7 @@ window.CATALOG = {
    "meta": "TV series · United Kingdom · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Adam Adamant Lives!",
+   "summary": "S1E9 “Sing a Song of Murder”: a sound engineer hides a special frequency in a pop record to hypnotize Georgina Jones and her friends into robbing a bank. S1E13 “The League of Uncharitable Ladies”: a women's charity club uses hypnosis to program its members as assassins. Listed for women hypnotized by others (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -214301,11 +214409,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:881",
-    "worldwide-hypnosis:21"
+    "worldwide-hypnosis:21",
+    "plotfill-dec08:3"
    ],
    "index_only": false,
    "local_only": false,
@@ -214375,6 +214485,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:3",
+     "source": "plotfill-dec08",
+     "label": "Adam Adamant Lives! (1966–1967)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Adam Adamant Lives!",
+     "subtitle": "",
+     "year": "1966–1967",
+     "meta": "",
+     "summary": "S1E9 “Sing a Song of Murder”: a sound engineer hides a special frequency in a pop record to hypnotize Georgina Jones and her friends into robbing a bank. S1E13 “The League of Uncharitable Ladies”: a women's charity club uses hypnosis to program its members as assassins. Listed for women hypnotized by others (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Adam_Adamant_Lives%21"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -214426,6 +214562,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:3": {
+     "title": "Adam Adamant Lives!",
+     "year": "1966–1967",
+     "match_title": "Adam Adamant Lives!",
+     "match_year": "1966–1967",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E9 “Sing a Song of Murder”: a sound engineer hides a special frequency in a pop record to hypnotize Georgina Jones and her friends into robbing a bank. S1E13 “The League of Uncharitable Ladies”: a women's charity club uses hypnosis to program its members as assassins. Listed for women hypnotized by others (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Adam_Adamant_Lives%21"
+      }
+     ],
+     "plotfill_card_id": 871
     }
    }
   },
@@ -218902,7 +219057,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "The first season is set in 1896, when a series of gruesome murders of boy prostitutes has gripped New York City. Newly appointed police commissioner Teddy Roosevelt calls upon Dr.",
+   "summary": "Season 2 (“Angel of Darkness”) ep. 3 “Labyrinth”: investigator Sara Howard tries hypnosis on herself before letting Linares use it, as the team probes deaths linked to the Lying-In Hospital. Listed under the medical/therapy-hypnosis category for this hypnosis session (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -218925,11 +219080,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:904",
-    "worldwide-hypnosis:876"
+    "worldwide-hypnosis:876",
+    "plotfill-dec08:4"
    ],
    "index_only": false,
    "local_only": false,
@@ -218999,6 +219156,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:4",
+     "source": "plotfill-dec08",
+     "label": "The Alienist (1994)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "The Alienist",
+     "subtitle": "",
+     "year": "1994",
+     "meta": "",
+     "summary": "Season 2 (“Angel of Darkness”) ep. 3 “Labyrinth”: investigator Sara Howard tries hypnosis on herself before letting Linares use it, as the team probes deaths linked to the Lying-In Hospital. Listed under the medical/therapy-hypnosis category for this hypnosis session (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/The_Alienist"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -219050,6 +219233,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:4": {
+     "title": "The Alienist",
+     "year": "1994",
+     "match_title": "The Alienist",
+     "match_year": "1994",
+     "format": "tv",
+     "categories": [],
+     "summary": "Season 2 (“Angel of Darkness”) ep. 3 “Labyrinth”: investigator Sara Howard tries hypnosis on herself before letting Linares use it, as the team probes deaths linked to the Lying-In Hospital. Listed under the medical/therapy-hypnosis category for this hypnosis session (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/The_Alienist"
+      }
+     ],
+     "plotfill_card_id": 894
     }
    }
   },
@@ -221595,7 +221797,7 @@ window.CATALOG = {
    "meta": "Film · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add Scene notes: The vampire forces her to look into his eyes. / The girl is hypnotized. / Under mind control, the girl accepts.",
+   "summary": "A vampire tries to seduce a young woman who is not impressed; he forces her to look into his eyes, she falls into a trance and, under his control, takes his hand. She is later found dying in the street, still entranced. Listed for vampire-gaze hypnosis of a woman (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -221615,11 +221817,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:918",
-    "worldwide-hypnosis:52"
+    "worldwide-hypnosis:52",
+    "plotfill-dec08:5"
    ],
    "index_only": false,
    "local_only": false,
@@ -221683,6 +221887,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:5",
+     "source": "plotfill-dec08",
+     "label": "Ambrogio: The First Vampire (2025)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Ambrogio: The First Vampire",
+     "subtitle": "",
+     "year": "2025",
+     "meta": "",
+     "summary": "A vampire tries to seduce a young woman who is not impressed; he forces her to look into his eyes, she falls into a trance and, under his control, takes his hand. She is later found dying in the street, still entranced. Listed for vampire-gaze hypnosis of a woman (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Ambrogio%3A_The_First_Vampire"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -221728,6 +221958,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:5": {
+     "title": "Ambrogio: The First Vampire",
+     "year": "2025",
+     "match_title": "Ambrogio: The First Vampire",
+     "match_year": "2025",
+     "format": "movie",
+     "categories": [],
+     "summary": "A vampire tries to seduce a young woman who is not impressed; he forces her to look into his eyes, she falls into a trance and, under his control, takes his hand. She is later found dying in the street, still entranced. Listed for vampire-gaze hypnosis of a woman (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Ambrogio%3A_The_First_Vampire"
+      }
+     ],
+     "plotfill_card_id": 907
     }
    },
    "watch_links": [
@@ -230915,7 +231164,7 @@ window.CATALOG = {
    "meta": "Film · United States · English",
    "mechanism": "Hypnosis",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add Scene notes: Poison Ivy wafts her hypnotic pheromone across the hall. / Batman and Robin are hypnotized by her pheromones.",
+   "summary": "Poison Ivy (Uma Thurman) wafts her hypnotic pheromone dust across a hall, entrancing the crowd and Batman and Robin, and tries to make the Dynamic Duo fight over her. Listed for pheromone-based love/mind control in a crime story (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -230940,11 +231189,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:967",
-    "worldwide-hypnosis:99"
+    "worldwide-hypnosis:99",
+    "plotfill-dec08:6"
    ],
    "index_only": false,
    "local_only": false,
@@ -231018,6 +231269,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:6",
+     "source": "plotfill-dec08",
+     "label": "Batman & Robin (1997)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Batman & Robin",
+     "subtitle": "",
+     "year": "1997",
+     "meta": "",
+     "summary": "Poison Ivy (Uma Thurman) wafts her hypnotic pheromone dust across a hall, entrancing the crowd and Batman and Robin, and tries to make the Dynamic Duo fight over her. Listed for pheromone-based love/mind control in a crime story (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Batman_%26_Robin"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -231073,6 +231350,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:6": {
+     "title": "Batman & Robin",
+     "year": "1997",
+     "match_title": "Batman & Robin",
+     "match_year": "1997",
+     "format": "movie",
+     "categories": [],
+     "summary": "Poison Ivy (Uma Thurman) wafts her hypnotic pheromone dust across a hall, entrancing the crowd and Batman and Robin, and tries to make the Dynamic Duo fight over her. Listed for pheromone-based love/mind control in a crime story (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Batman_%26_Robin"
+      }
+     ],
+     "plotfill_card_id": 956
     }
    }
   },
@@ -233109,7 +233405,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Betty Boop is a Fleischer Cartoons character created in 1930.",
+   "summary": "“Out of the Inkwell” (1938): a janitor at the animation studio who is studying hypnosis accidentally releases Betty Boop from the fountain pen and tries his new hypnotic skills on her. Listed for a woman hypnotized by a man (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -233132,11 +233428,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:979",
-    "worldwide-hypnosis:104"
+    "worldwide-hypnosis:104",
+    "plotfill-dec08:7"
    ],
    "index_only": false,
    "local_only": false,
@@ -233206,6 +233504,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:7",
+     "source": "plotfill-dec08",
+     "label": "Betty Boop (1930)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Betty Boop",
+     "subtitle": "",
+     "year": "1930",
+     "meta": "",
+     "summary": "“Out of the Inkwell” (1938): a janitor at the animation studio who is studying hypnosis accidentally releases Betty Boop from the fountain pen and tries his new hypnotic skills on her. Listed for a woman hypnotized by a man (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Betty_Boop"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -233257,6 +233581,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:7": {
+     "title": "Betty Boop",
+     "year": "1930",
+     "match_title": "Betty Boop",
+     "match_year": "1930",
+     "format": "tv",
+     "categories": [],
+     "summary": "“Out of the Inkwell” (1938): a janitor at the animation studio who is studying hypnosis accidentally releases Betty Boop from the fountain pen and tries his new hypnotic skills on her. Listed for a woman hypnotized by a man (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Betty_Boop"
+      }
+     ],
+     "plotfill_card_id": 968
     }
    }
   },
@@ -238247,7 +238590,7 @@ window.CATALOG = {
    "meta": "Film · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Countess Elizabeth Bathory, a vampire, arrives in Los Angeles and hypnotizes Mina; needing the souls of three virgins to walk in daylight, she hypnotizes Mina and Mina's friends. Listed for vampire hypnosis of women (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -238279,12 +238622,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-bestsimilar-nov5"
+    "hypnosis-bestsimilar-nov5",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1004",
     "worldwide-hypnosis:122",
-    "hypnosis-bestsimilar-nov5:104"
+    "hypnosis-bestsimilar-nov5:104",
+    "plotfill-dec08:8"
    ],
    "index_only": false,
    "local_only": false,
@@ -238379,6 +238724,30 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:8",
+     "source": "plotfill-dec08",
+     "label": "Blood Scarab",
+     "identifiers": [],
+     "title": "Blood Scarab",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Countess Elizabeth Bathory, a vampire, arrives in Los Angeles and hypnotizes Mina; needing the souls of three virgins to walk in daylight, she hypnotizes Mina and Mina's friends. Listed for vampire hypnosis of women (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Blood_Scarab"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -238446,6 +238815,25 @@ window.CATALOG = {
       "bestsimilar-hypnosis-6496"
      ],
      "provenance": "BestSimilar tag 6496-hypnosis import, 5 Nov 2026 PT; source link only on existing catalog card"
+    },
+    "plotfill-dec08:8": {
+     "title": "Blood Scarab",
+     "year": "",
+     "match_title": "Blood Scarab",
+     "match_year": "",
+     "format": "movie",
+     "categories": [],
+     "summary": "Countess Elizabeth Bathory, a vampire, arrives in Los Angeles and hypnotizes Mina; needing the souls of three virgins to walk in daylight, she hypnotizes Mina and Mina's friends. Listed for vampire hypnosis of women (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Blood_Scarab"
+      }
+     ],
+     "plotfill_card_id": 993
     }
    }
   },
@@ -241450,7 +241838,7 @@ window.CATALOG = {
    "meta": "Animated series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "High · fan-wiki scene log + TV Tropes example",
-   "summary": "Brandy & Mr.",
+   "summary": "S2E6 “What Price Dignity?! (Cheap!)”: to make Brandy pose as his girlfriend, Gaspar offers her a dress and she becomes literally entranced by it. (In S2E20 Brandy herself hypnotizes Whiskers with a pinwheel.) Listed for the comic trance on Brandy (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -241474,11 +241862,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1019",
-    "worldwide-hypnosis:121"
+    "worldwide-hypnosis:121",
+    "plotfill-dec08:9"
    ],
    "index_only": false,
    "local_only": false,
@@ -241550,6 +241940,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:9",
+     "source": "plotfill-dec08",
+     "label": "Brandy and Mr. Whiskers (2004)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Brandy and Mr. Whiskers",
+     "subtitle": "",
+     "year": "2004",
+     "meta": "",
+     "summary": "S2E6 “What Price Dignity?! (Cheap!)”: to make Brandy pose as his girlfriend, Gaspar offers her a dress and she becomes literally entranced by it. (In S2E20 Brandy herself hypnotizes Whiskers with a pinwheel.) Listed for the comic trance on Brandy (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Brandy_and_Mr._Whiskers"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -241603,6 +242019,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:9": {
+     "title": "Brandy and Mr. Whiskers",
+     "year": "2004",
+     "match_title": "Brandy and Mr. Whiskers",
+     "match_year": "2004",
+     "format": "tv",
+     "categories": [],
+     "summary": "S2E6 “What Price Dignity?! (Cheap!)”: to make Brandy pose as his girlfriend, Gaspar offers her a dress and she becomes literally entranced by it. (In S2E20 Brandy herself hypnotizes Whiskers with a pinwheel.) Listed for the comic trance on Brandy (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Brandy_and_Mr._Whiskers"
+      }
+     ],
+     "plotfill_card_id": 1008
     }
    }
   },
@@ -252051,7 +252486,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Mexican animated series: in ep. 6 mariachis hypnotize the whole city (only Crystal is unaffected); in ep. 19 a vampire hypnotizes the city and turns people into their Halloween costumes; in ep. 24 a scientist hypnotizes a librarian and others into acting like animals. Listed for city-wide hypnosis that includes women (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -252072,11 +252507,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1070",
-    "worldwide-hypnosis:168"
+    "worldwide-hypnosis:168",
+    "plotfill-dec08:10"
    ],
    "index_only": false,
    "local_only": false,
@@ -252140,6 +252577,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:10",
+     "source": "plotfill-dec08",
+     "label": "Combo Niños",
+     "identifiers": [],
+     "title": "Combo Niños",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Mexican animated series: in ep. 6 mariachis hypnotize the whole city (only Crystal is unaffected); in ep. 19 a vampire hypnotizes the city and turns people into their Halloween costumes; in ep. 24 a scientist hypnotizes a librarian and others into acting like animals. Listed for city-wide hypnosis that includes women (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Combo_Ni%C3%B1os"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -252187,6 +252648,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:10": {
+     "title": "Combo Niños",
+     "year": "",
+     "match_title": "Combo Niños",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Mexican animated series: in ep. 6 mariachis hypnotize the whole city (only Crystal is unaffected); in ep. 19 a vampire hypnotizes the city and turns people into their Halloween costumes; in ep. 24 a scientist hypnotizes a librarian and others into acting like animals. Listed for city-wide hypnosis that includes women (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Combo_Ni%C3%B1os"
+      }
+     ],
+     "plotfill_card_id": 1059
     }
    }
   },
@@ -256092,7 +256572,7 @@ window.CATALOG = {
    "meta": "Film · country unverified · Spanish",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is a mexican comedy movie starred by Alfonso Zayas. Scene notes: Dracula cast his hypnotic stare in a woman in a nightclub. / the woman is hypnotized...",
+   "summary": "Archaeologist Magdalena Santos accidentally wakes a vampire (Dracula) sleeping in a Mayan pyramid; he visits a nightclub each night, hypnotizes women and bites them, and eventually hypnotizes and bites Magdalena herself. Listed for vampire hypnosis of women (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -256112,11 +256592,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1089",
-    "worldwide-hypnosis:203"
+    "worldwide-hypnosis:203",
+    "plotfill-dec08:11"
    ],
    "index_only": false,
    "local_only": false,
@@ -256178,6 +256660,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:11",
+     "source": "plotfill-dec08",
+     "label": "Curados de espanto",
+     "identifiers": [],
+     "title": "Curados de espanto",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Archaeologist Magdalena Santos accidentally wakes a vampire (Dracula) sleeping in a Mayan pyramid; he visits a nightclub each night, hypnotizes women and bites them, and eventually hypnotizes and bites Magdalena herself. Listed for vampire hypnosis of women (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Curados_de_espanto"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -256223,6 +256729,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:11": {
+     "title": "Curados de espanto",
+     "year": "",
+     "match_title": "Curados de espanto",
+     "match_year": "",
+     "format": "movie",
+     "categories": [],
+     "summary": "Archaeologist Magdalena Santos accidentally wakes a vampire (Dracula) sleeping in a Mayan pyramid; he visits a nightclub each night, hypnotizes women and bites them, and eventually hypnotizes and bites Magdalena herself. Listed for vampire hypnosis of women (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Curados_de_espanto"
+      }
+     ],
+     "plotfill_card_id": 1078
     }
    }
   },
@@ -257190,7 +257715,7 @@ window.CATALOG = {
    "meta": "Film · country unverified",
    "mechanism": "Trance",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add Scene notes: Her trance is deep. / Hypnotized, she disarms Adam.",
+   "summary": "Evelyn is placed under the control of a mind-control chip and programmed like a living robot to kill her friends; in a deep trance she disarms Adam until Max makes her remember who he is and she collapses. Listed for sci-fi chip control of a woman (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -257222,12 +257747,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1095",
     "worldwide-hypnosis:244",
-    "hypnosis-imdb-list-full-oct25:468"
+    "hypnosis-imdb-list-full-oct25:468",
+    "plotfill-dec08:12"
    ],
    "index_only": false,
    "local_only": false,
@@ -257328,6 +257855,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:12",
+     "source": "plotfill-dec08",
+     "label": "Cyborg Cop III (1995)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Cyborg Cop III",
+     "subtitle": "",
+     "year": "1995",
+     "meta": "",
+     "summary": "Evelyn is placed under the control of a mind-control chip and programmed like a living robot to kill her friends; in a deep trance she disarms Adam until Max makes her remember who he is and she collapses. Listed for sci-fi chip control of a woman (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Cyborg_Cop_III"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -257399,6 +257952,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "plotfill-dec08:12": {
+     "title": "Cyborg Cop III",
+     "year": "1995",
+     "match_title": "Cyborg Cop III",
+     "match_year": "1995",
+     "format": "movie",
+     "categories": [],
+     "summary": "Evelyn is placed under the control of a mind-control chip and programmed like a living robot to kill her friends; in a deep trance she disarms Adam until Max makes her remember who he is and she collapses. Listed for sci-fi chip control of a woman (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Cyborg_Cop_III"
+      }
+     ],
+     "plotfill_card_id": 1084
     }
    },
    "watch_links": [
@@ -257794,7 +258366,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Dan Vs.",
+   "summary": "S1E13 “Dan Vs. Technology”: Elise, Chris's super-spy wife, has a mind-control device placed on her head by billionaire Barry Ditmer's android assistant and is ordered to kill Dan and Chris; the device breaks when Dan throws an axe at it. Listed for a married woman under tech mind control (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -257818,11 +258390,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1098",
-    "worldwide-hypnosis:224"
+    "worldwide-hypnosis:224",
+    "plotfill-dec08:13"
    ],
    "index_only": false,
    "local_only": false,
@@ -257894,6 +258468,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:13",
+     "source": "plotfill-dec08",
+     "label": "Dan Vs. (2011–2013)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Dan Vs.",
+     "subtitle": "",
+     "year": "2011–2013",
+     "meta": "",
+     "summary": "S1E13 “Dan Vs. Technology”: Elise, Chris's super-spy wife, has a mind-control device placed on her head by billionaire Barry Ditmer's android assistant and is ordered to kill Dan and Chris; the device breaks when Dan throws an axe at it. Listed for a married woman under tech mind control (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dan_Vs."
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -257947,6 +258547,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:13": {
+     "title": "Dan Vs.",
+     "year": "2011–2013",
+     "match_title": "Dan Vs.",
+     "match_year": "2011–2013",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E13 “Dan Vs. Technology”: Elise, Chris's super-spy wife, has a mind-control device placed on her head by billionaire Barry Ditmer's android assistant and is ordered to kill Dan and Chris; the device breaks when Dan throws an axe at it. Listed for a married woman under tech mind control (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dan_Vs."
+      }
+     ],
+     "plotfill_card_id": 1087
     }
    },
    "watch_links": [
@@ -261097,7 +261716,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add Scene notes: The girl falls into a hypnotic sleep.",
+   "summary": "Russian crime series. Season 2, ep. 3: a hypnotist puts a female client into a hypnotic sleep and programs her mind, leaving her strangely receptive to his suggestions. Season 2, ep. 4: Dasha herself is hypnotized into a hypnotic sleep. Listed for women hypnotized by a hypnotist (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -261116,11 +261735,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1117",
-    "worldwide-hypnosis:245"
+    "worldwide-hypnosis:245",
+    "plotfill-dec08:14"
    ],
    "index_only": false,
    "local_only": false,
@@ -261182,6 +261803,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:14",
+     "source": "plotfill-dec08",
+     "label": "Dasha Vasileva (2003)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Dasha Vasileva",
+     "subtitle": "",
+     "year": "2003",
+     "meta": "",
+     "summary": "Russian crime series. Season 2, ep. 3: a hypnotist puts a female client into a hypnotic sleep and programs her mind, leaving her strangely receptive to his suggestions. Season 2, ep. 4: Dasha herself is hypnotized into a hypnotic sleep. Listed for women hypnotized by a hypnotist (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dasha_Vasileva"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -261225,6 +261872,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:14": {
+     "title": "Dasha Vasileva",
+     "year": "2003",
+     "match_title": "Dasha Vasileva",
+     "match_year": "2003",
+     "format": "tv",
+     "categories": [],
+     "summary": "Russian crime series. Season 2, ep. 3: a hypnotist puts a female client into a hypnotic sleep and programs her mind, leaving her strangely receptive to his suggestions. Season 2, ep. 4: Dasha herself is hypnotized into a hypnotic sleep. Listed for women hypnotized by a hypnotist (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dasha_Vasileva"
+      }
+     ],
+     "plotfill_card_id": 1106
     }
    }
   },
@@ -278277,7 +278943,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified",
    "mechanism": "Trance",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add Scene notes: She is hypnotized... / Wang Wuji tries to snap her out of the trance, bu he can't.",
+   "summary": "Ep. 19: the villain plays hypnotic music; Zui Wa tries to resist but falls to her knees in a trance, and Wang Wuji cannot snap her out of it. Listed for a woman hypnotized by music (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -278296,11 +278962,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1190",
-    "worldwide-hypnosis:322"
+    "worldwide-hypnosis:322",
+    "plotfill-dec08:15"
    ],
    "index_only": false,
    "local_only": false,
@@ -278362,6 +279030,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:15",
+     "source": "plotfill-dec08",
+     "label": "Drunken Fist (1984)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Drunken Fist",
+     "subtitle": "",
+     "year": "1984",
+     "meta": "",
+     "summary": "Ep. 19: the villain plays hypnotic music; Zui Wa tries to resist but falls to her knees in a trance, and Wang Wuji cannot snap her out of it. Listed for a woman hypnotized by music (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Drunken_Fist_%281984_tv_show%29"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -278405,6 +279099,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:15": {
+     "title": "Drunken Fist",
+     "year": "1984",
+     "match_title": "Drunken Fist",
+     "match_year": "1984",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 19: the villain plays hypnotic music; Zui Wa tries to resist but falls to her knees in a trance, and Wang Wuji cannot snap her out of it. Listed for a woman hypnotized by music (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Drunken_Fist_%281984_tv_show%29"
+      }
+     ],
+     "plotfill_card_id": 1179
     }
    }
   },
@@ -278416,7 +279129,7 @@ window.CATALOG = {
    "meta": "Anime series · Japan · Japanese",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Dual!",
+   "summary": "Ep. 9 “Escape”: Ayuko learns that the robot HIMC is rejecting its pilot Mitsuki Rara because of her feelings for Kazuki, so she has Rara brainwashed to fight without feeling. Listed for brainwashing of a female character (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -278439,11 +279152,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1191",
-    "worldwide-hypnosis:301"
+    "worldwide-hypnosis:301",
+    "plotfill-dec08:16"
    ],
    "index_only": false,
    "local_only": false,
@@ -278513,6 +279228,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:16",
+     "source": "plotfill-dec08",
+     "label": "Dual Parallel (1999)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Dual Parallel",
+     "subtitle": "",
+     "year": "1999",
+     "meta": "",
+     "summary": "Ep. 9 “Escape”: Ayuko learns that the robot HIMC is rejecting its pilot Mitsuki Rara because of her feelings for Kazuki, so she has Rara brainwashed to fight without feeling. Listed for brainwashing of a female character (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dual_Parallel"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -278564,6 +279305,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:16": {
+     "title": "Dual Parallel",
+     "year": "1999",
+     "match_title": "Dual Parallel",
+     "match_year": "1999",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 9 “Escape”: Ayuko learns that the robot HIMC is rejecting its pilot Mitsuki Rara because of her feelings for Kazuki, so she has Rara brainwashed to fight without feeling. Listed for brainwashing of a female character (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dual_Parallel"
+      }
+     ],
+     "plotfill_card_id": 1180
     }
    }
   },
@@ -278575,7 +279335,7 @@ window.CATALOG = {
    "meta": "TV series · Canada · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Due South is a Canadian crime series with elements of comedy.",
+   "summary": "S3E5 “Seeing Is Believing”: Constable Fraser hypnotizes several witnesses to reconcile their accounts of a murder, and plants trigger words in Inspector Meg Thatcher (she agrees with him when he says “eggplant”) and Ray. Listed for a woman given a hypnotic trigger (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -278598,11 +279358,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1192",
-    "worldwide-hypnosis:304"
+    "worldwide-hypnosis:304",
+    "plotfill-dec08:17"
    ],
    "index_only": false,
    "local_only": false,
@@ -278672,6 +279434,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:17",
+     "source": "plotfill-dec08",
+     "label": "Due South (1994–1999)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Due South",
+     "subtitle": "",
+     "year": "1994–1999",
+     "meta": "",
+     "summary": "S3E5 “Seeing Is Believing”: Constable Fraser hypnotizes several witnesses to reconcile their accounts of a murder, and plants trigger words in Inspector Meg Thatcher (she agrees with him when he says “eggplant”) and Ray. Listed for a woman given a hypnotic trigger (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Due_South"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -278723,6 +279511,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:17": {
+     "title": "Due South",
+     "year": "1994–1999",
+     "match_title": "Due South",
+     "match_year": "1994–1999",
+     "format": "tv",
+     "categories": [],
+     "summary": "S3E5 “Seeing Is Believing”: Constable Fraser hypnotizes several witnesses to reconcile their accounts of a murder, and plants trigger words in Inspector Meg Thatcher (she agrees with him when he says “eggplant”) and Ray. Listed for a woman given a hypnotic trigger (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Due_South"
+      }
+     ],
+     "plotfill_card_id": 1181
     }
    }
   },
@@ -295312,7 +296119,7 @@ window.CATALOG = {
    "meta": "Animated series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "G.I.",
+   "summary": "S1E13 “Brothers of Light”: the Joes find a woman, Sister Leia, wandering in a trance; the cult leaders Tomax and Xamot hypnotize their followers and then the Joes with their light. S1E18: the Baroness's Cobra phones carry mind-control signals. Listed for cult and tech hypnosis (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -295336,11 +296143,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1269",
-    "worldwide-hypnosis:383"
+    "worldwide-hypnosis:383",
+    "plotfill-dec08:18"
    ],
    "index_only": false,
    "local_only": false,
@@ -295412,6 +296221,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:18",
+     "source": "plotfill-dec08",
+     "label": "G. I. Joe: Renegades (2010)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "G. I. Joe: Renegades",
+     "subtitle": "",
+     "year": "2010",
+     "meta": "",
+     "summary": "S1E13 “Brothers of Light”: the Joes find a woman, Sister Leia, wandering in a trance; the cult leaders Tomax and Xamot hypnotize their followers and then the Joes with their light. S1E18: the Baroness's Cobra phones carry mind-control signals. Listed for cult and tech hypnosis (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/G._I._Joe%3A_Renegades"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -295465,6 +296300,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:18": {
+     "title": "G. I. Joe: Renegades",
+     "year": "2010",
+     "match_title": "G. I. Joe: Renegades",
+     "match_year": "2010",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E13 “Brothers of Light”: the Joes find a woman, Sister Leia, wandering in a trance; the cult leaders Tomax and Xamot hypnotize their followers and then the Joes with their light. S1E18: the Baroness's Cobra phones carry mind-control signals. Listed for cult and tech hypnosis (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/G._I._Joe%3A_Renegades"
+      }
+     ],
+     "plotfill_card_id": 1258
     }
    },
    "watch_links": [
@@ -296640,7 +297494,7 @@ window.CATALOG = {
    "meta": "TV series · Japan · Japanese",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add",
+   "summary": "Ep. 10 “Doll”: a demonic clown's glowing nose mesmerizes a student couple; the young man and his girlfriend are brainwashed and begin fighting each other while laughing. Listed for a woman entranced by a supernatural being (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -296664,11 +297518,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1277",
-    "worldwide-hypnosis:393"
+    "worldwide-hypnosis:393",
+    "plotfill-dec08:19"
    ],
    "index_only": false,
    "local_only": false,
@@ -296740,6 +297596,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:19",
+     "source": "plotfill-dec08",
+     "label": "Garo (2005)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Garo",
+     "subtitle": "",
+     "year": "2005",
+     "meta": "",
+     "summary": "Ep. 10 “Doll”: a demonic clown's glowing nose mesmerizes a student couple; the young man and his girlfriend are brainwashed and begin fighting each other while laughing. Listed for a woman entranced by a supernatural being (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Garo"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -296793,6 +297675,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:19": {
+     "title": "Garo",
+     "year": "2005",
+     "match_title": "Garo",
+     "match_year": "2005",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 10 “Doll”: a demonic clown's glowing nose mesmerizes a student couple; the young man and his girlfriend are brainwashed and begin fighting each other while laughing. Listed for a woman entranced by a supernatural being (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Garo"
+      }
+     ],
+     "plotfill_card_id": 1266
     }
    }
   },
@@ -297902,7 +298803,7 @@ window.CATALOG = {
    "meta": "Film · United States · English",
    "mechanism": "Hypnosis",
    "confidence_flag": "High · fan-wiki scene log + Wikipedia plot mentions hypnosis",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Ursula's mother Beatrice wants her to leave George for her ex-fiancé Lyle; when Ursula refuses, Beatrice hires a hypnotist to erase her memory of George (her husband) and replace it with a false memory of marrying Lyle. Listed for a married woman hypnotized on someone else's orders (Mental Block wiki, Wikipedia).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -297954,7 +298855,8 @@ window.CATALOG = {
     "worldwide-hypnosis",
     "hypnosis-imdb-list-full-oct25",
     "hypnosis-bestsimilar-nov5",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1285",
@@ -297962,7 +298864,8 @@ window.CATALOG = {
     "worldwide-hypnosis:382",
     "hypnosis-imdb-list-full-oct25:134",
     "hypnosis-bestsimilar-nov5:126",
-    "muse-share-nov30:512"
+    "muse-share-nov30:512",
+    "plotfill-dec08:20"
    ],
    "index_only": false,
    "local_only": false,
@@ -298164,6 +299067,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:20",
+     "source": "plotfill-dec08",
+     "label": "George of the Jungle 2 (2003)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "George of the Jungle 2",
+     "subtitle": "",
+     "year": "2003",
+     "meta": "",
+     "summary": "Ursula's mother Beatrice wants her to leave George for her ex-fiancé Lyle; when Ursula refuses, Beatrice hires a hypnotist to erase her memory of George (her husband) and replace it with a false memory of marrying Lyle. Listed for a married woman hypnotized on someone else's orders (Mental Block wiki, Wikipedia).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/George_of_the_Jungle_2"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -298308,6 +299237,25 @@ window.CATALOG = {
      ],
      "group": "Muse share import 30 Nov 2026 — merge into existing IDs",
      "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT (merge only; no new ID)"
+    },
+    "plotfill-dec08:20": {
+     "title": "George of the Jungle 2",
+     "year": "2003",
+     "match_title": "George of the Jungle 2",
+     "match_year": "2003",
+     "format": "movie",
+     "categories": [],
+     "summary": "Ursula's mother Beatrice wants her to leave George for her ex-fiancé Lyle; when Ursula refuses, Beatrice hires a hypnotist to erase her memory of George (her husband) and replace it with a false memory of marrying Lyle. Listed for a married woman hypnotized on someone else's orders (Mental Block wiki, Wikipedia).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/George_of_the_Jungle_2"
+      }
+     ],
+     "plotfill_card_id": 1274
     }
    }
   },
@@ -304644,7 +305592,7 @@ window.CATALOG = {
    "meta": "Anime series · Japan · Japanese",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Gyakuten!",
+   "summary": "Ep. 57: Time Lease manager Haruka turns out to be a brainwashed sleeper agent; the villain Con Cordo activates her and has her steal the Psychic Robot data from the company vault. Listed for brainwashing of a woman (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -304667,11 +305615,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1315",
-    "worldwide-hypnosis:397"
+    "worldwide-hypnosis:397",
+    "plotfill-dec08:21"
    ],
    "index_only": false,
    "local_only": false,
@@ -304741,6 +305691,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:21",
+     "source": "plotfill-dec08",
+     "label": "Gyakuten! Ippatsuman (1982–1983)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Gyakuten! Ippatsuman",
+     "subtitle": "",
+     "year": "1982–1983",
+     "meta": "",
+     "summary": "Ep. 57: Time Lease manager Haruka turns out to be a brainwashed sleeper agent; the villain Con Cordo activates her and has her steal the Psychic Robot data from the company vault. Listed for brainwashing of a woman (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Gyakuten%21_Ippatsuman"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -304792,6 +305768,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:21": {
+     "title": "Gyakuten! Ippatsuman",
+     "year": "1982–1983",
+     "match_title": "Gyakuten! Ippatsuman",
+     "match_year": "1982–1983",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 57: Time Lease manager Haruka turns out to be a brainwashed sleeper agent; the villain Con Cordo activates her and has her steal the Psychic Robot data from the company vault. Listed for brainwashing of a woman (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Gyakuten%21_Ippatsuman"
+      }
+     ],
+     "plotfill_card_id": 1304
     }
    }
   },
@@ -313454,7 +314449,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Hunter was a 1977 American television series that aired on the CBS television network.",
+   "summary": "S1E3 “Lysenko Syndrome”: a mad scientist's men stage a car crash, take Marty (Linda Evans) to their lab and brainwash her into a sleeper assassin meant to kill her uncle, Admiral Young. Listed for brainwashing of a woman (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -313485,12 +314480,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1358",
     "worldwide-hypnosis:446",
-    "hypnosis-imdb-list-full-oct25:170"
+    "hypnosis-imdb-list-full-oct25:170",
+    "plotfill-dec08:22"
    ],
    "index_only": false,
    "local_only": false,
@@ -313589,6 +314586,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:22",
+     "source": "plotfill-dec08",
+     "label": "Hunter (1977)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Hunter",
+     "subtitle": "",
+     "year": "1977",
+     "meta": "",
+     "summary": "S1E3 “Lysenko Syndrome”: a mad scientist's men stage a car crash, take Marty (Linda Evans) to their lab and brainwash her into a sleeper assassin meant to kill her uncle, Admiral Young. Listed for brainwashing of a woman (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Hunter_%281977_TV_Series%29"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -313658,6 +314681,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "plotfill-dec08:22": {
+     "title": "Hunter",
+     "year": "1977",
+     "match_title": "Hunter",
+     "match_year": "1977",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E3 “Lysenko Syndrome”: a mad scientist's men stage a car crash, take Marty (Linda Evans) to their lab and brainwash her into a sleeper assassin meant to kill her uncle, Admiral Young. Listed for brainwashing of a woman (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Hunter_%281977_TV_Series%29"
+      }
+     ],
+     "plotfill_card_id": 1346
     }
    }
   },
@@ -313890,7 +314932,7 @@ window.CATALOG = {
    "meta": "Film · country unverified",
    "mechanism": "Hypnotic gaze",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add. Scene notes: Mesmerized, she offers herself to him.",
+   "summary": "Anne hypnotizes Henry, who reveals in trance that he is a vampire; he then turns his hypnotic gaze on her, she falls into a trance and he bites her. Listed for vampire-gaze hypnosis of a woman (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -313910,11 +314952,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1360",
-    "worldwide-hypnosis:462"
+    "worldwide-hypnosis:462",
+    "plotfill-dec08:23"
    ],
    "index_only": false,
    "local_only": false,
@@ -313978,6 +315022,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:23",
+     "source": "plotfill-dec08",
+     "label": "Hypnotic Induction (2018)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Hypnotic Induction",
+     "subtitle": "",
+     "year": "2018",
+     "meta": "",
+     "summary": "Anne hypnotizes Henry, who reveals in trance that he is a vampire; he then turns his hypnotic gaze on her, she falls into a trance and he bites her. Listed for vampire-gaze hypnosis of a woman (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Hypnotic_Induction"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -314023,6 +315093,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:23": {
+     "title": "Hypnotic Induction",
+     "year": "2018",
+     "match_title": "Hypnotic Induction",
+     "match_year": "2018",
+     "format": "movie",
+     "categories": [],
+     "summary": "Anne hypnotizes Henry, who reveals in trance that he is a vampire; he then turns his hypnotic gaze on her, she falls into a trance and he bites her. Listed for vampire-gaze hypnosis of a woman (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Hypnotic_Induction"
+      }
+     ],
+     "plotfill_card_id": 1348
     }
    }
   },
@@ -314173,7 +315262,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Eps. 4–5: to treat Xiao Nian's trauma, doctors propose hypnosis; with her agreement a hypnotist puts her into a trance in which she relives the harassment while Gong Ou ‘rescues’ her, and he waits by her bedside as she comes out of it. Listed for therapeutic hypnosis of a woman in bed (Mental Block wiki, A Virtual Voyage recap).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -314212,12 +315301,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "bed-hypnosis-nov26"
+    "bed-hypnosis-nov26",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1362",
     "worldwide-hypnosis:448",
-    "bed-hypnosis-nov26:3"
+    "bed-hypnosis-nov26:3",
+    "plotfill-dec08:24"
    ],
    "index_only": false,
    "local_only": false,
@@ -314317,6 +315408,34 @@ window.CATALOG = {
      "fit_note": "Existing card tagged 'hypnotized in bed': in episodes 4–5 a hypnotist puts Xiao Nian into a therapeutic trance (she agrees to it); the recap places her in bed, with Gong Ou waiting 'by her bedside as she comes out of the trance'. Consensual, not forced.",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:24",
+     "source": "plotfill-dec08",
+     "label": "I Love My President Though He’s A Psycho",
+     "identifiers": [],
+     "title": "I Love My President Though He’s A Psycho",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Eps. 4–5: to treat Xiao Nian's trauma, doctors propose hypnosis; with her agreement a hypnotist puts her into a trance in which she relives the harassment while Gong Ou ‘rescues’ her, and he waits by her bedside as she comes out of it. Listed for therapeutic hypnosis of a woman in bed (Mental Block wiki, A Virtual Voyage recap).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/I_Love_My_President_Though_He%E2%80%99s_A_Psycho"
+      },
+      {
+       "label": "A Virtual Voyage — Episode 4 & 5 recap",
+       "url": "https://www.avirtualvoyage.net/2017/03/i-love-my-president-though-hes-a-psycho-episode-4-5-recap.html"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -314391,6 +315510,29 @@ window.CATALOG = {
       "hypnotized in bed"
      ],
      "provenance": "Hypnotized-in-bed pass, 26 Nov 2026 PT (adult women hypnotized while lying or sitting on a bed; forced hypnosis included; possession, spells/potions, drugs-only and device control excluded) — existing card tagged, not a new title"
+    },
+    "plotfill-dec08:24": {
+     "title": "I Love My President Though He’s A Psycho",
+     "year": "",
+     "match_title": "I Love My President Though He’s A Psycho",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Eps. 4–5: to treat Xiao Nian's trauma, doctors propose hypnosis; with her agreement a hypnotist puts her into a trance in which she relives the harassment while Gong Ou ‘rescues’ her, and he waits by her bedside as she comes out of it. Listed for therapeutic hypnosis of a woman in bed (Mental Block wiki, A Virtual Voyage recap).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/I_Love_My_President_Though_He%E2%80%99s_A_Psycho"
+      },
+      {
+       "label": "A Virtual Voyage — Episode 4 & 5 recap",
+       "url": "https://www.avirtualvoyage.net/2017/03/i-love-my-president-though-hes-a-psycho-episode-4-5-recap.html"
+      }
+     ],
+     "plotfill_card_id": 1350
     }
    }
   },
@@ -331325,7 +332467,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Krypton is an American television series developed by David S.",
+   "summary": "S1E6–7 “Civil Wars”/“Transformation”: the Voice of Rao, turning into Brainiac, implants tentacles into the foreheads of the Sagitarii Guards and conditions them into his Red Shard soldiers. Listed from the Mental Block wiki's hypnotized-female list; the source does not name an individual woman.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -331348,11 +332490,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1450",
-    "worldwide-hypnosis:511"
+    "worldwide-hypnosis:511",
+    "plotfill-dec08:25"
    ],
    "index_only": false,
    "local_only": false,
@@ -331422,6 +332566,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:25",
+     "source": "plotfill-dec08",
+     "label": "Krypton (2018)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Krypton",
+     "subtitle": "",
+     "year": "2018",
+     "meta": "",
+     "summary": "S1E6–7 “Civil Wars”/“Transformation”: the Voice of Rao, turning into Brainiac, implants tentacles into the foreheads of the Sagitarii Guards and conditions them into his Red Shard soldiers. Listed from the Mental Block wiki's hypnotized-female list; the source does not name an individual woman.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Krypton"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -331473,6 +332643,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:25": {
+     "title": "Krypton",
+     "year": "2018",
+     "match_title": "Krypton",
+     "match_year": "2018",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E6–7 “Civil Wars”/“Transformation”: the Voice of Rao, turning into Brainiac, implants tentacles into the foreheads of the Sagitarii Guards and conditions them into his Red Shard soldiers. Listed from the Mental Block wiki's hypnotized-female list; the source does not name an individual woman.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Krypton"
+      }
+     ],
+     "plotfill_card_id": 1437
     }
    }
   },
@@ -333350,7 +334539,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Episode “Danny la hipnotista”: Danny learns to hypnotize and accidentally hypnotizes Clara and Moche; Clara comes to believe she is ‘mean’ and Moche becomes Danny's slave. Listed for a woman hypnotized by accident (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -333369,11 +334558,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1458",
-    "worldwide-hypnosis:504"
+    "worldwide-hypnosis:504",
+    "plotfill-dec08:26"
    ],
    "index_only": false,
    "local_only": false,
@@ -333433,6 +334624,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:26",
+     "source": "plotfill-dec08",
+     "label": "La CQ",
+     "identifiers": [],
+     "title": "La CQ",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “Danny la hipnotista”: Danny learns to hypnotize and accidentally hypnotizes Clara and Moche; Clara comes to believe she is ‘mean’ and Moche becomes Danny's slave. Listed for a woman hypnotized by accident (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/La_CQ"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -333476,6 +334691,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:26": {
+     "title": "La CQ",
+     "year": "",
+     "match_title": "La CQ",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “Danny la hipnotista”: Danny learns to hypnotize and accidentally hypnotizes Clara and Moche; Clara comes to believe she is ‘mean’ and Moche becomes Danny's slave. Listed for a woman hypnotized by accident (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/La_CQ"
+      }
+     ],
+     "plotfill_card_id": 1445
     }
    }
   },
@@ -335781,7 +337015,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Episode “Hypnosis”: after seeing a hypnotist on TV, Lamput tries the same hypnosis on his friends. Listed from the Mental Block wiki's hypnotized-female list; the source does not say which character is a woman.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -335800,11 +337034,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1471",
-    "worldwide-hypnosis:541"
+    "worldwide-hypnosis:541",
+    "plotfill-dec08:27"
    ],
    "index_only": false,
    "local_only": false,
@@ -335864,6 +337100,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:27",
+     "source": "plotfill-dec08",
+     "label": "Lamput",
+     "identifiers": [],
+     "title": "Lamput",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “Hypnosis”: after seeing a hypnotist on TV, Lamput tries the same hypnosis on his friends. Listed from the Mental Block wiki's hypnotized-female list; the source does not say which character is a woman.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Lamput"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -335907,6 +337167,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:27": {
+     "title": "Lamput",
+     "year": "",
+     "match_title": "Lamput",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “Hypnosis”: after seeing a hypnotist on TV, Lamput tries the same hypnosis on his friends. Listed from the Mental Block wiki's hypnotized-female list; the source does not say which character is a woman.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Lamput"
+      }
+     ],
+     "plotfill_card_id": 1458
     }
    }
   },
@@ -341096,7 +342375,7 @@ window.CATALOG = {
    "meta": "TV series · Spain · Spanish",
    "mechanism": "Hypnosis",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add Scene notes: The husband of one of the employees mocks his hypnotized wife... / ..but it's not a good idea, because even hypnotized, she follows an angry woman and kicks him in the groin.",
+   "summary": "Episode “La cola del culebrón”: café waitresses try to charm a hypnotist hired to make them more efficient, but he hypnotizes them and programs them to obey; one husband mocks his hypnotized wife and she kicks him. Listed for wives and employees hypnotized (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -341127,12 +342406,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "wife-hypnosis-oct15"
+    "wife-hypnosis-oct15",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1494",
     "worldwide-hypnosis:555",
-    "wife-hypnosis-oct15:56"
+    "wife-hypnosis-oct15:56",
+    "plotfill-dec08:28"
    ],
    "index_only": false,
    "local_only": false,
@@ -341231,6 +342512,32 @@ window.CATALOG = {
      "already_married_note": "Yes — husband: her husband",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:28",
+     "source": "plotfill-dec08",
+     "label": "Los Ladrones van a la Oficina (1993)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Los Ladrones van a la Oficina",
+     "subtitle": "",
+     "year": "1993",
+     "meta": "",
+     "summary": "Episode “La cola del culebrón”: café waitresses try to charm a hypnotist hired to make them more efficient, but he hypnotizes them and programs them to obey; one husband mocks his hypnotized wife and she kicks him. Listed for wives and employees hypnotized (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Los_Ladrones_van_a_la_Oficina"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -341298,6 +342605,25 @@ window.CATALOG = {
      "kids_together": "not stated",
      "kids_status": "not stated",
      "kids_note": "not stated"
+    },
+    "plotfill-dec08:28": {
+     "title": "Los Ladrones van a la Oficina",
+     "year": "1993",
+     "match_title": "Los Ladrones van a la Oficina",
+     "match_year": "1993",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “La cola del culebrón”: café waitresses try to charm a hypnotist hired to make them more efficient, but he hypnotizes them and programs them to obey; one husband mocks his hypnotized wife and she kicks him. Listed for wives and employees hypnotized (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Los_Ladrones_van_a_la_Oficina"
+      }
+     ],
+     "plotfill_card_id": 1481
     }
    }
   },
@@ -348826,7 +350152,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "High · fan-wiki scene log + Wikipedia plot mentions hypnosis",
-   "summary": "M.A.N.T.I.S.",
+   "summary": "Ep. 18 “The Delusionist”: a magician uses special glasses to hypnotize his audiences into criminal rampages, and Lt. Maxwell's younger sister falls under his spell. Listed for a woman hypnotized by a stage magician's device (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -348872,14 +350198,16 @@ window.CATALOG = {
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
     "hypnosis-imdb-list-oct24",
-    "hypnosis-bestsimilar-nov5"
+    "hypnosis-bestsimilar-nov5",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1529",
     "worldwide-hypnosis:563",
     "worldwide-hypnosis:576",
     "hypnosis-imdb-list-oct24:35",
-    "hypnosis-bestsimilar-nov5:113"
+    "hypnosis-bestsimilar-nov5:113",
+    "plotfill-dec08:29"
    ],
    "index_only": false,
    "local_only": false,
@@ -349047,6 +350375,36 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:29",
+     "source": "plotfill-dec08",
+     "label": "M.A.N.T.I.S. (1994–1995)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "M.A.N.T.I.S.",
+     "subtitle": "",
+     "year": "1994–1995",
+     "meta": "",
+     "summary": "Ep. 18 “The Delusionist”: a magician uses special glasses to hypnotize his audiences into criminal rampages, and Lt. Maxwell's younger sister falls under his spell. Listed for a woman hypnotized by a stage magician's device (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/M.A.N.T.I.S._%28TV_Series%29"
+      },
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/M.A.N.T.I.S."
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -349165,6 +350523,29 @@ window.CATALOG = {
       "bestsimilar-hypnosis-6496"
      ],
      "provenance": "BestSimilar tag 6496-hypnosis import, 5 Nov 2026 PT; source link only on existing catalog card"
+    },
+    "plotfill-dec08:29": {
+     "title": "M.A.N.T.I.S.",
+     "year": "1994–1995",
+     "match_title": "M.A.N.T.I.S.",
+     "match_year": "1994–1995",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 18 “The Delusionist”: a magician uses special glasses to hypnotize his audiences into criminal rampages, and Lt. Maxwell's younger sister falls under his spell. Listed for a woman hypnotized by a stage magician's device (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/M.A.N.T.I.S._%28TV_Series%29"
+      },
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/M.A.N.T.I.S."
+      }
+     ],
+     "plotfill_card_id": 1516
     }
    }
   },
@@ -352443,7 +353824,7 @@ window.CATALOG = {
    "meta": "TV series · Japan · Japanese",
    "mechanism": "Hypnotic gaze",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add Scene notes: Mesmerized, she picks up a sword to carry out the command she received. / Fortunately, Hayato wakes up and is able to restrain Hana and pull her out of her trance.",
+   "summary": "Ep. 16: an alien spider settles on Hana's face and emits hypnotic signals; she wakes under its control, is ordered to kill Hayato and picks up a sword, until he restrains her and breaks the trance. Listed for alien mind control of a woman (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -352466,11 +353847,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1546",
-    "worldwide-hypnosis:606"
+    "worldwide-hypnosis:606",
+    "plotfill-dec08:30"
    ],
    "index_only": false,
    "local_only": false,
@@ -352540,6 +353923,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:30",
+     "source": "plotfill-dec08",
+     "label": "Message from Space: Galactic Wars (1978)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Message from Space: Galactic Wars",
+     "subtitle": "",
+     "year": "1978",
+     "meta": "",
+     "summary": "Ep. 16: an alien spider settles on Hana's face and emits hypnotic signals; she wakes under its control, is ordered to kill Hayato and picks up a sword, until he restrains her and breaks the trance. Listed for alien mind control of a woman (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Message_from_Space%3A_Galactic_Wars"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -352591,6 +354000,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:30": {
+     "title": "Message from Space: Galactic Wars",
+     "year": "1978",
+     "match_title": "Message from Space: Galactic Wars",
+     "match_year": "1978",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 16: an alien spider settles on Hana's face and emits hypnotic signals; she wakes under its control, is ordered to kill Hayato and picks up a sword, until he restrains her and breaks the trance. Listed for alien mind control of a woman (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Message_from_Space%3A_Galactic_Wars"
+      }
+     ],
+     "plotfill_card_id": 1533
     }
    }
   },
@@ -352927,7 +354355,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "S1E4 “Surely You Jesto” and S1E50 “Taming of the Swords”: Vambre is hypnotized by the Taunting Jester Magisword (in ep. 4 along with her brother Prohyas). Listed for a female character hypnotized by a magic sword (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -352946,11 +354374,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1549",
-    "worldwide-hypnosis:588"
+    "worldwide-hypnosis:588",
+    "plotfill-dec08:31"
    ],
    "index_only": false,
    "local_only": false,
@@ -353010,6 +354440,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:31",
+     "source": "plotfill-dec08",
+     "label": "Mighty Magiswords",
+     "identifiers": [],
+     "title": "Mighty Magiswords",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "S1E4 “Surely You Jesto” and S1E50 “Taming of the Swords”: Vambre is hypnotized by the Taunting Jester Magisword (in ep. 4 along with her brother Prohyas). Listed for a female character hypnotized by a magic sword (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mighty_Magiswords"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -353053,6 +354507,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:31": {
+     "title": "Mighty Magiswords",
+     "year": "",
+     "match_title": "Mighty Magiswords",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E4 “Surely You Jesto” and S1E50 “Taming of the Swords”: Vambre is hypnotized by the Taunting Jester Magisword (in ep. 4 along with her brother Prohyas). Listed for a female character hypnotized by a magic sword (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mighty_Magiswords"
+      }
+     ],
+     "plotfill_card_id": 1536
     }
    }
   },
@@ -353701,7 +355174,7 @@ window.CATALOG = {
    "meta": "Film · country unverified",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add",
+   "summary": "David hypnotizes Tracy, who falls into a hypnotic sleep; when he tries again she resists but still goes under. Listed for a woman hypnotized by a man (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -353732,12 +355205,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1553",
     "worldwide-hypnosis:605",
-    "hypnosis-imdb-list-full-oct25:347"
+    "hypnosis-imdb-list-full-oct25:347",
+    "plotfill-dec08:32"
    ],
    "index_only": false,
    "local_only": false,
@@ -353836,6 +355311,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:32",
+     "source": "plotfill-dec08",
+     "label": "Mindstorm (2001)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Mindstorm",
+     "subtitle": "",
+     "year": "2001",
+     "meta": "",
+     "summary": "David hypnotizes Tracy, who falls into a hypnotic sleep; when he tries again she resists but still goes under. Listed for a woman hypnotized by a man (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mindstorm"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -353905,6 +355406,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "plotfill-dec08:32": {
+     "title": "Mindstorm",
+     "year": "2001",
+     "match_title": "Mindstorm",
+     "match_year": "2001",
+     "format": "movie",
+     "categories": [],
+     "summary": "David hypnotizes Tracy, who falls into a hypnotic sleep; when he tries again she resists but still goes under. Listed for a woman hypnotized by a man (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mindstorm"
+      }
+     ],
+     "plotfill_card_id": 1540
     }
    }
   },
@@ -357684,7 +359204,7 @@ window.CATALOG = {
    "meta": "Animated film · country unverified",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Mr.",
+   "summary": "Mr. Peabody hypnotizes Penny's parents (including her mother) to keep them in a trance while he and Sherman travel back in time to retrieve Penny; his attempt on a woman from child services fails and entrances Sherman instead. Listed for a mother hypnotized (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -357707,11 +359227,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1576",
-    "worldwide-hypnosis:611"
+    "worldwide-hypnosis:611",
+    "plotfill-dec08:33"
    ],
    "index_only": false,
    "local_only": false,
@@ -357781,6 +359303,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:33",
+     "source": "plotfill-dec08",
+     "label": "Mr. Peabody & Sherman (2014)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Mr. Peabody & Sherman",
+     "subtitle": "",
+     "year": "2014",
+     "meta": "",
+     "summary": "Mr. Peabody hypnotizes Penny's parents (including her mother) to keep them in a trance while he and Sherman travel back in time to retrieve Penny; his attempt on a woman from child services fails and entrances Sherman instead. Listed for a mother hypnotized (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mr._Peabody_%26_Sherman"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -357832,6 +359380,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:33": {
+     "title": "Mr. Peabody & Sherman",
+     "year": "2014",
+     "match_title": "Mr. Peabody & Sherman",
+     "match_year": "2014",
+     "format": "movie",
+     "categories": [],
+     "summary": "Mr. Peabody hypnotizes Penny's parents (including her mother) to keep them in a trance while he and Sherman travel back in time to retrieve Penny; his attempt on a woman from child services fails and entrances Sherman instead. Listed for a mother hypnotized (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mr._Peabody_%26_Sherman"
+      }
+     ],
+     "plotfill_card_id": 1562
     }
    }
   },
@@ -368439,7 +370006,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified",
    "mechanism": "Trance",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add Scene notes: A woman tries to hypnotize her sister. / But the hypnosis fails, and it is the sister who ends up hypnotizing the woman. / She falls under a trance.",
+   "summary": "Ep. 55: a woman tries to hypnotize her sister, but it backfires and the sister hypnotizes her instead; entranced, she slaps a man on command and wakes without knowing what she did. Listed for a woman hypnotized by another woman (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -368458,11 +370025,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1628",
-    "worldwide-hypnosis:680"
+    "worldwide-hypnosis:680",
+    "plotfill-dec08:34"
    ],
    "index_only": false,
    "local_only": false,
@@ -368524,6 +370093,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:34",
+     "source": "plotfill-dec08",
+     "label": "Oba Nisa (2019)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Oba Nisa",
+     "subtitle": "",
+     "year": "2019",
+     "meta": "",
+     "summary": "Ep. 55: a woman tries to hypnotize her sister, but it backfires and the sister hypnotizes her instead; entranced, she slaps a man on command and wakes without knowing what she did. Listed for a woman hypnotized by another woman (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Oba_Nisa"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -368567,6 +370162,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:34": {
+     "title": "Oba Nisa",
+     "year": "2019",
+     "match_title": "Oba Nisa",
+     "match_year": "2019",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 55: a woman tries to hypnotize her sister, but it backfires and the sister hypnotizes her instead; entranced, she slaps a man on command and wakes without knowing what she did. Listed for a woman hypnotized by another woman (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Oba_Nisa"
+      }
+     ],
+     "plotfill_card_id": 1614
     }
    }
   },
@@ -371562,7 +373176,7 @@ window.CATALOG = {
    "meta": "TV series · Canada · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "The Outer Limits was a 1995-2002 Canadian/American television series.",
+   "summary": "Anthology. S1E17 “The Message”: Jennifer Winter, a deaf woman, gets ear implants through which an unknown force controls her, making her write binary code. S6E15 “The Grid”: a town's inhabitants are under mind control from antenna towers. Listed for sci-fi control of women (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -371594,12 +373208,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-oct24"
+    "hypnosis-imdb-list-oct24",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1645",
     "worldwide-hypnosis:936",
-    "hypnosis-imdb-list-oct24:56"
+    "hypnosis-imdb-list-oct24:56",
+    "plotfill-dec08:35"
    ],
    "index_only": false,
    "local_only": false,
@@ -371700,6 +373316,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:35",
+     "source": "plotfill-dec08",
+     "label": "The Outer Limits (1995)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "The Outer Limits",
+     "subtitle": "",
+     "year": "1995",
+     "meta": "",
+     "summary": "Anthology. S1E17 “The Message”: Jennifer Winter, a deaf woman, gets ear implants through which an unknown force controls her, making her write binary code. S6E15 “The Grid”: a town's inhabitants are under mind control from antenna towers. Listed for sci-fi control of women (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/The_Outer_Limits_%281995_Series%29"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -371771,6 +373413,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (Wayback snapshot pages 1-2, 24 Oct 2026 PT session); source link only, no plot facts added"
+    },
+    "plotfill-dec08:35": {
+     "title": "The Outer Limits",
+     "year": "1995",
+     "match_title": "The Outer Limits",
+     "match_year": "1995",
+     "format": "tv",
+     "categories": [],
+     "summary": "Anthology. S1E17 “The Message”: Jennifer Winter, a deaf woman, gets ear implants through which an unknown force controls her, making her write binary code. S6E15 “The Grid”: a town's inhabitants are under mind control from antenna towers. Listed for sci-fi control of women (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/The_Outer_Limits_%281995_Series%29"
+      }
+     ],
+     "plotfill_card_id": 1631
     }
    }
   },
@@ -374641,7 +376302,7 @@ window.CATALOG = {
    "meta": "Film · United States · English",
    "mechanism": "Trance",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add Scene notes: she falls into a trance...",
+   "summary": "A member of the serpent cult recites magic words that hypnotize Veronica; she falls into a trance before snapping out of it confused. Listed for a woman entranced by a cult spell (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -374669,12 +376330,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1658",
     "worldwide-hypnosis:682",
-    "hypnosis-imdb-list-full-oct25:119"
+    "hypnosis-imdb-list-full-oct25:119",
+    "plotfill-dec08:36"
    ],
    "index_only": false,
    "local_only": false,
@@ -374767,6 +376430,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:36",
+     "source": "plotfill-dec08",
+     "label": "Paula Peril And The Hidden City (2017)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Paula Peril And The Hidden City",
+     "subtitle": "",
+     "year": "2017",
+     "meta": "",
+     "summary": "A member of the serpent cult recites magic words that hypnotize Veronica; she falls into a trance before snapping out of it confused. Listed for a woman entranced by a cult spell (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Paula_Peril_And_The_Hidden_City"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -374830,6 +376519,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "plotfill-dec08:36": {
+     "title": "Paula Peril And The Hidden City",
+     "year": "2017",
+     "match_title": "Paula Peril And The Hidden City",
+     "match_year": "2017",
+     "format": "movie",
+     "categories": [],
+     "summary": "A member of the serpent cult recites magic words that hypnotize Veronica; she falls into a trance before snapping out of it confused. Listed for a woman entranced by a cult spell (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Paula_Peril_And_The_Hidden_City"
+      }
+     ],
+     "plotfill_card_id": 1644
     }
    }
   },
@@ -376581,7 +378289,7 @@ window.CATALOG = {
    "meta": "Animated series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "High · fan-wiki scene log + Wikipedia plot mentions hypnosis",
-   "summary": "Pinky and the Brain is an American animated television series.",
+   "summary": "S1E6 “TV or Not TV”: Brain makes dentures with a smile that mind-controls anyone who sees it without sunglasses, and uses it on the people around him (‘I adore you for no good reason!’). Listed from the Mental Block wiki's hypnotized-female list; the source does not name a woman.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -376608,11 +378316,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1665",
-    "worldwide-hypnosis:684"
+    "worldwide-hypnosis:684",
+    "plotfill-dec08:37"
    ],
    "index_only": false,
    "local_only": false,
@@ -376690,6 +378400,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:37",
+     "source": "plotfill-dec08",
+     "label": "Pinky and the Brain (1993)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Pinky and the Brain",
+     "subtitle": "",
+     "year": "1993",
+     "meta": "",
+     "summary": "S1E6 “TV or Not TV”: Brain makes dentures with a smile that mind-controls anyone who sees it without sunglasses, and uses it on the people around him (‘I adore you for no good reason!’). Listed from the Mental Block wiki's hypnotized-female list; the source does not name a woman.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Pinky_and_the_Brain"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -376749,6 +378485,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:37": {
+     "title": "Pinky and the Brain",
+     "year": "1993",
+     "match_title": "Pinky and the Brain",
+     "match_year": "1993",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E6 “TV or Not TV”: Brain makes dentures with a smile that mind-controls anyone who sees it without sunglasses, and uses it on the people around him (‘I adore you for no good reason!’). Listed from the Mental Block wiki's hypnotized-female list; the source does not name a woman.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Pinky_and_the_Brain"
+      }
+     ],
+     "plotfill_card_id": 1651
     }
    }
   },
@@ -377332,7 +379087,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Ep. 1 “DJ Ping”: Mary Chad uses her hypnosis glasses on Dr. Ping. Ep. 5 “The Power of Spam”: Dr. Ping hypnotizes Mary to make her attack a cat. Listed for a woman hypnotized by a villain (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -377352,11 +379107,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1668",
-    "worldwide-hypnosis:685"
+    "worldwide-hypnosis:685",
+    "plotfill-dec08:38"
    ],
    "index_only": false,
    "local_only": false,
@@ -377418,6 +379175,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:38",
+     "source": "plotfill-dec08",
+     "label": "Pixcodelics",
+     "identifiers": [],
+     "title": "Pixcodelics",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Ep. 1 “DJ Ping”: Mary Chad uses her hypnosis glasses on Dr. Ping. Ep. 5 “The Power of Spam”: Dr. Ping hypnotizes Mary to make her attack a cat. Listed for a woman hypnotized by a villain (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Pixcodelics"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -377463,6 +379244,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:38": {
+     "title": "Pixcodelics",
+     "year": "",
+     "match_title": "Pixcodelics",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 1 “DJ Ping”: Mary Chad uses her hypnosis glasses on Dr. Ping. Ep. 5 “The Power of Spam”: Dr. Ping hypnotizes Mary to make her attack a cat. Listed for a woman hypnotized by a villain (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Pixcodelics"
+      }
+     ],
+     "plotfill_card_id": 1654
     }
    }
   },
@@ -378017,7 +379817,7 @@ window.CATALOG = {
    "meta": "Film · country unverified",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add Scene notes: She is hypnotized. / the woman falls into a hypnotic sleep. / Under mind control, she get up.",
+   "summary": "Dr. McGill hypnotizes Vicky to treat her intimacy problems with her husband, implants suggestions that make her feel attractive and confident, then puts her back into a hypnotic sleep and hands control of her over to her husband. Listed for a wife hypnotized by a doctor (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -378044,12 +379844,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "no-link-additions"
+    "no-link-additions",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1671",
     "worldwide-hypnosis:699",
-    "no-link-additions:38"
+    "no-link-additions:38",
+    "plotfill-dec08:39"
    ],
    "index_only": false,
    "local_only": false,
@@ -378142,6 +379944,32 @@ window.CATALOG = {
      "already_married_note": "the wife seeks help for her marriage",
      "distinct_story": true,
      "matched_by": "same title+year"
+    },
+    {
+     "rid": "plotfill-dec08:39",
+     "source": "plotfill-dec08",
+     "label": "Please, Don't Touch Me (1963)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Please, Don't Touch Me",
+     "subtitle": "",
+     "year": "1963",
+     "meta": "",
+     "summary": "Dr. McGill hypnotizes Vicky to treat her intimacy problems with her husband, implants suggestions that make her feel attractive and confident, then puts her back into a hypnotic sleep and hands control of her over to her husband. Listed for a wife hypnotized by a doctor (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Please%2C_Don%27t_Touch_Me"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -378185,6 +380013,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:39": {
+     "title": "Please, Don't Touch Me",
+     "year": "1963",
+     "match_title": "Please, Don't Touch Me",
+     "match_year": "1963",
+     "format": "movie",
+     "categories": [],
+     "summary": "Dr. McGill hypnotizes Vicky to treat her intimacy problems with her husband, implants suggestions that make her feel attractive and confident, then puts her back into a hypnotic sleep and hands control of her over to her husband. Listed for a wife hypnotized by a doctor (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Please%2C_Don%27t_Touch_Me"
+      }
+     ],
+     "plotfill_card_id": 1657
     },
     "no-link-additions:38": {
      "title": "Please Don't Touch Me",
@@ -379066,7 +380913,7 @@ window.CATALOG = {
    "meta": "TV series · United Kingdom · English",
    "mechanism": "Trance",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "To Add Scene notes: Under mind control, She picks up a paperclip. / He escapes, leaving the woman in a trance behind. / Frankie wakes from her trance and is horrified to realize that the prisoner has escaped.",
+   "summary": "S2E3 “Halloween”: a hypnotist casts his hypnotic gaze on Frankie, who under his control frees a prisoner; he escapes and she wakes, horrified at what she did. Listed for a woman hypnotized by a man's gaze (Mental Block wiki scene log).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -379089,11 +380936,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1676",
-    "worldwide-hypnosis:698"
+    "worldwide-hypnosis:698",
+    "plotfill-dec08:40"
    ],
    "index_only": false,
    "local_only": false,
@@ -379163,6 +381012,32 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:40",
+     "source": "plotfill-dec08",
+     "label": "Porters (2017)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Porters",
+     "subtitle": "",
+     "year": "2017",
+     "meta": "",
+     "summary": "S2E3 “Halloween”: a hypnotist casts his hypnotic gaze on Frankie, who under his control frees a prisoner; he escapes and she wakes, horrified at what she did. Listed for a woman hypnotized by a man's gaze (Mental Block wiki scene log).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Porters"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -379214,6 +381089,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:40": {
+     "title": "Porters",
+     "year": "2017",
+     "match_title": "Porters",
+     "match_year": "2017",
+     "format": "tv",
+     "categories": [],
+     "summary": "S2E3 “Halloween”: a hypnotist casts his hypnotic gaze on Frankie, who under his control frees a prisoner; he escapes and she wakes, horrified at what she did. Listed for a woman hypnotized by a man's gaze (Mental Block wiki scene log).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Porters"
+      }
+     ],
+     "plotfill_card_id": 1662
     }
    }
   },
@@ -394193,7 +396087,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "Scarecrow and Mrs.",
+   "summary": "S2E10 “Playing Possum”: while searching for kidnapped Billy, divorced mother Amanda King undergoes hypnosis to recall the details of an important conversation. Listed for a divorced woman hypnotized (Mental Block wiki, Wikipedia).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -394228,12 +396122,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "widow-divorced-dec06"
+    "widow-divorced-dec06",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1748",
     "worldwide-hypnosis:750",
-    "widow-divorced-dec06:15"
+    "widow-divorced-dec06:15",
+    "plotfill-dec08:41"
    ],
    "index_only": false,
    "local_only": false,
@@ -394341,6 +396237,32 @@ window.CATALOG = {
      "fit_note": "Existing card tagged: Amanda King is a divorced housewife with two sons (Wikipedia). In “Playing Possum” she undergoes hypnosis to recall a conversation.",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:41",
+     "source": "plotfill-dec08",
+     "label": "Scarecrow and Mrs. King (1983–1987)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Scarecrow and Mrs. King",
+     "subtitle": "",
+     "year": "1983–1987",
+     "meta": "",
+     "summary": "S2E10 “Playing Possum”: while searching for kidnapped Billy, divorced mother Amanda King undergoes hypnosis to recall the details of an important conversation. Listed for a divorced woman hypnotized (Mental Block wiki, Wikipedia).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Scarecrow_and_Mrs._King"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -394418,6 +396340,25 @@ window.CATALOG = {
      ],
      "provenance": "Widowed / divorced woman hypnotized — all-media pass (6 Dec 2026 PT) — existing card tagged, not a new title",
      "kids_note": "Yes — sons Philip and Jamie."
+    },
+    "plotfill-dec08:41": {
+     "title": "Scarecrow and Mrs. King",
+     "year": "1983–1987",
+     "match_title": "Scarecrow and Mrs. King",
+     "match_year": "1983–1987",
+     "format": "tv",
+     "categories": [],
+     "summary": "S2E10 “Playing Possum”: while searching for kidnapped Billy, divorced mother Amanda King undergoes hypnosis to recall the details of an important conversation. Listed for a divorced woman hypnotized (Mental Block wiki, Wikipedia).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Scarecrow_and_Mrs._King"
+      }
+     ],
+     "plotfill_card_id": 1734
     }
    }
   },
@@ -404015,7 +405956,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "Ep. 25 “Cambio de personalidades”: hypnotist Mucho Mucho performs a show in Skimo, hypnotizing Fito and Tavo to act like animals; the twins interfere and are later accidentally hypnotized themselves, swapping personalities. Listed from the Mental Block wiki's hypnotized-female list.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -404034,11 +405975,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1799",
-    "worldwide-hypnosis:767"
+    "worldwide-hypnosis:767",
+    "plotfill-dec08:42"
    ],
    "index_only": false,
    "local_only": false,
@@ -404098,6 +406041,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:42",
+     "source": "plotfill-dec08",
+     "label": "Skimo",
+     "identifiers": [],
+     "title": "Skimo",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Ep. 25 “Cambio de personalidades”: hypnotist Mucho Mucho performs a show in Skimo, hypnotizing Fito and Tavo to act like animals; the twins interfere and are later accidentally hypnotized themselves, swapping personalities. Listed from the Mental Block wiki's hypnotized-female list.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Skimo"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -404141,6 +406108,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:42": {
+     "title": "Skimo",
+     "year": "",
+     "match_title": "Skimo",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 25 “Cambio de personalidades”: hypnotist Mucho Mucho performs a show in Skimo, hypnotizing Fito and Tavo to act like animals; the twins interfere and are later accidentally hypnotized themselves, swapping personalities. Listed from the Mental Block wiki's hypnotized-female list.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Skimo"
+      }
+     ],
+     "plotfill_card_id": 1785
     }
    }
   },
@@ -431934,7 +433920,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Control mechanism unstated",
    "confidence_flag": "Medium · fan-wiki scene log; title/year confirmed on Wikipedia",
-   "summary": "V.I.P.",
+   "summary": "S2E1 “The Return of the Owl”: Tasha is a Russian sleeper agent who is triggered by a phrase broadcast on TV and sent to kill a diplomat. S1E5: a pheromone product makes a scientist irresistible to the women of V.I.P. S2E10: Val hypnotizes Kay to recover her memories. Listed for trigger-phrase control and love-pheromone effects (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Staged mirror data carries the series/film premise only; the linked fan-wiki scene log is the hypnosis evidence. Outcome facts: pregnancy outcome: not pregnant.",
@@ -431967,12 +433953,14 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-oct24"
+    "hypnosis-imdb-list-oct24",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1937",
     "worldwide-hypnosis:1019",
-    "hypnosis-imdb-list-oct24:59"
+    "hypnosis-imdb-list-oct24:59",
+    "plotfill-dec08:43"
    ],
    "index_only": false,
    "local_only": false,
@@ -432075,6 +434063,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:43",
+     "source": "plotfill-dec08",
+     "label": "V.I.P. (1998–2002)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "V.I.P.",
+     "subtitle": "",
+     "year": "1998–2002",
+     "meta": "",
+     "summary": "S2E1 “The Return of the Owl”: Tasha is a Russian sleeper agent who is triggered by a phrase broadcast on TV and sent to kill a diplomat. S1E5: a pheromone product makes a scientist irresistible to the women of V.I.P. S2E10: Val hypnotizes Kay to recover her memories. Listed for trigger-phrase control and love-pheromone effects (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/V.I.P."
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -432148,6 +434162,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (Wayback snapshot pages 1-2, 24 Oct 2026 PT session); source link only, no plot facts added"
+    },
+    "plotfill-dec08:43": {
+     "title": "V.I.P.",
+     "year": "1998–2002",
+     "match_title": "V.I.P.",
+     "match_year": "1998–2002",
+     "format": "tv",
+     "categories": [],
+     "summary": "S2E1 “The Return of the Owl”: Tasha is a Russian sleeper agent who is triggered by a phrase broadcast on TV and sent to kill a diplomat. S1E5: a pheromone product makes a scientist irresistible to the women of V.I.P. S2E10: Val hypnotizes Kay to recover her memories. Listed for trigger-phrase control and love-pheromone effects (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/V.I.P."
+      }
+     ],
+     "plotfill_card_id": 1923
     }
    },
    "watch_links": [
@@ -433340,7 +435373,7 @@ window.CATALOG = {
    "meta": "Animated series · France",
    "mechanism": "Hypnosis",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
+   "summary": "S1E15 “Back to Melon's Blundering Future”: in 1876 Bill Walrus gets hold of the Professor's alpha-wave hypnotizer and uses it on Amelia, who is about to marry Bitterbug's ancestor, making her fall in love with him. Listed for a woman hypnotized into love (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "Outcome facts: pregnancy outcome: not pregnant.",
@@ -433360,11 +435393,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "xla62ucxbx02u5",
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:1944",
-    "worldwide-hypnosis:1043"
+    "worldwide-hypnosis:1043",
+    "plotfill-dec08:44"
    ],
    "index_only": false,
    "local_only": false,
@@ -433426,6 +435461,30 @@ window.CATALOG = {
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "distinct_story": false,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:44",
+     "source": "plotfill-dec08",
+     "label": "Walter Melon",
+     "identifiers": [],
+     "title": "Walter Melon",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "S1E15 “Back to Melon's Blundering Future”: in 1876 Bill Walrus gets hold of the Professor's alpha-wave hypnotizer and uses it on Amelia, who is about to marry Bitterbug's ancestor, making her fall in love with him. Listed for a woman hypnotized into love (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Walter_Melon"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -433471,6 +435530,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:44": {
+     "title": "Walter Melon",
+     "year": "",
+     "match_title": "Walter Melon",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E15 “Back to Melon's Blundering Future”: in 1876 Bill Walrus gets hold of the Professor's alpha-wave hypnotizer and uses it on Amelia, who is about to marry Bitterbug's ancestor, making her fall in love with him. Listed for a woman hypnotized into love (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Walter_Melon"
+      }
+     ],
+     "plotfill_card_id": 1930
     }
    }
   },
@@ -474498,7 +476576,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Aida is a Spanish TV show.",
+   "summary": "S9E15 “El último samur-ay”: Paco learns hypnosis and tries it on a friend but hypnotizes Lorena instead; she believes she is a dog whenever someone says her name, and his attempt to undo it makes things worse. Listed for a woman accidentally hypnotized (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -474516,16 +476594,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:33"
+    "worldwide-hypnosis:33",
+    "plotfill-dec08:45"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:33",
+    "source": "worldwide-hypnosis",
+    "label": "Aida",
+    "identifiers": [],
+    "title": "Aida",
+    "subtitle": "",
+    "year": "",
+    "meta": "TV series · country unverified · Spanish",
+    "summary": "Aida is a Spanish TV show.",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Aida"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:45",
+     "source": "plotfill-dec08",
+     "label": "Aida",
+     "identifiers": [],
+     "title": "Aida",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "S9E15 “El último samur-ay”: Paco learns hypnosis and tries it on a friend but hypnotizes Lorena instead; she believes she is a dog whenever someone says her name, and his attempt to undo it makes things worse. Listed for a woman accidentally hypnotized (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Aida"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:33": {
      "title": "Aida",
@@ -474547,6 +476678,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:45": {
+     "title": "Aida",
+     "year": "",
+     "match_title": "Aida",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "S9E15 “El último samur-ay”: Paco learns hypnosis and tries it on a friend but hypnotizes Lorena instead; she believes she is a dog whenever someone says her name, and his attempt to undo it makes things worse. Listed for a woman accidentally hypnotized (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Aida"
+      }
+     ],
+     "plotfill_card_id": 2311
     }
    }
   },
@@ -475350,7 +477500,7 @@ window.CATALOG = {
    "meta": "Animated series · Brazil",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Carrossel is an animated Brazilian TV series based on the Mexican show Carrusel.",
+   "summary": "Episode “Hipnose”: three boys find a magic pendant that hypnotizes everyone who sees it; they use it for fun until an evil teacher steals it. Listed from the Mental Block wiki's hypnotized-female list.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -475368,16 +477518,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:147"
+    "worldwide-hypnosis:147",
+    "plotfill-dec08:46"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:147",
+    "source": "worldwide-hypnosis",
+    "label": "Carrossel",
+    "identifiers": [],
+    "title": "Carrossel",
+    "subtitle": "",
+    "year": "",
+    "meta": "Animated series · Brazil",
+    "summary": "Carrossel is an animated Brazilian TV series based on the Mexican show Carrusel.",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Carrossel"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:46",
+     "source": "plotfill-dec08",
+     "label": "Carrossel",
+     "identifiers": [],
+     "title": "Carrossel",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “Hipnose”: three boys find a magic pendant that hypnotizes everyone who sees it; they use it for fun until an evil teacher steals it. Listed from the Mental Block wiki's hypnotized-female list.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Carrossel"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:147": {
      "title": "Carrossel",
@@ -475399,6 +477602,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:46": {
+     "title": "Carrossel",
+     "year": "",
+     "match_title": "Carrossel",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “Hipnose”: three boys find a magic pendant that hypnotizes everyone who sees it; they use it for fun until an evil teacher steals it. Listed from the Mental Block wiki's hypnotized-female list.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Carrossel"
+      }
+     ],
+     "plotfill_card_id": 2322
     }
    }
   },
@@ -476407,7 +478629,7 @@ window.CATALOG = {
    "meta": "Film · Spain · Spanish",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze); post-hypnotic trigger",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "=",
+   "summary": "Dani hypnotizes Silvia, but while he takes a phone call two other students give her a hypnotic suggestion to beat Dani up, and he ends up running from his dream girl. Listed for a woman hypnotized by a man (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -476427,16 +478649,75 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:197"
+    "worldwide-hypnosis:197",
+    "plotfill-dec08:47"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:197",
+    "source": "worldwide-hypnosis",
+    "label": "Con la muerte en los tacones (2007)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Con la muerte en los tacones",
+    "subtitle": "",
+    "year": "2007",
+    "meta": "Film · Spain · Spanish",
+    "summary": "=",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze); post-hypnotic trigger",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "love",
+     "fantasy",
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Con_la_muerte_en_los_tacones"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:47",
+     "source": "plotfill-dec08",
+     "label": "Con la muerte en los tacones (2007)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Con la muerte en los tacones",
+     "subtitle": "",
+     "year": "2007",
+     "meta": "",
+     "summary": "Dani hypnotizes Silvia, but while he takes a phone call two other students give her a hypnotic suggestion to beat Dani up, and he ends up running from his dream girl. Listed for a woman hypnotized by a man (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Con_la_muerte_en_los_tacones"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:197": {
      "title": "Con la muerte en los tacones",
@@ -476460,6 +478741,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:47": {
+     "title": "Con la muerte en los tacones",
+     "year": "2007",
+     "match_title": "Con la muerte en los tacones",
+     "match_year": "2007",
+     "format": "movie",
+     "categories": [],
+     "summary": "Dani hypnotizes Silvia, but while he takes a phone call two other students give her a hypnotic suggestion to beat Dani up, and he ends up running from his dream girl. Listed for a woman hypnotized by a man (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Con_la_muerte_en_los_tacones"
+      }
+     ],
+     "plotfill_card_id": 2333
     }
    }
   },
@@ -477290,7 +479590,7 @@ window.CATALOG = {
    "meta": "Anime series · Japan · Japanese",
    "mechanism": "Technological hypnosis (device, screen or signal)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Dennō Bōkenki Webdiver (電脳冒険記ウェブダイバー Dennō Bōkenki Webudaibā, lit.",
+   "summary": "Ep. 15 “Dark Lullaby! Webmonster's Trap”: a monster hypnotizes everyone in the city; ep. 39: a monster hypnotizes Gladion's friends to learn his background. Listed from the Mental Block wiki's hypnotized-female list.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -477309,16 +479609,70 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:250"
+    "worldwide-hypnosis:250",
+    "plotfill-dec08:48"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:250",
+    "source": "worldwide-hypnosis",
+    "label": "Dennou Boukenki Webdiver",
+    "identifiers": [],
+    "title": "Dennou Boukenki Webdiver",
+    "subtitle": "",
+    "year": "",
+    "meta": "Anime series · Japan · Japanese",
+    "summary": "Dennō Bōkenki Webdiver (電脳冒険記ウェブダイバー Dennō Bōkenki Webudaibā, lit.",
+    "character": "",
+    "note": "",
+    "mechanism": "Technological hypnosis (device, screen or signal)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "scifi",
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Dennou_Boukenki_Webdiver"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:48",
+     "source": "plotfill-dec08",
+     "label": "Dennou Boukenki Webdiver",
+     "identifiers": [],
+     "title": "Dennou Boukenki Webdiver",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Ep. 15 “Dark Lullaby! Webmonster's Trap”: a monster hypnotizes everyone in the city; ep. 39: a monster hypnotizes Gladion's friends to learn his background. Listed from the Mental Block wiki's hypnotized-female list.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dennou_Boukenki_Webdiver"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:250": {
      "title": "Dennou Boukenki Webdiver",
@@ -477341,6 +479695,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:48": {
+     "title": "Dennou Boukenki Webdiver",
+     "year": "",
+     "match_title": "Dennou Boukenki Webdiver",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 15 “Dark Lullaby! Webmonster's Trap”: a monster hypnotizes everyone in the city; ep. 39: a monster hypnotizes Gladion's friends to learn his background. Listed from the Mental Block wiki's hypnotized-female list.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Dennou_Boukenki_Webdiver"
+      }
+     ],
+     "plotfill_card_id": 2339
     }
    }
   },
@@ -477905,7 +480278,7 @@ window.CATALOG = {
    "meta": "Film · Spain · Spanish",
    "mechanism": "Vampiric mesmerism / hypnotic gaze",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Doctor Satan Versus Black Magic (Spanish title Dr.",
+   "summary": "Doctor Satan returns to Earth to seize a vampire's gold-making formula; he holds job interviews for secretaries, hypnotizes the women into following him to his lab and injects them with a serum that makes them his mindless servants. Listed for women hypnotized by a villain (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -477923,16 +480296,73 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:282"
+    "worldwide-hypnosis:282",
+    "plotfill-dec08:49"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:282",
+    "source": "worldwide-hypnosis",
+    "label": "Doctor Satan Versus Black Magic (1968)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Doctor Satan Versus Black Magic",
+    "subtitle": "",
+    "year": "1968",
+    "meta": "Film · Spain · Spanish",
+    "summary": "Doctor Satan Versus Black Magic (Spanish title Dr.",
+    "character": "",
+    "note": "",
+    "mechanism": "Vampiric mesmerism / hypnotic gaze",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "vampire"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Doctor_Satan_Versus_Black_Magic"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:49",
+     "source": "plotfill-dec08",
+     "label": "Doctor Satan Versus Black Magic (1968)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Doctor Satan Versus Black Magic",
+     "subtitle": "",
+     "year": "1968",
+     "meta": "",
+     "summary": "Doctor Satan returns to Earth to seize a vampire's gold-making formula; he holds job interviews for secretaries, hypnotizes the women into following him to his lab and injects them with a serum that makes them his mindless servants. Listed for women hypnotized by a villain (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Doctor_Satan_Versus_Black_Magic"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:282": {
      "title": "Doctor Satan Versus Black Magic",
@@ -477954,6 +480384,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:49": {
+     "title": "Doctor Satan Versus Black Magic",
+     "year": "1968",
+     "match_title": "Doctor Satan Versus Black Magic",
+     "match_year": "1968",
+     "format": "movie",
+     "categories": [],
+     "summary": "Doctor Satan returns to Earth to seize a vampire's gold-making formula; he holds job interviews for secretaries, hypnotizes the women into following him to his lab and injects them with a serum that makes them his mindless servants. Listed for women hypnotized by a villain (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Doctor_Satan_Versus_Black_Magic"
+      }
+     ],
+     "plotfill_card_id": 2347
     }
    }
   },
@@ -479083,7 +481532,7 @@ window.CATALOG = {
    "meta": "Anime series · Japan · Japanese",
    "mechanism": "Hypnosis (type not specified by source)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Futari wa PreCure (ふたりはプリキュア Futari wa Puri Kyua, lit.",
+   "summary": "Ep. 3 “Beware of the Cute Student Teacher!”: the villain Pisard, posing as student teacher Mr. Komodo, hypnotizes the girls' (adult) teacher into bringing them to the gym. Ep. 14: two classmates fall under Poisony's control. Listed for an adult teacher hypnotized (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -479101,16 +481550,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:374"
+    "worldwide-hypnosis:374",
+    "plotfill-dec08:50"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:374",
+    "source": "worldwide-hypnosis",
+    "label": "Futari wa Pretty Cure",
+    "identifiers": [],
+    "title": "Futari wa Pretty Cure",
+    "subtitle": "",
+    "year": "",
+    "meta": "Anime series · Japan · Japanese",
+    "summary": "Futari wa PreCure (ふたりはプリキュア Futari wa Puri Kyua, lit.",
+    "character": "",
+    "note": "",
+    "mechanism": "Hypnosis (type not specified by source)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "fantasy"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Futari_wa_Pretty_Cure"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:50",
+     "source": "plotfill-dec08",
+     "label": "Futari wa Pretty Cure",
+     "identifiers": [],
+     "title": "Futari wa Pretty Cure",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Ep. 3 “Beware of the Cute Student Teacher!”: the villain Pisard, posing as student teacher Mr. Komodo, hypnotizes the girls' (adult) teacher into bringing them to the gym. Ep. 14: two classmates fall under Poisony's control. Listed for an adult teacher hypnotized (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Futari_wa_Pretty_Cure"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:374": {
      "title": "Futari wa Pretty Cure",
@@ -479132,6 +481634,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:50": {
+     "title": "Futari wa Pretty Cure",
+     "year": "",
+     "match_title": "Futari wa Pretty Cure",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 3 “Beware of the Cute Student Teacher!”: the villain Pisard, posing as student teacher Mr. Komodo, hypnotizes the girls' (adult) teacher into bringing them to the gym. Ep. 14: two classmates fall under Poisony's control. Listed for an adult teacher hypnotized (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Futari_wa_Pretty_Cure"
+      }
+     ],
+     "plotfill_card_id": 2361
     }
    }
   },
@@ -479594,7 +482115,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Hypnosis (type not specified by source)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is a Spanish Tv Show",
+   "summary": "Episode “El Hipnotizador”: Hermosilla and Quintanilla learn hypnosis and use it on the whole office, but it does not work on the boss. Listed from the Mental Block wiki's hypnotized-female list.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -479612,16 +482133,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:422"
+    "worldwide-hypnosis:422",
+    "plotfill-dec08:51"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:422",
+    "source": "worldwide-hypnosis",
+    "label": "Hermosilla y Quintanilla",
+    "identifiers": [],
+    "title": "Hermosilla y Quintanilla",
+    "subtitle": "",
+    "year": "",
+    "meta": "TV series · country unverified · Spanish",
+    "summary": "Is a Spanish Tv Show",
+    "character": "",
+    "note": "",
+    "mechanism": "Hypnosis (type not specified by source)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Hermosilla_y_Quintanilla"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:51",
+     "source": "plotfill-dec08",
+     "label": "Hermosilla y Quintanilla",
+     "identifiers": [],
+     "title": "Hermosilla y Quintanilla",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “El Hipnotizador”: Hermosilla and Quintanilla learn hypnosis and use it on the whole office, but it does not work on the boss. Listed from the Mental Block wiki's hypnotized-female list.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Hermosilla_y_Quintanilla"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:422": {
      "title": "Hermosilla y Quintanilla",
@@ -479643,6 +482217,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:51": {
+     "title": "Hermosilla y Quintanilla",
+     "year": "",
+     "match_title": "Hermosilla y Quintanilla",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “El Hipnotizador”: Hermosilla and Quintanilla learn hypnosis and use it on the whole office, but it does not work on the boss. Listed from the Mental Block wiki's hypnotized-female list.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Hermosilla_y_Quintanilla"
+      }
+     ],
+     "plotfill_card_id": 2367
     }
    }
   },
@@ -480099,7 +482692,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Hypnosis (type not specified by source)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is an Argentinian Tv Show",
+   "summary": "Episode “The Hypnotist”: Pascual hires a hypnotist to cure stage fright; to convince the skeptical Pelu, the hypnotist demonstrates on Pascual, who ends up imitating animals instead of being cured. Listed from the Mental Block wiki's hypnotized-female list.",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -480117,16 +482710,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:507"
+    "worldwide-hypnosis:507",
+    "plotfill-dec08:52"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:507",
+    "source": "worldwide-hypnosis",
+    "label": "La Pelu",
+    "identifiers": [],
+    "title": "La Pelu",
+    "subtitle": "",
+    "year": "",
+    "meta": "TV series · country unverified · Spanish",
+    "summary": "Is an Argentinian Tv Show",
+    "character": "",
+    "note": "",
+    "mechanism": "Hypnosis (type not specified by source)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/La_Pelu"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:52",
+     "source": "plotfill-dec08",
+     "label": "La Pelu",
+     "identifiers": [],
+     "title": "La Pelu",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “The Hypnotist”: Pascual hires a hypnotist to cure stage fright; to convince the skeptical Pelu, the hypnotist demonstrates on Pascual, who ends up imitating animals instead of being cured. Listed from the Mental Block wiki's hypnotized-female list.",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/La_Pelu"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:507": {
      "title": "La Pelu",
@@ -480148,6 +482794,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:52": {
+     "title": "La Pelu",
+     "year": "",
+     "match_title": "La Pelu",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “The Hypnotist”: Pascual hires a hypnotist to cure stage fright; to convince the skeptical Pelu, the hypnotist demonstrates on Pascual, who ends up imitating animals instead of being cured. Listed from the Mental Block wiki's hypnotized-female list.",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/La_Pelu"
+      }
+     ],
+     "plotfill_card_id": 2374
     }
    }
   },
@@ -480159,7 +482824,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is a Colombian Tv show",
+   "summary": "Ep. 56: a doctor hypnotizes Helena to make her believe that she is his wife. Listed for a woman hypnotized into believing she is married to her hypnotist (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -480178,16 +482843,70 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:532"
+    "worldwide-hypnosis:532",
+    "plotfill-dec08:53"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:532",
+    "source": "worldwide-hypnosis",
+    "label": "La Traicion",
+    "identifiers": [],
+    "title": "La Traicion",
+    "subtitle": "",
+    "year": "",
+    "meta": "TV series · country unverified · Spanish",
+    "summary": "Is a Colombian Tv show",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "love",
+     "human"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/La_Traicion"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:53",
+     "source": "plotfill-dec08",
+     "label": "La Traicion",
+     "identifiers": [],
+     "title": "La Traicion",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Ep. 56: a doctor hypnotizes Helena to make her believe that she is his wife. Listed for a woman hypnotized into believing she is married to her hypnotist (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/La_Traicion"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:532": {
      "title": "La Traicion",
@@ -480210,6 +482929,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:53": {
+     "title": "La Traicion",
+     "year": "",
+     "match_title": "La Traicion",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 56: a doctor hypnotizes Helena to make her believe that she is his wife. Listed for a woman hypnotized into believing she is married to her hypnotist (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/La_Traicion"
+      }
+     ],
+     "plotfill_card_id": 2375
     }
    }
   },
@@ -480281,7 +483019,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is a venezuelan tv show of 3 gay brothers that have a barber shop.",
+   "summary": "Episode “Los Fabu hipnotizados”: the Fabu brothers' father, a janitor at a hypnotist's office, watches the hypnotist hypnotize a woman into making an appointment with him, then asks him to hypnotize his sons; the hypnotist ends up hypnotizing himself. Listed for the woman hypnotized by the hypnotist (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -480299,16 +483037,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:538"
+    "worldwide-hypnosis:538",
+    "plotfill-dec08:54"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:538",
+    "source": "worldwide-hypnosis",
+    "label": "Los Fabu",
+    "identifiers": [],
+    "title": "Los Fabu",
+    "subtitle": "",
+    "year": "",
+    "meta": "TV series · country unverified · Spanish",
+    "summary": "Is a venezuelan tv show of 3 gay brothers that have a barber shop.",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Los_Fabu"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:54",
+     "source": "plotfill-dec08",
+     "label": "Los Fabu",
+     "identifiers": [],
+     "title": "Los Fabu",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “Los Fabu hipnotizados”: the Fabu brothers' father, a janitor at a hypnotist's office, watches the hypnotist hypnotize a woman into making an appointment with him, then asks him to hypnotize his sons; the hypnotist ends up hypnotizing himself. Listed for the woman hypnotized by the hypnotist (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Los_Fabu"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:538": {
      "title": "Los Fabu",
@@ -480330,6 +483121,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:54": {
+     "title": "Los Fabu",
+     "year": "",
+     "match_title": "Los Fabu",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “Los Fabu hipnotizados”: the Fabu brothers' father, a janitor at a hypnotist's office, watches the hypnotist hypnotize a woman into making an appointment with him, then asks him to hypnotize his sons; the hypnotist ends up hypnotizing himself. Listed for the woman hypnotized by the hypnotist (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Los_Fabu"
+      }
+     ],
+     "plotfill_card_id": 2377
     }
    }
   },
@@ -480920,7 +483730,7 @@ window.CATALOG = {
    "meta": "Film · United States · English",
    "mechanism": "Hypnosis (type not specified by source)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "A U. S.",
+   "summary": "Five Martian men come to Earth to recruit women to save their dying race; disguised Martians use hypnotic powers on a journalist and a flight stewardess, who fall into trances. Listed for women hypnotized by aliens (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -480950,11 +483760,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "worldwide-hypnosis",
-    "hypnosis-bestsimilar-nov5"
+    "hypnosis-bestsimilar-nov5",
+    "plotfill-dec08"
    ],
    "source_records": [
     "worldwide-hypnosis:568",
-    "hypnosis-bestsimilar-nov5:157"
+    "hypnosis-bestsimilar-nov5:157",
+    "plotfill-dec08:55"
    ],
    "index_only": false,
    "local_only": true,
@@ -481021,6 +483833,32 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:55",
+     "source": "plotfill-dec08",
+     "label": "Mars Needs Women (1967)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Mars Needs Women",
+     "subtitle": "",
+     "year": "1967",
+     "meta": "",
+     "summary": "Five Martian men come to Earth to recruit women to save their dying race; disguised Martians use hypnotic powers on a journalist and a flight stewardess, who fall into trances. Listed for women hypnotized by aliens (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mars_Needs_Women"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -481066,6 +483904,25 @@ window.CATALOG = {
       "bestsimilar-hypnosis-6496"
      ],
      "provenance": "BestSimilar tag 6496-hypnosis import, 5 Nov 2026 PT; source link only on existing catalog card"
+    },
+    "plotfill-dec08:55": {
+     "title": "Mars Needs Women",
+     "year": "1967",
+     "match_title": "Mars Needs Women",
+     "match_year": "1967",
+     "format": "movie",
+     "categories": [],
+     "summary": "Five Martian men come to Earth to recruit women to save their dying race; disguised Martians use hypnotic powers on a journalist and a flight stewardess, who fall into trances. Listed for women hypnotized by aliens (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Mars_Needs_Women"
+      }
+     ],
+     "plotfill_card_id": 2385
     }
    },
    "watch_links": [
@@ -481086,7 +483943,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Magnum, P.I.",
+   "summary": "S1E9 “Missing in Action”: the new singer at Rick's club is hypnotized to recall details about her missing fiancé. S5E19 “Ms. Jones”: Higgins hypnotizes records clerk Madeline Jones so she can remember information about her missing husband. Listed for women hypnotized to recover memories (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -481104,16 +483961,73 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:572"
+    "worldwide-hypnosis:572",
+    "plotfill-dec08:56"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:572",
+    "source": "worldwide-hypnosis",
+    "label": "Magnum, PI (1980–1988)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Magnum, PI",
+    "subtitle": "",
+    "year": "1980–1988",
+    "meta": "TV series · United States · English",
+    "summary": "Magnum, P.I.",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "human"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Magnum%2C_PI"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:56",
+     "source": "plotfill-dec08",
+     "label": "Magnum, PI (1980–1988)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Magnum, PI",
+     "subtitle": "",
+     "year": "1980–1988",
+     "meta": "",
+     "summary": "S1E9 “Missing in Action”: the new singer at Rick's club is hypnotized to recall details about her missing fiancé. S5E19 “Ms. Jones”: Higgins hypnotizes records clerk Madeline Jones so she can remember information about her missing husband. Listed for women hypnotized to recover memories (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Magnum%2C_PI"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:572": {
      "title": "Magnum, PI",
@@ -481135,6 +484049,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:56": {
+     "title": "Magnum, PI",
+     "year": "1980–1988",
+     "match_title": "Magnum, PI",
+     "match_year": "1980–1988",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E9 “Missing in Action”: the new singer at Rick's club is hypnotized to recall details about her missing fiancé. S5E19 “Ms. Jones”: Higgins hypnotizes records clerk Madeline Jones so she can remember information about her missing husband. Listed for women hypnotized to recover memories (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Magnum%2C_PI"
+      }
+     ],
+     "plotfill_card_id": 2386
     }
    }
   },
@@ -481522,7 +484455,7 @@ window.CATALOG = {
    "meta": "Anime series · Japan · Japanese",
    "mechanism": "Vampiric mesmerism / hypnotic gaze",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Phantom Quest Corp.",
+   "summary": "OVA ep. 1 “Kiss of Fire”: Makiko Mizuno is hypnotized by Dracula. Listed for vampire hypnosis of a woman (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -481540,16 +484473,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:658"
+    "worldwide-hypnosis:658",
+    "plotfill-dec08:57"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:658",
+    "source": "worldwide-hypnosis",
+    "label": "Phantom Quest Corp.",
+    "identifiers": [],
+    "title": "Phantom Quest Corp.",
+    "subtitle": "",
+    "year": "",
+    "meta": "Anime series · Japan · Japanese",
+    "summary": "Phantom Quest Corp.",
+    "character": "",
+    "note": "",
+    "mechanism": "Vampiric mesmerism / hypnotic gaze",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "vampire"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Phantom_Quest_Corp."
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:57",
+     "source": "plotfill-dec08",
+     "label": "Phantom Quest Corp.",
+     "identifiers": [],
+     "title": "Phantom Quest Corp.",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "OVA ep. 1 “Kiss of Fire”: Makiko Mizuno is hypnotized by Dracula. Listed for vampire hypnosis of a woman (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Phantom_Quest_Corp."
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:658": {
      "title": "Phantom Quest Corp.",
@@ -481571,6 +484557,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:57": {
+     "title": "Phantom Quest Corp.",
+     "year": "",
+     "match_title": "Phantom Quest Corp.",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "OVA ep. 1 “Kiss of Fire”: Makiko Mizuno is hypnotized by Dracula. Listed for vampire hypnosis of a woman (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Phantom_Quest_Corp."
+      }
+     ],
+     "plotfill_card_id": 2393
     }
    }
   },
@@ -482333,7 +485338,7 @@ window.CATALOG = {
    "meta": "Soap opera / telenovela · country unverified",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is a 2005 brazilian tv series",
+   "summary": "Baltazar hypnotizes Elza to make her reveal her secret (episode not identified on the source). Listed for a woman hypnotized by a man (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -482359,11 +485364,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "worldwide-hypnosis",
-    "hypnosis-imdb-list-full-oct25"
+    "hypnosis-imdb-list-full-oct25",
+    "plotfill-dec08"
    ],
    "source_records": [
     "worldwide-hypnosis:703",
-    "hypnosis-imdb-list-full-oct25:173"
+    "hypnosis-imdb-list-full-oct25:173",
+    "plotfill-dec08:58"
    ],
    "index_only": false,
    "local_only": true,
@@ -482422,6 +485429,30 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:58",
+     "source": "plotfill-dec08",
+     "label": "Prova de Amor",
+     "identifiers": [],
+     "title": "Prova de Amor",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Baltazar hypnotizes Elza to make her reveal her secret (episode not identified on the source). Listed for a woman hypnotized by a man (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Prova_de_Amor"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -482463,6 +485494,25 @@ window.CATALOG = {
       "imdb-list-ls099930129"
      ],
      "provenance": "Listed on IMDb list ls099930129 (full CSV export, 25 Oct 2026 PT); source link only, no plot facts added"
+    },
+    "plotfill-dec08:58": {
+     "title": "Prova de Amor",
+     "year": "",
+     "match_title": "Prova de Amor",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Baltazar hypnotizes Elza to make her reveal her secret (episode not identified on the source). Listed for a woman hypnotized by a man (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Prova_de_Amor"
+      }
+     ],
+     "plotfill_card_id": 2403
     }
    }
   },
@@ -482595,7 +485645,7 @@ window.CATALOG = {
    "meta": "TV series · China",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "To Add",
+   "summary": "Ep. 7: a speaker switches on a hypnotic device that mesmerizes the whole audience; some freeze, some fall into a hypnotic sleep, and one young man speaks with his dead father in trance. Listed from the Mental Block wiki's hypnotized-female list (audience hypnosis).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -482615,11 +485665,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "worldwide-hypnosis",
-    "kr-cn-hypnosis"
+    "kr-cn-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
     "worldwide-hypnosis:722",
-    "kr-cn-hypnosis:68"
+    "kr-cn-hypnosis:68",
+    "plotfill-dec08:59"
    ],
    "index_only": false,
    "local_only": true,
@@ -482675,6 +485727,32 @@ window.CATALOG = {
      "kids_status": "unknown",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "plotfill-dec08:59",
+     "source": "plotfill-dec08",
+     "label": "Psych-Hunter (2020)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Psych-Hunter",
+     "subtitle": "",
+     "year": "2020",
+     "meta": "",
+     "summary": "Ep. 7: a speaker switches on a hypnotic device that mesmerizes the whole audience; some freeze, some fall into a hypnotic sleep, and one young man speaks with his dead father in trance. Listed from the Mental Block wiki's hypnotized-female list (audience hypnosis).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Psych-Hunter"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -482709,6 +485787,25 @@ window.CATALOG = {
      "kids_status": "unknown",
      "provenance": "Korean/Chinese/TW/HK female-hypnosis pass, 15 Oct 2026 PT (adults only; non-explicit notes)",
      "note": ""
+    },
+    "plotfill-dec08:59": {
+     "title": "Psych-Hunter",
+     "year": "2020",
+     "match_title": "Psych-Hunter",
+     "match_year": "2020",
+     "format": "tv",
+     "categories": [],
+     "summary": "Ep. 7: a speaker switches on a hypnotic device that mesmerizes the whole audience; some freeze, some fall into a hypnotic sleep, and one young man speaks with his dead father in trance. Listed from the Mental Block wiki's hypnotized-female list (audience hypnosis).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Psych-Hunter"
+      }
+     ],
+     "plotfill_card_id": 2405
     }
    }
   },
@@ -482780,7 +485877,7 @@ window.CATALOG = {
    "meta": "TV series · United States · English",
    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze); post-hypnotic trigger",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Romeo!",
+   "summary": "S1E16 “Hyp-Ro-Tize”: Romeo tries to learn hypnosis to use on Percy but accidentally hypnotizes Mrs. Rogers into thinking she is a dog (later a chicken), causing chaos in the park. Listed for an adult woman hypnotized by a child (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -482799,16 +485896,74 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:730"
+    "worldwide-hypnosis:730",
+    "plotfill-dec08:60"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:730",
+    "source": "worldwide-hypnosis",
+    "label": "Romeo! (2003–2006)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Romeo!",
+    "subtitle": "",
+    "year": "2003–2006",
+    "meta": "TV series · United States · English",
+    "summary": "Romeo!",
+    "character": "",
+    "note": "",
+    "mechanism": "Traditional hypnosis (pendulum, watch, voice or gaze); post-hypnotic trigger",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "child-controller",
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Romeo%21"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:60",
+     "source": "plotfill-dec08",
+     "label": "Romeo! (2003–2006)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Romeo!",
+     "subtitle": "",
+     "year": "2003–2006",
+     "meta": "",
+     "summary": "S1E16 “Hyp-Ro-Tize”: Romeo tries to learn hypnosis to use on Percy but accidentally hypnotizes Mrs. Rogers into thinking she is a dog (later a chicken), causing chaos in the park. Listed for an adult woman hypnotized by a child (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Romeo%21"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:730": {
      "title": "Romeo!",
@@ -482831,6 +485986,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:60": {
+     "title": "Romeo!",
+     "year": "2003–2006",
+     "match_title": "Romeo!",
+     "match_year": "2003–2006",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E16 “Hyp-Ro-Tize”: Romeo tries to learn hypnosis to use on Percy but accidentally hypnotizes Mrs. Rogers into thinking she is a dog (later a chicken), causing chaos in the park. Listed for an adult woman hypnotized by a child (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Romeo%21"
+      }
+     ],
+     "plotfill_card_id": 2407
     }
    }
   },
@@ -483892,7 +487066,7 @@ window.CATALOG = {
    "meta": "TV series · country unverified · Spanish",
    "mechanism": "Hypnosis (type not specified by source)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Is an Argentinian tv show",
+   "summary": "Episode “El Hipnotizador”: a hypnotist visits the skeptical Susana and uses his powers to make her his wife and forget her husband Mariano; when Mariano arrives it is revealed she was faking to get the hypnotist's money. Listed for an attempted hypnosis of a married woman (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -483910,16 +487084,69 @@ window.CATALOG = {
    ],
    "youtube_ids": [],
    "from_sources": [
-    "worldwide-hypnosis"
+    "worldwide-hypnosis",
+    "plotfill-dec08"
    ],
    "source_records": [
-    "worldwide-hypnosis:817"
+    "worldwide-hypnosis:817",
+    "plotfill-dec08:61"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "worldwide-hypnosis:817",
+    "source": "worldwide-hypnosis",
+    "label": "Susana y Mariano",
+    "identifiers": [],
+    "title": "Susana y Mariano",
+    "subtitle": "",
+    "year": "",
+    "meta": "TV series · country unverified · Spanish",
+    "summary": "Is an Argentinian tv show",
+    "character": "",
+    "note": "",
+    "mechanism": "Hypnosis (type not specified by source)",
+    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
+    "categories": [
+     "other-control"
+    ],
+    "sources": [
+     {
+      "label": "Mental Block wiki",
+      "url": "https://mentalblock.miraheze.org/wiki/Susana_y_Mariano"
+     }
+    ],
+    "pregnancy_outcome": "not pregnant",
+    "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "plotfill-dec08:61",
+     "source": "plotfill-dec08",
+     "label": "Susana y Mariano",
+     "identifiers": [],
+     "title": "Susana y Mariano",
+     "subtitle": "",
+     "year": "",
+     "meta": "",
+     "summary": "Episode “El Hipnotizador”: a hypnotist visits the skeptical Susana and uses his powers to make her his wife and forget her husband Mariano; when Mariano arrives it is revealed she was faking to get the hypnotist's money. Listed for an attempted hypnosis of a married woman (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Susana_y_Mariano"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "worldwide-hypnosis:817": {
      "title": "Susana y Mariano",
@@ -483941,6 +487168,25 @@ window.CATALOG = {
      "pregnancy_outcome": "not pregnant",
      "pregnancy_note": "No pregnancy for the hypnotized woman in the cited plot or scene notes.",
      "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded."
+    },
+    "plotfill-dec08:61": {
+     "title": "Susana y Mariano",
+     "year": "",
+     "match_title": "Susana y Mariano",
+     "match_year": "",
+     "format": "tv",
+     "categories": [],
+     "summary": "Episode “El Hipnotizador”: a hypnotist visits the skeptical Susana and uses his powers to make her his wife and forget her husband Mariano; when Mariano arrives it is revealed she was faking to get the hypnotist's money. Listed for an attempted hypnosis of a married woman (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Susana_y_Mariano"
+      }
+     ],
+     "plotfill_card_id": 2419
     }
    }
   },
@@ -483952,7 +487198,7 @@ window.CATALOG = {
    "meta": "Animated series · country unverified",
    "mechanism": "Technological hypnosis (device, screen or signal)",
    "confidence_flag": "Low-medium · single fan-wiki scene log (screenshots); title/year not independently confirmed",
-   "summary": "Super Models is an animated series by BRB Internacional released in 1999.",
+   "summary": "S1E22 “Smoke and Mirrors”: magician Mephisto hypnotizes Nikki into being his stage assistant and tries to make her his bride until his control is broken. S1E24 “Mind of Models”: Mandrella's mind-control machine hypnotizes Nadia into falling in love with and marrying Brandon. Listed for women hypnotized into love/marriage (Mental Block wiki).",
    "character": "",
    "provenance": "Worldwide hypnosis sweep (Sep 2026): Mental Block wiki category 'Hypnotized Female', screen media only, hypnosis or mesmerism tags or explicit hypnosis wording; teen/child-tagged pages excluded.",
    "note": "",
@@ -483974,11 +487220,13 @@ window.CATALOG = {
    "youtube_ids": [],
    "from_sources": [
     "worldwide-hypnosis",
-    "hypnotized-love"
+    "hypnotized-love",
+    "plotfill-dec08"
    ],
    "source_records": [
     "worldwide-hypnosis:834",
-    "hypnotized-love:24"
+    "hypnotized-love:24",
+    "plotfill-dec08:62"
    ],
    "index_only": false,
    "local_only": true,
@@ -484045,6 +487293,32 @@ window.CATALOG = {
      "pregnancy_note": "Pregnancy status is not stated in the available sources.",
      "distinct_story": true,
      "matched_by": "title+year"
+    },
+    {
+     "rid": "plotfill-dec08:62",
+     "source": "plotfill-dec08",
+     "label": "Super Models (1999)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Super Models",
+     "subtitle": "",
+     "year": "1999",
+     "meta": "",
+     "summary": "S1E22 “Smoke and Mirrors”: magician Mephisto hypnotizes Nikki into being his stage assistant and tries to make her his bride until his control is broken. S1E24 “Mind of Models”: Mandrella's mind-control machine hypnotizes Nadia into falling in love with and marrying Brandon. Listed for women hypnotized into love/marriage (Mental Block wiki).",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Super_Models"
+      }
+     ],
+     "distinct_story": true,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -484093,6 +487367,25 @@ window.CATALOG = {
      "pregnancy_note": "Pregnancy status is not stated in the available sources.",
      "provenance": "Worldwide hypnotized-to-love research pass (30 Sep 2026): Wikipedia, Mental Block wiki, TV Tropes and web reviews; women hypnotized into loving or marrying someone; possession, potion and spell-only titles excluded; teen/child victims excluded.",
      "match_year": "1999"
+    },
+    "plotfill-dec08:62": {
+     "title": "Super Models",
+     "year": "1999",
+     "match_title": "Super Models",
+     "match_year": "1999",
+     "format": "tv",
+     "categories": [],
+     "summary": "S1E22 “Smoke and Mirrors”: magician Mephisto hypnotizes Nikki into being his stage assistant and tries to make her his bride until his control is broken. S1E24 “Mind of Models”: Mandrella's mind-control machine hypnotizes Nadia into falling in love with and marrying Brandon. Listed for women hypnotized into love/marriage (Mental Block wiki).",
+     "override_fields": [
+      "summary"
+     ],
+     "sources": [
+      {
+       "label": "Mental Block wiki",
+       "url": "https://mentalblock.miraheze.org/wiki/Super_Models"
+      }
+     ],
+     "plotfill_card_id": 2420
     }
    }
   },
@@ -673701,6 +676994,7 @@ window.CATALOG = {
      "items": [
       {
        "id": 854,
+       "summary": "101 Dalmatians is a 1997 animated series created by Disney.",
        "tags": [
         "Fantasy enchantment",
         "Control mechanism unstated",
@@ -673948,6 +677242,7 @@ window.CATALOG = {
       },
       {
        "id": 1008,
+       "summary": "Brandy & Mr.",
        "tags": [
         "Fantasy enchantment",
         "Other female hypnosis / mind control",
@@ -674144,6 +677439,7 @@ window.CATALOG = {
       },
       {
        "id": 1266,
+       "summary": "To Add",
        "tags": [
         "Fantasy enchantment",
         "Human-villain control",
@@ -674748,6 +678044,7 @@ window.CATALOG = {
       },
       {
        "id": 1644,
+       "summary": "To Add Scene notes: she falls into a trance...",
        "tags": [
         "Fantasy enchantment",
         "Human-villain control",
@@ -681421,6 +684718,7 @@ window.CATALOG = {
      "items": [
       {
        "id": 863,
+       "summary": "666 Park Avenue is an American supernatural drama television series.",
        "tags": [
         "Human-villain control",
         "Control mechanism unstated",
@@ -681496,6 +684794,7 @@ window.CATALOG = {
       },
       {
        "id": 871,
+       "summary": "Adam Adamant Lives!",
        "tags": [
         "Human-villain control",
         "Control mechanism unstated",
@@ -682124,6 +685423,7 @@ window.CATALOG = {
       },
       {
        "id": 1106,
+       "summary": "To Add Scene notes: The girl falls into a hypnotic sleep.",
        "tags": [
         "Human-villain control",
         "Hypnosis",
@@ -682272,6 +685572,7 @@ window.CATALOG = {
       },
       {
        "id": 1179,
+       "summary": "To Add Scene notes: She is hypnotized... / Wang Wuji tries to snap her out of the trance, bu he can't.",
        "tags": [
         "Human-villain control",
         "Trance",
@@ -682283,6 +685584,7 @@ window.CATALOG = {
       },
       {
        "id": 1180,
+       "summary": "Dual!",
        "tags": [
         "Human-villain control",
         "Control mechanism unstated",
@@ -682667,6 +685969,7 @@ window.CATALOG = {
       },
       {
        "id": 1346,
+       "summary": "Hunter was a 1977 American television series that aired on the CBS television network.",
        "tags": [
         "Human-villain control",
         "Control mechanism unstated",
@@ -683725,6 +687028,7 @@ window.CATALOG = {
       },
       {
        "id": 1734,
+       "summary": "Scarecrow and Mrs.",
        "tags": [
         "Human-villain control",
         "Control mechanism unstated",
@@ -692903,6 +696207,7 @@ window.CATALOG = {
       },
       {
        "id": 956,
+       "summary": "To Add Scene notes: Poison Ivy wafts her hypnotic pheromone across the hall. / Batman and Robin are hypnotized by her pheromones.",
        "tags": [
         "Hypnotized to love",
         "Hypnotized into crime",
@@ -698142,6 +701447,7 @@ window.CATALOG = {
       },
       {
        "id": 894,
+       "summary": "The first season is set in 1896, when a series of gruesome murders of boy prostitutes has gripped New York City. Newly appointed police commissioner Teddy Roosevelt calls upon Dr.",
        "tags": [
         "Medical / therapeutic hypnosis",
         "Control mechanism unstated",
@@ -704341,6 +707647,7 @@ window.CATALOG = {
       },
       {
        "id": 968,
+       "summary": "Betty Boop is a Fleischer Cartoons character created in 1930.",
        "tags": [
         "Other female hypnosis / mind control",
         "Control mechanism unstated",
@@ -704647,6 +707954,7 @@ window.CATALOG = {
       },
       {
        "id": 1181,
+       "summary": "Due South is a Canadian crime series with elements of comedy.",
        "tags": [
         "Other female hypnosis / mind control",
         "Control mechanism unstated",
@@ -704788,6 +708096,7 @@ window.CATALOG = {
       },
       {
        "id": 1274,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -704884,6 +708193,7 @@ window.CATALOG = {
       },
       {
        "id": 1350,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -704987,6 +708297,7 @@ window.CATALOG = {
       },
       {
        "id": 1445,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -704998,6 +708309,7 @@ window.CATALOG = {
       },
       {
        "id": 1458,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -705058,6 +708370,7 @@ window.CATALOG = {
       },
       {
        "id": 1481,
+       "summary": "To Add Scene notes: The husband of one of the employees mocks his hypnotized wife... / ..but it's not a good idea, because even hypnotized, she follows an angry woman and kicks him in the groin.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -705162,6 +708475,7 @@ window.CATALOG = {
       },
       {
        "id": 1536,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -705173,6 +708487,7 @@ window.CATALOG = {
       },
       {
        "id": 1540,
+       "summary": "To Add",
        "tags": [
         "Other female hypnosis / mind control",
         "Control mechanism unstated",
@@ -705266,6 +708581,7 @@ window.CATALOG = {
       },
       {
        "id": 1562,
+       "summary": "Mr.",
        "tags": [
         "Other female hypnosis / mind control",
         "Control mechanism unstated",
@@ -705394,6 +708710,7 @@ window.CATALOG = {
       },
       {
        "id": 1614,
+       "summary": "To Add Scene notes: A woman tries to hypnotize her sister. / But the hypnosis fails, and it is the sister who ends up hypnotizing the woman. / She falls under a trance.",
        "tags": [
         "Other female hypnosis / mind control",
         "Trance",
@@ -705422,6 +708739,7 @@ window.CATALOG = {
       },
       {
        "id": 1651,
+       "summary": "Pinky and the Brain is an American animated television series.",
        "tags": [
         "Other female hypnosis / mind control",
         "Control mechanism unstated",
@@ -705444,6 +708762,7 @@ window.CATALOG = {
       },
       {
        "id": 1657,
+       "summary": "To Add Scene notes: She is hypnotized. / the woman falls into a hypnotic sleep. / Under mind control, she get up.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -705472,6 +708791,7 @@ window.CATALOG = {
       },
       {
        "id": 1662,
+       "summary": "To Add Scene notes: Under mind control, She picks up a paperclip. / He escapes, leaving the woman in a trance behind. / Frankie wakes from her trance and is horrified to realize that the prisoner has escaped.",
        "tags": [
         "Other female hypnosis / mind control",
         "Trance",
@@ -705639,6 +708959,7 @@ window.CATALOG = {
       },
       {
        "id": 1785,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Other female hypnosis / mind control",
         "Hypnosis",
@@ -719794,6 +723115,7 @@ window.CATALOG = {
       },
       {
        "id": 1084,
+       "summary": "To Add Scene notes: Her trance is deep. / Hypnotized, she disarms Adam.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Human-villain control",
@@ -719828,6 +723150,7 @@ window.CATALOG = {
       },
       {
        "id": 1087,
+       "summary": "Dan Vs.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Human-villain control",
@@ -720248,6 +723571,7 @@ window.CATALOG = {
       },
       {
        "id": 1258,
+       "summary": "G.I.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Human-villain control",
@@ -720415,6 +723739,7 @@ window.CATALOG = {
       },
       {
        "id": 1304,
+       "summary": "Gyakuten!",
        "tags": [
         "Sci-fi / alien / technological control",
         "Control mechanism unstated",
@@ -720773,6 +724098,7 @@ window.CATALOG = {
       },
       {
        "id": 1437,
+       "summary": "Krypton is an American television series developed by David S.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Control mechanism unstated",
@@ -720929,6 +724255,7 @@ window.CATALOG = {
       },
       {
        "id": 1516,
+       "summary": "M.A.N.T.I.S.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Human-villain control",
@@ -721111,6 +724438,7 @@ window.CATALOG = {
       },
       {
        "id": 1533,
+       "summary": "To Add Scene notes: Mesmerized, she picks up a sword to carry out the command she received. / Fortunately, Hayato wakes up and is able to restrain Hana and pull her out of her trance.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Hypnotic gaze",
@@ -721285,6 +724613,7 @@ window.CATALOG = {
       },
       {
        "id": 1631,
+       "summary": "The Outer Limits was a 1995-2002 Canadian/American television series.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Fantasy enchantment",
@@ -721351,6 +724680,7 @@ window.CATALOG = {
       },
       {
        "id": 1654,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Other female hypnosis / mind control",
@@ -722012,6 +725342,7 @@ window.CATALOG = {
       },
       {
        "id": 1923,
+       "summary": "V.I.P.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Hypnotized to love",
@@ -722111,6 +725442,7 @@ window.CATALOG = {
       },
       {
        "id": 1930,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Sci-fi / alien / technological control",
         "Hypnotized to love",
@@ -727010,6 +730342,7 @@ window.CATALOG = {
       },
       {
        "id": 907,
+       "summary": "To Add Scene notes: The vampire forces her to look into his eyes. / The girl is hypnotized. / Under mind control, the girl accepts.",
        "tags": [
         "Vampire mesmerism",
         "Human-villain control",
@@ -727205,6 +730538,7 @@ window.CATALOG = {
       },
       {
        "id": 993,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Vampire mesmerism",
         "Human-villain control",
@@ -727403,6 +730737,7 @@ window.CATALOG = {
       },
       {
        "id": 1059,
+       "summary": "Listed by the Mental Block wiki as a screen work in which a female character is hypnotized.",
        "tags": [
         "Vampire mesmerism",
         "Sci-fi / alien / technological control",
@@ -727478,6 +730813,7 @@ window.CATALOG = {
       },
       {
        "id": 1078,
+       "summary": "Is a mexican comedy movie starred by Alfonso Zayas. Scene notes: Dracula cast his hypnotic stare in a woman in a nightclub. / the woman is hypnotized...",
        "tags": [
         "Vampire mesmerism",
         "Other female hypnosis / mind control",
@@ -728330,6 +731666,7 @@ window.CATALOG = {
       },
       {
        "id": 1348,
+       "summary": "To Add. Scene notes: Mesmerized, she offers herself to him.",
        "tags": [
         "Vampire mesmerism",
         "Human-villain control",
