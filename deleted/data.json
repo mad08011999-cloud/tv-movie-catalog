@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "description": "Cards removed from the main hypnosis catalog because they are not actual hypnosis. IDs are kept and do not shift. These records are excluded on every sync so they do not return in the main list, counts, or filters.",
  "entry_count": 365,
  "categories": [

@@ -2,7 +2,7 @@ window.CATALOG = {
  "source": {
   "kicker": "DELETED FROM THE HYPNOSIS CATALOG",
   "description": "Cards removed from the main hypnosis catalog because they are not actual hypnosis. IDs are kept and do not shift. These records are excluded on every sync so they do not return in the main list, counts, or filters.",
-  "snapshot_label": "Deleted-list snapshot: 2026-12-07",
+  "snapshot_label": "Deleted-list snapshot: 2026-12-08",
   "snapshot_breakdowns": [
    {
     "html": "<b>137</b> movie"
