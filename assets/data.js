@@ -24769,6 +24769,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "indian-dec08",
+   "label": "Indian movies & serials: hypnosis / vashikaran / black-magic control (8 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/indian-dec08.json",
+   "description": "Search of Indian films, TV serials, OTT originals, Ullu-type apps and vertical dramas in all Indian languages for an adult woman hypnotised or controlled by hypnosis, vashikaran, black magic, spells or potions. Nearly every lead was already in the main catalog or on the Deleted list; this pass adds 1 new title and 2 new episodes on existing cards.",
+   "dropped": [],
+   "check": {
+    "raw_count": 3,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -24916,10 +24929,11 @@ window.CATALOG = {
   "muse-import-dec06": 89,
   "plotfill-dec08": 62,
   "muse-dec08": 15,
-  "deep-cats-dec08": 306
+  "deep-cats-dec08": 306,
+  "indian-dec08": 3
  },
- "raw_total": 9202,
- "entry_count": 4227,
+ "raw_total": 9205,
+ "entry_count": 4228,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -24973,7 +24987,7 @@ window.CATALOG = {
    "key": "occult",
    "label": "Demonic / occult control",
    "legend_label": "Demonic / occult control",
-   "entry_count": 150
+   "entry_count": 151
   },
   {
    "key": "devil-deal-pregnancy-hypnosis",
@@ -25015,7 +25029,7 @@ window.CATALOG = {
    "key": "india-control",
    "label": "Female hypnosis / mind control — India",
    "legend_label": "Female hypnosis / mind control — India",
-   "entry_count": 188
+   "entry_count": 190
   },
   {
    "key": "hypnotized-to-marry",
@@ -25027,7 +25041,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 369
+   "entry_count": 370
   },
   {
    "key": "index-56",
@@ -25135,7 +25149,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 340
+   "entry_count": 341
   },
   {
    "key": "mom-partner-control",
@@ -110932,6 +110946,22 @@ window.CATALOG = {
    "character": "",
    "provenance": "Wikipedia, IMDb, episode guides and entertainment press (research report, 29 Sep 2026).",
    "note": "",
+   "pregnancy_note": "Not stated for Tabeezi in the episode synopsis.",
+   "episodes": [
+    {
+     "episode": "S1 E110 “Kabir Hypnotises Tabeezi” (2020)",
+     "gist": "Kabir hypnotises Tabeezi (Rubina) to accuse the wrong person"
+    }
+   ],
+   "tags": [
+    "indian-dec08"
+   ],
+   "hypnotist": "Kabir",
+   "method": "Hypnosis",
+   "kids_status": "not stated",
+   "kids_note": "The episode synopsis does not say. A fan cast list on India Forums calls her 'Farah's mom'; that is unconfirmed, so this is left as not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
    "fit_note": "Resurrected woman under a spell agrees to marry the sorcerer.",
    "format": "tv",
    "categories": [
@@ -110939,7 +110969,8 @@ window.CATALOG = {
     "love",
     "india-control",
     "index-66",
-    "hypnotized-marriage"
+    "hypnotized-marriage",
+    "forced-obedience"
    ],
    "sources": [
     {
@@ -110957,6 +110988,14 @@ window.CATALOG = {
     {
      "label": "Original catalog",
      "url": "https://muse.ai/s/tv-and-movie-research-catalog-xla62ucxbx02u5"
+    },
+    {
+     "label": "Tata Play Binge (JioHotstar title) — Yehh Jadu Hai Jinn Ka S1 E110 “Kabir Hypnotises Tabeezi”",
+     "url": "https://www.tataplaybinge.com/watch/tv-shows/yehh-jadu-hai-jinn-ka-s1-e110-kabir-hypnotises-tabeezi/174990"
+    },
+    {
+     "label": "Watchmode — Yehh Jadu Hai Jinn Ka! S1 episode guide",
+     "url": "https://www.watchmode.com/tv/yehh-jadu-hai-jinn-ka/episode-guide/season/1"
     }
    ],
    "youtube_ids": [],
@@ -110965,7 +111004,8 @@ window.CATALOG = {
     "ig6qlxqxoxvcxla",
     "india-catalog",
     "hypnotized-marriage",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "indian-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:312",
@@ -110975,7 +111015,8 @@ window.CATALOG = {
     "ig6qlxqxoxvcxla:636",
     "india-catalog:128",
     "hypnotized-marriage:11",
-    "muse-share-nov30:356"
+    "muse-share-nov30:356",
+    "indian-dec08:2"
    ],
    "index_only": false,
    "local_only": false,
@@ -111194,6 +111235,56 @@ window.CATALOG = {
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "indian-dec08:2",
+     "source": "indian-dec08",
+     "label": "Yehh Jadu Hai Jinn Ka (2020)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Yehh Jadu Hai Jinn Ka",
+     "subtitle": "",
+     "year": "2020",
+     "meta": "",
+     "summary": "",
+     "character": "Rubina, called Tabeezi (Jaswinder Gardner), the Khan family's adult helper",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Medium · OTT episode listing; character identity from cast listings",
+     "categories": [
+      "india-control",
+      "forced-obedience"
+     ],
+     "sources": [
+      {
+       "label": "Tata Play Binge (JioHotstar title) — Yehh Jadu Hai Jinn Ka S1 E110 “Kabir Hypnotises Tabeezi”",
+       "url": "https://www.tataplaybinge.com/watch/tv-shows/yehh-jadu-hai-jinn-ka-s1-e110-kabir-hypnotises-tabeezi/174990"
+      },
+      {
+       "label": "Watchmode — Yehh Jadu Hai Jinn Ka! S1 episode guide",
+       "url": "https://www.watchmode.com/tv/yehh-jadu-hai-jinn-ka/episode-guide/season/1"
+      }
+     ],
+     "pregnancy_note": "Not stated for Tabeezi in the episode synopsis.",
+     "episodes": [
+      {
+       "episode": "S1 E110 “Kabir Hypnotises Tabeezi” (2020)",
+       "gist": "Kabir hypnotises Tabeezi (Rubina) to accuse the wrong person"
+      }
+     ],
+     "tags": [
+      "indian-dec08"
+     ],
+     "hypnotist": "Kabir",
+     "method": "Hypnosis",
+     "kids_status": "not stated",
+     "kids_note": "The episode synopsis does not say. A fan cast list on India Forums calls her 'Farah's mom'; that is unconfirmed, so this is left as not stated.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card, new episode: in S1 E110 (2020) Kabir hypnotises Tabeezi (Rubina) and makes her accuse the wrong person during the battle between the identical twins. Forced obedience: she is made to give a false accusation she did not choose.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -111325,6 +111416,46 @@ window.CATALOG = {
      ],
      "group": "Muse share import 30 Nov 2026 — merge into existing IDs",
      "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT (merge only; no new ID)"
+    },
+    "indian-dec08:2": {
+     "title": "Yehh Jadu Hai Jinn Ka",
+     "year": "2020",
+     "match_title": "Yehh Jadu Hai Jinn Ka",
+     "match_year": "2019–20",
+     "categories": [
+      "india-control",
+      "forced-obedience"
+     ],
+     "character": "Rubina, called Tabeezi (Jaswinder Gardner), the Khan family's adult helper",
+     "hypnotist": "Kabir",
+     "method": "Hypnosis",
+     "fit_note": "Existing card, new episode: in S1 E110 (2020) Kabir hypnotises Tabeezi (Rubina) and makes her accuse the wrong person during the battle between the identical twins. Forced obedience: she is made to give a false accusation she did not choose.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated for Tabeezi in the episode synopsis.",
+     "kids_status": "not stated",
+     "kids_note": "The episode synopsis does not say. A fan cast list on India Forums calls her 'Farah's mom'; that is unconfirmed, so this is left as not stated.",
+     "kids_together": "not stated",
+     "confidence_flag": "Medium · OTT episode listing; character identity from cast listings",
+     "sources": [
+      {
+       "label": "Tata Play Binge (JioHotstar title) — Yehh Jadu Hai Jinn Ka S1 E110 “Kabir Hypnotises Tabeezi”",
+       "url": "https://www.tataplaybinge.com/watch/tv-shows/yehh-jadu-hai-jinn-ka-s1-e110-kabir-hypnotises-tabeezi/174990"
+      },
+      {
+       "label": "Watchmode — Yehh Jadu Hai Jinn Ka! S1 episode guide",
+       "url": "https://www.watchmode.com/tv/yehh-jadu-hai-jinn-ka/episode-guide/season/1"
+      }
+     ],
+     "tags": [
+      "indian-dec08"
+     ],
+     "episodes": [
+      {
+       "episode": "S1 E110 “Kabir Hypnotises Tabeezi” (2020)",
+       "gist": "Kabir hypnotises Tabeezi (Rubina) to accuse the wrong person"
+      }
+     ],
+     "provenance": "Indian movies & serials pass (8 Dec 2026 PT): OTT episode listings (SonyLIV, ZEE5, JioHotstar via Tata Play Binge), written-update sites, Wikipedia, TheTVDB — existing card, new episode"
     }
    }
   },
@@ -552953,30 +553084,149 @@ window.CATALOG = {
    "year": "2011–2016",
    "meta": "",
    "mechanism": "",
-   "confidence_flag": "",
+   "confidence_flag": "Medium · OTT episode listings",
    "summary": "JioHotstar lists an episode titled \"Rupali hypnotises Kalyani\". Rupali, Kalyani's jealous cousin, schemes against her throughout the series.",
    "character": "",
    "provenance": "Indian sweep (web), 15 Oct 2026 PT",
    "note": "",
+   "pregnancy_note": "Neither episode synopsis mentions a pregnancy.",
+   "episodes": [
+    {
+     "episode": "S21 E12 “Raghav hypnotises Rupali” (2014)",
+     "gist": "At her request, psychiatrist Raghav hypnotises Rupali to change her behaviour"
+    },
+    {
+     "episode": "S9 E53 “Rupali hypnotises Kalyani” (2012)",
+     "gist": "With a magician's pendulum, Rupali hypnotises Kalyani and orders her to beat Aishwarya with a stick"
+    }
+   ],
+   "tags": [
+    "indian-dec08"
+   ],
+   "hypnotist": "Raghav, a psychiatrist (S21 E12); Rupali, using a magician's pendulum (S9 E53)",
+   "method": "Clinical hypnosis (S21 E12); pendulum hypnosis (S9 E53)",
    "kids_status": "not stated",
+   "kids_note": "Not stated in either episode synopsis.",
    "kids_together": "not stated",
    "married": "yes (Wikipedia: Kalyani is married to Soham)",
    "pregnant_end": "not stated",
+   "fit_note": "Existing card, new episode plus detail: in S21 E12 (2014) Rupali tells psychiatrist Raghav she wants to change her behaviour and he hypnotises her (Medical / therapeutic hypnosis; loose fit because she asked for it). The card's existing S9 E53 (2012) episode is filled in from its JioHotstar listing: Kanchanmala and Chinta receive a pendulum from a magician, and Rupali uses it to hypnotise Kalyani and orders her to beat Aishwarya with a stick.",
    "format": "tv episode",
-   "categories": [],
-   "sources": [],
+   "categories": [
+    "india-control",
+    "medical"
+   ],
+   "sources": [
+    {
+     "label": "Tata Play Binge (JioHotstar title) — Pudhcha Paaul S21 E12 “Raghav hypnotises Rupali”",
+     "url": "https://www.tataplaybinge.com/watch/tv-shows/pudhcha-paaul-s21-e12-raghav-hypnotises-rupali/199902"
+    },
+    {
+     "label": "Tata Play Binge (JioHotstar title) — Pudhcha Paaul S9 E53 “Rupali hypnotises Kalyani”",
+     "url": "https://www.tataplaybinge.com/watch/tv-shows/pudhcha-paaul-s9-e53-rupali/199673"
+    },
+    {
+     "label": "JioHotstar — Pudhcha Paaul",
+     "url": "https://www.hotstar.com/gb/shows/pudhcha-paaul/960"
+    }
+   ],
    "youtube_ids": [],
    "from_sources": [
-    "streaming-oct15"
+    "streaming-oct15",
+    "indian-dec08"
    ],
    "source_records": [
-    "streaming-oct15:61"
+    "streaming-oct15:61",
+    "indian-dec08:3"
    ],
    "index_only": false,
    "local_only": true,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "streaming-oct15:61",
+    "source": "streaming-oct15",
+    "label": "Pudhcha Paaul — \"Rupali Hypnotises Kalyani\" (2011–2016)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Pudhcha Paaul — \"Rupali Hypnotises Kalyani\"",
+    "subtitle": "",
+    "year": "2011–2016",
+    "meta": "",
+    "summary": "JioHotstar lists an episode titled \"Rupali hypnotises Kalyani\". Rupali, Kalyani's jealous cousin, schemes against her throughout the series.",
+    "character": "",
+    "note": "",
+    "mechanism": "",
+    "confidence_flag": "",
+    "categories": [],
+    "sources": [],
+    "kids_status": "not stated",
+    "kids_together": "not stated",
+    "married": "yes (Wikipedia: Kalyani is married to Soham)",
+    "pregnant_end": "not stated",
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "indian-dec08:3",
+     "source": "indian-dec08",
+     "label": "Pudhcha Paaul (2014)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Pudhcha Paaul",
+     "subtitle": "",
+     "year": "2014",
+     "meta": "",
+     "summary": "",
+     "character": "Rupali, the family's scheming daughter-in-law (adult); earlier Kalyani, the lead daughter-in-law (adult)",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "Medium · OTT episode listings",
+     "categories": [
+      "india-control",
+      "medical"
+     ],
+     "sources": [
+      {
+       "label": "Tata Play Binge (JioHotstar title) — Pudhcha Paaul S21 E12 “Raghav hypnotises Rupali”",
+       "url": "https://www.tataplaybinge.com/watch/tv-shows/pudhcha-paaul-s21-e12-raghav-hypnotises-rupali/199902"
+      },
+      {
+       "label": "Tata Play Binge (JioHotstar title) — Pudhcha Paaul S9 E53 “Rupali hypnotises Kalyani”",
+       "url": "https://www.tataplaybinge.com/watch/tv-shows/pudhcha-paaul-s9-e53-rupali/199673"
+      },
+      {
+       "label": "JioHotstar — Pudhcha Paaul",
+       "url": "https://www.hotstar.com/gb/shows/pudhcha-paaul/960"
+      }
+     ],
+     "pregnancy_note": "Neither episode synopsis mentions a pregnancy.",
+     "episodes": [
+      {
+       "episode": "S21 E12 “Raghav hypnotises Rupali” (2014)",
+       "gist": "At her request, psychiatrist Raghav hypnotises Rupali to change her behaviour"
+      },
+      {
+       "episode": "S9 E53 “Rupali hypnotises Kalyani” (2012)",
+       "gist": "With a magician's pendulum, Rupali hypnotises Kalyani and orders her to beat Aishwarya with a stick"
+      }
+     ],
+     "tags": [
+      "indian-dec08"
+     ],
+     "hypnotist": "Raghav, a psychiatrist (S21 E12); Rupali, using a magician's pendulum (S9 E53)",
+     "method": "Clinical hypnosis (S21 E12); pendulum hypnosis (S9 E53)",
+     "kids_status": "not stated",
+     "kids_note": "Not stated in either episode synopsis.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "fit_note": "Existing card, new episode plus detail: in S21 E12 (2014) Rupali tells psychiatrist Raghav she wants to change her behaviour and he hypnotises her (Medical / therapeutic hypnosis; loose fit because she asked for it). The card's existing S9 E53 (2012) episode is filled in from its JioHotstar listing: Kanchanmala and Chinta receive a pendulum from a magician, and Rupali uses it to hypnotise Kalyani and orders her to beat Aishwarya with a stick.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "streaming-oct15:61": {
      "standalone": true,
@@ -553004,6 +553254,55 @@ window.CATALOG = {
      "source_name": "JioHotstar episode page; Wikipedia series article",
      "url": "https://www.hotstar.com/in/shows/pudhcha-paaul/960/rupali-hypnotises-kalyani/1000057721/watch",
      "url2": "https://en.wikipedia.org/wiki/Pudhcha_Paaul"
+    },
+    "indian-dec08:3": {
+     "title": "Pudhcha Paaul",
+     "year": "2014",
+     "match_title": "Pudhcha Paaul — \"Rupali Hypnotises Kalyani\"",
+     "match_year": "2011–2016",
+     "categories": [
+      "india-control",
+      "medical"
+     ],
+     "character": "Rupali, the family's scheming daughter-in-law (adult); earlier Kalyani, the lead daughter-in-law (adult)",
+     "hypnotist": "Raghav, a psychiatrist (S21 E12); Rupali, using a magician's pendulum (S9 E53)",
+     "method": "Clinical hypnosis (S21 E12); pendulum hypnosis (S9 E53)",
+     "fit_note": "Existing card, new episode plus detail: in S21 E12 (2014) Rupali tells psychiatrist Raghav she wants to change her behaviour and he hypnotises her (Medical / therapeutic hypnosis; loose fit because she asked for it). The card's existing S9 E53 (2012) episode is filled in from its JioHotstar listing: Kanchanmala and Chinta receive a pendulum from a magician, and Rupali uses it to hypnotise Kalyani and orders her to beat Aishwarya with a stick.",
+     "fit": "loose",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Neither episode synopsis mentions a pregnancy.",
+     "kids_status": "not stated",
+     "kids_note": "Not stated in either episode synopsis.",
+     "kids_together": "not stated",
+     "confidence_flag": "Medium · OTT episode listings",
+     "sources": [
+      {
+       "label": "Tata Play Binge (JioHotstar title) — Pudhcha Paaul S21 E12 “Raghav hypnotises Rupali”",
+       "url": "https://www.tataplaybinge.com/watch/tv-shows/pudhcha-paaul-s21-e12-raghav-hypnotises-rupali/199902"
+      },
+      {
+       "label": "Tata Play Binge (JioHotstar title) — Pudhcha Paaul S9 E53 “Rupali hypnotises Kalyani”",
+       "url": "https://www.tataplaybinge.com/watch/tv-shows/pudhcha-paaul-s9-e53-rupali/199673"
+      },
+      {
+       "label": "JioHotstar — Pudhcha Paaul",
+       "url": "https://www.hotstar.com/gb/shows/pudhcha-paaul/960"
+      }
+     ],
+     "tags": [
+      "indian-dec08"
+     ],
+     "episodes": [
+      {
+       "episode": "S21 E12 “Raghav hypnotises Rupali” (2014)",
+       "gist": "At her request, psychiatrist Raghav hypnotises Rupali to change her behaviour"
+      },
+      {
+       "episode": "S9 E53 “Rupali hypnotises Kalyani” (2012)",
+       "gist": "With a magician's pendulum, Rupali hypnotises Kalyani and orders her to beat Aishwarya with a stick"
+      }
+     ],
+     "provenance": "Indian movies & serials pass (8 Dec 2026 PT): OTT episode listings (SonyLIV, ZEE5, JioHotstar via Tata Play Binge), written-update sites, Wikipedia, TheTVDB — existing card, new episode"
     }
    }
   },
@@ -703258,6 +703557,118 @@ window.CATALOG = {
      "evidence": "Single outside source or aggregator-only listing; low confidence. Plot from platform synopsis."
     }
    }
+  },
+  {
+   "id": 4735,
+   "title": "Achanak 37 Saal Baad — E13 “Makadi Ka Jaal”",
+   "subtitle": "Episode 13 · Sony TV horror serial",
+   "year": "2001",
+   "meta": "TV serial episode · India · Hindi · Sony Entertainment Television (streams on SonyLIV)",
+   "mechanism": "An amulet hypnotises her and she starts having cryptic visions",
+   "confidence_flag": "Low · one episode synopsis (SonyLIV) plus Wikipedia series plot",
+   "summary": "Why added: in Episode 13 SonyLIV's synopsis says Sheila is hypnotised by an amulet and begins experiencing cryptic visions, while Ratan and the others search for Dipankar. The series is set in Gahota, where, per Wikipedia, the devil's henchman Ajay has been granted the power to control the minds of the villagers, who fall into a hysteria every 37 years. India: Hindi-language serial with an adult woman under supernatural hypnotic control. Occult: the control comes from an amulet within a devil-worship storyline, not from a person in the room.",
+   "character": "Sheela / Sheila (Iravati Harshe), an adult woman who comes to the village of Gahota",
+   "provenance": "Indian movies & serials pass (8 Dec 2026 PT): OTT episode listings (SonyLIV, ZEE5, JioHotstar via Tata Play Binge), written-update sites, Wikipedia, TheTVDB — new title",
+   "note": "",
+   "pregnancy_note": "Not stated in the episode synopsis or the Wikipedia plot.",
+   "episodes": [
+    {
+     "episode": "E13 “Makadi Ka Jaal”",
+     "gist": "Sheila is hypnotised by an amulet and has cryptic visions"
+    }
+   ],
+   "tags": [
+    "indian-dec08"
+   ],
+   "hypnotist": "A cursed amulet (the series' villain Ajay holds devil-granted power to control the minds of Gahota's people)",
+   "method": "Hypnotic amulet / occult power",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "fit_note": "Loose fit: the hypnosis comes from an amulet, and the episode synopsis does not say who is controlling her or what she is made to do.",
+   "format": "tv",
+   "categories": [
+    "india-control",
+    "occult"
+   ],
+   "sources": [
+    {
+     "label": "SonyLIV — Achanak 37 Saal Baad Ep13 “Makadi Ka Jaal”",
+     "url": "https://www.sonyliv.com/shows/achanak-37-saal-baad-1700000937/makadi-ka-jaal-1000177787"
+    },
+    {
+     "label": "Wikipedia — Achanak 37 Saal Baad (plot and cast)",
+     "url": "https://en.wikipedia.org/wiki/Achanak_37_Saal_Baad"
+    },
+    {
+     "label": "JustWatch India — Achanak 37 Saal Baad season 1 episode list",
+     "url": "https://www.justwatch.com/in/tv-show/achanak-37-saal-baad/season-1"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "indian-dec08"
+   ],
+   "source_records": [
+    "indian-dec08:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "indian-dec08:1": {
+     "standalone": true,
+     "title": "Achanak 37 Saal Baad — E13 “Makadi Ka Jaal”",
+     "subtitle": "Episode 13 · Sony TV horror serial",
+     "year": "2001",
+     "format": "tv",
+     "meta": "TV serial episode · India · Hindi · Sony Entertainment Television (streams on SonyLIV)",
+     "character": "Sheela / Sheila (Iravati Harshe), an adult woman who comes to the village of Gahota",
+     "hypnotist": "A cursed amulet (the series' villain Ajay holds devil-granted power to control the minds of Gahota's people)",
+     "method": "Hypnotic amulet / occult power",
+     "mechanism": "An amulet hypnotises her and she starts having cryptic visions",
+     "summary": "Why added: in Episode 13 SonyLIV's synopsis says Sheila is hypnotised by an amulet and begins experiencing cryptic visions, while Ratan and the others search for Dipankar. The series is set in Gahota, where, per Wikipedia, the devil's henchman Ajay has been granted the power to control the minds of the villagers, who fall into a hysteria every 37 years. India: Hindi-language serial with an adult woman under supernatural hypnotic control. Occult: the control comes from an amulet within a devil-worship storyline, not from a person in the room.",
+     "categories": [
+      "india-control",
+      "occult"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: the hypnosis comes from an amulet, and the episode synopsis does not say who is controlling her or what she is made to do.",
+     "pregnant_end": "not stated",
+     "pregnancy_note": "Not stated in the episode synopsis or the Wikipedia plot.",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "kids_together": "not stated",
+     "confidence_flag": "Low · one episode synopsis (SonyLIV) plus Wikipedia series plot",
+     "sources": [
+      {
+       "label": "SonyLIV — Achanak 37 Saal Baad Ep13 “Makadi Ka Jaal”",
+       "url": "https://www.sonyliv.com/shows/achanak-37-saal-baad-1700000937/makadi-ka-jaal-1000177787"
+      },
+      {
+       "label": "Wikipedia — Achanak 37 Saal Baad (plot and cast)",
+       "url": "https://en.wikipedia.org/wiki/Achanak_37_Saal_Baad"
+      },
+      {
+       "label": "JustWatch India — Achanak 37 Saal Baad season 1 episode list",
+       "url": "https://www.justwatch.com/in/tv-show/achanak-37-saal-baad/season-1"
+      }
+     ],
+     "tags": [
+      "indian-dec08"
+     ],
+     "episodes": [
+      {
+       "episode": "E13 “Makadi Ka Jaal”",
+       "gist": "Sheila is hypnotised by an amulet and has cryptic visions"
+      }
+     ],
+     "provenance": "Indian movies & serials pass (8 Dec 2026 PT): OTT episode listings (SonyLIV, ZEE5, JioHotstar via Tata Play Binge), written-update sites, Wikipedia, TheTVDB — new title"
+    }
+   }
   }
  ],
  "sections": [
@@ -711749,7 +712160,8 @@ window.CATALOG = {
     "female-hypno-nov26",
     "muse-share-nov30",
     "muse-import-dec06",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "indian-dec08"
    ],
    "groups": [
     {
@@ -712803,6 +713215,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Indian movies & serials pass (8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4735,
+       "from_source": "indian-dec08"
+      }
+     ],
+     "from_source": "indian-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -712835,7 +713258,8 @@ window.CATALOG = {
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
     "muse-import-dec06": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "indian-dec08": null
    }
   },
   {
@@ -718605,7 +719029,8 @@ window.CATALOG = {
     "muse-share-nov30-research",
     "muse-import-dec06",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "indian-dec08"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 57,
@@ -718644,7 +719069,8 @@ window.CATALOG = {
     "muse-share-nov30-research": null,
     "muse-import-dec06": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "indian-dec08": null
    },
    "groups": [
     {
@@ -719899,6 +720325,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Indian movies & serials pass (8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4735,
+       "from_source": "indian-dec08"
+      },
+      {
+       "id": 3065,
+       "from_source": "indian-dec08"
+      }
+     ],
+     "from_source": "indian-dec08"
     }
    ]
   },
@@ -739641,7 +740082,8 @@ window.CATALOG = {
     "deep-dec01",
     "deep-dec06",
     "muse-import-dec06",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "indian-dec08"
    ],
    "groups": [
     {
@@ -742153,6 +742595,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Indian movies & serials pass (8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 3065,
+       "from_source": "indian-dec08"
+      }
+     ],
+     "from_source": "indian-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -742223,7 +742676,8 @@ window.CATALOG = {
     "deep-dec01": null,
     "deep-dec06": null,
     "muse-import-dec06": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "indian-dec08": null
    }
   },
   {
@@ -773687,7 +774141,8 @@ window.CATALOG = {
     "deep-dec06",
     "muse-import-dec06",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "indian-dec08"
    ],
    "groups": [
     {
@@ -776933,6 +777388,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Indian movies & serials pass (8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 311,
+       "from_source": "indian-dec08"
+      }
+     ],
+     "from_source": "indian-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -776988,7 +777454,8 @@ window.CATALOG = {
     "deep-dec06": null,
     "muse-import-dec06": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "indian-dec08": null
    }
   },
   {
@@ -781029,8 +781496,7 @@ window.CATALOG = {
   2236,
   2237,
   3062,
-  3064,
-  3065
+  3064
  ],
  "watch_links_count": 484
 };
