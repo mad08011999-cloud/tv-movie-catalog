@@ -24,6 +24,12 @@
   const yearOf = e => { const m = String(e.year || '').match(/\b(1[89]\d\d|20\d\d)\b/); return m ? +m[1] : null; };
   D.entries.forEach(e => { e._sort = sortName(e.title); e._year = yearOf(e); });
   const byEntry = (a, b) => coll.compare(a._sort, b._sort) || ((a._year ?? 1e4) - (b._year ?? 1e4)) || (a.id - b.id);
+  // newest additions first: card IDs are never renumbered and new cards get max+1, so a higher ID was added later
+  const byNewest = (a, b) => (b.id - a.id);
+  // 'Added' date: the date in the label of the first source (in sync order) that contributed the card
+  const MON = /\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(20\d\d)\b/i;
+  const srcOrder = (D.sources || []).map(s => [s.id, String(s.label || '')]);
+  D.entries.forEach(e => { const fs = e.from_sources || []; for (const [id, lab] of srcOrder) { if (fs.includes(id)) { const m = lab.match(MON); if (m) e._added = `${+m[1]} ${m[2][0].toUpperCase()}${m[2].slice(1, 3).toLowerCase()} ${m[3]}`; break; } } });
   const PERIODS = [
     {key:'pre1960', label:'Before 1960', lo:null, hi:1959, test: y => y !== null && y < 1960},
     {key:'1960s-70s', label:'1960s–1970s', lo:1960, hi:1979, test: y => y !== null && y >= 1960 && y <= 1979},
@@ -341,7 +347,8 @@
       ...e.categories.map(c => `<span class="tag ${esc(c)}">${esc(catLabel[c] || c)}</span>`),
       e.mechanism ? `<span class="tag flag">${esc(e.mechanism)}</span>` : '',
       e.pregnancy_highlight ? `<span class="tag flag">Pregnancy × hypnosis</span>` : '',
-      e.confidence_flag ? `<span class="tag flag">${esc(e.confidence_flag)}</span>` : ''].join('');
+      e.confidence_flag ? `<span class="tag flag">${esc(e.confidence_flag)}</span>` : '',
+      e._added ? `<span class="tag flag added" title="When this card was added to the catalog">Added ${esc(e._added)}</span>` : ''].join('');
     const appTags = app.tags ? app.tags.map(t => {
       const key = Object.keys(catLabel).find(k => catLabel[k] === t || legendLabel[k] === t);
       return t ? `<span class="tag ${key ? esc(key) : 'flag'}">${esc(t)}</span>` : ''; }).join('') : '';
@@ -400,7 +407,7 @@
   function render(){
     const grid = $('#grid');
     const smart = smartOn();
-    const hits = D.entries.filter(matches).sort(smart && state.view === 'grid' ? (x, y) => (x._tier - y._tier) || (y._score - x._score) || byEntry(x, y) : byEntry);
+    const hits = D.entries.filter(matches).sort(smart && state.view === 'grid' ? (x, y) => (x._tier - y._tier) || (y._score - x._score) || byEntry(x, y) : (state.cat !== 'all' ? byNewest : byEntry));
     periodCounts(); renderChips();
     $('#count').textContent = `${hits.length} record${hits.length === 1 ? '' : 's'}` + (hits.length !== D.entries.length ? ` of ${D.entries.length}` : '');
     if (!hits.length){ grid.innerHTML = '<div class="empty">No records match these filters.</div>'; return; }
@@ -428,7 +435,7 @@
           (g.notes || []).forEach(n => gnotes.push({n, g: g.title}));
         }
         if (!items.length) continue;
-        items.sort((a, b) => byEntry(a.e, b.e));
+        items.sort((a, b) => state.cat !== 'all' ? byNewest(a.e, b.e) : byEntry(a.e, b.e));
         const body = gnotes.map(({n, g}) => `<aside class="category-note"><strong>${esc(srcShort[n.source] || '')} note${g ? ' (' + esc(g) + ')' : ''}:</strong> ${esc(n.text)}</aside>`).join('') +
           items.map(({it, e, group}) => { shown.add(it.id); return card(e, Object.assign({}, it, {_group: group})); }).join('');
         html += `<header class="category-heading"><h2>${esc(sec.title)} <span class="seccount">${items.length} record${items.length === 1 ? "" : "s"}</span></h2>${sec.description ? `<p>${esc(sec.description)}</p>` : ''}</header>` +
@@ -436,7 +443,7 @@
             `<aside class="category-note"><strong>${esc(srcShort[n.source] || '')} note${n.group ? ' (' + esc(n.group) + ')' : ''}:</strong> ${esc(n.text)}</aside>`).join('') + body;
       }
       const rest = hits.filter(e => !shown.has(e.id));
-      if (rest.length) html += `<header class="category-heading"><h2>${state.cat === 'all' ? 'Other records' : esc(catLabel[state.cat])}</h2><p>${state.cat === 'all' ? 'Records present in the source data that the source page does not place under a section heading.' : 'Records tagged with this category in the source data.'}</p></header>` + rest.map(e => card(e)).join('');
+      if (rest.length) html += `<header class="category-heading"><h2>${state.cat === 'all' ? 'Other records' : esc(catLabel[state.cat])}</h2><p>${state.cat === 'all' ? 'Records present in the source data that the source page does not place under a section heading.' : 'Records tagged with this category in the source data.'}</p></header>` + rest.sort(state.cat !== 'all' ? byNewest : byEntry).map(e => card(e)).join('');
     }
     grid.innerHTML = html;
   }
