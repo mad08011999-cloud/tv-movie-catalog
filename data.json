@@ -24782,6 +24782,19 @@
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "husband-hypno-dec08",
+   "label": "Husband hypnotizes his wife: movies, any language (8 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/husband-hypno-dec08.json",
+   "description": "Search on 8 Dec 2026 PT for films, TV movies, shorts and vertical dramas in any language where a husband hypnotizes his wife (literal hypnosis or trance), following the request modelled on My Husband's Deadly Past. Two new films were found; the rest of the sweep returned titles already in the catalog, which only gain corrections and sources here. Excluded: hypnotist is a third party, wife controls husband, gaslighting only, possession, Nigerian titles, real-people videos, and titles on the Deleted list.",
+   "dropped": [],
+   "check": {
+    "raw_count": 5,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -24930,10 +24943,11 @@
   "plotfill-dec08": 62,
   "muse-dec08": 15,
   "deep-cats-dec08": 306,
-  "indian-dec08": 3
+  "indian-dec08": 3,
+  "husband-hypno-dec08": 5
  },
- "raw_total": 9205,
- "entry_count": 4228,
+ "raw_total": 9210,
+ "entry_count": 4230,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -25023,7 +25037,7 @@
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 106
+   "entry_count": 108
   },
   {
    "key": "india-control",
@@ -25071,7 +25085,7 @@
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 163
+   "entry_count": 165
   },
   {
    "key": "index-54",
@@ -25089,7 +25103,7 @@
    "key": "hypnotized-marriage",
    "label": "Hypnotised / spell-bound into marriage (or married while under control)",
    "legend_label": "Hypnotised / spell-bound into marriage (or married while under control)",
-   "entry_count": 57
+   "entry_count": 58
   },
   {
    "key": "cheat-control",
@@ -25497,7 +25511,7 @@
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 220
+   "entry_count": 222
   },
   {
    "key": "therapist-wife",
@@ -138207,8 +138221,10 @@
    "method": "hypnotherapy misuse (memory manipulation)",
    "kids_status": "yes",
    "kids_note": "1 daughter, Jordan",
-   "kids_together": "not stated",
-   "pregnant_end": "not stated",
+   "kids_together": "yes",
+   "kids_together_note": "Their daughter Jordan (Bustle: Mackenzie and Otto have a daughter, Jordan); Otto later hypnotizes Jordan as well.",
+   "pregnant_end": "no",
+   "pregnant_end_note": "No pregnancy in the cited plots.",
    "fit_note": "Hypnotherapist husband Otto hypnotizes his wife to hide a murder and later to attempt suicide. Added partner-control; pregnancy not depicted in the cited plot.",
    "already_married": "yes",
    "already_married_note": "Yes — husband: Otto",
@@ -138267,6 +138283,22 @@
     {
      "label": "Original catalog",
      "url": "https://muse.ai/s/tv-and-movie-research-catalog-xla62ucxbx02u5"
+    },
+    {
+     "label": "Bustle — My Husband's Deadly Past",
+     "url": "https://www.bustle.com/p/is-my-husbands-deadly-past-based-on-a-true-story-its-classic-lifetime-22938598"
+    },
+    {
+     "label": "Movie Magg — My Husband's Deadly Past",
+     "url": "http://moviemagg.blogspot.com/2020/06/my-husbands-deadly-past-aka-woman-on.html"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt11438476/"
+    },
+    {
+     "label": "TvBlog (Italian title)",
+     "url": "https://www.tvblog.it/post/tutti-i-segreti-di-mio-marito-trama-finale-trailer"
     }
    ],
    "youtube_ids": [],
@@ -138279,7 +138311,8 @@
     "hypnosis-imdb-list-full-oct25",
     "hypnosis-bestsimilar-nov5",
     "partner-hypnosis-nov11",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "husband-hypno-dec08"
    ],
    "source_records": [
     "xla62ucxbx02u5:504",
@@ -138291,7 +138324,8 @@
     "hypnosis-imdb-list-full-oct25:292",
     "hypnosis-bestsimilar-nov5:102",
     "partner-hypnosis-nov11:17",
-    "muse-share-nov30:511"
+    "muse-share-nov30:511",
+    "husband-hypno-dec08:3"
    ],
    "index_only": false,
    "local_only": false,
@@ -138679,6 +138713,51 @@
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "husband-hypno-dec08:3",
+     "source": "husband-hypno-dec08",
+     "label": "My Husband's Deadly Past · also known as Woman on the Edge; Italian title Tutti i segreti di mio marito (2020)",
+     "identifiers": [
+      "subtitle",
+      "year/date"
+     ],
+     "title": "My Husband's Deadly Past",
+     "subtitle": "also known as Woman on the Edge; Italian title Tutti i segreti di mio marito",
+     "year": "2020",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [
+      "wife-hypnotized"
+     ],
+     "sources": [
+      {
+       "label": "Bustle — My Husband's Deadly Past",
+       "url": "https://www.bustle.com/p/is-my-husbands-deadly-past-based-on-a-true-story-its-classic-lifetime-22938598"
+      },
+      {
+       "label": "Movie Magg — My Husband's Deadly Past",
+       "url": "http://moviemagg.blogspot.com/2020/06/my-husbands-deadly-past-aka-woman-on.html"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt11438476/"
+      },
+      {
+       "label": "TvBlog (Italian title)",
+       "url": "https://www.tvblog.it/post/tutti-i-segreti-di-mio-marito-trama-finale-trailer"
+      }
+     ],
+     "kids_together": "yes",
+     "kids_together_note": "Their daughter Jordan (Bustle: Mackenzie and Otto have a daughter, Jordan); Otto later hypnotizes Jordan as well.",
+     "pregnant_end": "no",
+     "pregnant_end_note": "No pregnancy in the cited plots.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -138960,6 +139039,43 @@
      ],
      "group": "Muse share import 30 Nov 2026 — merge into existing IDs",
      "provenance": "Muse.ai ig6qlxqxoxvcxla share import, 30 Nov 2026 PT (merge only; no new ID)"
+    },
+    "husband-hypno-dec08:3": {
+     "title": "My Husband's Deadly Past",
+     "year": "2020",
+     "format": "tv",
+     "match_title": "My Husband's Deadly Past",
+     "match_year": "2020",
+     "subtitle": "also known as Woman on the Edge; Italian title Tutti i segreti di mio marito",
+     "kids_together": "yes",
+     "kids_together_note": "Their daughter Jordan (Bustle: Mackenzie and Otto have a daughter, Jordan); Otto later hypnotizes Jordan as well.",
+     "pregnant_end": "no",
+     "pregnant_end_note": "No pregnancy in the cited plots.",
+     "override_fields": [
+      "kids_together",
+      "pregnant_end"
+     ],
+     "categories": [
+      "wife-hypnotized"
+     ],
+     "sources": [
+      {
+       "label": "Bustle — My Husband's Deadly Past",
+       "url": "https://www.bustle.com/p/is-my-husbands-deadly-past-based-on-a-true-story-its-classic-lifetime-22938598"
+      },
+      {
+       "label": "Movie Magg — My Husband's Deadly Past",
+       "url": "http://moviemagg.blogspot.com/2020/06/my-husbands-deadly-past-aka-woman-on.html"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt11438476/"
+      },
+      {
+       "label": "TvBlog (Italian title)",
+       "url": "https://www.tvblog.it/post/tutti-i-segreti-di-mio-marito-trama-finale-trailer"
+      }
+     ]
     }
    }
   },
@@ -181067,6 +181183,10 @@
    "character": "",
    "provenance": "",
    "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "source_conflict": "English-language sources call Marta the stage hypnotist's fiancee; an Italian listing describes Hans and his wife Marta. Not resolved, so the card is marked loose-fit for the husband criterion.",
    "format": "movie",
    "categories": [
     "adult-hypnosis"
@@ -181075,20 +181195,91 @@
     {
      "label": "it.wikipedia.org",
      "url": "https://it.wikipedia.org/wiki/Ipnosi_(film)"
+    },
+    {
+     "label": "Cinematografo — Ipnosi (1962)",
+     "url": "https://www.cinematografo.it/film/ipnosi-sksexykf"
+    },
+    {
+     "label": "The Silver Scream — Hypnosis (1962)",
+     "url": "https://www.thesilverscream.com/index.php/krimi/2154-hypnosis-1962"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
-    "xla62ucxbx02u5"
+    "xla62ucxbx02u5",
+    "husband-hypno-dec08"
    ],
    "source_records": [
-    "xla62ucxbx02u5:682"
+    "xla62ucxbx02u5:682",
+    "husband-hypno-dec08:4"
    ],
    "index_only": false,
    "local_only": false,
    "thumbnail": null,
-   "primary_copy": null,
-   "merged_from": [],
+   "primary_copy": {
+    "rid": "xla62ucxbx02u5:682",
+    "source": "xla62ucxbx02u5",
+    "label": "Ipnosi / Hipnosis / Dummy of Death (1962)",
+    "identifiers": [
+     "year/date"
+    ],
+    "title": "Ipnosi / Hipnosis / Dummy of Death",
+    "subtitle": "",
+    "year": "1962",
+    "meta": "film · 1962, Italy/Spain/West Germany",
+    "summary": "Georg Kramer and partner Marta perform a stage-hypnotism act; Marta is his hypnotized female stage subject (thinly documented).",
+    "character": "",
+    "note": "",
+    "mechanism": "Stage hypnotist, showman or television expert",
+    "confidence_flag": "Medium confidence",
+    "categories": [
+     "adult-hypnosis"
+    ],
+    "sources": [
+     {
+      "label": "it.wikipedia.org",
+      "url": "https://it.wikipedia.org/wiki/Ipnosi_(film)"
+     }
+    ],
+    "distinct_story": false
+   },
+   "merged_from": [
+    {
+     "rid": "husband-hypno-dec08:4",
+     "source": "husband-hypno-dec08",
+     "label": "Ipnosi / Hipnosis / Dummy of Death (1962)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Ipnosi / Hipnosis / Dummy of Death",
+     "subtitle": "",
+     "year": "1962",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "Cinematografo — Ipnosi (1962)",
+       "url": "https://www.cinematografo.it/film/ipnosi-sksexykf"
+      },
+      {
+       "label": "The Silver Scream — Hypnosis (1962)",
+       "url": "https://www.thesilverscream.com/index.php/krimi/2154-hypnosis-1962"
+      }
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "source_conflict": "English-language sources call Marta the stage hypnotist's fiancee; an Italian listing describes Hans and his wife Marta. Not resolved, so the card is marked loose-fit for the husband criterion.",
+     "distinct_story": false,
+     "matched_by": "match_title"
+    }
+   ],
    "raw": {
     "xla62ucxbx02u5:682": {
      "t": "Ipnosi / Hipnosis / Dummy of Death",
@@ -181107,6 +181298,27 @@
        "it.wikipedia.org",
        "https://it.wikipedia.org/wiki/Ipnosi_(film)"
       ]
+     ]
+    },
+    "husband-hypno-dec08:4": {
+     "title": "Ipnosi / Hipnosis / Dummy of Death",
+     "year": "1962",
+     "format": "movie",
+     "match_title": "Ipnosi / Hipnosis / Dummy of Death",
+     "match_year": "1962",
+     "source_conflict": "English-language sources call Marta the stage hypnotist's fiancee; an Italian listing describes Hans and his wife Marta. Not resolved, so the card is marked loose-fit for the husband criterion.",
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "Cinematografo — Ipnosi (1962)",
+       "url": "https://www.cinematografo.it/film/ipnosi-sksexykf"
+      },
+      {
+       "label": "The Silver Scream — Hypnosis (1962)",
+       "url": "https://www.thesilverscream.com/index.php/krimi/2154-hypnosis-1962"
+      }
      ]
     }
    }
@@ -518300,6 +518512,10 @@
     {
      "label": "Localized independent catalog",
      "url": "https://drama-feed.com/en/d/102432"
+    },
+    {
+     "label": "DramaTip — [Dubbed] Beneath the Hypnosis",
+     "url": "https://dramatip.co/series/dubbed-beneath-the-hypnosis"
     }
    ],
    "youtube_ids": [],
@@ -518307,14 +518523,16 @@
     "round3",
     "wife-hypnosis-oct15",
     "vertical-hypnosis-nov6",
-    "vertical-hypnosis-nov6-r2"
+    "vertical-hypnosis-nov6-r2",
+    "husband-hypno-dec08"
    ],
    "source_records": [
     "round3:8",
     "wife-hypnosis-oct15:82",
     "vertical-hypnosis-nov6:15",
     "vertical-hypnosis-nov6:25",
-    "vertical-hypnosis-nov6-r2:5"
+    "vertical-hypnosis-nov6-r2:5",
+    "husband-hypno-dec08:5"
    ],
    "index_only": false,
    "local_only": true,
@@ -518504,6 +518722,37 @@
      ],
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "husband-hypno-dec08:5",
+     "source": "husband-hypno-dec08",
+     "label": "Beneath the Hypnosis (Date unverified)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Beneath the Hypnosis",
+     "subtitle": "",
+     "year": "Date unverified",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "DramaTip — [Dubbed] Beneath the Hypnosis",
+       "url": "https://dramatip.co/series/dubbed-beneath-the-hypnosis"
+      },
+      {
+       "label": "Findrama — [Dubbed] Beneath the Hypnosis",
+       "url": "https://findrama.ai/shows/dubbed-beneath-the-hypnosis-kj3tht"
+      }
+     ],
+     "evidence": "Additional ShortMax-mirror listings (DramaTip, Findrama) give the same synopsis: husband Luke used hypnosis to manipulate Anne as part of a life-insurance scheme with his mistress. Still the same platform, so confidence stays low-medium.",
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -518651,6 +518900,24 @@
       }
      ],
      "no_media": true
+    },
+    "husband-hypno-dec08:5": {
+     "title": "Beneath the Hypnosis",
+     "year": "Date unverified",
+     "format": "vertical series",
+     "match_title": "Beneath the Hypnosis",
+     "match_year": "Date unverified",
+     "evidence": "Additional ShortMax-mirror listings (DramaTip, Findrama) give the same synopsis: husband Luke used hypnosis to manipulate Anne as part of a life-insurance scheme with his mistress. Still the same platform, so confidence stays low-medium.",
+     "sources": [
+      {
+       "label": "DramaTip — [Dubbed] Beneath the Hypnosis",
+       "url": "https://dramatip.co/series/dubbed-beneath-the-hypnosis"
+      },
+      {
+       "label": "Findrama — [Dubbed] Beneath the Hypnosis",
+       "url": "https://findrama.ai/shows/dubbed-beneath-the-hypnosis-kj3tht"
+      }
+     ]
     }
    }
   },
@@ -703669,6 +703936,214 @@
      "provenance": "Indian movies & serials pass (8 Dec 2026 PT): OTT episode listings (SonyLIV, ZEE5, JioHotstar via Tata Play Binge), written-update sites, Wikipedia, TheTVDB — new title"
     }
    }
+  },
+  {
+   "id": 4736,
+   "title": "The Man with Two Faces",
+   "subtitle": "",
+   "year": "1934",
+   "meta": "Film · USA · English · Warner Bros / First National · dir. Archie Mayo · black-and-white",
+   "mechanism": "Hypnotic control by husband (trance, sleepwalking obedience)",
+   "confidence_flag": "",
+   "summary": "1934 — Actress Jessica Wells is returning to the stage after a nervous breakdown when her long-lost husband Stanley Vance, who has a criminal past, reappears. He re-establishes a hypnotic hold over her and she becomes a sleepwalking automaton who obeys him, while he tries to profit from her half-share of the play she is about to open in. Her brother Damon disguises himself as a French producer, lures Vance to a hotel, drugs him and stabs him; Jessica is freed from the trance when Vance dies, and the police close in on Damon.",
+   "character": "Jessica Wells (Mary Astor); her husband Stanley Vance (Louis Calhern); her brother Damon Wells (Edward G. Robinson); producer Ben Weston (Ricardo Cortez)",
+   "provenance": "",
+   "note": "Controller: her husband Stanley Vance. Source wording differs on the marriage: Wikipedia and Dennis Schwartz call him her husband, AFI calls him her former husband who was presumed dead. Motive: money (her share of the play's rights). Pregnancy and children are not mentioned in any cited plot.",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "hypnotist": "her husband Stanley Vance",
+   "gain_motive": [
+    "money (her share of the play)"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the cited plots.",
+   "kids_together": "not stated",
+   "married": "yes",
+   "married_note": "Vance is her husband (AFI: former husband presumed dead who reappears).",
+   "pregnant_end": "no",
+   "source_conflict": "AFI describes Vance as Jessica's former husband; Wikipedia and Schwartz describe him as her husband.",
+   "already_married": "yes",
+   "already_married_note": "Yes — husband: Stanley Vance",
+   "format": "movie",
+   "categories": [
+    "wife",
+    "wife-hypnotized",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — The Man with Two Faces (1934 film)",
+     "url": "https://en.wikipedia.org/wiki/The_Man_with_Two_Faces_(1934_film)"
+    },
+    {
+     "label": "AFI Catalog — The Man with Two Faces",
+     "url": "https://catalog.afi.com/Catalog/moviedetails/6694"
+    },
+    {
+     "label": "Dennis Schwartz Reviews",
+     "url": "https://dennisschwartzreviews.com/manwithtwofaces/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "husband-hypno-dec08"
+   ],
+   "source_records": [
+    "husband-hypno-dec08:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypno-dec08:1": {
+     "title": "The Man with Two Faces",
+     "year": "1934",
+     "format": "movie",
+     "meta": "Film · USA · English · Warner Bros / First National · dir. Archie Mayo · black-and-white",
+     "character": "Jessica Wells (Mary Astor); her husband Stanley Vance (Louis Calhern); her brother Damon Wells (Edward G. Robinson); producer Ben Weston (Ricardo Cortez)",
+     "summary": "1934 — Actress Jessica Wells is returning to the stage after a nervous breakdown when her long-lost husband Stanley Vance, who has a criminal past, reappears. He re-establishes a hypnotic hold over her and she becomes a sleepwalking automaton who obeys him, while he tries to profit from her half-share of the play she is about to open in. Her brother Damon disguises himself as a French producer, lures Vance to a hotel, drugs him and stabs him; Jessica is freed from the trance when Vance dies, and the police close in on Damon.",
+     "note": "Controller: her husband Stanley Vance. Source wording differs on the marriage: Wikipedia and Dennis Schwartz call him her husband, AFI calls him her former husband who was presumed dead. Motive: money (her share of the play's rights). Pregnancy and children are not mentioned in any cited plot.",
+     "mechanism": "Hypnotic control by husband (trance, sleepwalking obedience)",
+     "hypnotist": "her husband Stanley Vance",
+     "gain_motive": [
+      "money (her share of the play)"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "No children are mentioned in the cited plots.",
+     "kids_together": "not stated",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "not pregnant (not mentioned)",
+     "married": "yes",
+     "married_note": "Vance is her husband (AFI: former husband presumed dead who reappears).",
+     "already_married": "yes",
+     "already_married_note": "Yes — husband: Stanley Vance",
+     "source_conflict": "AFI describes Vance as Jessica's former husband; Wikipedia and Schwartz describe him as her husband.",
+     "categories": [
+      "wife",
+      "wife-hypnotized",
+      "partner-control"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia — The Man with Two Faces (1934 film)",
+       "url": "https://en.wikipedia.org/wiki/The_Man_with_Two_Faces_(1934_film)"
+      },
+      {
+       "label": "AFI Catalog — The Man with Two Faces",
+       "url": "https://catalog.afi.com/Catalog/moviedetails/6694"
+      },
+      {
+       "label": "Dennis Schwartz Reviews",
+       "url": "https://dennisschwartzreviews.com/manwithtwofaces/"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4737,
+   "title": "Buchanan's Wife",
+   "subtitle": "",
+   "year": "1918",
+   "meta": "Silent film (lost) · USA · English intertitles · Fox Film Corporation · dir. Charles Brabin · 5 reels · from the 1906 novel by Justus Miles Forman",
+   "mechanism": "Hypnotic trance used to obtain her marriage",
+   "confidence_flag": "",
+   "summary": "1918 — Beatrix marries Herbert Buchanan while under his hypnotic trance, although she loves Harry Faring. When Herbert learns of her love for Harry he disappears with Kansas, a tramp. Beatrix falsely identifies a morgue body as Herbert's and marries Harry; Herbert, ill and demented, later reappears, and she confesses her lie. Kansas's blackmail plan fails, and after Herbert dies of tuberculosis Beatrix and Harry resume a normal life.",
+   "character": "Beatrix Buchanan (Virginia Pearson); her husband Herbert Buchanan (Marc McDermott); Harry Faring (Victor Sutherland); Kansas, a tramp (Ned Finley)",
+   "provenance": "",
+   "note": "Controller: Herbert, who hypnotizes her into the marriage and is then her husband. AFI lists hypnotism as a minor subject and the marriage as forced. The film is lost, so only synopses exist. Pregnancy and children are not mentioned.",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "hypnotist": "Herbert Buchanan, who becomes her husband",
+   "gain_motive": [
+    "marriage"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the cited synopses.",
+   "kids_together": "not stated",
+   "married": "yes",
+   "married_note": "She marries Herbert under hypnosis, then (believing him dead) marries Harry Faring.",
+   "pregnant_end": "no",
+   "already_married": "no",
+   "already_married_note": "No — the marriage to Herbert happens while she is hypnotized.",
+   "format": "movie",
+   "categories": [
+    "hypnotized-marriage",
+    "wife",
+    "wife-hypnotized",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "AFI Catalog — Buchanan's Wife",
+     "url": "https://catalog.afi.com/Catalog/moviedetails/17042"
+    },
+    {
+     "label": "Wikipedia (Italian) — Buchanan's Wife",
+     "url": "https://it.wikipedia.org/wiki/Buchanan%27s_Wife"
+    },
+    {
+     "label": "Wikipedia — Buchanan's Wife",
+     "url": "https://en.wikipedia.org/wiki/Buchanan's_Wife"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "husband-hypno-dec08"
+   ],
+   "source_records": [
+    "husband-hypno-dec08:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypno-dec08:2": {
+     "title": "Buchanan's Wife",
+     "year": "1918",
+     "format": "movie",
+     "meta": "Silent film (lost) · USA · English intertitles · Fox Film Corporation · dir. Charles Brabin · 5 reels · from the 1906 novel by Justus Miles Forman",
+     "character": "Beatrix Buchanan (Virginia Pearson); her husband Herbert Buchanan (Marc McDermott); Harry Faring (Victor Sutherland); Kansas, a tramp (Ned Finley)",
+     "summary": "1918 — Beatrix marries Herbert Buchanan while under his hypnotic trance, although she loves Harry Faring. When Herbert learns of her love for Harry he disappears with Kansas, a tramp. Beatrix falsely identifies a morgue body as Herbert's and marries Harry; Herbert, ill and demented, later reappears, and she confesses her lie. Kansas's blackmail plan fails, and after Herbert dies of tuberculosis Beatrix and Harry resume a normal life.",
+     "note": "Controller: Herbert, who hypnotizes her into the marriage and is then her husband. AFI lists hypnotism as a minor subject and the marriage as forced. The film is lost, so only synopses exist. Pregnancy and children are not mentioned.",
+     "mechanism": "Hypnotic trance used to obtain her marriage",
+     "hypnotist": "Herbert Buchanan, who becomes her husband",
+     "gain_motive": [
+      "marriage"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "No children are mentioned in the cited synopses.",
+     "kids_together": "not stated",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "not pregnant (not mentioned)",
+     "married": "yes",
+     "married_note": "She marries Herbert under hypnosis, then (believing him dead) marries Harry Faring.",
+     "already_married": "no",
+     "already_married_note": "No — the marriage to Herbert happens while she is hypnotized.",
+     "categories": [
+      "hypnotized-marriage",
+      "wife",
+      "wife-hypnotized",
+      "partner-control"
+     ],
+     "sources": [
+      {
+       "label": "AFI Catalog — Buchanan's Wife",
+       "url": "https://catalog.afi.com/Catalog/moviedetails/17042"
+      },
+      {
+       "label": "Wikipedia (Italian) — Buchanan's Wife",
+       "url": "https://it.wikipedia.org/wiki/Buchanan%27s_Wife"
+      },
+      {
+       "label": "Wikipedia — Buchanan's Wife",
+       "url": "https://en.wikipedia.org/wiki/Buchanan's_Wife"
+      }
+     ]
+    }
+   }
   }
  ],
  "sections": [
@@ -706557,6 +707032,12 @@
         "Adult female hypnosis — R-rated-equivalent worldwide",
         "Stage hypnotist, showman or television expert",
         "Medium confidence"
+       ],
+       "sources": [
+        {
+         "label": "it.wikipedia.org",
+         "url": "https://it.wikipedia.org/wiki/Ipnosi_(film)"
+        }
        ],
        "from_source": "xla62ucxbx02u5"
       },
@@ -720395,7 +720876,8 @@
     "muse-share-nov30-research",
     "deep-dec06",
     "muse-import-dec06",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-dec08"
    ],
    "groups": [
     {
@@ -721733,6 +722215,21 @@
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (movies, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4737,
+       "from_source": "husband-hypno-dec08"
+      },
+      {
+       "id": 4736,
+       "from_source": "husband-hypno-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -721770,7 +722267,8 @@
     "muse-share-nov30-research": null,
     "deep-dec06": null,
     "muse-import-dec06": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-dec08": null
    }
   },
   {
@@ -728795,7 +729293,8 @@
     "muse-share-nov30-research",
     "deep-dec06",
     "muse-import-dec06",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-dec08"
    ],
    "groups": [
     {
@@ -730947,6 +731446,21 @@
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (movies, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4737,
+       "from_source": "husband-hypno-dec08"
+      },
+      {
+       "id": 4736,
+       "from_source": "husband-hypno-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -730996,7 +731510,8 @@
     "muse-share-nov30-research": null,
     "deep-dec06": null,
     "muse-import-dec06": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-dec08": null
    }
   },
   {
@@ -731081,7 +731596,8 @@
     "female-hypno-nov26",
     "muse-share-nov30",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-dec08"
    ],
    "declared_count_by_source": {
     "hypnotized-marriage": null,
@@ -731099,7 +731615,8 @@
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-dec08": null
    },
    "groups": [
     {
@@ -731413,6 +731930,17 @@
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (movies, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4737,
+       "from_source": "husband-hypno-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-dec08"
     }
    ]
   },
@@ -777508,7 +778036,8 @@
     "muse-share-nov30",
     "deep-dec01",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-dec08"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -777555,7 +778084,8 @@
     "muse-share-nov30": null,
     "deep-dec01": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-dec08": null
    },
    "groups": [
     {
@@ -778647,6 +779177,21 @@
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (movies, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4737,
+       "from_source": "husband-hypno-dec08"
+      },
+      {
+       "id": 4736,
+       "from_source": "husband-hypno-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-dec08"
     }
    ]
   },

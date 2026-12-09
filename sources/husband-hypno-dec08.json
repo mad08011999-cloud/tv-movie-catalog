@@ -1,0 +1,172 @@
+{
+ "id": "husband-hypno-dec08",
+ "label": "Husband hypnotizes his wife — movies, any language (8 Dec 2026)",
+ "group_title": "Husband hypnotizes his wife (movies, 8 Dec 2026)",
+ "description": "Search on 8 Dec 2026 PT for films, TV movies, shorts and vertical dramas in any language where a husband hypnotizes his wife (literal hypnosis or trance), following the request modelled on My Husband's Deadly Past. Two new films were found; the rest of the sweep returned titles already in the catalog, which only gain corrections and sources here. Excluded: hypnotist is a third party, wife controls husband, gaslighting only, possession, Nigerian titles, real-people videos, and titles on the Deleted list.",
+ "category_labels": {},
+ "dropped": [],
+ "records": [
+  {
+   "title": "The Man with Two Faces",
+   "year": "1934",
+   "format": "movie",
+   "meta": "Film · USA · English · Warner Bros / First National · dir. Archie Mayo · black-and-white",
+   "character": "Jessica Wells (Mary Astor); her husband Stanley Vance (Louis Calhern); her brother Damon Wells (Edward G. Robinson); producer Ben Weston (Ricardo Cortez)",
+   "summary": "1934 — Actress Jessica Wells is returning to the stage after a nervous breakdown when her long-lost husband Stanley Vance, who has a criminal past, reappears. He re-establishes a hypnotic hold over her and she becomes a sleepwalking automaton who obeys him, while he tries to profit from her half-share of the play she is about to open in. Her brother Damon disguises himself as a French producer, lures Vance to a hotel, drugs him and stabs him; Jessica is freed from the trance when Vance dies, and the police close in on Damon.",
+   "note": "Controller: her husband Stanley Vance. Source wording differs on the marriage: Wikipedia and Dennis Schwartz call him her husband, AFI calls him her former husband who was presumed dead. Motive: money (her share of the play's rights). Pregnancy and children are not mentioned in any cited plot.",
+   "mechanism": "Hypnotic control by husband (trance, sleepwalking obedience)",
+   "hypnotist": "her husband Stanley Vance",
+   "gain_motive": [
+    "money (her share of the play)"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the cited plots.",
+   "kids_together": "not stated",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "married": "yes",
+   "married_note": "Vance is her husband (AFI: former husband presumed dead who reappears).",
+   "already_married": "yes",
+   "already_married_note": "Yes — husband: Stanley Vance",
+   "source_conflict": "AFI describes Vance as Jessica's former husband; Wikipedia and Schwartz describe him as her husband.",
+   "categories": [
+    "wife",
+    "wife-hypnotized",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — The Man with Two Faces (1934 film)",
+     "url": "https://en.wikipedia.org/wiki/The_Man_with_Two_Faces_(1934_film)"
+    },
+    {
+     "label": "AFI Catalog — The Man with Two Faces",
+     "url": "https://catalog.afi.com/Catalog/moviedetails/6694"
+    },
+    {
+     "label": "Dennis Schwartz Reviews",
+     "url": "https://dennisschwartzreviews.com/manwithtwofaces/"
+    }
+   ]
+  },
+  {
+   "title": "Buchanan's Wife",
+   "year": "1918",
+   "format": "movie",
+   "meta": "Silent film (lost) · USA · English intertitles · Fox Film Corporation · dir. Charles Brabin · 5 reels · from the 1906 novel by Justus Miles Forman",
+   "character": "Beatrix Buchanan (Virginia Pearson); her husband Herbert Buchanan (Marc McDermott); Harry Faring (Victor Sutherland); Kansas, a tramp (Ned Finley)",
+   "summary": "1918 — Beatrix marries Herbert Buchanan while under his hypnotic trance, although she loves Harry Faring. When Herbert learns of her love for Harry he disappears with Kansas, a tramp. Beatrix falsely identifies a morgue body as Herbert's and marries Harry; Herbert, ill and demented, later reappears, and she confesses her lie. Kansas's blackmail plan fails, and after Herbert dies of tuberculosis Beatrix and Harry resume a normal life.",
+   "note": "Controller: Herbert, who hypnotizes her into the marriage and is then her husband. AFI lists hypnotism as a minor subject and the marriage as forced. The film is lost, so only synopses exist. Pregnancy and children are not mentioned.",
+   "mechanism": "Hypnotic trance used to obtain her marriage",
+   "hypnotist": "Herbert Buchanan, who becomes her husband",
+   "gain_motive": [
+    "marriage"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the cited synopses.",
+   "kids_together": "not stated",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "married": "yes",
+   "married_note": "She marries Herbert under hypnosis, then (believing him dead) marries Harry Faring.",
+   "already_married": "no",
+   "already_married_note": "No — the marriage to Herbert happens while she is hypnotized.",
+   "categories": [
+    "hypnotized-marriage",
+    "wife",
+    "wife-hypnotized",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "AFI Catalog — Buchanan's Wife",
+     "url": "https://catalog.afi.com/Catalog/moviedetails/17042"
+    },
+    {
+     "label": "Wikipedia (Italian) — Buchanan's Wife",
+     "url": "https://it.wikipedia.org/wiki/Buchanan%27s_Wife"
+    },
+    {
+     "label": "Wikipedia — Buchanan's Wife",
+     "url": "https://en.wikipedia.org/wiki/Buchanan's_Wife"
+    }
+   ]
+  },
+  {
+   "title": "My Husband's Deadly Past",
+   "year": "2020",
+   "format": "tv",
+   "match_title": "My Husband's Deadly Past",
+   "match_year": "2020",
+   "subtitle": "also known as Woman on the Edge; Italian title Tutti i segreti di mio marito",
+   "kids_together": "yes",
+   "kids_together_note": "Their daughter Jordan (Bustle: Mackenzie and Otto have a daughter, Jordan); Otto later hypnotizes Jordan as well.",
+   "pregnant_end": "no",
+   "pregnant_end_note": "No pregnancy in the cited plots.",
+   "override_fields": [
+    "kids_together",
+    "pregnant_end"
+   ],
+   "categories": [
+    "wife-hypnotized"
+   ],
+   "sources": [
+    {
+     "label": "Bustle — My Husband's Deadly Past",
+     "url": "https://www.bustle.com/p/is-my-husbands-deadly-past-based-on-a-true-story-its-classic-lifetime-22938598"
+    },
+    {
+     "label": "Movie Magg — My Husband's Deadly Past",
+     "url": "http://moviemagg.blogspot.com/2020/06/my-husbands-deadly-past-aka-woman-on.html"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt11438476/"
+    },
+    {
+     "label": "TvBlog (Italian title)",
+     "url": "https://www.tvblog.it/post/tutti-i-segreti-di-mio-marito-trama-finale-trailer"
+    }
+   ]
+  },
+  {
+   "title": "Ipnosi / Hipnosis / Dummy of Death",
+   "year": "1962",
+   "format": "movie",
+   "match_title": "Ipnosi / Hipnosis / Dummy of Death",
+   "match_year": "1962",
+   "source_conflict": "English-language sources call Marta the stage hypnotist's fiancee; an Italian listing describes Hans and his wife Marta. Not resolved, so the card is marked loose-fit for the husband criterion.",
+   "tags": [
+    "loose fit"
+   ],
+   "sources": [
+    {
+     "label": "Cinematografo — Ipnosi (1962)",
+     "url": "https://www.cinematografo.it/film/ipnosi-sksexykf"
+    },
+    {
+     "label": "The Silver Scream — Hypnosis (1962)",
+     "url": "https://www.thesilverscream.com/index.php/krimi/2154-hypnosis-1962"
+    }
+   ]
+  },
+  {
+   "title": "Beneath the Hypnosis",
+   "year": "Date unverified",
+   "format": "vertical series",
+   "match_title": "Beneath the Hypnosis",
+   "match_year": "Date unverified",
+   "evidence": "Additional ShortMax-mirror listings (DramaTip, Findrama) give the same synopsis: husband Luke used hypnosis to manipulate Anne as part of a life-insurance scheme with his mistress. Still the same platform, so confidence stays low-medium.",
+   "sources": [
+    {
+     "label": "DramaTip — [Dubbed] Beneath the Hypnosis",
+     "url": "https://dramatip.co/series/dubbed-beneath-the-hypnosis"
+    },
+    {
+     "label": "Findrama — [Dubbed] Beneath the Hypnosis",
+     "url": "https://findrama.ai/shows/dubbed-beneath-the-hypnosis-kj3tht"
+    }
+   ]
+  }
+ ]
+}

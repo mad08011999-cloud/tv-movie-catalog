@@ -13795,6 +13795,13 @@
      "subtitle": "",
      "year": "2020",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "husband-hypno-dec08:3",
+     "title": "My Husband's Deadly Past",
+     "subtitle": "also known as Woman on the Edge; Italian title Tutti i segreti di mio marito",
+     "year": "2020",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -18673,6 +18680,26 @@
      "title": "O Hipnotizador / El Hipnotizador",
      "subtitle": "",
      "year": "2015–17",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 677,
+   "kept": "Ipnosi / Hipnosis / Dummy of Death (1962)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "xla62ucxbx02u5:682",
+     "title": "Ipnosi / Hipnosis / Dummy of Death",
+     "subtitle": "",
+     "year": "1962"
+    },
+    {
+     "rid": "husband-hypno-dec08:4",
+     "title": "Ipnosi / Hipnosis / Dummy of Death",
+     "subtitle": "",
+     "year": "1962",
      "matched_by": "match_title"
     }
    ]
@@ -53629,6 +53656,13 @@
      "subtitle": "",
      "year": "Date unverified",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "husband-hypno-dec08:5",
+     "title": "Beneath the Hypnosis",
+     "subtitle": "",
+     "year": "Date unverified",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -61719,12 +61753,13 @@
   "plotfill-dec08": 62,
   "muse-dec08": 15,
   "deep-cats-dec08": 306,
-  "indian-dec08": 3
+  "indian-dec08": 3,
+  "husband-hypno-dec08": 5
  },
- "entry_count_after_dedupe": 4228,
+ "entry_count_after_dedupe": 4230,
  "within_source_groups": 4,
- "cross_source_groups": 2105,
+ "cross_source_groups": 2106,
  "index_only_records": 2,
- "local_only_records": 2111,
+ "local_only_records": 2113,
  "deleted_count": 365
 }
