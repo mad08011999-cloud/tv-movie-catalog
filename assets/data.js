@@ -24795,6 +24795,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "husband-hypno-series-dec08",
+   "label": "Husband hypnotizes his wife: series, serials, shorts and AI media (8 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/husband-hypno-series-dec08.json",
+   "description": "Search on 8 Dec 2026 PT for TV series, serials, soaps, telenovelas, dramas, anime, vertical short dramas (ReelShort, DramaBox, ShortMax, FlexTV, GoodShort, NetShort, DramaWave, Chinese duanju and similar) and AI-generated series where a husband hypnotizes his wife. The vertical and AI-drama space was already covered; two new TV entries were found. Excluded: hypnotist is a third party, wife or other character hypnotizes the husband, attempt lands on someone else, gaslighting only, possession, games, Nigerian titles, live show recordings, real-people clips, and titles on the Deleted list.",
+   "dropped": [],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -24944,10 +24957,11 @@ window.CATALOG = {
   "muse-dec08": 15,
   "deep-cats-dec08": 306,
   "indian-dec08": 3,
-  "husband-hypno-dec08": 5
+  "husband-hypno-dec08": 5,
+  "husband-hypno-series-dec08": 2
  },
- "raw_total": 9210,
- "entry_count": 4230,
+ "raw_total": 9212,
+ "entry_count": 4232,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -25037,7 +25051,7 @@ window.CATALOG = {
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 108
+   "entry_count": 110
   },
   {
    "key": "india-control",
@@ -25085,7 +25099,7 @@ window.CATALOG = {
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 165
+   "entry_count": 167
   },
   {
    "key": "index-54",
@@ -25511,7 +25525,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 222
+   "entry_count": 223
   },
   {
    "key": "therapist-wife",
@@ -704144,6 +704158,258 @@ window.CATALOG = {
      ]
     }
    }
+  },
+  {
+   "id": 4738,
+   "title": "Jane Wyman Presents the Fireside Theatre — “Once Upon a Nightmare”",
+   "subtitle": "",
+   "year": "1956",
+   "meta": "TV episode · United States · English · NBC · 30 min · aired 3 Jan 1956 (Wikipedia list: episode 287 / S8 E19; WatchWhatWhere: S1 E19) · dir. Sidney Lanfield",
+   "mechanism": "Hypnosis by husband (hypnotism kit; trance sessions)",
+   "confidence_flag": "Low · plot from a single synopsis page; episode, date and cast confirmed by Wikipedia and a Woolrich filmography",
+   "summary": "1956 — A husband buys a hypnotism kit and begins experimenting on his wife Emily. The sessions are playful at first, then bring out a darker, repressed side of her personality that she hides when awake, and the husband is left asking whether he can restore her to her former self. Teleplay John McGreevey, from a Cornell Woolrich story (“Murder at Mother's Knee”).",
+   "character": "Emily Prince (Jane Wyman) and her husband",
+   "provenance": "",
+   "note": "Controller: her husband, by hypnosis (a store-bought hypnotism kit). Motive: curiosity / spicing up the marriage, not gain. Low confidence on the plot: the husband-and-kit premise comes from one synopsis page (WatchWhatWhere); Wikipedia's episode list and the Woolrich filmography confirm the episode, air date, Jane Wyman as Emily Prince and the Woolrich source. The husband's name and the ending are not confirmed. Pregnancy and children are not mentioned in any cited source.",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "episodes": [
+    {
+     "episode": "“Once Upon a Nightmare” (aired 3 Jan 1956)",
+     "air_date": "1956-01-03",
+     "gist": "Husband buys a hypnotism kit and experiments on his wife Emily; the sessions surface a darker repressed side of her and leave him struggling to bring her back to her old self.",
+     "number_verified": true
+    }
+   ],
+   "tags": [
+    "husband",
+    "low confidence",
+    "1950s"
+   ],
+   "hypnotist": "her husband",
+   "gain_motive": [
+    "curiosity / to spice up the marriage"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the cited sources.",
+   "kids_together": "not stated",
+   "married": "yes",
+   "married_note": "The episode is about a husband and wife (Emily Prince).",
+   "pregnant_end": "no",
+   "already_married": "yes",
+   "already_married_note": "Yes — her husband (name not confirmed)",
+   "format": "tv",
+   "categories": [
+    "wife",
+    "wife-hypnotized",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "WatchWhatWhere — Once Upon a Nightmare (Jane Wyman Presents the Fireside Theatre S1 E19)",
+     "url": "https://watchwhatwhere.com/title/768987-once-upon-a-nightmare"
+    },
+    {
+     "label": "Wikipedia — List of Fireside Theatre episodes",
+     "url": "https://en.wikipedia.org/wiki/List_of_Fireside_Theatre_episodes"
+    },
+    {
+     "label": "Corrado Farina — Cornell Woolrich filmography (S24, Fireside Theater 1956)",
+     "url": "http://corradofarina.altervista.org/pagine/woolrichfilm.htm"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "husband-hypno-series-dec08"
+   ],
+   "source_records": [
+    "husband-hypno-series-dec08:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypno-series-dec08:1": {
+     "title": "Jane Wyman Presents the Fireside Theatre — “Once Upon a Nightmare”",
+     "year": "1956",
+     "format": "tv",
+     "meta": "TV episode · United States · English · NBC · 30 min · aired 3 Jan 1956 (Wikipedia list: episode 287 / S8 E19; WatchWhatWhere: S1 E19) · dir. Sidney Lanfield",
+     "character": "Emily Prince (Jane Wyman) and her husband",
+     "summary": "1956 — A husband buys a hypnotism kit and begins experimenting on his wife Emily. The sessions are playful at first, then bring out a darker, repressed side of her personality that she hides when awake, and the husband is left asking whether he can restore her to her former self. Teleplay John McGreevey, from a Cornell Woolrich story (“Murder at Mother's Knee”).",
+     "note": "Controller: her husband, by hypnosis (a store-bought hypnotism kit). Motive: curiosity / spicing up the marriage, not gain. Low confidence on the plot: the husband-and-kit premise comes from one synopsis page (WatchWhatWhere); Wikipedia's episode list and the Woolrich filmography confirm the episode, air date, Jane Wyman as Emily Prince and the Woolrich source. The husband's name and the ending are not confirmed. Pregnancy and children are not mentioned in any cited source.",
+     "mechanism": "Hypnosis by husband (hypnotism kit; trance sessions)",
+     "hypnotist": "her husband",
+     "gain_motive": [
+      "curiosity / to spice up the marriage"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "No children are mentioned in the cited sources.",
+     "kids_together": "not stated",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "not pregnant (not mentioned)",
+     "married": "yes",
+     "married_note": "The episode is about a husband and wife (Emily Prince).",
+     "already_married": "yes",
+     "already_married_note": "Yes — her husband (name not confirmed)",
+     "confidence_flag": "Low · plot from a single synopsis page; episode, date and cast confirmed by Wikipedia and a Woolrich filmography",
+     "tags": [
+      "husband",
+      "low confidence",
+      "1950s"
+     ],
+     "episodes": [
+      {
+       "episode": "“Once Upon a Nightmare” (aired 3 Jan 1956)",
+       "air_date": "1956-01-03",
+       "gist": "Husband buys a hypnotism kit and experiments on his wife Emily; the sessions surface a darker repressed side of her and leave him struggling to bring her back to her old self.",
+       "number_verified": true
+      }
+     ],
+     "categories": [
+      "wife",
+      "wife-hypnotized",
+      "partner-control"
+     ],
+     "sources": [
+      {
+       "label": "WatchWhatWhere — Once Upon a Nightmare (Jane Wyman Presents the Fireside Theatre S1 E19)",
+       "url": "https://watchwhatwhere.com/title/768987-once-upon-a-nightmare"
+      },
+      {
+       "label": "Wikipedia — List of Fireside Theatre episodes",
+       "url": "https://en.wikipedia.org/wiki/List_of_Fireside_Theatre_episodes"
+      },
+      {
+       "label": "Corrado Farina — Cornell Woolrich filmography (S24, Fireside Theater 1956)",
+       "url": "http://corradofarina.altervista.org/pagine/woolrichfilm.htm"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4739,
+   "title": "夫婦百景 (Fūfu Hyakkei) — 第388回「夫婦忍法」",
+   "subtitle": "",
+   "year": "1966",
+   "meta": "TV episode · Japan · Japanese · Nagoya TV (NBN) · single-play episode of the 夫婦百景 series · aired 27 Dec 1966 · writer 井戸晶雄",
+   "mechanism": "Attempted hypnosis by husband (trance faked by the wife)",
+   "confidence_flag": "Low · loose fit; single episode-level source",
+   "summary": "1966 — A writer who claims to have hypnotic skill puts his wife into a trance and goes out drinking every night. She only pretends to be hypnotized and knows everything he does. A light marital comedy.",
+   "character": "A writer (小山田宗徳) and his wife (富士真奈美)",
+   "provenance": "",
+   "note": "Loose fit: the husband attempts hypnosis but the wife is never actually entranced — she fakes the trance to watch him. Controller: her husband; motive: freedom to go out drinking. Single episode-level source (tvdrama-db), so low confidence; the series page confirms 夫婦百景 as a Japanese TV anthology of marriage stories. The same series also lists episodes 144「催眠術夫妻」 (1961) and 179「催眠術夫婦」, but no plot text was found for them, so they are not added. Pregnancy and children are not mentioned.",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "episodes": [
+    {
+     "episode": "第388回「夫婦忍法」 (aired 27 Dec 1966)",
+     "air_date": "1966-12-27",
+     "gist": "A writer claiming hypnotic skill hypnotizes his wife and goes drinking each night; she only pretends to be hypnotized and knows all he does.",
+     "number_verified": true
+    }
+   ],
+   "tags": [
+    "loose fit",
+    "husband",
+    "low confidence",
+    "1960s"
+   ],
+   "hypnotist": "her husband (a writer who claims hypnotic skill)",
+   "gain_motive": [
+    "freedom to go out drinking at night"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the cited sources.",
+   "kids_together": "not stated",
+   "married": "yes",
+   "married_note": "Husband and wife.",
+   "pregnant_end": "no",
+   "fit_note": "The wife only pretends to be hypnotized; the husband's hypnosis attempt does not actually work",
+   "already_married": "yes",
+   "already_married_note": "Yes — husband (writer 小山田宗徳 in the cast listing)",
+   "format": "tv",
+   "categories": [
+    "wife",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "テレビドラマデータベース — 夫婦百景（第388回）夫婦忍法",
+     "url": "http://www.tvdrama-db.com/drama_info/p/id-9946"
+    },
+    {
+     "label": "Wikipedia (ja) — 夫婦百景 (series page)",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%AB%E5%A9%A6%E7%99%BE%E6%99%AF_(%E3%83%86%E3%83%AC%E3%83%93%E3%83%89%E3%83%A9%E3%83%9E)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "husband-hypno-series-dec08"
+   ],
+   "source_records": [
+    "husband-hypno-series-dec08:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypno-series-dec08:2": {
+     "title": "夫婦百景 (Fūfu Hyakkei) — 第388回「夫婦忍法」",
+     "year": "1966",
+     "format": "tv",
+     "meta": "TV episode · Japan · Japanese · Nagoya TV (NBN) · single-play episode of the 夫婦百景 series · aired 27 Dec 1966 · writer 井戸晶雄",
+     "character": "A writer (小山田宗徳) and his wife (富士真奈美)",
+     "summary": "1966 — A writer who claims to have hypnotic skill puts his wife into a trance and goes out drinking every night. She only pretends to be hypnotized and knows everything he does. A light marital comedy.",
+     "note": "Loose fit: the husband attempts hypnosis but the wife is never actually entranced — she fakes the trance to watch him. Controller: her husband; motive: freedom to go out drinking. Single episode-level source (tvdrama-db), so low confidence; the series page confirms 夫婦百景 as a Japanese TV anthology of marriage stories. The same series also lists episodes 144「催眠術夫妻」 (1961) and 179「催眠術夫婦」, but no plot text was found for them, so they are not added. Pregnancy and children are not mentioned.",
+     "mechanism": "Attempted hypnosis by husband (trance faked by the wife)",
+     "hypnotist": "her husband (a writer who claims hypnotic skill)",
+     "gain_motive": [
+      "freedom to go out drinking at night"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "No children are mentioned in the cited sources.",
+     "kids_together": "not stated",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "not pregnant (not mentioned)",
+     "married": "yes",
+     "married_note": "Husband and wife.",
+     "already_married": "yes",
+     "already_married_note": "Yes — husband (writer 小山田宗徳 in the cast listing)",
+     "confidence_flag": "Low · loose fit; single episode-level source",
+     "fit_note": "The wife only pretends to be hypnotized; the husband's hypnosis attempt does not actually work",
+     "tags": [
+      "loose fit",
+      "husband",
+      "low confidence",
+      "1960s"
+     ],
+     "episodes": [
+      {
+       "episode": "第388回「夫婦忍法」 (aired 27 Dec 1966)",
+       "air_date": "1966-12-27",
+       "gist": "A writer claiming hypnotic skill hypnotizes his wife and goes drinking each night; she only pretends to be hypnotized and knows all he does.",
+       "number_verified": true
+      }
+     ],
+     "categories": [
+      "wife",
+      "partner-control"
+     ],
+     "sources": [
+      {
+       "label": "テレビドラマデータベース — 夫婦百景（第388回）夫婦忍法",
+       "url": "http://www.tvdrama-db.com/drama_info/p/id-9946"
+      },
+      {
+       "label": "Wikipedia (ja) — 夫婦百景 (series page)",
+       "url": "https://ja.wikipedia.org/wiki/%E5%A4%AB%E5%A9%A6%E7%99%BE%E6%99%AF_(%E3%83%86%E3%83%AC%E3%83%93%E3%83%89%E3%83%A9%E3%83%9E)"
+      }
+     ]
+    }
+   }
   }
  ],
  "sections": [
@@ -720877,7 +721143,8 @@ window.CATALOG = {
     "deep-dec06",
     "muse-import-dec06",
     "deep-cats-dec08",
-    "husband-hypno-dec08"
+    "husband-hypno-dec08",
+    "husband-hypno-series-dec08"
    ],
    "groups": [
     {
@@ -722230,6 +722497,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (series & shorts, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4738,
+       "from_source": "husband-hypno-series-dec08"
+      },
+      {
+       "id": 4739,
+       "from_source": "husband-hypno-series-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-series-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -722268,7 +722550,8 @@ window.CATALOG = {
     "deep-dec06": null,
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
-    "husband-hypno-dec08": null
+    "husband-hypno-dec08": null,
+    "husband-hypno-series-dec08": null
    }
   },
   {
@@ -729294,7 +729577,8 @@ window.CATALOG = {
     "deep-dec06",
     "muse-import-dec06",
     "deep-cats-dec08",
-    "husband-hypno-dec08"
+    "husband-hypno-dec08",
+    "husband-hypno-series-dec08"
    ],
    "groups": [
     {
@@ -731461,6 +731745,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (series & shorts, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4738,
+       "from_source": "husband-hypno-series-dec08"
+      },
+      {
+       "id": 4739,
+       "from_source": "husband-hypno-series-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-series-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -731511,7 +731810,8 @@ window.CATALOG = {
     "deep-dec06": null,
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
-    "husband-hypno-dec08": null
+    "husband-hypno-dec08": null,
+    "husband-hypno-series-dec08": null
    }
   },
   {
@@ -778037,7 +778337,8 @@ window.CATALOG = {
     "deep-dec01",
     "muse-dec08",
     "deep-cats-dec08",
-    "husband-hypno-dec08"
+    "husband-hypno-dec08",
+    "husband-hypno-series-dec08"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -778085,7 +778386,8 @@ window.CATALOG = {
     "deep-dec01": null,
     "muse-dec08": null,
     "deep-cats-dec08": null,
-    "husband-hypno-dec08": null
+    "husband-hypno-dec08": null,
+    "husband-hypno-series-dec08": null
    },
    "groups": [
     {
@@ -779192,6 +779494,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (series & shorts, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4738,
+       "from_source": "husband-hypno-series-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-series-dec08"
     }
    ]
   },
