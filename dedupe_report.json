@@ -61690,12 +61690,13 @@
   "deep-dec06": 7,
   "muse-import-dec06": 89,
   "plotfill-dec08": 62,
-  "muse-dec08": 15
+  "muse-dec08": 15,
+  "deep-cats-dec08": 306
  },
- "entry_count_after_dedupe": 3921,
+ "entry_count_after_dedupe": 4227,
  "within_source_groups": 4,
  "cross_source_groups": 2104,
  "index_only_records": 2,
- "local_only_records": 1804,
+ "local_only_records": 2110,
  "deleted_count": 365
 }
