@@ -24808,6 +24808,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "husband-hypno-2000s-dec08",
+   "label": "Husband hypnotizes his wife: 2000s to present, all formats (8 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/husband-hypno-2000s-dec08.json",
+   "description": "Deeper search on 8 Dec 2026 PT for 2000-to-present titles in every format (TV movies, series episodes, soaps, telenovelas, sinetron, teleseryes, K/C/J/Thai/Turkish/Indian dramas, anime, web series, vertical shorts, AI media, adult/R-rated) where a husband hypnotizes his wife, using new angles: Lifetime/Tubi/LMN, IMDb keywords, TV Tropes, Mental Block wiki, soap recaps, vashikaran serials, Japanese/Chinese/Spanish/Turkish queries, JAV catalogues and short-drama catalogue searches. The catalog already covered almost every hit; two new adult titles and one new episode were found. Excluded: hypnotist is a third party with no husband request, wife or other character hypnotizes the husband, attempt lands on someone else, memory or mind control by technology, gaslighting only, possession, games, Nigerian titles, live show recordings, real-people clips, and titles on the Deleted list.",
+   "dropped": [],
+   "check": {
+    "raw_count": 3,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -24958,10 +24971,11 @@ window.CATALOG = {
   "deep-cats-dec08": 306,
   "indian-dec08": 3,
   "husband-hypno-dec08": 5,
-  "husband-hypno-series-dec08": 2
+  "husband-hypno-series-dec08": 2,
+  "husband-hypno-2000s-dec08": 3
  },
- "raw_total": 9212,
- "entry_count": 4232,
+ "raw_total": 9215,
+ "entry_count": 4234,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -24979,7 +24993,7 @@ window.CATALOG = {
    "key": "adult-hypnosis",
    "label": "Adult female hypnosis — R-rated-equivalent worldwide",
    "legend_label": "Adult female hypnosis — R-rated-equivalent worldwide",
-   "entry_count": 405
+   "entry_count": 407
   },
   {
    "key": "belly",
@@ -25051,7 +25065,7 @@ window.CATALOG = {
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 110
+   "entry_count": 111
   },
   {
    "key": "india-control",
@@ -25099,7 +25113,7 @@ window.CATALOG = {
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 167
+   "entry_count": 168
   },
   {
    "key": "index-54",
@@ -25153,7 +25167,7 @@ window.CATALOG = {
    "key": "hypno-intimacy",
    "label": "Hypnotized woman intimate with the hypnotist or the man he directs",
    "legend_label": "Hypnotized into intimacy",
-   "entry_count": 117
+   "entry_count": 119
   },
   {
    "key": "indian-female-hypnosis",
@@ -25225,7 +25239,7 @@ window.CATALOG = {
    "key": "partner-commissioned",
    "label": "Partner hires a third party to control wife / girlfriend",
    "legend_label": "Partner hires a third-party controller",
-   "entry_count": 22
+   "entry_count": 23
   },
   {
    "key": "index-48",
@@ -25525,7 +25539,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 223
+   "entry_count": 225
   },
   {
    "key": "therapist-wife",
@@ -547941,6 +547955,14 @@ window.CATALOG = {
    "character": "The husband's wife (unnamed in synopsis)",
    "provenance": "Official-channel YouTube sweep, 15 Oct 2026 PT",
    "note": "",
+   "episodes": [
+    {
+     "episode": "S10 E4 “Vashikaran E04 – Leli Meri Jaan”",
+     "air_date": "2024",
+     "gist": "Loose fit (spell, via a practitioner, not hypnosis): a husband consults a vashikaran practitioner to win back his wife, who is involved with another man; the ritual begins and the episode weighs the consequences. Per one synopsis page; the outcome is not stated.",
+     "number_verified": true
+    }
+   ],
    "tags": [
     "loose fit"
    ],
@@ -547963,16 +547985,22 @@ window.CATALOG = {
     {
      "label": "WatchWhatWhere: Vashikaran E01 - Bhola Khilona (Rangeen Kahaniyan S10)",
      "url": "https://watchwhatwhere.com/title/6688721-vashikaran-e01---bhola-khilona"
+    },
+    {
+     "label": "WatchWhatWhere: Vashikaran E04 – Leli Meri Jaan (Rangeen Kahaniyan S10 E4)",
+     "url": "https://watchwhatwhere.com/title/6688736-vashikaran-e04---leli-meri-jaan"
     }
    ],
    "youtube_ids": [],
    "from_sources": [
     "official-yt-oct15",
-    "wife-hypnosis-oct15"
+    "wife-hypnosis-oct15",
+    "husband-hypno-2000s-dec08"
    ],
    "source_records": [
     "official-yt-oct15:13",
-    "wife-hypnosis-oct15:86"
+    "wife-hypnosis-oct15:86",
+    "husband-hypno-2000s-dec08:3"
    ],
    "index_only": false,
    "local_only": true,
@@ -548041,6 +548069,40 @@ window.CATALOG = {
      "already_married_note": "Yes — husband: her husband",
      "distinct_story": false,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "husband-hypno-2000s-dec08:3",
+     "source": "husband-hypno-2000s-dec08",
+     "label": "Rangeen Kahaniyan (2024)",
+     "identifiers": [
+      "year/date"
+     ],
+     "title": "Rangeen Kahaniyan",
+     "subtitle": "",
+     "year": "2024",
+     "meta": "",
+     "summary": "",
+     "character": "",
+     "note": "",
+     "mechanism": "",
+     "confidence_flag": "",
+     "categories": [],
+     "sources": [
+      {
+       "label": "WatchWhatWhere: Vashikaran E04 – Leli Meri Jaan (Rangeen Kahaniyan S10 E4)",
+       "url": "https://watchwhatwhere.com/title/6688736-vashikaran-e04---leli-meri-jaan"
+      }
+     ],
+     "episodes": [
+      {
+       "episode": "S10 E4 “Vashikaran E04 – Leli Meri Jaan”",
+       "air_date": "2024",
+       "gist": "Loose fit (spell, via a practitioner, not hypnosis): a husband consults a vashikaran practitioner to win back his wife, who is involved with another man; the ritual begins and the episode weighs the consequences. Per one synopsis page; the outcome is not stated.",
+       "number_verified": true
+      }
+     ],
+     "distinct_story": false,
+     "matched_by": "match_title"
     }
    ],
    "raw": {
@@ -548089,6 +548151,27 @@ window.CATALOG = {
       "loose fit"
      ],
      "fit_note": "Loose fit: anthology; hypnosis framing unclear"
+    },
+    "husband-hypno-2000s-dec08:3": {
+     "title": "Rangeen Kahaniyan",
+     "year": "2024",
+     "format": "tv",
+     "match_title": "Rangeen Kahaniyan",
+     "match_year": "2024",
+     "episodes": [
+      {
+       "episode": "S10 E4 “Vashikaran E04 – Leli Meri Jaan”",
+       "air_date": "2024",
+       "gist": "Loose fit (spell, via a practitioner, not hypnosis): a husband consults a vashikaran practitioner to win back his wife, who is involved with another man; the ritual begins and the episode weighs the consequences. Per one synopsis page; the outcome is not stated.",
+       "number_verified": true
+      }
+     ],
+     "sources": [
+      {
+       "label": "WatchWhatWhere: Vashikaran E04 – Leli Meri Jaan (Rangeen Kahaniyan S10 E4)",
+       "url": "https://watchwhatwhere.com/title/6688736-vashikaran-e04---leli-meri-jaan"
+      }
+     ]
     }
    }
   },
@@ -704410,6 +704493,236 @@ window.CATALOG = {
      ]
     }
    }
+  },
+  {
+   "id": 4740,
+   "title": "GHAT-102 旦那の依頼で初イキ体験 何もしらない奥様を催眠調教 (宇野ゆかり／西野杏子／早川れい)",
+   "subtitle": "",
+   "year": "2015",
+   "meta": "JAV (18+) · Japan · Japanese · GOHATTO · released 20 Nov 2015",
+   "mechanism": "Hypnosis by a hypnotist hired at the husband's request (per title)",
+   "confidence_flag": "Low · title and catalogue listings only",
+   "summary": "2015 — Adult title whose name states that a wife, who knows nothing about it, is put through hypnosis training (催眠調教) at her husband's request (旦那の依頼), including a first-orgasm experience. The listings give only the title, cast and release date; no plot synopsis, hypnotist identity or ending could be retrieved.",
+   "character": "a wife who knows nothing (cast: 宇野ゆかり, 西野杏子, 早川れい)",
+   "provenance": "",
+   "note": "Loose fit: the hypnotist is a third party engaged at the husband's request (partner-commissioned), not the husband himself. Low confidence: the premise rests on the title and catalogue listings only; the hypnotist's identity, the husband's motive and the ending are not confirmed. Pregnancy and children are not mentioned.",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "tags": [
+    "JAV",
+    "saimin",
+    "low confidence",
+    "husband-commissioned"
+   ],
+   "hypnotist": "a hypnotist engaged by her husband (per title; identity not stated)",
+   "gain_motive": [
+    "not stated"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the listings.",
+   "kids_together": "not stated",
+   "married": "yes",
+   "married_note": "The title says the hypnosis is done at her husband's request.",
+   "pregnant_end": "not stated",
+   "fit_note": "Husband requests a third-party hypnotist: partner-commissioned (based on the title)",
+   "format": "movie",
+   "categories": [
+    "hypno-intimacy",
+    "adult-hypnosis",
+    "wife-hypnotized",
+    "partner-commissioned"
+   ],
+   "sources": [
+    {
+     "label": "SouKaYo: GHAT-102",
+     "url": "https://soukayo.com/mov/5981aea68e226d7bbc4be53e"
+    },
+    {
+     "label": "AV女優大辞典wiki — GOHATTO label list (GHAT-102, 2015-11-20)",
+     "url": "https://av-help.memo.wiki/d/GOHATTO"
+    },
+    {
+     "label": "素人系総合wiki — GOHATTO label list (GHAT-102, 2015/11/20)",
+     "url": "https://seesaawiki.jp/w/sougouwiki/d/GOHATTO"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "husband-hypno-2000s-dec08"
+   ],
+   "source_records": [
+    "husband-hypno-2000s-dec08:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypno-2000s-dec08:1": {
+     "title": "GHAT-102 旦那の依頼で初イキ体験 何もしらない奥様を催眠調教 (宇野ゆかり／西野杏子／早川れい)",
+     "year": "2015",
+     "format": "movie",
+     "meta": "JAV (18+) · Japan · Japanese · GOHATTO · released 20 Nov 2015",
+     "character": "a wife who knows nothing (cast: 宇野ゆかり, 西野杏子, 早川れい)",
+     "summary": "2015 — Adult title whose name states that a wife, who knows nothing about it, is put through hypnosis training (催眠調教) at her husband's request (旦那の依頼), including a first-orgasm experience. The listings give only the title, cast and release date; no plot synopsis, hypnotist identity or ending could be retrieved.",
+     "note": "Loose fit: the hypnotist is a third party engaged at the husband's request (partner-commissioned), not the husband himself. Low confidence: the premise rests on the title and catalogue listings only; the hypnotist's identity, the husband's motive and the ending are not confirmed. Pregnancy and children are not mentioned.",
+     "mechanism": "Hypnosis by a hypnotist hired at the husband's request (per title)",
+     "hypnotist": "a hypnotist engaged by her husband (per title; identity not stated)",
+     "gain_motive": [
+      "not stated"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "No children are mentioned in the listings.",
+     "kids_together": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+     "married": "yes",
+     "married_note": "The title says the hypnosis is done at her husband's request.",
+     "confidence_flag": "Low · title and catalogue listings only",
+     "fit_note": "Husband requests a third-party hypnotist: partner-commissioned (based on the title)",
+     "tags": [
+      "JAV",
+      "saimin",
+      "low confidence",
+      "husband-commissioned"
+     ],
+     "episodes": [],
+     "categories": [
+      "hypno-intimacy",
+      "adult-hypnosis",
+      "wife-hypnotized",
+      "partner-commissioned"
+     ],
+     "sources": [
+      {
+       "label": "SouKaYo: GHAT-102",
+       "url": "https://soukayo.com/mov/5981aea68e226d7bbc4be53e"
+      },
+      {
+       "label": "AV女優大辞典wiki — GOHATTO label list (GHAT-102, 2015-11-20)",
+       "url": "https://av-help.memo.wiki/d/GOHATTO"
+      },
+      {
+       "label": "素人系総合wiki — GOHATTO label list (GHAT-102, 2015/11/20)",
+       "url": "https://seesaawiki.jp/w/sougouwiki/d/GOHATTO"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": 4741,
+   "title": "The Truth About Hypnosis",
+   "subtitle": "",
+   "year": "2013",
+   "meta": "Adult short (18+) · United States · English · Mind Control Theatre (Clips4Sale) · mock-documentary · written by Daphne Avakian, directed by Henri Tisserand",
+   "mechanism": "Hypnosis by husband (hypnotic therapist); altered memories implied",
+   "confidence_flag": "Low · single review (two mirror URLs); loose fit",
+   "summary": "2013 — Mock-documentary in which Karen, the wife of a well-known hypnotic therapist, agrees to be interviewed to rebut claims of mind control, a sex cult, forced marriage and exploitation. She recounts how she let him use hypnosis to help with her anxieties and sexual hang-ups and how she married him within a year. Flashbacks from the husband's point of view show a different story, and the reviewer says her memories may not be accurate and that her ability to see the truth seems to have been taken from her.",
+   "character": "Karen (Natalia Wood, billed also as Wendy Wild), wife of a well-known hypnotic therapist",
+   "provenance": "",
+   "note": "Loose fit: the husband is a hypnotherapist who used hypnosis on her before and during the marriage, and the film implies altered memories, but the reviewer does not state exactly what he did to her. Low confidence: one review only (the same Travis Clemmons review is posted on two blog addresses); no official page was reachable. Pregnancy and children are not mentioned.",
+   "pregnancy_outcome": "not pregnant (not mentioned)",
+   "tags": [
+    "adult short",
+    "mockumentary",
+    "low confidence",
+    "hypnotherapist"
+   ],
+   "hypnotist": "her husband, a hypnotic therapist",
+   "gain_motive": [
+    "not stated"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "No children are mentioned in the review.",
+   "kids_together": "not stated",
+   "married": "yes",
+   "married_note": "She married him less than a year after they met (review).",
+   "pregnant_end": "no",
+   "fit_note": "Hypnosis predates the marriage and the control is only implied by flashbacks; single review",
+   "already_married": "no",
+   "already_married_note": "No — she met him as a client and married him within a year",
+   "format": "short",
+   "categories": [
+    "hypno-intimacy",
+    "adult-hypnosis",
+    "wife",
+    "wife-hypnotized",
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "Travis Clemmons — Adult Movie Review: The Truth About Hypnosis (22 Aug 2013, Blogspot)",
+     "url": "http://travisclemmons.blogspot.com/2013/08/movie-review-truth-about-hypnosis.html"
+    },
+    {
+     "label": "S. T. Clemmons — Adult Movie Review: The Truth About Hypnosis (Posthaven mirror of the same review)",
+     "url": "https://stclemmons.posthaven.com/adult-movie-review-the-truth-about-"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "husband-hypno-2000s-dec08"
+   ],
+   "source_records": [
+    "husband-hypno-2000s-dec08:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "husband-hypno-2000s-dec08:2": {
+     "title": "The Truth About Hypnosis",
+     "year": "2013",
+     "format": "short",
+     "meta": "Adult short (18+) · United States · English · Mind Control Theatre (Clips4Sale) · mock-documentary · written by Daphne Avakian, directed by Henri Tisserand",
+     "character": "Karen (Natalia Wood, billed also as Wendy Wild), wife of a well-known hypnotic therapist",
+     "summary": "2013 — Mock-documentary in which Karen, the wife of a well-known hypnotic therapist, agrees to be interviewed to rebut claims of mind control, a sex cult, forced marriage and exploitation. She recounts how she let him use hypnosis to help with her anxieties and sexual hang-ups and how she married him within a year. Flashbacks from the husband's point of view show a different story, and the reviewer says her memories may not be accurate and that her ability to see the truth seems to have been taken from her.",
+     "note": "Loose fit: the husband is a hypnotherapist who used hypnosis on her before and during the marriage, and the film implies altered memories, but the reviewer does not state exactly what he did to her. Low confidence: one review only (the same Travis Clemmons review is posted on two blog addresses); no official page was reachable. Pregnancy and children are not mentioned.",
+     "mechanism": "Hypnosis by husband (hypnotic therapist); altered memories implied",
+     "hypnotist": "her husband, a hypnotic therapist",
+     "gain_motive": [
+      "not stated"
+     ],
+     "kids_status": "not stated",
+     "kids_note": "No children are mentioned in the review.",
+     "kids_together": "not stated",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "not pregnant (not mentioned)",
+     "married": "yes",
+     "married_note": "She married him less than a year after they met (review).",
+     "already_married": "no",
+     "already_married_note": "No — she met him as a client and married him within a year",
+     "confidence_flag": "Low · single review (two mirror URLs); loose fit",
+     "fit_note": "Hypnosis predates the marriage and the control is only implied by flashbacks; single review",
+     "tags": [
+      "adult short",
+      "mockumentary",
+      "low confidence",
+      "hypnotherapist"
+     ],
+     "episodes": [],
+     "categories": [
+      "hypno-intimacy",
+      "adult-hypnosis",
+      "wife",
+      "wife-hypnotized",
+      "partner-control"
+     ],
+     "sources": [
+      {
+       "label": "Travis Clemmons — Adult Movie Review: The Truth About Hypnosis (22 Aug 2013, Blogspot)",
+       "url": "http://travisclemmons.blogspot.com/2013/08/movie-review-truth-about-hypnosis.html"
+      },
+      {
+       "label": "S. T. Clemmons — Adult Movie Review: The Truth About Hypnosis (Posthaven mirror of the same review)",
+       "url": "https://stclemmons.posthaven.com/adult-movie-review-the-truth-about-"
+      }
+     ]
+    }
+   }
   }
  ],
  "sections": [
@@ -705218,7 +705531,8 @@ window.CATALOG = {
     "deep-dec01",
     "muse-import-dec06",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-2000s-dec08"
    ],
    "groups": [
     {
@@ -710418,6 +710732,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (2000s–present, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4740,
+       "from_source": "husband-hypno-2000s-dec08"
+      },
+      {
+       "id": 4741,
+       "from_source": "husband-hypno-2000s-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-2000s-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -710475,7 +710804,8 @@ window.CATALOG = {
     "deep-dec01": null,
     "muse-import-dec06": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-2000s-dec08": null
    }
   },
   {
@@ -721144,7 +721474,8 @@ window.CATALOG = {
     "muse-import-dec06",
     "deep-cats-dec08",
     "husband-hypno-dec08",
-    "husband-hypno-series-dec08"
+    "husband-hypno-series-dec08",
+    "husband-hypno-2000s-dec08"
    ],
    "groups": [
     {
@@ -722512,6 +722843,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-series-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (2000s–present, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4741,
+       "from_source": "husband-hypno-2000s-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-2000s-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -722551,7 +722893,8 @@ window.CATALOG = {
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
     "husband-hypno-dec08": null,
-    "husband-hypno-series-dec08": null
+    "husband-hypno-series-dec08": null,
+    "husband-hypno-2000s-dec08": null
    }
   },
   {
@@ -729164,7 +729507,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-share-nov30-research",
     "deep-dec01",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-2000s-dec08"
    ],
    "groups": [
     {
@@ -729503,6 +729847,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (2000s–present, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4740,
+       "from_source": "husband-hypno-2000s-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-2000s-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -729520,7 +729875,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
     "deep-dec01": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-2000s-dec08": null
    }
   },
   {
@@ -729578,7 +729934,8 @@ window.CATALOG = {
     "muse-import-dec06",
     "deep-cats-dec08",
     "husband-hypno-dec08",
-    "husband-hypno-series-dec08"
+    "husband-hypno-series-dec08",
+    "husband-hypno-2000s-dec08"
    ],
    "groups": [
     {
@@ -731760,6 +732117,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-series-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (2000s–present, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4741,
+       "from_source": "husband-hypno-2000s-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-2000s-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -731811,7 +732179,8 @@ window.CATALOG = {
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
     "husband-hypno-dec08": null,
-    "husband-hypno-series-dec08": null
+    "husband-hypno-series-dec08": null,
+    "husband-hypno-2000s-dec08": null
    }
   },
   {
@@ -738034,7 +738403,8 @@ window.CATALOG = {
     "female-hypno-nov26",
     "muse-share-nov30",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "husband-hypno-2000s-dec08"
    ],
    "groups": [
     {
@@ -738896,6 +739266,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (2000s–present, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4740,
+       "from_source": "husband-hypno-2000s-dec08"
+      },
+      {
+       "id": 4741,
+       "from_source": "husband-hypno-2000s-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-2000s-dec08"
     }
    ],
    "declared_count_by_source": {
@@ -738921,7 +739306,8 @@ window.CATALOG = {
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "husband-hypno-2000s-dec08": null
    }
   },
   {
@@ -778338,7 +778724,8 @@ window.CATALOG = {
     "muse-dec08",
     "deep-cats-dec08",
     "husband-hypno-dec08",
-    "husband-hypno-series-dec08"
+    "husband-hypno-series-dec08",
+    "husband-hypno-2000s-dec08"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -778387,7 +778774,8 @@ window.CATALOG = {
     "muse-dec08": null,
     "deep-cats-dec08": null,
     "husband-hypno-dec08": null,
-    "husband-hypno-series-dec08": null
+    "husband-hypno-series-dec08": null,
+    "husband-hypno-2000s-dec08": null
    },
    "groups": [
     {
@@ -779505,6 +779893,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-series-dec08"
+    },
+    {
+     "title": "Husband hypnotizes his wife (2000s–present, 8 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 4740,
+       "from_source": "husband-hypno-2000s-dec08"
+      },
+      {
+       "id": 4741,
+       "from_source": "husband-hypno-2000s-dec08"
+      }
+     ],
+     "from_source": "husband-hypno-2000s-dec08"
     }
    ]
   },
