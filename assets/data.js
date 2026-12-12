@@ -25795,6 +25795,65 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "mothers-dec11",
+   "label": "Worldwide search: mother with child hypnotized & mother pregnant again (11 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/mothers-dec11.json",
+   "description": "Worldwide search for (1) a mother with a child who is hypnotized or mind-controlled and (2) a mother with children who gets pregnant by her husband, new partner or lover. Titles are checked against data.json, adult/entries.json, deleted/data.json and all earlier dropped lists. Existing categories only; adults only; no games, Nigerian titles, live shows, tech-only control or possession.",
+   "dropped": [
+    {
+     "title": "I'm Sorry Kang Nam-gu / 아임쏘리 강남구",
+     "year": "2016",
+     "reason": "Verified fit (mother of Park Jae-min hypnotized by her mother-in-law), but already in the catalog as #4206. Not re-added."
+    },
+    {
+     "title": "Les Éblouis (The Dazzled)",
+     "year": "2019",
+     "reason": "A mother of four is under a cult guru's sway (brainwashing), but the plot includes the sexual abuse of her young son, which falls under the minors exclusion. Held."
+    },
+    {
+     "title": "Sen Anlat Karadeniz",
+     "year": "2018",
+     "reason": "Nefes, mother of Yiğit, gets pregnant by Tahir, but her backstory is a forced marriage at 16 and a son conceived through rape as a teen (teen-pregnancy exclusion). Held."
+    },
+    {
+     "title": "Bionic Six — 'The Hive'",
+     "year": "1987",
+     "reason": "Mother-1, mother of four, is put under Hive Mind control by a helmet device. This is tech mind control, excluded for new titles."
+    },
+    {
+     "title": "Johnny Test — 'The Revenge of Johnny's Baby Bro'",
+     "year": "2021",
+     "reason": "Mom (Lila Test) is hypnotized by a robot Baby-Bot (tech hypnosis); excluded."
+    },
+    {
+     "title": "Vash (2023) / Shaitaan (2024)",
+     "year": "2023",
+     "reason": "The hypnosis/black-magic victim is the minor daughter, not the mother. Excluded."
+    },
+    {
+     "title": "Long Life, Happiness and Prosperity",
+     "year": "2002",
+     "reason": "A 12-year-old daughter uses Taoist magic on her single mother's luck and love life; there is no clear control of the mother. Held."
+    },
+    {
+     "title": "Marie Antoinette (2006)",
+     "year": "2006",
+     "reason": "The opened source did not confirm a second pregnancy on screen; she is 14 when the film opens. Not added."
+    },
+    {
+     "title": "Kara Sevda",
+     "year": "2015",
+     "reason": "Nihan's pregnancy by Kemal is her first child (no kids before). Not this category."
+    }
+   ],
+   "check": {
+    "raw_count": 17,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -25947,10 +26006,11 @@ window.CATALOG = {
   "husband-hypno-dec08": 5,
   "husband-hypno-series-dec08": 2,
   "husband-hypno-2000s-dec08": 3,
-  "muse-dec11": 126
+  "muse-dec11": 126,
+  "mothers-dec11": 17
  },
- "raw_total": 9341,
- "entry_count": 4357,
+ "raw_total": 9358,
+ "entry_count": 4374,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -26184,7 +26244,7 @@ window.CATALOG = {
    "key": "mom-pregnancy",
    "label": "Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)",
    "legend_label": "Mother pregnant again",
-   "entry_count": 202
+   "entry_count": 219
   },
   {
    "key": "hypnotised-mother-marriage",
@@ -26526,7 +26586,7 @@ window.CATALOG = {
    "key": "another-man",
    "label": "Wife with children pregnant by another man",
    "legend_label": "Wife with children pregnant by another man",
-   "entry_count": 52
+   "entry_count": 54
   },
   {
    "key": "devil-deal-pregnancy",
@@ -717886,6 +717946,1448 @@ window.CATALOG = {
      "muse_index": 613
     }
    }
+  },
+  {
+   "id": 4865,
+   "title": "The Godfather Part II",
+   "subtitle": "",
+   "year": "1974",
+   "meta": "Film · United States · English",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Kay, already the mother of Michael's children Anthony and Mary, is pregnant again by her husband Michael. Michael is told she miscarried; Kay later reveals she had an abortion and plans to leave him and take the children.",
+   "character": "Kay Adams Corleone (Diane Keaton), mother of Anthony and Mary",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Pregnancy ended (abortion; first reported as a miscarriage)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Michael. Pregnant at end: no.",
+   "kids_status": "Has kids from before: Yes — Anthony and Mary",
+   "kids_together": "Yes — Anthony and Mary (with Michael)",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia plot and IMDb plot summary both describe the pregnancy, the miscarriage report and the abortion.",
+   "format": "movie",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · plot",
+     "url": "https://en.wikipedia.org/wiki/The_Godfather_Part_II"
+    },
+    {
+     "label": "IMDb · plot summary",
+     "url": "https://www.imdb.com/title/tt0071562/plotsummary/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:1": {
+     "title": "The Godfather Part II",
+     "year": "1974",
+     "format": "movie",
+     "meta": "Film · United States · English",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Kay Adams Corleone (Diane Keaton), mother of Anthony and Mary",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Kay, already the mother of Michael's children Anthony and Mary, is pregnant again by her husband Michael. Michael is told she miscarried; Kay later reveals she had an abortion and plans to leave him and take the children.",
+     "mechanism": "",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "Pregnancy ended (abortion; first reported as a miscarriage)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Michael. Pregnant at end: no.",
+     "kids_status": "Has kids from before: Yes — Anthony and Mary",
+     "kids_together": "Yes — Anthony and Mary (with Michael)",
+     "sources": [
+      {
+       "label": "Wikipedia · plot",
+       "url": "https://en.wikipedia.org/wiki/The_Godfather_Part_II"
+      },
+      {
+       "label": "IMDb · plot summary",
+       "url": "https://www.imdb.com/title/tt0071562/plotsummary/"
+      }
+     ],
+     "evidence": "Wikipedia plot and IMDb plot summary both describe the pregnancy, the miscarriage report and the abortion.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4866,
+   "title": "A Royal Affair / En kongelig affære",
+   "subtitle": "",
+   "year": "2012",
+   "meta": "Film · Denmark · Danish",
+   "mechanism": "",
+   "confidence_flag": "High · 2+ outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Queen Caroline, already the mother of Crown Prince Frederick with the mentally ill King Christian VII, falls in love with the royal physician Struensee and gets pregnant by him. They get the king to resume sleeping with her so that Princess Louise Auguste is believed to be his.",
+   "character": "Queen Caroline Mathilde (Alicia Vikander), mother of Crown Prince Frederick",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Princess Louise Auguste)",
+   "pregnancy_note": "Pregnant during: yes, by her lover Johann Friedrich Struensee. The child is born.",
+   "kids_status": "Has kids from before: Yes — Crown Prince Frederick (with the king)",
+   "kids_together": "Yes — Louise Auguste (with Struensee)",
+   "pregnant_end": "yes — by her lover Struensee (daughter Louise Auguste born)",
+   "evidence": "Wikipedia plot names her son Frederick and the pregnancy by Struensee; the IMDb and PlotExplained synopses confirm the affair plot.",
+   "format": "movie",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · plot",
+     "url": "https://en.wikipedia.org/wiki/A_Royal_Affair"
+    },
+    {
+     "label": "IMDb · title page",
+     "url": "https://www.imdb.com/title/tt1276419/"
+    },
+    {
+     "label": "PlotExplained · plot",
+     "url": "https://www.plotexplained.com/movie/a-royal-affair"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:2": {
+     "title": "A Royal Affair / En kongelig affære",
+     "year": "2012",
+     "format": "movie",
+     "meta": "Film · Denmark · Danish",
+     "categories": [
+      "mom-pregnancy",
+      "another-man"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Queen Caroline Mathilde (Alicia Vikander), mother of Crown Prince Frederick",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Queen Caroline, already the mother of Crown Prince Frederick with the mentally ill King Christian VII, falls in love with the royal physician Struensee and gets pregnant by him. They get the king to resume sleeping with her so that Princess Louise Auguste is believed to be his.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her lover Struensee (daughter Louise Auguste born)",
+     "pregnancy_outcome": "Birth (Princess Louise Auguste)",
+     "pregnancy_note": "Pregnant during: yes, by her lover Johann Friedrich Struensee. The child is born.",
+     "kids_status": "Has kids from before: Yes — Crown Prince Frederick (with the king)",
+     "kids_together": "Yes — Louise Auguste (with Struensee)",
+     "sources": [
+      {
+       "label": "Wikipedia · plot",
+       "url": "https://en.wikipedia.org/wiki/A_Royal_Affair"
+      },
+      {
+       "label": "IMDb · title page",
+       "url": "https://www.imdb.com/title/tt1276419/"
+      },
+      {
+       "label": "PlotExplained · plot",
+       "url": "https://www.plotexplained.com/movie/a-royal-affair"
+      }
+     ],
+     "evidence": "Wikipedia plot names her son Frederick and the pregnancy by Struensee; the IMDb and PlotExplained synopses confirm the affair plot.",
+     "confidence_flag": "High · 2+ outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4867,
+   "title": "Barry Lyndon",
+   "subtitle": "",
+   "year": "1975",
+   "meta": "Film · United Kingdom/United States · English",
+   "mechanism": "",
+   "confidence_flag": "High · 2+ outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': the widowed Countess of Lyndon, already the mother of Lord Bullingdon, marries the adventurer Barry and bears him a son, Bryan Patrick. Their marriage soon turns unhappy.",
+   "character": "Lady Honoria Lyndon (Marisa Berenson), widowed mother of Lord Bullingdon",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Bryan Patrick)",
+   "pregnancy_note": "Pregnant during: yes, by her new husband Barry. Bryan dies as a child later in the film.",
+   "tags": [
+    "widow remarries"
+   ],
+   "kids_status": "Has kids from before: Yes — Lord Bullingdon (with Sir Charles Lyndon)",
+   "kids_together": "Yes — Bryan Patrick (with Barry)",
+   "pregnant_end": "yes — by her second husband Barry (son Bryan born)",
+   "evidence": "Wikipedia plot plus a scene clip confirm the birth of Bryan to Lady Lyndon, who is already Bullingdon's mother.",
+   "format": "movie",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · plot",
+     "url": "https://en.wikipedia.org/wiki/Barry_Lyndon"
+    },
+    {
+     "label": "IMDb · plot summary",
+     "url": "https://www.imdb.com/title/tt0072684/plotsummary/"
+    },
+    {
+     "label": "Clip.Cafe · 'Her Ladyship presented Barry with a son' scene",
+     "url": "https://clip.cafe/barry-lyndon-1975/at-the-end-of-a-year-her-ladyship-presented-barry-with-a-son-s1/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:3": {
+     "title": "Barry Lyndon",
+     "year": "1975",
+     "format": "movie",
+     "meta": "Film · United Kingdom/United States · English",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "widow remarries"
+     ],
+     "fit_note": "",
+     "character": "Lady Honoria Lyndon (Marisa Berenson), widowed mother of Lord Bullingdon",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': the widowed Countess of Lyndon, already the mother of Lord Bullingdon, marries the adventurer Barry and bears him a son, Bryan Patrick. Their marriage soon turns unhappy.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her second husband Barry (son Bryan born)",
+     "pregnancy_outcome": "Birth (Bryan Patrick)",
+     "pregnancy_note": "Pregnant during: yes, by her new husband Barry. Bryan dies as a child later in the film.",
+     "kids_status": "Has kids from before: Yes — Lord Bullingdon (with Sir Charles Lyndon)",
+     "kids_together": "Yes — Bryan Patrick (with Barry)",
+     "sources": [
+      {
+       "label": "Wikipedia · plot",
+       "url": "https://en.wikipedia.org/wiki/Barry_Lyndon"
+      },
+      {
+       "label": "IMDb · plot summary",
+       "url": "https://www.imdb.com/title/tt0072684/plotsummary/"
+      },
+      {
+       "label": "Clip.Cafe · 'Her Ladyship presented Barry with a son' scene",
+       "url": "https://clip.cafe/barry-lyndon-1975/at-the-end-of-a-year-her-ladyship-presented-barry-with-a-son-s1/"
+      }
+     ],
+     "evidence": "Wikipedia plot plus a scene clip confirm the birth of Bryan to Lady Lyndon, who is already Bullingdon's mother.",
+     "confidence_flag": "High · 2+ outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4868,
+   "title": "The Mists of Avalon",
+   "subtitle": "",
+   "year": "2001",
+   "meta": "TV miniseries · United States · English · TNT",
+   "mechanism": "",
+   "confidence_flag": "Medium · Wikipedia + review",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Igraine, already the mother of young Morgaine with Duke Gorlois, is told by Viviane and Merlin that she will bear a destined king who is not Gorlois's child. She falls for Uther Pendragon (Part I: 'Igraine and Uther') and conceives Arthur with him.",
+   "character": "Igraine (Caroline Goodall), mother of Morgaine",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Arthur)",
+   "pregnancy_note": "Pregnant during: yes, by Uther, her lover and later husband.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes — Morgaine (with Gorlois)",
+   "kids_together": "Yes — Arthur (with Uther)",
+   "pregnant_end": "yes — by Uther Pendragon (Arthur born)",
+   "evidence": "The Wikipedia plot names Morgaine as Igraine's daughter, the prophecy and the Igraine–Uther section. The conception of Arthur is the standard story arc but was not quoted from an opened page.",
+   "fit_note": "Loose fit: the conception of Arthur with Uther was not quoted from an opened source; only the setup (prophecy and Part I title) was read.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · plot (Part I: Igraine and Uther)",
+     "url": "https://en.wikipedia.org/wiki/The_Mists_of_Avalon_(miniseries)"
+    },
+    {
+     "label": "Variety · review",
+     "url": "https://variety.com/2001/tv/reviews/the-mists-of-avalon-1200469163/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:4": {
+     "title": "The Mists of Avalon",
+     "year": "2001",
+     "format": "tv",
+     "meta": "TV miniseries · United States · English · TNT",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the conception of Arthur with Uther was not quoted from an opened source; only the setup (prophecy and Part I title) was read.",
+     "character": "Igraine (Caroline Goodall), mother of Morgaine",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Igraine, already the mother of young Morgaine with Duke Gorlois, is told by Viviane and Merlin that she will bear a destined king who is not Gorlois's child. She falls for Uther Pendragon (Part I: 'Igraine and Uther') and conceives Arthur with him.",
+     "mechanism": "",
+     "pregnant_end": "yes — by Uther Pendragon (Arthur born)",
+     "pregnancy_outcome": "Birth (Arthur)",
+     "pregnancy_note": "Pregnant during: yes, by Uther, her lover and later husband.",
+     "kids_status": "Has kids from before: Yes — Morgaine (with Gorlois)",
+     "kids_together": "Yes — Arthur (with Uther)",
+     "sources": [
+      {
+       "label": "Wikipedia · plot (Part I: Igraine and Uther)",
+       "url": "https://en.wikipedia.org/wiki/The_Mists_of_Avalon_(miniseries)"
+      },
+      {
+       "label": "Variety · review",
+       "url": "https://variety.com/2001/tv/reviews/the-mists-of-avalon-1200469163/"
+      }
+     ],
+     "evidence": "The Wikipedia plot names Morgaine as Igraine's daughter, the prophecy and the Igraine–Uther section. The conception of Arthur is the standard story arc but was not quoted from an opened page.",
+     "confidence_flag": "Medium · Wikipedia + review",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4869,
+   "title": "Like Water for Chocolate / Como agua para chocolate",
+   "subtitle": "",
+   "year": "1992",
+   "meta": "Film · Mexico · Spanish",
+   "mechanism": "",
+   "confidence_flag": "Medium · 1 source",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Rosaura, married to Pedro, first gives birth to a son, Roberto. Later, back at the ranch for her mother's funeral, she gives birth to a daughter, Esperanza, and becomes infertile from complications.",
+   "character": "Rosaura de la Garza, wife of Pedro, mother of Roberto",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Esperanza)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Pedro. Pregnant at end: no.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes — Roberto (by the time of the second pregnancy he has been taken to Texas; in the story he dies)",
+   "kids_together": "Yes — Roberto and Esperanza (with Pedro)",
+   "pregnant_end": "yes — by her husband Pedro (Esperanza born)",
+   "evidence": "Wikipedia plot confirms both births. Only one source was opened.",
+   "fit_note": "Loose fit: only one outside source, and the marriage is loveless on Pedro's side (he loves Tita), so it is not clearly a passionate relationship.",
+   "format": "movie",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · plot",
+     "url": "https://en.wikipedia.org/wiki/Like_Water_for_Chocolate_(film)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:5": {
+     "title": "Like Water for Chocolate / Como agua para chocolate",
+     "year": "1992",
+     "format": "movie",
+     "meta": "Film · Mexico · Spanish",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: only one outside source, and the marriage is loveless on Pedro's side (he loves Tita), so it is not clearly a passionate relationship.",
+     "character": "Rosaura de la Garza, wife of Pedro, mother of Roberto",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Rosaura, married to Pedro, first gives birth to a son, Roberto. Later, back at the ranch for her mother's funeral, she gives birth to a daughter, Esperanza, and becomes infertile from complications.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her husband Pedro (Esperanza born)",
+     "pregnancy_outcome": "Birth (Esperanza)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Pedro. Pregnant at end: no.",
+     "kids_status": "Has kids from before: Yes — Roberto (by the time of the second pregnancy he has been taken to Texas; in the story he dies)",
+     "kids_together": "Yes — Roberto and Esperanza (with Pedro)",
+     "sources": [
+      {
+       "label": "Wikipedia · plot",
+       "url": "https://en.wikipedia.org/wiki/Like_Water_for_Chocolate_(film)"
+      }
+     ],
+     "evidence": "Wikipedia plot confirms both births. Only one source was opened.",
+     "confidence_flag": "Medium · 1 source",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4870,
+   "title": "thirtysomething",
+   "subtitle": "",
+   "year": "1990",
+   "meta": "TV series · United States · English · ABC (seasons 3–4)",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Hope, already the mother of Janey, becomes pregnant again by her husband Michael. During the strained pregnancy she contemplates an affair before the couple reconcile, and she gives birth to their son Leo ('Prelude to a Bris', S4E1).",
+   "character": "Hope Murdoch Steadman (Mel Harris), mother of Janey",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Leo)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Michael.",
+   "kids_status": "Has kids from before: Yes — Janey",
+   "kids_together": "Yes — Janey and Leo (with Michael)",
+   "pregnant_end": "yes — by her husband Michael (son Leo born)",
+   "evidence": "Wikipedia says Hope is pregnant with her second child Leo; TheTVDB episode capsule confirms Leo's birth.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · characters",
+     "url": "https://en.wikipedia.org/wiki/Thirtysomething_(TV_series)"
+    },
+    {
+     "label": "TheTVDB · S4E1 'Prelude to a Bris'",
+     "url": "https://thetvdb.com/series/thirtysomething/episodes/96276"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:6": {
+     "title": "thirtysomething",
+     "year": "1990",
+     "format": "tv",
+     "meta": "TV series · United States · English · ABC (seasons 3–4)",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Hope Murdoch Steadman (Mel Harris), mother of Janey",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Hope, already the mother of Janey, becomes pregnant again by her husband Michael. During the strained pregnancy she contemplates an affair before the couple reconcile, and she gives birth to their son Leo ('Prelude to a Bris', S4E1).",
+     "mechanism": "",
+     "pregnant_end": "yes — by her husband Michael (son Leo born)",
+     "pregnancy_outcome": "Birth (Leo)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Michael.",
+     "kids_status": "Has kids from before: Yes — Janey",
+     "kids_together": "Yes — Janey and Leo (with Michael)",
+     "sources": [
+      {
+       "label": "Wikipedia · characters",
+       "url": "https://en.wikipedia.org/wiki/Thirtysomething_(TV_series)"
+      },
+      {
+       "label": "TheTVDB · S4E1 'Prelude to a Bris'",
+       "url": "https://thetvdb.com/series/thirtysomething/episodes/96276"
+      }
+     ],
+     "evidence": "Wikipedia says Hope is pregnant with her second child Leo; TheTVDB episode capsule confirms Leo's birth.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4871,
+   "title": "Cold Feet — Series 2",
+   "subtitle": "",
+   "year": "1999",
+   "meta": "TV series · United Kingdom · English · ITV",
+   "mechanism": "",
+   "confidence_flag": "Medium · Wikipedia + episode guide",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Karen, already mother of baby Josh, rekindles her marriage with David on an anniversary trip to Paris and announces in episode 6 that she is pregnant. In series 3 they bring home newborn twins.",
+   "character": "Karen Marsden (Hermione Norris), mother of Josh",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (twins)",
+   "pregnancy_note": "Pregnant during: yes, by her husband David.",
+   "kids_status": "Has kids from before: Yes — Josh",
+   "kids_together": "Yes — Josh and the twins (with David)",
+   "pregnant_end": "yes — by her husband David (twins born in series 3)",
+   "evidence": "The Wikipedia series article states the Paris anniversary, the pregnancy announcement in episode 6 and the newborn twins; the TVmaze episode page covers 2x06.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · series summary",
+     "url": "https://en.wikipedia.org/wiki/Cold_Feet"
+    },
+    {
+     "label": "Wikipedia · Cold Feet series 2",
+     "url": "https://en.wikipedia.org/wiki/Cold_Feet_(series_2)"
+    },
+    {
+     "label": "TVmaze · 2x06",
+     "url": "https://www.tvmaze.com/episodes/462054/cold-feet-2x06-episode-6"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:7": {
+     "title": "Cold Feet — Series 2",
+     "year": "1999",
+     "format": "tv",
+     "meta": "TV series · United Kingdom · English · ITV",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Karen Marsden (Hermione Norris), mother of Josh",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Karen, already mother of baby Josh, rekindles her marriage with David on an anniversary trip to Paris and announces in episode 6 that she is pregnant. In series 3 they bring home newborn twins.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her husband David (twins born in series 3)",
+     "pregnancy_outcome": "Birth (twins)",
+     "pregnancy_note": "Pregnant during: yes, by her husband David.",
+     "kids_status": "Has kids from before: Yes — Josh",
+     "kids_together": "Yes — Josh and the twins (with David)",
+     "sources": [
+      {
+       "label": "Wikipedia · series summary",
+       "url": "https://en.wikipedia.org/wiki/Cold_Feet"
+      },
+      {
+       "label": "Wikipedia · Cold Feet series 2",
+       "url": "https://en.wikipedia.org/wiki/Cold_Feet_(series_2)"
+      },
+      {
+       "label": "TVmaze · 2x06",
+       "url": "https://www.tvmaze.com/episodes/462054/cold-feet-2x06-episode-6"
+      }
+     ],
+     "evidence": "The Wikipedia series article states the Paris anniversary, the pregnancy announcement in episode 6 and the newborn twins; the TVmaze episode page covers 2x06.",
+     "confidence_flag": "Medium · Wikipedia + episode guide",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4872,
+   "title": "Laços de Família",
+   "subtitle": "",
+   "year": "2000",
+   "meta": "Telenovela · Brazil · Portuguese · TV Globo",
+   "mechanism": "",
+   "confidence_flag": "High · 2+ outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Helena, a 44-year-old mother of Fred and Camila, learns that Camila has leukaemia and needs a donor. She sleeps with Pedro, her former lover and Camila's biological father, and becomes pregnant; the new baby's cells save Camila.",
+   "character": "Helena (Vera Fischer), mother of Fred and Camila",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth",
+   "pregnancy_note": "Pregnant during: yes, by Pedro (her second pregnancy by him). Pregnant at end: no, the baby is born and saves Camila.",
+   "kids_status": "Has kids from before: Yes — Fred and Camila",
+   "kids_together": "Yes — Camila and the new baby (with Pedro)",
+   "pregnant_end": "yes — by Pedro, her former lover (baby born)",
+   "evidence": "Portuguese Wikipedia covers Helena's pregnancy at 44 and Camila's paternity; two recap sites confirm the pregnancy by Pedro and the cure.",
+   "fit_note": "The pregnancy is deliberate, to save her daughter, with a former lover.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (pt) · Laços de Família",
+     "url": "https://pt.wikipedia.org/wiki/La%C3%A7os_de_Fam%C3%ADlia"
+    },
+    {
+     "label": "Observatório da TV · 'Bebê de Helena salva a vida de Camila'",
+     "url": "https://observatoriodatv.com.br/novelas/capitulos/bebe-de-helena-salva-a-vida-de-camila"
+    },
+    {
+     "label": "iG Resumo das Novelas · Helena tries to get pregnant by Pedro",
+     "url": "https://resumodasnovelas.ig.com.br/helena-tenta-engravidar-de-pedro-para-salvar-camila-de-doenca/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:8": {
+     "title": "Laços de Família",
+     "year": "2000",
+     "format": "tv",
+     "meta": "Telenovela · Brazil · Portuguese · TV Globo",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "The pregnancy is deliberate, to save her daughter, with a former lover.",
+     "character": "Helena (Vera Fischer), mother of Fred and Camila",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Helena, a 44-year-old mother of Fred and Camila, learns that Camila has leukaemia and needs a donor. She sleeps with Pedro, her former lover and Camila's biological father, and becomes pregnant; the new baby's cells save Camila.",
+     "mechanism": "",
+     "pregnant_end": "yes — by Pedro, her former lover (baby born)",
+     "pregnancy_outcome": "Birth",
+     "pregnancy_note": "Pregnant during: yes, by Pedro (her second pregnancy by him). Pregnant at end: no, the baby is born and saves Camila.",
+     "kids_status": "Has kids from before: Yes — Fred and Camila",
+     "kids_together": "Yes — Camila and the new baby (with Pedro)",
+     "sources": [
+      {
+       "label": "Wikipedia (pt) · Laços de Família",
+       "url": "https://pt.wikipedia.org/wiki/La%C3%A7os_de_Fam%C3%ADlia"
+      },
+      {
+       "label": "Observatório da TV · 'Bebê de Helena salva a vida de Camila'",
+       "url": "https://observatoriodatv.com.br/novelas/capitulos/bebe-de-helena-salva-a-vida-de-camila"
+      },
+      {
+       "label": "iG Resumo das Novelas · Helena tries to get pregnant by Pedro",
+       "url": "https://resumodasnovelas.ig.com.br/helena-tenta-engravidar-de-pedro-para-salvar-camila-de-doenca/"
+      }
+     ],
+     "evidence": "Portuguese Wikipedia covers Helena's pregnancy at 44 and Camila's paternity; two recap sites confirm the pregnancy by Pedro and the cure.",
+     "confidence_flag": "High · 2+ outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4873,
+   "title": "Married... with Children — Season 6 (Peggy's pregnancy arc)",
+   "subtitle": "",
+   "year": "1991",
+   "meta": "TV sitcom · United States · English · Fox",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': in season 6, Peggy, mother of Kelly and Bud, is pregnant by her husband Al. Midway through the season the storyline is rewritten as a dream Al had, after Sagal's real pregnancy ended in a stillbirth.",
+   "character": "Peggy Bundy (Katey Sagal), mother of Kelly and Bud",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Retconned (dream)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Al, until episode 11 ('Al Bundy, Shoe Dick'), when it is written off as a dream.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes — Kelly and Bud",
+   "kids_together": "Yes — Kelly and Bud (with Al)",
+   "pregnant_end": "no — the pregnancy is retconned as Al's dream",
+   "evidence": "Wikipedia and Screen Rant both describe the season 6 pregnancy and its rewrite as a dream.",
+   "fit_note": "Loose fit: the pregnancy is undone in the story (dream retcon), and the marriage is comic rather than passionate.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · series article",
+     "url": "https://en.wikipedia.org/wiki/Married..._with_Children"
+    },
+    {
+     "label": "Screen Rant · Season 6 pregnancy retcon",
+     "url": "https://screenrant.com/married-with-children-peggy-pregnancy-retcon-reason/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:9": {
+     "title": "Married... with Children — Season 6 (Peggy's pregnancy arc)",
+     "year": "1991",
+     "format": "tv",
+     "meta": "TV sitcom · United States · English · Fox",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the pregnancy is undone in the story (dream retcon), and the marriage is comic rather than passionate.",
+     "character": "Peggy Bundy (Katey Sagal), mother of Kelly and Bud",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': in season 6, Peggy, mother of Kelly and Bud, is pregnant by her husband Al. Midway through the season the storyline is rewritten as a dream Al had, after Sagal's real pregnancy ended in a stillbirth.",
+     "mechanism": "",
+     "pregnant_end": "no — the pregnancy is retconned as Al's dream",
+     "pregnancy_outcome": "Retconned (dream)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Al, until episode 11 ('Al Bundy, Shoe Dick'), when it is written off as a dream.",
+     "kids_status": "Has kids from before: Yes — Kelly and Bud",
+     "kids_together": "Yes — Kelly and Bud (with Al)",
+     "sources": [
+      {
+       "label": "Wikipedia · series article",
+       "url": "https://en.wikipedia.org/wiki/Married..._with_Children"
+      },
+      {
+       "label": "Screen Rant · Season 6 pregnancy retcon",
+       "url": "https://screenrant.com/married-with-children-peggy-pregnancy-retcon-reason/"
+      }
+     ],
+     "evidence": "Wikipedia and Screen Rant both describe the season 6 pregnancy and its rewrite as a dream.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4874,
+   "title": "The Crown — Season 2",
+   "subtitle": "",
+   "year": "2017",
+   "meta": "TV series · United Kingdom · English · Netflix",
+   "mechanism": "",
+   "confidence_flag": "Medium · Wikipedia + fan wiki",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': season 2 covers 1956–1964 and the births of Prince Andrew and Prince Edward. Elizabeth, already mother of Charles and Anne, becomes pregnant again by Philip as they repair a strained marriage (e.g., 'Matrimonium').",
+   "character": "Queen Elizabeth II (Claire Foy), mother of Charles and Anne",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Births (Andrew, Edward)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Prince Philip.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes — Charles and Anne",
+   "kids_together": "Yes — Charles, Anne, Andrew, Edward (with Philip)",
+   "pregnant_end": "yes — by her husband Philip (Andrew, then Edward)",
+   "evidence": "The Wikipedia season overview names the births of Andrew and Edward; the fan-wiki episode page was found in search but not read in full.",
+   "fit_note": "Loose fit: the births are confirmed, but no opened source details the on-screen pregnancy scenes.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · series overview (season 2 births of Andrew and Edward)",
+     "url": "https://en.wikipedia.org/wiki/The_Crown_(TV_series)"
+    },
+    {
+     "label": "The Crown Wiki · 'Matrimonium'",
+     "url": "https://the-crown.fandom.com/wiki/Matrimonium"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:10"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:10": {
+     "title": "The Crown — Season 2",
+     "year": "2017",
+     "format": "tv",
+     "meta": "TV series · United Kingdom · English · Netflix",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the births are confirmed, but no opened source details the on-screen pregnancy scenes.",
+     "character": "Queen Elizabeth II (Claire Foy), mother of Charles and Anne",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': season 2 covers 1956–1964 and the births of Prince Andrew and Prince Edward. Elizabeth, already mother of Charles and Anne, becomes pregnant again by Philip as they repair a strained marriage (e.g., 'Matrimonium').",
+     "mechanism": "",
+     "pregnant_end": "yes — by her husband Philip (Andrew, then Edward)",
+     "pregnancy_outcome": "Births (Andrew, Edward)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Prince Philip.",
+     "kids_status": "Has kids from before: Yes — Charles and Anne",
+     "kids_together": "Yes — Charles, Anne, Andrew, Edward (with Philip)",
+     "sources": [
+      {
+       "label": "Wikipedia · series overview (season 2 births of Andrew and Edward)",
+       "url": "https://en.wikipedia.org/wiki/The_Crown_(TV_series)"
+      },
+      {
+       "label": "The Crown Wiki · 'Matrimonium'",
+       "url": "https://the-crown.fandom.com/wiki/Matrimonium"
+      }
+     ],
+     "evidence": "The Wikipedia season overview names the births of Andrew and Edward; the fan-wiki episode page was found in search but not read in full.",
+     "confidence_flag": "Medium · Wikipedia + fan wiki",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4875,
+   "title": "The Rugrats Movie",
+   "subtitle": "",
+   "year": "1998",
+   "meta": "Animated film · United States · English · Nickelodeon",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Didi, already mother of Tommy, is pregnant with her second baby by her husband Stu. She gives birth to Dil at the start of the film.",
+   "character": "Didi Pickles, mother of Tommy",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Dil)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Stu.",
+   "tags": [
+    "animated"
+   ],
+   "kids_status": "Has kids from before: Yes — Tommy",
+   "kids_together": "Yes — Tommy and Dil (with Stu)",
+   "pregnant_end": "yes — by her husband Stu (Dil born)",
+   "evidence": "The Wikipedia plot and a detailed fan rundown both describe Didi's pregnancy and Dil's birth.",
+   "format": "movie",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · plot",
+     "url": "https://en.wikipedia.org/wiki/The_Rugrats_Movie"
+    },
+    {
+     "label": "Anime Expressway · complete rundown",
+     "url": "http://www.animeexpressway.com/rugrats/rrmvsyno.htm"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:11"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:11": {
+     "title": "The Rugrats Movie",
+     "year": "1998",
+     "format": "movie",
+     "meta": "Animated film · United States · English · Nickelodeon",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "animated"
+     ],
+     "fit_note": "",
+     "character": "Didi Pickles, mother of Tommy",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Didi, already mother of Tommy, is pregnant with her second baby by her husband Stu. She gives birth to Dil at the start of the film.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her husband Stu (Dil born)",
+     "pregnancy_outcome": "Birth (Dil)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Stu.",
+     "kids_status": "Has kids from before: Yes — Tommy",
+     "kids_together": "Yes — Tommy and Dil (with Stu)",
+     "sources": [
+      {
+       "label": "Wikipedia · plot",
+       "url": "https://en.wikipedia.org/wiki/The_Rugrats_Movie"
+      },
+      {
+       "label": "Anime Expressway · complete rundown",
+       "url": "http://www.animeexpressway.com/rugrats/rrmvsyno.htm"
+      }
+     ],
+     "evidence": "The Wikipedia plot and a detailed fan rundown both describe Didi's pregnancy and Dil's birth.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4876,
+   "title": "When Life Gives You Tangerines / 폭싹 속았수다",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "TV series · South Korea · Korean · Netflix",
+   "mechanism": "",
+   "confidence_flag": "High · 2+ outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Ae-sun and her devoted husband Gwan-sik, already parents of daughter Geum-myeong, keep having children; Ae-sun becomes pregnant again and they have sons Eun-myeong and Dong-myeong.",
+   "character": "Oh Ae-sun (IU / Moon So-ri), mother of Geum-myeong",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Births (Eun-myeong, Dong-myeong)",
+   "pregnancy_note": "Pregnant during: yes, by her husband Gwan-sik (episodes 5–8).",
+   "kids_status": "Has kids from before: Yes — Geum-myeong",
+   "kids_together": "Yes — Geum-myeong, Eun-myeong, Dong-myeong (with Gwan-sik)",
+   "pregnant_end": "yes — by her husband Gwan-sik (sons born)",
+   "evidence": "Wikipedia cast lists both sons; the recaps describe Ae-sun heavily pregnant again and the couple's 'baby fever'.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · cast (sons Eun-myeong and Dong-myeong)",
+     "url": "https://en.wikipedia.org/wiki/When_Life_Gives_You_Tangerines"
+    },
+    {
+     "label": "Dramabeans · episodes 5–8",
+     "url": "https://dramabeans.com/2025/03/when-life-gives-you-tangerines-episodes-5-8/"
+    },
+    {
+     "label": "China Attila · episodes 5–6 recap",
+     "url": "https://www.chinaattila.com/when-life-gives-you-tangerines-episodes-5-6-recap/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:12"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:12": {
+     "title": "When Life Gives You Tangerines / 폭싹 속았수다",
+     "year": "2025",
+     "format": "tv",
+     "meta": "TV series · South Korea · Korean · Netflix",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Oh Ae-sun (IU / Moon So-ri), mother of Geum-myeong",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Ae-sun and her devoted husband Gwan-sik, already parents of daughter Geum-myeong, keep having children; Ae-sun becomes pregnant again and they have sons Eun-myeong and Dong-myeong.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her husband Gwan-sik (sons born)",
+     "pregnancy_outcome": "Births (Eun-myeong, Dong-myeong)",
+     "pregnancy_note": "Pregnant during: yes, by her husband Gwan-sik (episodes 5–8).",
+     "kids_status": "Has kids from before: Yes — Geum-myeong",
+     "kids_together": "Yes — Geum-myeong, Eun-myeong, Dong-myeong (with Gwan-sik)",
+     "sources": [
+      {
+       "label": "Wikipedia · cast (sons Eun-myeong and Dong-myeong)",
+       "url": "https://en.wikipedia.org/wiki/When_Life_Gives_You_Tangerines"
+      },
+      {
+       "label": "Dramabeans · episodes 5–8",
+       "url": "https://dramabeans.com/2025/03/when-life-gives-you-tangerines-episodes-5-8/"
+      },
+      {
+       "label": "China Attila · episodes 5–6 recap",
+       "url": "https://www.chinaattila.com/when-life-gives-you-tangerines-episodes-5-6-recap/"
+      }
+     ],
+     "evidence": "Wikipedia cast lists both sons; the recaps describe Ae-sun heavily pregnant again and the couple's 'baby fever'.",
+     "confidence_flag": "High · 2+ outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4877,
+   "title": "Outrageous Fortune",
+   "subtitle": "",
+   "year": "2005",
+   "meta": "TV series · New Zealand · English · TV3 (2005–2010)",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Cheryl West, matriarch and mother of four adult children, becomes pregnant by her younger lover Judd. The baby is stillborn, which strains their relationship.",
+   "character": "Cheryl West (Robyn Malcolm), mother of Jethro, Van, Pascalle and Loretta",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Stillbirth",
+   "pregnancy_note": "Pregnant during: yes, by her partner Judd Lyons. The baby is stillborn.",
+   "kids_status": "Has kids from before: Yes — Jethro, Van, Pascalle, Loretta (with Wolf)",
+   "kids_together": "No surviving child with Judd",
+   "pregnant_end": "no — baby with Judd stillborn",
+   "evidence": "The character pages say she expected a baby with Judd but he was stillborn, and list her four children.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · list of Outrageous Fortune characters",
+     "url": "https://en.wikipedia.org/wiki/List_of_Outrageous_Fortune_characters"
+    },
+    {
+     "label": "Outrageous Fortune Wiki · Cheryl West",
+     "url": "https://outrageous.fandom.com/wiki/Cheryl_West"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:13"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:13": {
+     "title": "Outrageous Fortune",
+     "year": "2005",
+     "format": "tv",
+     "meta": "TV series · New Zealand · English · TV3 (2005–2010)",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Cheryl West (Robyn Malcolm), mother of Jethro, Van, Pascalle and Loretta",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Cheryl West, matriarch and mother of four adult children, becomes pregnant by her younger lover Judd. The baby is stillborn, which strains their relationship.",
+     "mechanism": "",
+     "pregnant_end": "no — baby with Judd stillborn",
+     "pregnancy_outcome": "Stillbirth",
+     "pregnancy_note": "Pregnant during: yes, by her partner Judd Lyons. The baby is stillborn.",
+     "kids_status": "Has kids from before: Yes — Jethro, Van, Pascalle, Loretta (with Wolf)",
+     "kids_together": "No surviving child with Judd",
+     "sources": [
+      {
+       "label": "Wikipedia · list of Outrageous Fortune characters",
+       "url": "https://en.wikipedia.org/wiki/List_of_Outrageous_Fortune_characters"
+      },
+      {
+       "label": "Outrageous Fortune Wiki · Cheryl West",
+       "url": "https://outrageous.fandom.com/wiki/Cheryl_West"
+      }
+     ],
+     "evidence": "The character pages say she expected a baby with Judd but he was stillborn, and list her four children.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4878,
+   "title": "Dead to Me — Season 3",
+   "subtitle": "",
+   "year": "2022",
+   "meta": "TV series · United States · English · Netflix",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Jen, widowed mother of sons Charlie and Henry, falls for Ben Wood (twin brother of Judy's ex Steve). In episode 6 a doctor tells her she is pregnant by Ben, and the season deals with the pregnancy.",
+   "character": "Jen Harding (Christina Applegate), widowed mother of Charlie and Henry",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Pregnant at end (ongoing)",
+   "pregnancy_note": "Pregnant during: yes, by Ben. Pregnant at end: yes.",
+   "tags": [
+    "widow"
+   ],
+   "kids_status": "Has kids from before: Yes — Charlie and Henry (with late husband Ted)",
+   "kids_together": "Unknown (the baby is not yet born)",
+   "pregnant_end": "yes — by her lover Ben Wood",
+   "evidence": "Netflix Tudum states the episode 6 pregnancy diagnosis; Variety covers the pregnancy ending. The father being Ben is from the Tudum 'Ben and Jen' recap.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Netflix Tudum · season 3 recap (Jen's pregnancy)",
+     "url": "https://www.netflix.com/tudum/articles/what-happened-in-dead-to-me-season-3-finale"
+    },
+    {
+     "label": "Variety · ending explained (pregnancy)",
+     "url": "https://variety.com/2022/tv/news/dead-to-me-ending-explained-death-pregnancy-1235437292/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:14"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:14": {
+     "title": "Dead to Me — Season 3",
+     "year": "2022",
+     "format": "tv",
+     "meta": "TV series · United States · English · Netflix",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "widow"
+     ],
+     "fit_note": "",
+     "character": "Jen Harding (Christina Applegate), widowed mother of Charlie and Henry",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Jen, widowed mother of sons Charlie and Henry, falls for Ben Wood (twin brother of Judy's ex Steve). In episode 6 a doctor tells her she is pregnant by Ben, and the season deals with the pregnancy.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her lover Ben Wood",
+     "pregnancy_outcome": "Pregnant at end (ongoing)",
+     "pregnancy_note": "Pregnant during: yes, by Ben. Pregnant at end: yes.",
+     "kids_status": "Has kids from before: Yes — Charlie and Henry (with late husband Ted)",
+     "kids_together": "Unknown (the baby is not yet born)",
+     "sources": [
+      {
+       "label": "Netflix Tudum · season 3 recap (Jen's pregnancy)",
+       "url": "https://www.netflix.com/tudum/articles/what-happened-in-dead-to-me-season-3-finale"
+      },
+      {
+       "label": "Variety · ending explained (pregnancy)",
+       "url": "https://variety.com/2022/tv/news/dead-to-me-ending-explained-death-pregnancy-1235437292/"
+      }
+     ],
+     "evidence": "Netflix Tudum states the episode 6 pregnancy diagnosis; Variety covers the pregnancy ending. The father being Ben is from the Tudum 'Ben and Jen' recap.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4879,
+   "title": "Dark — Season 2/3 (Hannah's 1954 arc)",
+   "subtitle": "",
+   "year": "2019",
+   "meta": "TV series · Germany · German · Netflix",
+   "mechanism": "",
+   "confidence_flag": "High · 2+ outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Hannah, mother of Jonas, travels to 1954 and has an affair with police officer Egon Tiedemann. She becomes pregnant by him, nearly aborts, then travels to 1987 and gives birth to Silja.",
+   "character": "Hannah Kahnwald (Maja Schöne), widowed mother of Jonas",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Birth (Silja, 1988)",
+   "pregnancy_note": "Pregnant during: yes, by Egon Tiedemann, her lover in 1954.",
+   "kids_status": "Has kids from before: Yes — Jonas (with Michael Kahnwald)",
+   "kids_together": "Yes — Silja (with Egon)",
+   "pregnant_end": "yes — by her lover Egon Tiedemann (Silja born)",
+   "evidence": "Several sources confirm that Silja was conceived by Hannah and Egon in 1954 and born in 1987/88.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "PopSugar · who Hannah is pregnant by",
+     "url": "https://www.popsugar.com/entertainment/dark-who-is-hannah-pregnant-with-in-season-3-47571632"
+    },
+    {
+     "label": "Dark Wiki · Silja Tiedemann",
+     "url": "https://dark-netflix.fandom.com/wiki/Silja_Tiedemann"
+    },
+    {
+     "label": "Republic World · Silja's parentage",
+     "url": "https://www.republicworld.com/entertainment/who-is-silja-in-dark-silja-tiedemann-dark-family-tree-season-3"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:15"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:15": {
+     "title": "Dark — Season 2/3 (Hannah's 1954 arc)",
+     "year": "2019",
+     "format": "tv",
+     "meta": "TV series · Germany · German · Netflix",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "",
+     "character": "Hannah Kahnwald (Maja Schöne), widowed mother of Jonas",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Hannah, mother of Jonas, travels to 1954 and has an affair with police officer Egon Tiedemann. She becomes pregnant by him, nearly aborts, then travels to 1987 and gives birth to Silja.",
+     "mechanism": "",
+     "pregnant_end": "yes — by her lover Egon Tiedemann (Silja born)",
+     "pregnancy_outcome": "Birth (Silja, 1988)",
+     "pregnancy_note": "Pregnant during: yes, by Egon Tiedemann, her lover in 1954.",
+     "kids_status": "Has kids from before: Yes — Jonas (with Michael Kahnwald)",
+     "kids_together": "Yes — Silja (with Egon)",
+     "sources": [
+      {
+       "label": "PopSugar · who Hannah is pregnant by",
+       "url": "https://www.popsugar.com/entertainment/dark-who-is-hannah-pregnant-with-in-season-3-47571632"
+      },
+      {
+       "label": "Dark Wiki · Silja Tiedemann",
+       "url": "https://dark-netflix.fandom.com/wiki/Silja_Tiedemann"
+      },
+      {
+       "label": "Republic World · Silja's parentage",
+       "url": "https://www.republicworld.com/entertainment/who-is-silja-in-dark-silja-tiedemann-dark-family-tree-season-3"
+      }
+     ],
+     "evidence": "Several sources confirm that Silja was conceived by Hannah and Egon in 1954 and born in 1987/88.",
+     "confidence_flag": "High · 2+ outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4880,
+   "title": "My Brilliant Friend — Season 4: The Story of the Lost Child / L'amica geniale",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "TV series · Italy · Italian (Neapolitan) · Rai/HBO",
+   "mechanism": "",
+   "confidence_flag": "Medium · novel sources + TV page",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Elena, mother of Dede and Elsa and separated from her husband Pietro, becomes pregnant by her lover Nino Sarratore (daughter Imma). At the same time Lila, mother of Gennaro, is pregnant by her partner Enzo (daughter Tina). The two friends go to their prenatal check-ups together.",
+   "character": "Elena 'Lenù' Greco, mother of Dede and Elsa; Lila Cerullo, mother of Gennaro",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Births (Imma; Tina)",
+   "pregnancy_note": "Pregnant during: both women. Elena's child is by Nino; Lila's is by Enzo.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Elena — Dede and Elsa (with Pietro); Lila — Gennaro (with Nino)",
+   "kids_together": "Elena–Nino: Imma; Lila–Enzo: Tina",
+   "pregnant_end": "yes — Elena by lover Nino; Lila by partner Enzo",
+   "evidence": "The pregnancies are verified from sources on the novel that season 4 adapts; the TV page confirms the season exists and its cast.",
+   "fit_note": "Loose fit: the pregnancy details come from sources on the novel, not from an episode-level TV recap.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · My Brilliant Friend (TV series)",
+     "url": "https://en.wikipedia.org/wiki/My_Brilliant_Friend_(TV_series)"
+    },
+    {
+     "label": "New York Review of Books · plot of The Story of the Lost Child",
+     "url": "https://www.nybooks.com/articles/2016/05/26/violent-world-of-elena-ferrante/"
+    },
+    {
+     "label": "Wikipedia · The Story of the Lost Child (novel)",
+     "url": "https://en.wikipedia.org/wiki/The_Story_of_the_Lost_Child"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:16"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:16": {
+     "title": "My Brilliant Friend — Season 4: The Story of the Lost Child / L'amica geniale",
+     "year": "2024",
+     "format": "tv",
+     "meta": "TV series · Italy · Italian (Neapolitan) · Rai/HBO",
+     "categories": [
+      "mom-pregnancy",
+      "another-man"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the pregnancy details come from sources on the novel, not from an episode-level TV recap.",
+     "character": "Elena 'Lenù' Greco, mother of Dede and Elsa; Lila Cerullo, mother of Gennaro",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': Elena, mother of Dede and Elsa and separated from her husband Pietro, becomes pregnant by her lover Nino Sarratore (daughter Imma). At the same time Lila, mother of Gennaro, is pregnant by her partner Enzo (daughter Tina). The two friends go to their prenatal check-ups together.",
+     "mechanism": "",
+     "pregnant_end": "yes — Elena by lover Nino; Lila by partner Enzo",
+     "pregnancy_outcome": "Births (Imma; Tina)",
+     "pregnancy_note": "Pregnant during: both women. Elena's child is by Nino; Lila's is by Enzo.",
+     "kids_status": "Has kids from before: Elena — Dede and Elsa (with Pietro); Lila — Gennaro (with Nino)",
+     "kids_together": "Elena–Nino: Imma; Lila–Enzo: Tina",
+     "sources": [
+      {
+       "label": "Wikipedia · My Brilliant Friend (TV series)",
+       "url": "https://en.wikipedia.org/wiki/My_Brilliant_Friend_(TV_series)"
+      },
+      {
+       "label": "New York Review of Books · plot of The Story of the Lost Child",
+       "url": "https://www.nybooks.com/articles/2016/05/26/violent-world-of-elena-ferrante/"
+      },
+      {
+       "label": "Wikipedia · The Story of the Lost Child (novel)",
+       "url": "https://en.wikipedia.org/wiki/The_Story_of_the_Lost_Child"
+      }
+     ],
+     "evidence": "The pregnancies are verified from sources on the novel that season 4 adapts; the TV page confirms the season exists and its cast.",
+     "confidence_flag": "Medium · novel sources + TV page",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 4881,
+   "title": "The Other Boleyn Girl",
+   "subtitle": "",
+   "year": "2008",
+   "meta": "Film · United Kingdom/United States · English",
+   "mechanism": "",
+   "confidence_flag": "High · 2 outside sources",
+   "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': after giving birth to Elizabeth, Queen Anne, desperate to give Henry VIII a son, is pregnant again by Henry and miscarries a son. In panic she begs her brother George to father a replacement child, which seals her downfall.",
+   "character": "Anne Boleyn (Natalie Portman), mother of Elizabeth",
+   "provenance": "Mothers worldwide search, 11 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Miscarriage",
+   "pregnancy_note": "Pregnant during: yes, by her husband Henry VIII. Pregnant at end: no.",
+   "kids_status": "Has kids from before: Yes — Elizabeth",
+   "kids_together": "Yes — Elizabeth (with Henry)",
+   "pregnant_end": "no — miscarriage of a son",
+   "evidence": "The IMDb plot summary describes the miscarriage of a son after Elizabeth's birth; Wikipedia covers Elizabeth's birth.",
+   "fit_note": "The relationship with Henry is coercive at first (the film depicts rape); the later pregnancy is within the marriage.",
+   "format": "movie",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "IMDb · plot summary",
+     "url": "https://www.imdb.com/title/tt0467200/plotsummary/"
+    },
+    {
+     "label": "Wikipedia · plot",
+     "url": "https://en.wikipedia.org/wiki/The_Other_Boleyn_Girl_(2008_film)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "mothers-dec11"
+   ],
+   "source_records": [
+    "mothers-dec11:17"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "mothers-dec11:17": {
+     "title": "The Other Boleyn Girl",
+     "year": "2008",
+     "format": "movie",
+     "meta": "Film · United Kingdom/United States · English",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [],
+     "fit_note": "The relationship with Henry is coercive at first (the film depicts rape); the later pregnancy is within the marriage.",
+     "character": "Anne Boleyn (Natalie Portman), mother of Elizabeth",
+     "summary": "Added for 'Mother with children gets pregnant in a passionate relationship': after giving birth to Elizabeth, Queen Anne, desperate to give Henry VIII a son, is pregnant again by Henry and miscarries a son. In panic she begs her brother George to father a replacement child, which seals her downfall.",
+     "mechanism": "",
+     "pregnant_end": "no — miscarriage of a son",
+     "pregnancy_outcome": "Miscarriage",
+     "pregnancy_note": "Pregnant during: yes, by her husband Henry VIII. Pregnant at end: no.",
+     "kids_status": "Has kids from before: Yes — Elizabeth",
+     "kids_together": "Yes — Elizabeth (with Henry)",
+     "sources": [
+      {
+       "label": "IMDb · plot summary",
+       "url": "https://www.imdb.com/title/tt0467200/plotsummary/"
+      },
+      {
+       "label": "Wikipedia · plot",
+       "url": "https://en.wikipedia.org/wiki/The_Other_Boleyn_Girl_(2008_film)"
+      }
+     ],
+     "evidence": "The IMDb plot summary describes the miscarriage of a son after Elizabeth's birth; Wikipedia covers Elizabeth's birth.",
+     "confidence_flag": "High · 2 outside sources",
+     "provenance": "Mothers worldwide search, 11 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -759307,7 +760809,8 @@ window.CATALOG = {
     "remarried-announce-nov25",
     "muse-share-nov30",
     "muse-share-nov30-research",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "mothers-dec11"
    ],
    "groups": [
     {
@@ -761160,6 +762663,81 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Mothers worldwide search 11 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4867,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4871,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4874,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4879,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4878,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4865,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4872,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4869,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4873,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4868,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4880,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4881,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4877,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4866,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4875,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4870,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4876,
+       "from_source": "mothers-dec11"
+      }
+     ],
+     "from_source": "mothers-dec11"
     }
    ],
    "declared_count_by_source": {
@@ -761177,7 +762755,8 @@ window.CATALOG = {
     "remarried-announce-nov25": null,
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "mothers-dec11": null
    }
   },
   {
@@ -795454,7 +797033,8 @@ window.CATALOG = {
     "muse-share-nov30-research",
     "muse-import-dec06",
     "deep-cats-dec08",
-    "muse-dec11"
+    "muse-dec11",
+    "mothers-dec11"
    ],
    "groups": [
     {
@@ -796320,6 +797900,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-dec11"
+    },
+    {
+     "title": "Mothers worldwide search 11 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 4880,
+       "from_source": "mothers-dec11"
+      },
+      {
+       "id": 4866,
+       "from_source": "mothers-dec11"
+      }
+     ],
+     "from_source": "mothers-dec11"
     }
    ],
    "declared_count_by_source": {
@@ -796337,7 +797932,8 @@ window.CATALOG = {
     "muse-share-nov30-research": null,
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
-    "muse-dec11": null
+    "muse-dec11": null,
+    "mothers-dec11": null
    }
   },
   {

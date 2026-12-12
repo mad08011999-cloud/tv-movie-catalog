@@ -302,6 +302,7 @@ SOURCES = [
     {"id": "husband-hypno-series-dec08", "label": "Husband hypnotizes his wife: series, serials, shorts and AI media (8 Dec 2026)", "local": "sources/husband-hypno-series-dec08.json", "required": False},
     {"id": "husband-hypno-2000s-dec08", "label": "Husband hypnotizes his wife: 2000s to present, all formats (8 Dec 2026)", "local": "sources/husband-hypno-2000s-dec08.json", "required": False},
     {"id": "muse-dec11", "label": "Muse.ai ig6qlxqxoxvcxla share import (11 Dec 2026): titles on the live share not yet in the catalog", "local": "sources/muse-import-dec11.json", "required": True},
+    {"id": "mothers-dec11", "label": "Worldwide search: mother with child hypnotized & mother pregnant again (11 Dec 2026)", "local": "sources/mothers-dec11.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
