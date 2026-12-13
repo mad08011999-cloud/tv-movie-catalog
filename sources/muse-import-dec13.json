@@ -1,0 +1,3205 @@
+{
+ "id": "muse-dec13",
+ "label": "Muse.ai ig6qlxqxoxvcxla share import (13 Dec 2026): titles on the live share not yet in the catalog",
+ "group_title": "Muse share import 13 Dec 2026",
+ "description": "Titles from the live Muse.ai research-catalog share (fetched fresh 13 Dec 2026, 1,295 titles; 59 newer than the 11 Dec snapshot, plus 6 episode-level beats found already carried only by series-level cards) that match no card in data.json, adult/entries.json or deleted/data.json. Existing categories only; TV/serial cards carry season/episode numbers (or say none are sourced); minors/teen/student victims, unclear ages, games, Nigeria, tech-control/gaslighting-only, live shows, possession-only and Deleted titles excluded.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "Billionaire Dad Wants Mommy Back",
+   "year": "2026",
+   "format": "vertical series",
+   "meta": "Vertical short drama · KalosTV (code 01P23V) · English · AI-generated · 45 episodes (some aggregators say 44)",
+   "categories": [
+    "index-37",
+    "forced-obedience"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Pregnant woman hypnotized / mind-controlled”, “Forcibly hypnotized to obey” because a pregnant woman is hypnotized or mind-controlled; a woman is forced into obedience by hypnosis, a spell or brainwashing.",
+   "character": "Daisy, pregnant with twins (father: Adrian Sinclair)",
+   "summary": "Victor, Daisy’s former college senior and a vengeful doctor, swings a pocket watch to hypnotize Daisy — pregnant with twins by billionaire attorney Adrian Sinclair — first in a hospital hallway (“You’re very sleepy and tired now. You trust me. You’ll come with me…”; she drops a small green case and walks away with him) and again on the mansion grounds, where he confesses to Adrian that he originally planned to kill Daisy and her unborn children to punish him but could not do it. Daisy flees into hiding while pregnant, gives birth to the twins in secret and raises them alone; six years later the twins engineer a reunion with Adrian, who fights Scarlett and Victor to win his family back. Added because a pregnant woman is hypnotized or mind-controlled; a woman is forced into obedience by hypnosis, a spell or brainwashing (Pocket-watch hypnosis, literal and on screen, with induction dialogue (two scenes)); it fits the category tags “Pregnant woman hypnotized / mind-controlled”, “Forcibly hypnotized to obey”. Episodes: 45 (vertical series).",
+   "mechanism": "Pocket-watch hypnosis, literal and on screen, with induction dialogue (two scenes)",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (twins born in secret during the time jump; mother of twins by end (boy/girl, names not established))",
+   "pregnancy_note": "Pregnant during: yes — visibly pregnant in both hypnosis scenes; the hypnotist’s own dialogue refers to her “unborn children” (plural, twins). Pregnant at end: no — twins born in secret during the time jump; mother of twins by end (boy/girl, names not established). Children from before: none. AI-generated drama (VerticalVault tags it AI-generated). Episode numbers for the two hypnosis scenes are not established by any source — none invented. Episode count varies by aggregator (44 vs 45; most say 45). Alt title Six Years Later, He Found His Twins is the same 45-episode series (VerticalVault), folded here, not a separate record. Naming-collision warning: the KalosTV trailer “Seduce the Mafia or Die” features a different villain Victor (mafia leader threatening pregnant Sienna’s unborn child) — do not conflate.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Facebook clip — hospital hallway",
+     "url": "https://www.facebook.com/reel/938975742482594/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/1301061982181028/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/1451740496441531/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/3478001545737597/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/924402654090783/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/1006899629126188/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/1433299698409825/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/2606872813165129/"
+    },
+    {
+     "label": "Facebook clip",
+     "url": "https://www.facebook.com/reel/1119268281083210/"
+    },
+    {
+     "label": "ReelAll listing",
+     "url": "https://reelall.com/billionaire-dad-wants-mommy-back-kt-30124/"
+    },
+    {
+     "label": "DramaOwl listing",
+     "url": "https://dramaowl.app/drama/billionaire-dad-wants-mommy-back"
+    },
+    {
+     "label": "DramaDog listing",
+     "url": "https://dramadog.app/drama/billionaire-dad-wants-mommy-back"
+    },
+    {
+     "label": "DramaKoala listing",
+     "url": "https://dramakoala.com/drama/billionaire-dad-wants-mommy-back"
+    },
+    {
+     "label": "MicroDramaList listing",
+     "url": "https://microdramalist.com/en-ca/drama/billionaire-dad-wants-mommy-back"
+    },
+    {
+     "label": "VerticalVault listing (alt title)",
+     "url": "https://verticalvault.app/dramas/six-years-later-he-found-his-twins-vv-319270"
+    },
+    {
+     "label": "KalosTV official YouTube channel",
+     "url": "https://www.youtube.com/watch?v=jhOdEPokGAI"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "16 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Facebook clip — hospital hallway, Facebook clip, Facebook clip, Facebook clip, Facebook clip, Facebook clip, Facebook clip, Facebook clip, Facebook clip, ReelAl); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 614
+  },
+  {
+   "title": "Gong Tau: An Oriental Black Magic",
+   "year": "2007",
+   "format": "movie",
+   "meta": "Movie · Hong Kong · Cantonese · Category III",
+   "categories": [
+    "mother",
+    "tantrik"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Tantrik / black-magic control” because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by black magic or a tantrik. Source caveats: Flags: adult Category III rating; black-magic spell control, not literal hypnosis. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Kapri (Maggie Shiu), mother of a newborn son",
+   "summary": "Kapri, wife of police officer Rockman Cheung and mother of a newborn son, is placed under a gong tau curse by black-magic practitioner Lam Chiu in revenge on Cheung: her eyes turn blood-red, she acts as if spellbound, vomits centipedes during a counter-ritual and goes mad. The baby is killed by the magic while Cheung fights to lift the curse; her final state is not clearly stated in the sources. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by black magic or a tantrik; it fits the category tags “Mother with child hypnotized / mind-controlled”, “Tantrik / black-magic control”.",
+   "mechanism": "Gong tau black-magic curse",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before: newborn son. Children by end: 0 living — son killed. Flags: adult Category III rating; black-magic spell control, not literal hypnosis.",
+   "kids_status": "Has kids from before: Yes — newborn son",
+   "kids_together": "No",
+   "sources": [
+    {
+     "label": "Wikipedia — Gong Tau: An Oriental Black Magic",
+     "url": "https://en.wikipedia.org/wiki/Gong_Tau%3A_An_Oriental_Black_Magic"
+    },
+    {
+     "label": "SoGoodReviews",
+     "url": "https://www.sogoodreviews.com/reviews/gongtauanorientalblackmagic.htm"
+    },
+    {
+     "label": "The Bedlam Files",
+     "url": "https://thebedlamfiles.com/film/gong-tau/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (SoGoodReviews, The Bedlam Files); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 617
+  },
+  {
+   "title": "Kafir: Bersekutu dengan Setan / Kafir: A Deal with the Devil",
+   "year": "2018",
+   "format": "movie",
+   "meta": "Movie · Indonesia · Indonesian",
+   "categories": [
+    "mother",
+    "tantrik"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Tantrik / black-magic control” because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by black magic or a tantrik. Source caveats: Loose-fit flag: santet haunting/torment more than puppet-style control; mechanism flagged on the card. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Sri (Putri Ayudya), mother of Andi and Dina",
+   "summary": "Recently widowed Sri, mother of Andi and Dina, is tormented by santet black magic linked to shaman Jarwo and a buried family secret after her husband Herman dies vomiting glass. She suffers occult visions and paranoia and “becomes another person” under demonic torment while her children investigate to save her; ending detail is thin in the sources. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by black magic or a tantrik; it fits the category tags “Mother with child hypnotized / mind-controlled”, “Tantrik / black-magic control”.",
+   "mechanism": "Santet black-magic torment",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before/end: Andi and Dina. Loose-fit flag: santet haunting/torment more than puppet-style control; mechanism flagged on the card.",
+   "kids_status": "Has kids from before: Yes — Andi and Dina",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "MovieXclusive",
+     "url": "https://www.moviexclusive.com/movie/kafir-kafir-bersekutu-dengan-setan-2018"
+    },
+    {
+     "label": "Sinekdoks",
+     "url": "https://sinekdoks.com/blog/2018/08/06/review-kafir-2018/"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/kafir-bersekutu-dengan-setan/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (MovieXclusive, Sinekdoks); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 618
+  },
+  {
+   "title": "Maligno / Satan’s Seed",
+   "year": "1977",
+   "format": "movie",
+   "meta": "Movie · Philippines · Filipino",
+   "categories": [
+    "mother",
+    "cult",
+    "pregnancy-evil"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Cult / coercive brainwashing”, “Pregnant women controlled / possessed by evil forces” because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled or used by a cult. Source caveats: Loose-fit flag: cult impregnation/possession-adjacent, not literal hypnosis; not a passionate-relationship pregnancy — no consensual element. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Angela Cortez (Susan Roces), mother of Yvonne",
+   "summary": "Angela Cortez, mother of daughter Yvonne, is chosen by a Satanic cult led by imprisoned Lucas Santander to bear the Antichrist: an entity enters the home, the couple dream of the ritual and “the seed now breathes in Angela’s womb.” Lucas, in husband Paolo’s body, kills Yvonne; Angela rages at God and the birth outcome is unresolved in the sources. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled or used by a cult; it fits the category tags “Mother with child hypnotized / mind-controlled”, “Cult / coercive brainwashing”, “Pregnant women controlled / possessed by evil forces”.",
+   "mechanism": "Satanic cult impregnation / occult control",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Pregnant during the story; outcome not stated",
+   "pregnancy_note": "Pregnant during: yes — cult-impregnated with the Antichrist. Pregnant at end: unknown. Children before: Yvonne. Children by end: Yvonne dead, unborn unknown. Loose-fit flag: cult impregnation/possession-adjacent, not literal hypnosis; not a passionate-relationship pregnancy — no consensual element.",
+   "kids_status": "Has kids from before: Yes — Yvonne",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Maligno",
+     "url": "https://en.wikipedia.org/wiki/Maligno"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/filmcirclerjct/film/satans-seed/"
+    },
+    {
+     "label": "Bands About Movies",
+     "url": "https://bandsaboutmovies.com/2024/10/03/unsung-horrors-horror-gives-back-2024-maligno-1977/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Letterboxd, Bands About Movies); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 619
+  },
+  {
+   "title": "The Sarah Jane Adventures — “Secrets of the Stars”",
+   "year": "2008",
+   "format": "tv",
+   "meta": "TV series · United Kingdom · English · Series 2",
+   "categories": [
+    "mother",
+    "forced-obedience"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Forcibly hypnotized to obey” because a mother is hypnotized, spell-bound or mind-controlled; a woman is forced into obedience by hypnosis, a spell or brainwashing. Source caveats: Flags: family show; mass control, Gita one of many.",
+   "character": "Gita Chandra (Mina Anwar), mother of Rani Chandra",
+   "summary": "Gita Chandra, mother of Rani Chandra, falls under the spell of astrologer Martin Trueman, empowered by the Ancient Lights, who broadcasts control by star sign: Gemini Gita walks out “as if possessed” and joins the circle protecting him. She is freed when Luke, who has no star sign, breaks the circuit and Trueman disintegrates. She is also entranced by Miss Wormwood in “Enemy of the Bane.” Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is forced into obedience by hypnosis, a spell or brainwashing (Spell/hypnosis broadcast by star sign); it fits the category tags “Mother with child hypnotized / mind-controlled”, “Forcibly hypnotized to obey”. Season/episode: Series 2, third serial (two parts), 2008 — the sources give no episode numbers.",
+   "mechanism": "Spell/hypnosis broadcast by star sign",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before/end: Rani. Episodes: Series 2, third serial, two parts (2008); no episode numbers invented. Flags: family show; mass control, Gita one of many.",
+   "kids_status": "Has kids from before: Yes — Rani",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Tardis Wiki",
+     "url": "https://tardis.wiki/index.php?title=Secrets_of_the_Stars_(TV_story)&oldid=3186785&mobileaction=toggle_view_mobile"
+    },
+    {
+     "label": "Springfield Springfield script",
+     "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?tv-show=the-sarah-jane-adventures&episode=s02e06"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Tardis Wiki, Springfield Springfield script); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 620
+  },
+  {
+   "title": "Siccîn 2 / Sijjin 2",
+   "year": "2015",
+   "format": "movie",
+   "meta": "Movie · Turkey · Turkish",
+   "categories": [
+    "mother",
+    "spirit",
+    "tantrik"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Spirit / ghost / djinn possession”, “Tantrik / black-magic control” because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by a spirit or curse-linked entity. Source caveats: Mechanism flag: spell/djinn, not hypnosis. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Hicran (Şeyda Terzioğlu), mother of Birol",
+   "summary": "Hicran, mother of toddler Birol, is targeted by an unknown caster’s “41 stitches” black-magic spell and djinn after Birol is killed in a mysterious wardrobe accident at the film’s start. She learns of the spell from a hodja and must find the caster and intent to break it, amid grief and estrangement from husband Adnan, who blames her, as the curse escalates on the family. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by a spirit or curse-linked entity; it fits the category tags “Mother with child hypnotized / mind-controlled”, “Spirit / ghost / djinn possession”, “Tantrik / black-magic control”.",
+   "mechanism": "“41 stitches” spell / djinn curse",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before: Birol, about 2. Children by end: 0 living. Deceased-child flag: she was already a mother when cursed and the child’s death is the curse’s first blow. Mechanism flag: spell/djinn, not hypnosis. Distinct sequel to Siccîn (2014).",
+   "kids_status": "Has kids from before: Yes — Birol, about 2",
+   "kids_together": "No",
+   "sources": [
+    {
+     "label": "Spoiler Free Movies Sleuth",
+     "url": "https://www.spoilerfreemoviesleuth.com/2020/10/31-days-of-hell-siccin-2-2015-reviewed.html"
+    },
+    {
+     "label": "Academia.edu",
+     "url": "https://www.academia.edu/51098421/2000_SONRASI_T%C3%9CRK_KORKU_S%C4%B0NEMASINDA_KADIN_TEMS%C4%B0L%C4%B0_%C3%9CZER%C4%B0NDEN_C%C4%B0NS%C4%B0YET%C3%87%C4%B0L%C4%B0K"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Spoiler Free Movies Sleuth, Academia.edu); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 621
+  },
+  {
+   "title": "Taboo V: The Secret",
+   "year": "1986",
+   "format": "movie",
+   "meta": "Adult movie · United States · English",
+   "categories": [
+    "mother",
+    "adult-hypnosis",
+    "medical"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Adult female hypnosis — R-rated-equivalent worldwide”, “Medical / therapeutic hypnosis” because a mother is hypnotized, spell-bound or mind-controlled; an adult woman is hypnotized in an adult-rated production. Source caveats: Flags: ADULT (18+), mother-son incest premise, split personality; runtime varies by cut (about 70–114 minutes, sources differ).",
+   "character": "Mary / Maureen Casey (Colleen Brennan), single mother of an adult son",
+   "summary": "Single mother Mary/Maureen Casey, who has a split personality, is hypnotized by her psychologist Dr. Lodge to discover and reveal her promiscuous alternate personality, which others — including her adult son and his lover — have been taking advantage of. The hypnosis is diagnostic/therapeutic in intent inside an adult-incest plot; afterwards her son sneaks into her bedroom. Added because a mother is hypnotized, spell-bound or mind-controlled; an adult woman is hypnotized in an adult-rated production; it fits the category tags “Mother with child hypnotized / mind-controlled”, “Adult female hypnosis — R-rated-equivalent worldwide”, “Medical / therapeutic hypnosis”.",
+   "mechanism": "Literal hypnosis by her psychologist",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before/end: adult son. Flags: ADULT (18+), mother-son incest premise, split personality; runtime varies by cut (about 70–114 minutes, sources differ). Literal hypnosis by her doctor.",
+   "kids_status": "Has kids from before: Yes — adult son",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0152841"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/taboo-v-the-secret/"
+    },
+    {
+     "label": "Grindhouse Cinema",
+     "url": "https://grindhousecinema.com/taboo-v-the-secret-1986-watch-uncut/"
+    },
+    {
+     "label": "TMDB",
+     "url": "https://www.themoviedb.org/movie/401612-taboo-v-the-secret"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/taboo-v-the-secret/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "5 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (IMDb, Letterboxd, Grindhouse Cinema, TMDB); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 622
+  },
+  {
+   "title": "True Blood — Maxine Fortenberry under Maryann’s spell",
+   "year": "2009",
+   "format": "tv",
+   "meta": "TV series · United States · English · S2E10–S2E11",
+   "categories": [
+    "mother",
+    "forced-obedience"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card",
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Forcibly hypnotized to obey” because a mother is hypnotized, spell-bound or mind-controlled; a woman is forced into obedience by hypnosis, a spell or brainwashing. Source caveats: Mechanism flag: maenad spell/trance, not vampire glamour — Jessica feeds on her, but glamour of Maxine is not sourced. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Maxine Fortenberry, mother of Hoyt Fortenberry",
+   "summary": "Maxine Fortenberry, mother of Hoyt Fortenberry, is under maenad Maryann Forrester’s spell/trance with the rest of Bon Temps in S2E10 “New World in My View” (23 Aug 2009) and still spellbound in S2E11 “Frenzy” (30 Aug 2009), used to hunt Sam and serve “the God Who Comes.” Spellbound at Bill’s house, she drives Jessica to breaking point and reveals Hoyt’s father’s suicide under spell-honesty; the spell breaks with Maryann’s death in the S2 finale. Distinct beat from the catalogued 2010 Caroline Compton glamour card. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is forced into obedience by hypnosis, a spell or brainwashing (Maenad spell / trance); it fits the category tags “Mother with child hypnotized / mind-controlled”, “Forcibly hypnotized to obey”. Season/episode: Season 2, episodes 10–11 (S2E10–S2E11).",
+   "mechanism": "Maenad spell / trance",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before/end: Hoyt. Mechanism flag: maenad spell/trance, not vampire glamour — Jessica feeds on her, but glamour of Maxine is not sourced.",
+   "kids_status": "Has kids from before: Yes — Hoyt",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "TV Guide",
+     "url": "https://www.tvguide.com/tvshows/true-blood/episodes-season-2/1000366813/"
+    },
+    {
+     "label": "True Blood Wiki",
+     "url": "https://trueblood.fandom.com/wiki/Frenzy"
+    },
+    {
+     "label": "Friendmouse recap",
+     "url": "https://friendmouse.blogspot.com/2010/08/true-blood-episode-recap-frenzy-s2e11.html"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (TV Guide, True Blood Wiki, Friendmouse recap); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 623
+  },
+  {
+   "title": "After the Triplets, the Billionaire Spoiled Me Rotten",
+   "year": "2026",
+   "format": "vertical series",
+   "meta": "Vertical short · Chinese audio · 78 episodes",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: listed in an AI-short-drama library, AI flag uncertain (aggregator may mislabel live-action); synopsis does not explicitly state triplet-conception timing relative to the reunion — sequence implies by Lu Chen after reunion, flagged as inference.",
+   "character": "Lin Wan, mother of a son by CEO Lu Chen",
+   "summary": "Lin Wan, raising her son alone after an accidental one-night stand with CEO Lu Chen six years earlier, is reunited with Lu Chen through the boy’s hospitalisation and DNA reveal, joins Lu Corporation as his assistant, and learns she is pregnant again — with triplets. He goes into “full doting-husband mode” for a happy ending. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Episodes: 78 (vertical series).",
+   "mechanism": "",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Pregnant during the story; outcome not stated (birth not stated)",
+   "pregnancy_note": "Pregnant during: yes, triplets. Pregnant at end: unknown — birth not stated. Children before: son. Children by end: son plus unborn triplets. Flags: listed in an AI-short-drama library, AI flag uncertain (aggregator may mislabel live-action); synopsis does not explicitly state triplet-conception timing relative to the reunion — sequence implies by Lu Chen after reunion, flagged as inference. Vertical retitle risk.",
+   "kids_status": "Has kids from before: Yes — son",
+   "kids_together": "Yes — son plus unborn triplets",
+   "sources": [
+    {
+     "label": "Huangguo Drama",
+     "url": "https://huangguodrama.ai/en/video/163040/"
+    },
+    {
+     "label": "ReelShorts listing",
+     "url": "https://reelshorts.app/title/10646"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Huangguo Drama, ReelShorts listing); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 624
+  },
+  {
+   "title": "Amor à Vida / Trail of Lies",
+   "year": "2013–14",
+   "format": "tv",
+   "meta": "Telenovela · Brazil · Portuguese · 221 chapters",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Paloma Khoury (Paolla Oliveira), mother of Paulinha",
+   "summary": "Paloma Khoury, mother of Paulinha — her daughter by Ninho, stolen at birth and raised by Bruno — falls into passionate love with new partner/husband Bruno while caring for Paulinha. In the final chapter she reveals her pregnancy to Bruno and later gives birth to a boy. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2013–14 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (son born in the finale)",
+   "pregnancy_note": "Pregnant during: yes, end arc. Pregnant at end: no — son born in the finale. Children before: Paulinha. Children by end: Paulinha and newborn son.",
+   "kids_status": "Has kids from before: Yes — Paulinha",
+   "kids_together": "Yes — Paulinha and newborn son",
+   "sources": [
+    {
+     "label": "TV Pop",
+     "url": "https://www.tvpop.com.br/405290/amor-a-vida-resumo-dos-capitulos-de-30-de-novembro-a-5-de-dezembro/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Amor_%C3%A0_Vida"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (TV Pop, Wikipedia); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 625
+  },
+  {
+   "title": "The Bold and the Beautiful — Steffy Forrester pregnant with Hayes",
+   "year": "2020–21",
+   "format": "tv",
+   "meta": "Daytime soap · United States · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Loose fit: fewer than two independent outside source links were found.",
+   "character": "Steffy Forrester, mother of Kelly Spencer",
+   "summary": "Steffy Forrester, mother of Kelly Spencer by Liam, is in a passionate relationship with husband/lover John “Finn” Finnegan when a pregnancy after a drunken night with Liam creates a paternity scare; the test is tampered with by Vinny and Finn is confirmed as father. Son Hayes is born in 2021 in a water birth. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2020–21 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (Hayes born)",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no — Hayes born. Children before: Kelly. Children by end: Kelly and Hayes. No episode numbers sourced — none invented. Paternity-tamper detail rests on search-snippet sourcing for the arc and is flagged for re-verification. Distinct from the catalogued Taylor Hayes beats.",
+   "kids_status": "Has kids from before: Yes — Kelly",
+   "kids_together": "Yes — Kelly and Hayes",
+   "sources": [
+    {
+     "label": "Soap Opera Magazine",
+     "url": "https://soapoperamagazine.com/tag/steffy-forrester/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Soap Opera Magazine); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 627
+  },
+  {
+   "title": "Cinta Setelah Cinta / Love After Love",
+   "year": "2022–23",
+   "format": "tv",
+   "meta": "TV sinetron · Indonesia · Indonesian",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Starla Monica Brahmantya, mother of Nila and Daffa",
+   "summary": "Starla Monica Brahmantya, mother of Nila and Daffa by husband Niko, who cheats on her, falls in love with Arya — her step-brother turned lover/husband, whose attention grows into love while she cannot stop thinking of him. Her pregnancy is revealed at the divorce hearing (Ep 450, 30 Mar 2023), twins are confirmed at Ep 475 (23 Apr 2023), and she delivers twins Lara and Arlos in June 2023. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: Episode 450 (pregnancy reveal) and Episode 475 (twins delivered).",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (twins delivered)",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no — twins delivered. Children before: Nila, Daffa. Children by end: 4. Episodes established: 450 (reveal), 475 (twins).",
+   "kids_status": "Has kids from before: Yes — Nila, Daffa",
+   "kids_together": "Yes — 4",
+   "sources": [
+    {
+     "label": "Wikipedia (ID)",
+     "url": "https://id.wikipedia.org/wiki/Cinta_Setelah_Cinta"
+    },
+    {
+     "label": "Tabloid Bintang",
+     "url": "https://www.tabloidbintang.com/amp/film-tv-musik/184425-sinopsis-cinta-setelah-cinta-episode-450-hari-ini-kamis-30-maret-2023-kehamilan-starla-terkuak-saat-sidang"
+    },
+    {
+     "label": "Vidio Ep 475",
+     "url": "https://www.vidio.com/watch/7475557-waduh-selamat-arya-starla-punya-bayi-kembar-cinta-setelah-cinta-episode-475"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia (ID), Tabloid Bintang, Vidio Ep 475); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 628
+  },
+  {
+   "title": "Coronation Street — Gail Platt pregnant with Sarah",
+   "year": "1986–87",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband.",
+   "character": "Gail Platt, mother of Nick Tilsley",
+   "summary": "Gail Platt, mother of Nick Tilsley, has an affair with her husband Brian’s cousin Ian Latimer in early 1986 and becomes pregnant with paternity unknown. Sarah Louise is born 28 Jan 1987 and blood tests prove Brian is the father; divorce and custody fights follow, then remarriage. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 1986–87 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Nick. Children by end: Nick and Sarah.",
+   "kids_status": "Has kids from before: Yes — Nick",
+   "kids_together": "Yes — Nick and Sarah",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Gail_Platt"
+    },
+    {
+     "label": "Corrie.net",
+     "url": "http://www.corrie.net/profiles/characters/hillman_gail.html"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Corrie.net); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 629
+  },
+  {
+   "title": "Coronation Street — Michelle Connor pregnant with Ruairi",
+   "year": "2016–17",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Loose fit: fewer than two independent outside source links were found.",
+   "character": "Michelle Connor, mother of Ali Neeson and Ryan Connor",
+   "summary": "Michelle Connor, mother of Ali Neeson and Ryan Connor — swapped at birth and both treated as her sons — becomes pregnant by husband Steve McDonald, whom she married in 2015. She delivers stillborn Ruairi at 23 weeks in 2017, learns Steve also impregnated Leanne, and the marriage ends. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2016–17 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before/end: Ali and Ryan. Stillbirth outcome flagged, not softened.",
+   "kids_status": "Has kids from before: Yes — Ali and Ryan",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Michelle_Connor"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 630
+  },
+  {
+   "title": "Coronation Street — Sarah Platt pregnant with Harry",
+   "year": "2015–16",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: partner later abusive/violent; conception in a dating relationship, not rape per sources.",
+   "character": "Sarah Platt, mother of Bethany",
+   "summary": "Sarah Platt, mother of Bethany and of Billy, a deceased infant, returns to Weatherfield and has a short relationship with Callum Logan; in December 2015 she learns she is four months pregnant by Callum, who has already been killed by Kylie while attacking her. Harry is born prematurely on 21 Mar 2016. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2015–16 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Bethany (Billy deceased). Children by end: Bethany and Harry. Flags: partner later abusive/violent; conception in a dating relationship, not rape per sources. Distinct from the catalogued Sarah 2023 beat.",
+   "kids_status": "Has kids from before: Yes — Bethany (Billy deceased)",
+   "kids_together": "Yes — Bethany and Harry",
+   "sources": [
+    {
+     "label": "Coronation Street Wiki — Harry Platt",
+     "url": "https://coronationstreet.fandom.com/wiki/Harry_Platt"
+    },
+    {
+     "label": "Coronation Street Wiki — Bethany Platt",
+     "url": "https://coronationstreet.fandom.com/wiki/Bethany_Platt"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Coronation Street Wiki — Harry Platt, Coronation Street Wiki — Bethany Platt); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 631
+  },
+  {
+   "title": "Days of Our Lives — Sami Brady pregnant with Sydney",
+   "year": "2008–09",
+   "format": "tv",
+   "meta": "Daytime soap · United States · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Sami Brady, mother of Will, Johnny and Allie",
+   "summary": "Sami Brady, mother of Will Horton and twins Johnny DiMera and Allie Horton, conceives Sydney with EJ DiMera during a love affair while Sami and EJ are set to divorce. Sydney is born 28 Jan 2009 and stolen by Nicole — pregnant by EJ at the same time — in a baby-switch. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2008–09 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Will, Johnny, Allie. Children by end: Will, Johnny, Allie, Sydney. Explicit exclusion: the 2006–07 twins pregnancy is not this beat — Johnny was conceived when EJ coerced sex in exchange for saving Lucas; only the Sydney beat is carded.",
+   "kids_status": "Has kids from before: Yes — Will, Johnny, Allie",
+   "kids_together": "Yes — Will, Johnny, Allie, Sydney",
+   "sources": [
+    {
+     "label": "Days of Our Lives Wiki",
+     "url": "https://daysofourlives.fandom.com/wiki/Sami_Brady"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sami_Brady_and_EJ_DiMera"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/days-of-our-lives/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Days of Our Lives Wiki, Wikipedia); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 632
+  },
+  {
+   "title": "Diriliş: Ertuğrul / Resurrection: Ertuğrul",
+   "year": "2014–19",
+   "format": "tv",
+   "meta": "TV serial · Turkey · Turkish",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flag: historical-fictional.",
+   "character": "Halime Hatun (Esra Bilgiç), mother of Gündüz Bey",
+   "summary": "Halime Hatun, mother of Gündüz Bey, is pregnant again by her beloved husband Ertuğrul Bey — who loves her, marries her after great difficulty and rivalry, and keeps a loyal, loving marriage with her. Second son Savcı Bey is born, then Osman Bey. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: Seasons 3–4; Halime appears S01E01–S04E76 (her exit is S4 Ep 76 per the cast list).",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (/unknown at her exit (S4 Ep 76 per cast list; not invented))",
+   "pregnancy_note": "Pregnant during: yes, repeat pregnancies in S3–S4. Pregnant at end: no/unknown at her exit (S4 Ep 76 per cast list; not invented). Children before: Gündüz. Children by end: Gündüz, Savcı, Osman. Flag: historical-fictional. Halime appears S01E01–S04E76.",
+   "kids_status": "Has kids from before: Yes — Gündüz",
+   "kids_together": "Yes — Gündüz, Savcı, Osman",
+   "sources": [
+    {
+     "label": "Wikipedia — Halime Hatun",
+     "url": "https://en.wikipedia.org/wiki/Halime_Hatun_(character)"
+    },
+    {
+     "label": "Wikipedia — Ertuğrul Bey",
+     "url": "https://en.wikipedia.org/wiki/Ertu%C4%9Frul_Bey_(character)"
+    },
+    {
+     "label": "Wikipedia — character list",
+     "url": "https://en.wikipedia.org/wiki/List_of_Dirili%C5%9F:_Ertu%C4%9Frul_characters"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia — Halime Hatun, Wikipedia — Ertuğrul Bey, Wikipedia — character list); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 633
+  },
+  {
+   "title": "EastEnders — Linda Carter pregnant with Annie",
+   "year": "2020–21",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband. Source caveats: Flag: her earlier Ollie pregnancy followed Dean’s rape and is not used; this beat is the consensual Max affair only. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Linda Carter, mother of Lee, Nancy, Johnny and Ollie",
+   "summary": "Linda Carter, mother of Lee, Nancy, Johnny and Ollie Carter, has an extramarital affair with Max Branning while married to Mick, and the affair leads to another pregnancy. Daughter Annie Carter is born in 2021. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2020–21 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Lee, Nancy, Johnny, Ollie. Children by end: plus Annie (5). Flag: her earlier Ollie pregnancy followed Dean’s rape and is not used; this beat is the consensual Max affair only.",
+   "kids_status": "Has kids from before: Yes — Lee, Nancy, Johnny, Ollie",
+   "kids_together": "Yes — plus Annie (5)",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Linda_Carter"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 634
+  },
+  {
+   "title": "EastEnders — Tanya Branning pregnant with Oscar",
+   "year": "2007",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flag: sources say the third child came “after much pressure from Max” — marriage/passion yes, pressure noted. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Tanya Branning, mother of Lauren and Abi",
+   "summary": "Tanya Branning, mother of Lauren (1994) and Abi (1996), becomes pregnant again by husband Max Branning; third child Oscar is born in 2007. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2007 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Lauren, Abi. Children by end: Lauren, Abi, Oscar. Flag: sources say the third child came “after much pressure from Max” — marriage/passion yes, pressure noted.",
+   "kids_status": "Has kids from before: Yes — Lauren, Abi",
+   "kids_together": "Yes — Lauren, Abi, Oscar",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tanya_Branning"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 636
+  },
+  {
+   "title": "Emmerdale — Debbie Dingle pregnant by Cameron Murray",
+   "year": "2011",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Debbie Dingle, mother of Sarah Sugden",
+   "summary": "Debbie Dingle, mother of Sarah Sugden, begins an affair with Cameron Murray in Jersey and then lives with him and Sarah; she becomes pregnant by Cameron and miscarries soon after. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2011 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (miscarriage)",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no — miscarriage. Children before/end: Sarah. Exclusion flag: later son Jack (2012) was a saviour-sibling conception with Andy after failed IVF and is excluded from this beat.",
+   "kids_status": "Has kids from before: Yes — Sarah",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Emmerdale Wiki — Cameron Murray",
+     "url": "https://emmerdale.fandom.com/wiki/Cameron_Murray"
+    },
+    {
+     "label": "Emmerdale Wiki — Debbie Dingle",
+     "url": "https://emmerdale.fandom.com/wiki/Debbie_Dingle"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Emmerdale Wiki — Cameron Murray, Emmerdale Wiki — Debbie Dingle); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 637
+  },
+  {
+   "title": "Habibie & Ainun",
+   "year": "2012",
+   "format": "movie",
+   "meta": "Movie · Indonesia · Indonesian · biographical romance",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flag: biographical film.",
+   "character": "Ainun (Bunga Citra Lestari), mother of Ilham",
+   "summary": "Ainun, mother of son Ilham Akbar Habibie, born in Hamburg, cheers her husband Rudy Habibie by revealing a second pregnancy — “You’re pregnant again?” — inside the film’s central love story of falling in love, marrying and an “eternal love” proposal. Second son Thareq Kemal Habibie is born; Ainun later hides ovarian cancer and dies in 2010. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes, second pregnancy. Pregnant at end: no. Children before: Ilham. Children by end: Ilham and Thareq. Flag: biographical film.",
+   "kids_status": "Has kids from before: Yes — Ilham",
+   "kids_together": "Yes — Ilham and Thareq",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Habibie_%26_Ainun"
+    },
+    {
+     "label": "Springfield Springfield script",
+     "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=habibie-ainun"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Springfield Springfield script); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 638
+  },
+  {
+   "title": "Hollyoaks — Leela Lomax pregnant with Noah",
+   "year": "2023–24",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Leela Lomax, mother of Peri and Daniel",
+   "summary": "Leela Lomax, mother of Peri and Daniel Lomax, conceives with boyfriend, then husband, Joel Dexter; the pregnancy is revealed at ep. 6250 (22 Nov 2023). The baby dies in utero and stillborn Noah is delivered after their wedding in May 2024. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: Reveal at ep. 6250 (22 Nov 2023); delivery at ep. 6382 (24 May) or 6384 (28 May) — the sources differ.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before/end: Peri, Daniel. Stillbirth outcome flagged. Episode-source discrepancy flagged: sources differ on the delivery episode (ep. 6382 / 24 May vs ep. 6384 / 28 May) — not resolved here.",
+   "kids_status": "Has kids from before: Yes — Peri, Daniel",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Joel Dexter",
+     "url": "https://en.wikipedia.org/wiki/Joel_Dexter"
+    },
+    {
+     "label": "Hollyoaks Wiki — Noah Dexter",
+     "url": "https://hollyoaks.fandom.com/wiki/Noah_Dexter"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia — Joel Dexter, Hollyoaks Wiki — Noah Dexter); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 639
+  },
+  {
+   "title": "Hollyoaks — Mercedes McQueen superfecundation twins",
+   "year": "2023–24",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband. Source caveats: Flag: superfecundation — twins by fiancé and lover.",
+   "character": "Mercedes McQueen, mother of Bobby Costello",
+   "summary": "Mercedes McQueen, mother of Bobby Costello and of Gabriel McQueen, stillborn in 2015, becomes pregnant in November 2023 while engaged to Felix Westwood and having an affair with Warren Fox. The twins have different fathers — superfecundation, announced 31 Jan 2024 — and Maria-Gabriella (Warren’s) and Maria-Carmela (Felix’s) are born in July 2024. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2023–24 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Bobby (Gabriel deceased). Children by end: Bobby plus twin daughters. Flag: superfecundation — twins by fiancé and lover.",
+   "kids_status": "Has kids from before: Yes — Bobby (Gabriel deceased)",
+   "kids_together": "Yes — Bobby plus twin daughters",
+   "sources": [
+    {
+     "label": "Wikipedia — 2024 characters",
+     "url": "https://en.wikipedia.org/wiki/List_of_Hollyoaks_characters_introduced_in_2024"
+    },
+    {
+     "label": "Hollyoaks Wiki",
+     "url": "https://hollyoaks.fandom.com/wiki/Maria-Carmela_McQueen"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia — 2024 characters, Hollyoaks Wiki); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 640
+  },
+  {
+   "title": "Hollyoaks — Sienna Blake pregnant with twins",
+   "year": "2017",
+   "format": "tv",
+   "meta": "TV soap · United Kingdom · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Sienna Blake, mother of Nico Blake",
+   "summary": "Sienna Blake, mother of Nico Blake — born in 2000, believed stillborn and reunited with her in 2014 — has a “burning passion” with Warren Fox in 2016 and reunites with him on a twin pregnancy in 2017. She develops cervical cancer during the pregnancy and refuses treatment to protect the babies; twins Sophie and Sebastian are born in November 2017 and Warren abducts Sophie. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2017 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Nico. Children by end: Nico, Sophie, Sebastian.",
+   "kids_status": "Has kids from before: Yes — Nico",
+   "kids_together": "Yes — Nico, Sophie, Sebastian",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sienna_Blake"
+    },
+    {
+     "label": "Radio Times",
+     "url": "https://www.radiotimes.com/tv/soaps/hollyoaks/warren-fox-sienna-blake-relationship-history/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Radio Times); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 641
+  },
+  {
+   "title": "Kasautii Zindagii Kay / The Trials of Life",
+   "year": "2001–2008",
+   "format": "tv",
+   "meta": "TV soap · India · Hindi · StarPlus",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Prerna Sharma/Basu/Bajaj, mother of Prem, then Sneha",
+   "summary": "Prerna Sharma/Basu/Bajaj, mother of son Prem by her lifelong lover/husband Anurag Basu, is left alone pregnant with Sneha when Anurag marries Aparna (Ch. 10, eps 403–441), after Prem’s death as a child (Ch. 9, eps 375–402). Later, reconciled with Anurag during Sneha’s leukaemia, they have another child, Prem Jr (Ch. 13, eps 512–572) — a second qualifying beat as mother of Sneha. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: Chapter 9, eps 375–402; Chapter 10, eps 403–441; Chapter 13, eps 512–572.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes, twice after an existing child. Pregnant at end: no. Children by end: Sneha and Prem Jr (Prem deceased; stepchildren Vishakha, Tushar and Kuki via Bajaj). Chapter ranges are source-established; no single episode claimed. Distinct from the catalogued 2018 reboot Kasautii Zindagii Kay 2.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Yes — Sneha and Prem Jr (Prem deceased; stepchildren Vishakha, Tushar and Kuki via Bajaj)",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kasautii_Zindagii_Kay_(2001_TV_series)"
+    },
+    {
+     "label": "Filmot Audiopedia",
+     "url": "https://filmot.com/sidebyside/ACbv71IRrlQ/en/en/English/English/Kasautii+Zindagii+Kay/Audiopedia"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Filmot Audiopedia); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 642
+  },
+  {
+   "title": "Kyunki Saas Bhi Kabhi Bahu Thi",
+   "year": "2000–2008",
+   "format": "tv",
+   "meta": "TV soap · India · Hindi · StarPlus",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Tulsi Virani, mother of Gautam",
+   "summary": "Tulsi Virani, mother of son Gautam, becomes pregnant again by husband Mihir Virani — who falls in love with and marries her — after his amnesia return and the failure of Mandira’s fake-pregnancy plot, giving birth to daughter Shobha. Later Tulsi and Mihir have another son, Harsh, a second qualifying beat as mother of Gautam and Shobha. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2000–2008 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes, twice. Pregnant at end: no. Children before: Gautam. Children by end: Gautam, Shobha, Harsh (plus adopted/step Karan accepted as son).",
+   "kids_status": "Has kids from before: Yes — Gautam",
+   "kids_together": "Yes — Gautam, Shobha, Harsh (plus adopted/step Karan accepted as son)",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi"
+    },
+    {
+     "label": "Wiki gateway mirror",
+     "url": "https://wiki-gateway.eudic.net/wikipedia_en/Kyunki_Saas_Bhi_Kabhi_Bahu_Thi.html"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Wiki gateway mirror); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 643
+  },
+  {
+   "title": "La que se avecina",
+   "year": "2007",
+   "format": "tv",
+   "meta": "Sitcom series · Spain · Spanish · S1 beat",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband.",
+   "character": "Maite Figueroa (Eva Isanta), mother of Carlota, Fernando and Rodrigo",
+   "summary": "Maite Figueroa, wife of Amador and mother of Carlota, Fernando and Rodrigo, sleeps with lover Sergio Arias, a neighbour and actor she has a crush on, and becomes pregnant with a fourth child — announced in the S1E13 guide at five weeks. She hides the paternity from Amador; the child, Amador Arias, is born in S2. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man”. Season/episode: Season 1 (S1E13 cited) into Season 2.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end of beat: no. Children before: 3. Children by end: 4.",
+   "kids_status": "Has kids from before: Yes — 3",
+   "kids_together": "Yes — 4",
+   "sources": [
+    {
+     "label": "La que se avecina blog synopsis",
+     "url": "https://laqueseavecinatutv.blogspot.com/2013/02/sinopsis-de-la-que-se-avecina.html"
+    },
+    {
+     "label": "Character wiki",
+     "url": "https://lista-de-personajes-de-la-que-se-avecina.fandom.com/es/wiki/Maite_Figueroa"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (La que se avecina blog synopsis, Character wiki); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 644
+  },
+  {
+   "title": "Las dos Dianas",
+   "year": "1992",
+   "format": "tv",
+   "meta": "Telenovela · Venezuela · Spanish · 126 episodes",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flag: later in the plot Enrique orders Diana raped and marries her — separate from the conception, which was by husband Francisco; the conception itself is not coercion per the synopsis. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Diana Burgos (Nohely Arteaga), mother of Armando",
+   "summary": "Diana Burgos, mother of Armando — her son by lover Diego, born in prison — is courted by wealthy Francisco Moncada, who falls for her and proposes marriage. He dies soon after, leaving her pregnant with daughter Dianita, who grows up away and returns at 20. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 1992 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Armando. Children by end: Armando and Dianita. Flag: later in the plot Enrique orders Diana raped and marries her — separate from the conception, which was by husband Francisco; the conception itself is not coercion per the synopsis.",
+   "kids_status": "Has kids from before: Yes — Armando",
+   "kids_together": "Yes — Armando and Dianita",
+   "sources": [
+    {
+     "label": "Wikipedia (ES)",
+     "url": "https://es.wikipedia.org/wiki/Las_dos_Dianas"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia (ES)); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 645
+  },
+  {
+   "title": "Mukundo / Mask of Desire",
+   "year": "2000",
+   "format": "movie",
+   "meta": "Movie · Nepal · Nepali",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: son-preference pressure is societal, not coercion of conception; passion evidence is “adores/contented” rather than erotic.",
+   "character": "Saraswati (Gauri Malla), mother of Jethi and Kanchi",
+   "summary": "Saraswati, mother of two young daughters, Jethi and Kanchi, adores her footballer husband Dipak in a contented, happy family whose only ache is wanting a son. She becomes pregnant again, prays to goddess Tripura, and bears a son who dies weeks later; grief and depression follow, with a spirit-medium “treatment” and a violent ritual finale. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: two daughters. Children by end: two daughters (infant son deceased). Flags: son-preference pressure is societal, not coercion of conception; passion evidence is “adores/contented” rather than erotic. Not a mind-control record — the finale ritual cure is not control of a mother by a controller.",
+   "kids_status": "Has kids from before: Yes — two daughters",
+   "kids_together": "Yes — two daughters (infant son deceased)",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Mask_of_Desire"
+    },
+    {
+     "label": "NHK Asia Film Festival",
+     "url": "https://www.nhk.or.jp/sun-asia/aff/e/3rd_03e.html"
+    },
+    {
+     "label": "The Himalayan Times",
+     "url": "https://thehimalayantimes.com/entertainment/the-mask"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/mukundo-mask-of-desire/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "4 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, NHK Asia Film Festival, The Himalayan Times); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 646
+  },
+  {
+   "title": "My Baby Daddy Is the Alpha King",
+   "year": "",
+   "format": "vertical series",
+   "meta": "Vertical short · ReelShort · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Loose fit: fewer than two independent outside source links were found.",
+   "character": "Unnamed single mother of a son (name not in synopsis)",
+   "summary": "A single mother who has raised her son alone for five years after a one-night stand joins a corporation and discovers her cold CEO boss is her son’s father and the Alpha King; the boy’s “mysterious illness” is awakening wolf blood. After the reunion she discovers she is pregnant again — with sextuplets — by the same partner, against rival and werewolf-law obstacles. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”.",
+   "mechanism": "",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Pregnant during the story; outcome not stated (birth not stated in the synopsis)",
+   "pregnancy_note": "Pregnant during: yes, sextuplets in a second pregnancy. Pregnant at end: unknown — birth not stated in the synopsis. Children before: son. Children by end: son plus unborn sextuplets. Episode count not stated in sources — none invented. High retitle risk: many near-identical Alpha King titles on ReelShort; match exact title and synopsis. Year unconfirmed.",
+   "kids_status": "Has kids from before: Yes — son",
+   "kids_together": "Yes — son plus unborn sextuplets",
+   "sources": [
+    {
+     "label": "ReelShort search page carrying synopsis",
+     "url": "https://www.reelshort.com/search?keywords=ms.%20ceo%27s%20baby%20daddy%20is%20the%20merchant%20of%20death%20full%20series"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (ReelShort search page carrying synopsis); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 647
+  },
+  {
+   "title": "Neighbours — Sonya Rebecchi pregnant with Nell",
+   "year": "2012–13",
+   "format": "tv",
+   "meta": "Movies & film serials",
+   "categories": [
+    "mom-pregnancy",
+    "adopt-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Adopt a child, then become pregnant” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a woman adopts or raises a child and then becomes pregnant.",
+   "character": "Sonya Mitchell/Rebecchi, mother of Callum",
+   "summary": "Sonya Mitchell/Rebecchi, mother of Callum — her biological son, given up, revealed in 2010–11 and living with her and Toadie Rebecchi — plans a baby with Toadie, her loving partner (“completely in love”, “love of his life”). They struggle to conceive (low sperm count; no IVF sourced), get a positive test at a blood drive, marry, and daughter Nell is born by caesarean in Ep 6551 (7 Jan 2013). Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a woman adopts or raises a child and then becomes pregnant; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Adopt a child, then become pregnant”. Season/episode: Episode 6551.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Callum. Children by end: Callum and Nell (later Hugo adoptive and a Caitlin miscarried-surrogate arc are not this beat). Episode established: 6551.",
+   "kids_status": "Has kids from before: Yes — Callum",
+   "kids_together": "Yes — Callum and Nell (later Hugo adoptive and a Caitlin miscarried-surrogate arc are not this beat)",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sonya_Rebecchi"
+    },
+    {
+     "label": "Wikipedia — 2013 characters",
+     "url": "https://en.wikipedia.org/wiki/List_of_Neighbours_characters_(2013)?oldid=752749973"
+    },
+    {
+     "label": "Perfect Blend Ep 6551",
+     "url": "https://perfectblend.net/magic/2013/6551.htm"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Wikipedia — 2013 characters, Perfect Blend Ep 6551, Original catalog); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 648
+  },
+  {
+   "title": "Ode to My Father / 국제시장",
+   "year": "2014",
+   "format": "movie",
+   "meta": "Movie · South Korea · Korean",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Yeong-ja / Young-ja (Kim Yunjin), mother of a first son",
+   "summary": "Yeong-ja, a nurse, falls in love with Deok-soo in Germany, where their first child is conceived; the pregnancy is announced on their return to Korea, followed by the wedding. Within the loving marriage the couple have two sons — the second son’s pregnancy occurring between beats. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes — first onscreen, second implied by the second son. Pregnant at end: no. Children by end: two sons. Offscreen-second-pregnancy flag kept on the card.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Yes — two sons",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ode_to_My_Father"
+    },
+    {
+     "label": "Kdrama Live",
+     "url": "https://kdramalive.com/ode-to-my-father-overview-cast-6-fun-facts-more/"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/ode-to-my-father/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Kdrama Live); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 649
+  },
+  {
+   "title": "Pavitra Rishta / Sacred Relationship",
+   "year": "2009–2014",
+   "format": "tv",
+   "meta": "TV soap · India · Hindi · Zee TV",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Archana Deshmukh, mother of Soham",
+   "summary": "Archana Deshmukh, reunited with husband Manav — with whom she gradually falls in love — raises Shravani’s son Jr Sachin, then bears son Soham, and then delivers twin daughters Ovi and Tejaswini, pregnant with twins while already mother of Soham. A secondary same-title beat, Purvi, mother of Pari, reported pregnant with a second baby by husband/lover Arjun, is thinner and is noted here rather than double-carded. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2009–2014 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes, twins. Pregnant at end: no. Children before: Soham (plus Jr Sachin raised). Children by end: Soham, Ovi, Tejaswini and adopted Purvi. Purvi beat flagged probable-thin within this record.",
+   "kids_status": "Has kids from before: Yes — Soham (plus Jr Sachin raised)",
+   "kids_together": "Yes — Soham, Ovi, Tejaswini and adopted Purvi",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Pavitra_Rishta"
+    },
+    {
+     "label": "Filmibeat (Purvi beat)",
+     "url": "https://www.filmibeat.com/television/news/2013/pavitra-rishta-confusions-leap-postponed-soham-dengue-purvi-pregnant-121213.html"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Filmibeat (Purvi beat)); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 651
+  },
+  {
+   "title": "Pé na Jaca",
+   "year": "2006–07",
+   "format": "tv",
+   "meta": "Telenovela · Brazil · Portuguese · 179 chapters",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Maria Bô / Branca Maria Botelho Bulhões (Fernanda Lima), mother of Josephine",
+   "summary": "Maria Bô / Branca Maria Botelho Bulhões, mother of small daughter Josephine, rekindles a teenage love with Tico/Lance in a turbulent romance. She becomes pregnant, loses the child in an accident, and is pregnant again at the end. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2006–07 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant during the story; pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes, twice. Pregnant at end: yes. Children before: Josephine. Children by end: Josephine plus unborn. Name-discrepancy flag: one cast line names Jean-Luc as father of “Isabelle” rather than Josephine.",
+   "kids_status": "Has kids from before: Yes — Josephine",
+   "kids_together": "Yes — Josephine plus unborn",
+   "sources": [
+    {
+     "label": "Wikipedia — Pé na Jaca",
+     "url": "https://en.wikipedia.org/wiki/P%C3%A9_na_Jaca"
+    },
+    {
+     "label": "Teledramaturgia / Observatório da TV",
+     "url": "https://teledramaturgia.observatoriodatv.com.br/pe-na-jaca/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Teledramaturgia / Observatório da TV); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 652
+  },
+  {
+   "title": "Salve Jorge",
+   "year": "2012–13",
+   "format": "tv",
+   "meta": "Telenovela · Brazil · Portuguese · 179 chapters",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Morena (Nanda Costa), mother of Júnior",
+   "summary": "Morena, mother of Júnior, has a passionate romance with lover/partner Théo, an army captain; after returning to Brazil she sleeps with Théo repeatedly and discovers a second pregnancy in Turkey (chapters ~104–107 guides: Morena reveals she is pregnant by Théo). Daughter Jéssica is born, kidnapped and rescued, and the couple are together at the end. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2012–13 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Júnior. Children by end: Júnior and Jéssica.",
+   "kids_status": "Has kids from before: Yes — Júnior",
+   "kids_together": "Yes — Júnior and Jéssica",
+   "sources": [
+    {
+     "label": "TV Pop",
+     "url": "https://www.tvpop.com.br/357735/salve-jorge-resumo-dos-capitulos-de-6-a-11-de-abril/"
+    },
+    {
+     "label": "Sou Maluc blog",
+     "url": "https://soumaluc.blogspot.com/2013/01/salve-jorge-gravida-de-theo-morena.html"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (TV Pop, Sou Maluc blog); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 653
+  },
+  {
+   "title": "Scandal! — Philisiwe MaDlomo pregnant by Mthunzi Meyiwa",
+   "year": "2025–",
+   "format": "tv",
+   "meta": "TV soap · South Africa · e.tv · English/Zulu",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: ongoing soap arc; the actress’s real pregnancy was written in per social reports, the character pregnancy is in-story regardless; sourcing is entertainment press and social, two-plus sources given.",
+   "character": "Philisiwe MaDlomo (Nombulelo Mhlongo), mother of Lihle and Ntuthuko",
+   "summary": "Philisiwe MaDlomo, divorced from Nhloso after more than 20 years and mother of two teenagers, Lihle and Ntuthuko, begins a new romance with Mthunzi Meyiwa — announced by e.tv on 19 Nov 2025 — drawn to his emotional honesty and “glowing” like a teenager dating. She tells ex-husband Nhloso she is pregnant with Mthunzi’s baby while he reacts with jealousy and control; the arc, including kidnapping/abuse fallout, is ongoing. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2025– at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Pregnant during the story; outcome not stated (arc ongoing, outcome unresolved at the last verified point)",
+   "pregnancy_note": "Pregnant during: yes, at reveal. Pregnant at end: unknown — arc ongoing, outcome unresolved at the last verified point. Children before: Lihle, Ntuthuko. Children by end: 2 plus unborn. Episode numbers not established — none invented. Flags: ongoing soap arc; the actress’s real pregnancy was written in per social reports, the character pregnancy is in-story regardless; sourcing is entertainment press and social, two-plus sources given. Distinct from any catalogued “The Scandal.”",
+   "kids_status": "Has kids from before: Yes — Lihle, Ntuthuko",
+   "kids_together": "Yes — 2 plus unborn",
+   "sources": [
+    {
+     "label": "Briefly",
+     "url": "https://briefly.co.za/entertainment/tv-shows/232907-actress-nombulelo-mhlongo-discusses-playing-madlomo-scandal-nhloso-pregnant-mthunzi/"
+    },
+    {
+     "label": "Starent",
+     "url": "https://starent.co.za/nombulelo-mhlongo-unveils-the-emotional-journey-of-philisiwe-hznk"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Briefly, Starent); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 654
+  },
+  {
+   "title": "Sen Anlat Karadeniz / Tell Me About the Black Sea",
+   "year": "2018–2019",
+   "format": "tv",
+   "meta": "TV serial · Turkey · Turkish · 64 episodes",
+   "categories": [
+    "mom-pregnancy",
+    "widow-divorcee-remarry-pregnant"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “widow-divorcee-remarry-pregnant” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a widowed or divorced woman remarries and becomes pregnant again. Source caveats: Flags: prior abuse/coercion — including Yiğit’s conception when Nefes was 17 — is backstory only and is not the carded beat; the Tahir relationship is consensual.",
+   "character": "Nefes Zorlu Kaleli (İrem Helvacıoğlu), mother of Yiğit and Ceylan",
+   "summary": "Nefes Zorlu Kaleli, mother of Yiğit by abusive first husband Vedat and of Ceylan, believed dead and revealed alive, escapes Vedat and finds “impossible love” with Tahir Kaleli, the series’ core romance. They marry (Ep 15 per source), she becomes pregnant by Tahir with an ectopic-pregnancy danger flagged at the Ep 53 season finale, and the baby is born and in their arms in the Ep 64 finale (13 Nov 2019), to Yiğit’s jealousy. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a widowed or divorced woman remarries and becomes pregnant again; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “widow-divorcee-remarry-pregnant”. Season/episode: Season 3: Ep 15 (marriage), Ep 53 (pregnancy danger), Ep 64 (birth).",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (delivered)",
+   "pregnancy_note": "Pregnant during: yes, S3. Pregnant at end: no — delivered. Children before: Yiğit, Ceylan. Children by end: Yiğit, Ceylan and newborn. Episodes established: marriage Ep 15, pregnancy danger Ep 53, birth Ep 64. Flags: prior abuse/coercion — including Yiğit’s conception when Nefes was 17 — is backstory only and is not the carded beat; the Tahir relationship is consensual.",
+   "kids_status": "Has kids from before: Yes — Yiğit, Ceylan",
+   "kids_together": "Yes — Yiğit, Ceylan and newborn",
+   "sources": [
+    {
+     "label": "Sabah",
+     "url": "https://www.sabah.com.tr/medya/sen-anlat-karadeniz-dizisinin-konusu-nedir-sen-anlat-karadeniz-oyuncu-kadrosunda-kimler-var-4760174"
+    },
+    {
+     "label": "ATV cast page",
+     "url": "https://www.atv.com.tr/sen-anlat-karadeniz/kadro"
+    },
+    {
+     "label": "Habertürk",
+     "url": "https://www.haberturk.com/sen-anlat-karadeniz-ne-zaman-basliyor-sen-anlat-karadeniz-54-bolum-ne-zaman-2508027-magazin"
+    },
+    {
+     "label": "Canlı TV finale",
+     "url": "https://canlitv.com/blog/atv-sen-anlat-karadeniz-dizisinin-final-bolumu-nefesleri-kesecek"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "4 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Sabah, ATV cast page, Habertürk, Canlı TV finale); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 655
+  },
+  {
+   "title": "The Sky Is Pink",
+   "year": "2019",
+   "format": "movie",
+   "meta": "Movie · India/US · Hindi · biographical romantic comedy-drama",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flag: biographical/true-story basis, family drama.",
+   "character": "Aditi Chaudhary, mother of Tanya and Ishaan",
+   "summary": "Aditi Chaudhary, mother of daughter Tanya, who died in infancy of SCID, and son Ishaan, bears a third child, Aisha, a few years later with husband Niren Chaudhary. The film is the parents’ love and marriage story — a young couple in love; when the pregnancy is discovered Niren worries about genetic risk and Aditi is determined to keep the baby. Aisha dies at 15 of pulmonary fibrosis. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Tanya (deceased) and Ishaan. Children by end: Ishaan living; Tanya and Aisha deceased. Flag: biographical/true-story basis, family drama.",
+   "kids_status": "Has kids from before: Yes — Tanya (deceased) and Ishaan",
+   "kids_together": "Yes — Ishaan living; Tanya and Aisha deceased",
+   "sources": [
+    {
+     "label": "Wikipedia — The Sky Is Pink",
+     "url": "https://en.wikipedia.org/wiki/The_Sky_Is_Pink"
+    },
+    {
+     "label": "Wikiwand",
+     "url": "https://www.wikiwand.com/en/articles/The_Sky_Is_Pink"
+    },
+    {
+     "label": "SheThePeople",
+     "url": "https://www.shethepeople.tv/film-theatre/5-priyanka-chopra-best-roles/"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/the-sky-is-pink/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "4 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikiwand, SheThePeople); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 656
+  },
+  {
+   "title": "The Billionaire Never Knew He Had a Son",
+   "year": "",
+   "format": "vertical series",
+   "meta": "Vertical short · DramaBox · English dubbed/subtitled · 37 episodes",
+   "categories": [
+    "mom-pregnancy",
+    "family"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Single mom remarries and gets pregnant with new partner” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a family-drama pregnancy storyline.",
+   "character": "Vivian, single mother of a son",
+   "summary": "Vivian, a salesgirl and single mother who has raised her son alone for six years, is reunited with billionaire Ethan when DNA proves the boy is his. The couple marry, Vivian gets pregnant again and Ethan regains fertility for a happy ending — a new pregnancy within the marriage, after the existing son. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a family-drama pregnancy storyline; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Single mom remarries and gets pregnant with new partner”. Episodes: 37 (vertical series).",
+   "mechanism": "",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant during the story; pregnant at the end (happy ending, birth not stated)",
+   "pregnancy_note": "Pregnant during: yes, again. Pregnant at end: yes — happy ending, birth not stated. Children before: son. Children by end: son plus unborn. Drugging-origin flag: the first conception followed a rival’s drugging plot (Ethan disguised as a homeless inspector; “one unexpected night… falls pregnant accidentally”) — the new pregnancy is marital, but the origin beat is flagged, not clean. Year unconfirmed; 37 episodes per two aggregators. Vertical retitle risk.",
+   "kids_status": "Has kids from before: Yes — son",
+   "kids_together": "Yes — son plus unborn",
+   "sources": [
+    {
+     "label": "Izlebunu",
+     "url": "https://izlebunu.com/en/short-dramas/the-billionaire-never-knew-he-had-a-son-shortswave/"
+    },
+    {
+     "label": "Drama Dünyam",
+     "url": "https://dramadunyam.com/en/series/the-billionaire-never-knew-he-had-a-son"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Izlebunu, Drama Dünyam); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 657
+  },
+  {
+   "title": "Totalmente Demais",
+   "year": "2015–16",
+   "format": "tv",
+   "meta": "Telenovela · Brazil · Portuguese",
+   "categories": [
+    "mom-pregnancy",
+    "another-man"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband. Source caveats: Flag: paternity doubt between husband and lover.",
+   "character": "Lili (Vivianne Pasmanter), mother of Sofia and Fabinho",
+   "summary": "Lili, wife of Germano and mother of Sofia (deceased) and Fabinho, has an affair with younger photographer Rafael while estranged and discovers a pregnancy at chapter 161, with paternity uncertain between Germano and Rafael (chapters 163–166). Germano vows to raise the child, and in the finale she gives birth to another son with Germano. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); a mother with children is pregnant by a man other than her husband; it fits the category tags “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “Wife with children pregnant by another man”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2015–16 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Sofia (deceased), Fabinho (Eliza is step/adoptive family). Children by end: plus newborn son. Flag: paternity doubt between husband and lover.",
+   "kids_status": "Has kids from before: Yes — Sofia (deceased), Fabinho (Eliza is step/adoptive family)",
+   "kids_together": "Yes — plus newborn son",
+   "sources": [
+    {
+     "label": "Wikipedia — Totalmente Demais",
+     "url": "https://en.wikipedia.org/wiki/Totalmente_Demais"
+    },
+    {
+     "label": "Resumo de Novelas",
+     "url": "https://www.resumodenovelas.net/2016/05/Resumo-Novela-Totalmente-Demais-16-a-21-Maio.html"
+    },
+    {
+     "label": "Aristeu Félix blog",
+     "url": "https://aristeufelix.blogspot.com/2016/05/totalmente-demais-novela-resumo-de.html"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Resumo de Novelas, Aristeu Félix blog); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 658
+  },
+  {
+   "title": "The Young and the Restless — Victoria Newman pregnant with Katie",
+   "year": "2014",
+   "format": "tv",
+   "meta": "Daytime soap · United States · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flag: paternity uncertainty / another-man flavour; not surrogacy or IVF.",
+   "character": "Victoria Newman, mother of Reed and Johnny",
+   "summary": "Victoria Newman, mother of Reed Hellstrom by J.T. and of Johnny Abbott, adopted/raised, is intimate with both ex-husband Billy Abbott in a passionate reunion and Ben “Stitch” Rayburn within days while separated from Billy, and both are possible fathers. The high-risk pregnancy is confirmed in April 2014 with paternity left until birth; daughter Katherine “Katie” Abbott is born 17 Nov 2014 in a parking garage, and Billy is the father. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2014 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Reed, Johnny (an earlier Eve/Claire stolen-at-birth retcon is flagged, not relied on). Children by end: Reed, Johnny, Katie (plus Claire per retcon). Flag: paternity uncertainty / another-man flavour; not surrogacy or IVF.",
+   "kids_status": "Has kids from before: Yes — Reed, Johnny (an earlier Eve/Claire stolen-at-birth retcon is flagged, not relied on)",
+   "kids_together": "Yes — Reed, Johnny, Katie (plus Claire per retcon)",
+   "sources": [
+    {
+     "label": "Young and the Restless Wiki",
+     "url": "https://theyoungandthe-restless.fandom.com/wiki/Katie_Abbott_(Sienna_Mercuri)"
+    },
+    {
+     "label": "Soap Operas Two Wiki",
+     "url": "https://soapoperastwo.fandom.com/wiki/Victoria_Newman"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Young and the Restless Wiki, Soap Operas Two Wiki); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 660
+  },
+  {
+   "title": "二胎时代 / Second-Child Era",
+   "year": "2015",
+   "format": "tv",
+   "meta": "TV drama · China · Mandarin · 42 episodes",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover).",
+   "character": "Jin Cancan (Wang Xiaochen), mother of Lu Xin’er",
+   "summary": "Jin Cancan, mother of daughter Lu Xin’er, about 3½, actively wants a second child with husband Lu Xiaodong, a warm, devoted “good husband” who sacrifices for his wife and children. She obtains a permit, discovers the pregnancy on returning to work, and the couple jointly decide to keep the baby under the new two-child policy, maturing together through hardship; a second couple, Du Juan and Han Ding, also have a second child. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: the cited sources give no episode numbers; this card covers the storyline during 2015 at arc level, not a single episode.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end (second child born, with caesarean complications in episode synopses)",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no — second child born, with caesarean complications in episode synopses. Children before: Lu Xin’er. Children by end: 2. Produced 2014, aired 2015. Domestic-romance flag: romantic/devoted rather than erotic.",
+   "kids_status": "Has kids from before: Yes — Lu Xin’er",
+   "kids_together": "Yes — 2",
+   "sources": [
+    {
+     "label": "Baidu Baike",
+     "url": "https://baike.baidu.com/item/%E4%BA%8C%E8%83%8E%E6%97%B6%E4%BB%A3/16524001"
+    },
+    {
+     "label": "Kanpp",
+     "url": "https://www.kanpp.tv/tv/二胎时代-2015"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Baidu Baike, Kanpp); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 661
+  },
+  {
+   "title": "Sailor Moon R — Ikuko Tsukino brainwashed by Chibiusa",
+   "year": "1993–94",
+   "format": "tv",
+   "meta": "Anime TV series · Japan · Japanese · R arc",
+   "categories": [
+    "mother",
+    "child-controller"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Female character controlled by a child / teen” because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by a child or teen character (the controller, not a victim, is the minor). Source caveats: Mechanism flag: brainwashing/memory manipulation, loose/comic.",
+   "character": "Ikuko Tsukino, mother of Usagi and Shingo",
+   "summary": "Ikuko Tsukino, mother of Usagi and Shingo, is brainwashed by Chibiusa — a child controller and her future granddaughter — into believing Chibiusa is Usagi’s cousin so she can live in the home; the effect fades and Chibiusa renews it. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is controlled by a child or teen character (the controller, not a victim, is the minor) (Brainwashing / implanted false relationship); it fits the category tags “Mother with child hypnotized / mind-controlled”, “Female character controlled by a child / teen”. Season/episode: Episode number of the brainwash beat is not established in the sources (SuperS Ep 130 is a different Ikuko beat).",
+   "mechanism": "Brainwashing / implanted false relationship",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before/end: Usagi and Shingo, plus Chibiusa in the household. Episode number for the brainwash beat is not established in the sources retrieved — none invented (SuperS Ep 130 is a different Ikuko-targeted beat). Mechanism flag: brainwashing/memory manipulation, loose/comic. Blocklist-variant check: a separate “Sailor Moon 1996–1997 / 2023” deleted-list entry does not cover this R-arc beat per the sweep. Approved as a fold; no card existed in this catalog, so it lands as a new detailed card here.",
+   "kids_status": "Has kids from before: Yes — Usagi and Shingo, plus Chibiusa in the household",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Sailor Moon R",
+     "url": "https://en.wikipedia.org/wiki/Sailor_Moon_R"
+    },
+    {
+     "label": "Ikuko Tsukino wiki",
+     "url": "https://adventures-of-chris-and-tifa.fandom.com/wiki/Ikuko_Tsukino"
+    },
+    {
+     "label": "Daddy Jim character page",
+     "url": "https://daddyjim.com/sailor-moon/character/Ikuko-Tsukino"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Ikuko Tsukino wiki, Daddy Jim character page); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 663
+  },
+  {
+   "title": "Buffy the Vampire Slayer — “Band Candy” Joyce Summers",
+   "year": "1998",
+   "format": "tv",
+   "meta": "TV series · United States · English · S3E6",
+   "categories": [
+    "mother",
+    "fantasy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card",
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Fantasy enchantment” because a mother is hypnotized, spell-bound or mind-controlled; a woman is held by an enchantment or magical control. Source caveats: Mechanism flag: cursed-food spell / behavioural regression, not hypnosis. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Joyce Summers, mother of Buffy",
+   "summary": "Joyce Summers, mother of Buffy, eats cursed Milkbar chocolate supplied by Ethan Rayne for Mr Trick and Mayor Wilkins, which regresses Sunnydale’s adults to irresponsible adolescents to leave the town defenceless for a Lurconis baby tribute. Joyce joyrides, shoplifts a coat and makes out with Giles/“Ripper” — later revealed to have had sex with him twice under the influence; the adults recover the next day. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is held by an enchantment or magical control (Cursed chocolate — adolescent regression); it fits the category tags “Mother with child hypnotized / mind-controlled”, “Fantasy enchantment”. Season/episode: Season 3, episode 6 “Band Candy” (10 Nov 1998).",
+   "mechanism": "Cursed chocolate — adolescent regression",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no. Pregnant at end: no. Children before/end: Buffy. Episode established: S3E6 “Band Candy,” 10 Nov 1998. Mechanism flag: cursed-food spell / behavioural regression, not hypnosis. Approved as a fold; this catalog’s Buffy cards are different beats, so it lands as a new beat card here.",
+   "kids_status": "Has kids from before: Yes — Buffy",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Buffyverse Wiki",
+     "url": "https://buffy.fandom.com/wiki/Band_Candy"
+    },
+    {
+     "label": "CBR",
+     "url": "https://www.cbr.com/buffy-the-vampire-slayer-funniest-season-3-episode/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Buffyverse Wiki, CBR); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 665
+  },
+  {
+   "title": "WandaVision — Wanda Maximoff, Agatha’s runes and memory spell",
+   "year": "2021",
+   "format": "tv",
+   "meta": "TV series · United States · English",
+   "categories": [
+    "mother",
+    "fantasy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card",
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with child hypnotized / mind-controlled”, “Fantasy enchantment” because a mother is hypnotized, spell-bound or mind-controlled; a woman is held by an enchantment or magical control. Loose fit: the control is a spell/curse/regression mechanism or the controlled mother is one of many, not literal one-person hypnosis.",
+   "character": "Wanda Maximoff, mother of Billy and Tommy",
+   "summary": "Wanda Maximoff, mother of twins Billy and Tommy created inside the Hex, is trapped by Agatha Harkness with runes that block her magic in the lair and forced through a memory trip in S1E8 “Previously On” (26 Feb 2021); Agatha threatens the twins in S1E9 before Wanda breaks free and traps Agatha as “Agnes.” Wanda is primarily the controller of Westview — this victim beat is narrower, which is why the sweep proposed it as a fold rather than a standalone record. Added because a mother is hypnotized, spell-bound or mind-controlled; a woman is held by an enchantment or magical control (Witch runes / forced memory reliving); it fits the category tags “Mother with child hypnotized / mind-controlled”, “Fantasy enchantment”. Season/episode: Season 1, episode 8 “Previously On” (and episode 9).",
+   "mechanism": "Witch runes / forced memory reliving",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during: no — twins already born in the Hex. Pregnant at end: no; the twins cease outside the Hex, with voices heard post-credits. Children by end: none in reality. Mechanism: witch spell/runes plus forced memory reliving. Approved as a fold; no card existed in this catalog, so it lands as a new detailed card here.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "sources": [
+    {
+     "label": "Gadgets 360 review",
+     "url": "https://www.gadgets360.com/entertainment/reviews/wandavision-episode-8-review-scarlet-witch-agatha-harkness-download-watch-online-2379336"
+    },
+    {
+     "label": "Scraps from the Loft transcript",
+     "url": "https://scrapsfromtheloft.com/tv-series/wandavision-episode-9-the-series-finale-transcript/"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/wandavision/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Gadgets 360 review, Scraps from the Loft transcript); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 666
+  },
+  {
+   "title": "Muhteşem Yüzyıl / Magnificent Century — Hürrem Sultan",
+   "year": "2011–14",
+   "format": "tv",
+   "meta": "TV serial · Turkey · Turkish",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: concubine origin, with the relationship depicted as passionate mutual love; historical. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Hürrem Sultan (Meryem Uzerli), mother of Şehzade Mehmed",
+   "summary": "Hürrem Sultan, mother of Şehzade Mehmed, falls in love with Sultan Süleyman in S1; he frees and marries her, and she becomes pregnant again the next year with Mihrimah, then Selim — born during the İbrahim/Hatice wedding in S1 — and later Bayezid and Cihangir. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: Season 1 (24 episodes, 5 Jan–22 Jun 2011); the series ran 2011–14.",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes, repeatedly. Pregnant at end: no. Children before: Mehmed. Children by end: 6. S1 runs 24 episodes (5 Jan–22 Jun 2011). Flags: concubine origin, with the relationship depicted as passionate mutual love; historical. Approved as a fold; this catalog held only an unrelated episode listing, so the beat lands as a new detailed card here.",
+   "kids_status": "Has kids from before: Yes — Mehmed",
+   "kids_together": "Yes — 6",
+   "sources": [
+    {
+     "label": "Wikipedia (TR) — Season 1",
+     "url": "https://tr.wikipedia.org/wiki/Muhte%C5%9Fem_Y%C3%BCzy%C4%B1l_(1._sezon)"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia (TR) — Season 1); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 670
+  },
+  {
+   "title": "Yasak Elma / Forbidden Fruit — Yıldız Yılmaz",
+   "year": "2018–2023",
+   "format": "tv",
+   "meta": "TV serial · Turkey · Turkish · 177 episodes",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: scheming marriages; the Çağatay marriage was a love match and the carded beat rests on that pregnancy, while the Doğan marriage began as revenge.",
+   "character": "Yıldız Yılmaz (Eda Ece), mother of Halitcan",
+   "summary": "Yıldız Yılmaz, mother of Halitcan by Halit, becomes pregnant by husband Çağatay Kuyucu — the pregnancy announced at Ep 108 per source — and miscarries after being shot by Cansu. With later husband Doğan Yıldırım she has daughter Yıldızsu, born after Çağatay’s death and a time jump. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Season/episode: Episode 108 (pregnancy announced).",
+   "mechanism": "",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant during the story; not pregnant at the end",
+   "pregnancy_note": "Pregnant during: yes. Pregnant at end: no. Children before: Halitcan. Children by end: Halitcan and Yıldızsu. Flags: scheming marriages; the Çağatay marriage was a love match and the carded beat rests on that pregnancy, while the Doğan marriage began as revenge. Approved as a fold; no card existed in this catalog, so it lands as a new detailed card here.",
+   "kids_status": "Has kids from before: Yes — Halitcan",
+   "kids_together": "Yes — Halitcan and Yıldızsu",
+   "sources": [
+    {
+     "label": "Wikipedia (TR) — characters",
+     "url": "https://tr.wikipedia.org/wiki/Yasak_Elma_karakterleri_listesi"
+    },
+    {
+     "label": "Filmate",
+     "url": "https://filmate.dev/en/series/yasak-elma-17435"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia (TR) — characters, Filmate); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 671
+  },
+  {
+   "title": "The Scent That Found Me — Vera pregnant again",
+   "year": "",
+   "format": "vertical series",
+   "meta": "Vertical short · ReelShort · English",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)” because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover). Source caveats: Flags: aggregator synopsis detail; vertical retitle risk; year unconfirmed. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Vera, mother of twins",
+   "summary": "Vera, mother of twins she was told had died, reunites with Carter/Lawson Lane, and on her wedding day learns she is pregnant again. Added because a mother who already has children becomes pregnant inside a passionate relationship (husband, new partner or lover); it fits the category tag “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”.",
+   "mechanism": "",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant during the story; pregnant at the end (per synopsis — birth not stated)",
+   "pregnancy_note": "Pregnant during: yes, again at the wedding. Pregnant at end: yes per synopsis — birth not stated. Children before: twins. Flags: aggregator synopsis detail; vertical retitle risk; year unconfirmed. Approved as a fold/enrichment of an existing mom-pregnancy title on the source catalog; no card existed in this catalog, so it lands as a new detailed card here.",
+   "kids_status": "Has kids from before: Yes — twins",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "ReelShort listing page carrying synopsis",
+     "url": "https://www.reelshort.com/tags/story-beats/hamilelik-movies-676d210f4582b53a14081afa/22"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "1 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (ReelShort listing page carrying synopsis); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 673
+  },
+  {
+   "title": "Haiwaan — E38 “Disha hypnotises Amrita”",
+   "year": "2019–20",
+   "format": "tv",
+   "meta": "TV serial episode · India · Hindi · Zee TV / ZEE5",
+   "categories": [
+    "india-control",
+    "forced-obedience"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Female hypnosis / mind control — India”, “Forcibly hypnotized to obey” because Female hypnosis / mind control — India; a woman is forced into obedience by hypnosis, a spell or brainwashing.",
+   "character": "Amrita; Baby is also hypnotized",
+   "summary": "Disha, Amrita’s elder sister, wipes Amrita’s memory by hypnotizing her; Disha also hypnotizes Baby for the Ratan jewel as part of her revenge and the Ratan power struggle. Added because Female hypnosis / mind control — India; a woman is forced into obedience by hypnosis, a spell or brainwashing (Hypnosis with memory erasure); it fits the category tags “Female hypnosis / mind control — India”, “Forcibly hypnotized to obey”. Season/episode: Episode 38.",
+   "mechanism": "Hypnosis with memory erasure",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "Pregnancy during the arc, pregnancy at the end, children before and children by the end are unknown; the sources are silent.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "ZEE5 episode page",
+     "url": "https://www.zee5.com/tv-shows/details/haiwaan/0-6-1917/disha-hypnotises-amrita-haiwaan/0-1-manual_72lqt409p7p0"
+    },
+    {
+     "label": "Telly Updates · 26 Jan 2020",
+     "url": "https://www.tellyupdates.com/haiwan-26th-january-2020-written-episode-update-amrita-recognizes-randhir-as-her-husband/"
+    },
+    {
+     "label": "Telly Updates · 16 Feb 2020",
+     "url": "https://www.tellyupdates.com/haiwan-16th-february-2020-written-episode-update/"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/haiwaan/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "4 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (ZEE5 episode page, Telly Updates · 26 Jan 2020, Telly Updates · 16 Feb 2020); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 187
+  },
+  {
+   "title": "Maitree — E194 “The Serpent Hypnotises Maitree’s Family”",
+   "year": "2023",
+   "format": "tv",
+   "meta": "TV serial episode / arc · India · Hindi · Zee TV / ZEE5",
+   "categories": [
+    "india-control",
+    "evil-female"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Female hypnosis / mind control — India”, “Supernatural female control — India & Indonesia” because Female hypnosis / mind control — India; Supernatural female control — India & Indonesia.",
+   "character": "Maitree’s family members, including daughter Vedika",
+   "summary": "Serpent Jhumki hypnotises Maitree’s family, including Nandini, Kusum and Sadhana; Harsh ousts Maitree and installs Jhumki as daughter-in-law while Maitree re-enters in disguise. On 14 September Jhumki also hypnotises the children, including Vedika. Added because Female hypnosis / mind control — India; Supernatural female control — India & Indonesia (Supernatural serpent hypnosis); it fits the category tags “Female hypnosis / mind control — India”, “Supernatural female control — India & Indonesia”. Season/episode: Episode 194 (17 Aug 2023).",
+   "mechanism": "Supernatural serpent hypnosis",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "Pregnancy is unknown because the sources are silent. Swayam and Vedika are children present before the arc; no birth or death is reported, so children by the end remain unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Maitree (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Maitree_%28TV_series%29"
+    },
+    {
+     "label": "ZEE5 · E194",
+     "url": "https://www.zee5.com/tv-shows/details/maitree/0-6-4z5266104/the-serpent-hypnotises-maitrees-family/0-1-6z5413186"
+    },
+    {
+     "label": "TellyUpdates · 25 Aug 2023",
+     "url": "https://www.tellyupdates.com/maitree-25th-august-2023-written-episode-update-nageshwar-gets-killed/"
+    },
+    {
+     "label": "TellyUpdates · 14 Sep 2023",
+     "url": "https://www.tellyupdates.com/maitree-14th-september-2023-written-episode-update-kusum-regrets-her-decisions-regarding-maitree/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "4 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (ZEE5 · E194, TellyUpdates · 25 Aug 2023, TellyUpdates · 14 Sep 2023); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 210
+  },
+  {
+   "title": "Birds of Prey — S1E13 “Devil's Eyes”",
+   "year": "2003",
+   "format": "tv",
+   "meta": "TV episode · United States · English · The WB",
+   "categories": [
+    "medical"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Medical / therapeutic hypnosis” because a woman is hypnotized in a therapy or medical setting.",
+   "character": "Helena Kyle",
+   "summary": "Helena Kyle's court-ordered psychiatrist, Dr Harleen Quinzel, has learned her secrets in therapy and uses an acquired metahuman hypnotic power to hypnotize her patient into attacking Barbara Gordon and stealing a disk; Barbara neutralises the trance. Added because a woman is hypnotized in a therapy or medical setting (Metahuman hypnotic power — method caveat: a power, not clinical technique); it fits the category tag “Medical / therapeutic hypnosis”. Season/episode: Season 1, episode 13 “Devil’s Eyes” (19 Feb 2003).",
+   "mechanism": "Metahuman hypnotic power — method caveat: a power, not clinical technique",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "Pregnancy / children: unknown; sources silent.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Birds_of_Prey_(TV_series)"
+    },
+    {
+     "label": "Simkl",
+     "url": "https://simkl.com/tv/7451/birds-of-prey/season-1/episode-13"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "2 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (Wikipedia, Simkl); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 269
+  },
+  {
+   "title": "Santa Barbara — Kelly Capwell / Marcello Armonti",
+   "year": "1985",
+   "format": "tv",
+   "meta": "Soap opera episode · United States · English · NBC",
+   "categories": [
+    "medical",
+    "forced-obedience",
+    "human"
+   ],
+   "tags": [
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Medical / therapeutic hypnosis”, “Forcibly hypnotized to obey”, “Human-villain control” because a woman is hypnotized in a therapy or medical setting; a woman is forced into obedience by hypnosis, a spell or brainwashing.",
+   "character": "Kelly Capwell",
+   "summary": "Psychiatrist Marcello Armonti, constrained by Sophia to take Kelly Capwell on, hypnotises her in session and arranges an office appointment. At the appointed hour Kelly abruptly leaves her family to go to him without knowing why — a post-hypnotic pull. Added because a woman is hypnotized in a therapy or medical setting; a woman is forced into obedience by hypnosis, a spell or brainwashing (Session hypnosis with a post-hypnotic pull); it fits the category tags “Medical / therapeutic hypnosis”, “Forcibly hypnotized to obey”, “Human-villain control”. Season/episode: Ep #1.153 (4 Mar 1985; S2E59–60), last appearance S2E109.",
+   "mechanism": "Session hypnosis with a post-hypnotic pull",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "Pregnancy / children: unknown; sources silent. Full re-sweep fold (30 Nov 2026): the same Ep #1.153 / S2E59–60 arc was researched in the sweep as a separate episode-beat record and is folded into this existing record rather than duplicated. In S2E59 Armonti also hypnotises Eden Capwell (Marcy Walker) on the beach and orders her to bring him C.C. Capwell's war medal; Eden later fakes being hypnotised again (S2E60). Marcello is revealed as “Hans,” pursuing a wartime grudge against C.C.; he traps Kelly and C.C. in an elevator on Eden and Cruz's wedding day (last appearance S2E109). Neither Eden nor Kelly is pregnant in this arc. Sweep filing: Doctor hypnotizes for personal gain (primary), Forcibly hypnotized to obey, Human-villain control.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "IMDb · Ep #1.153",
+     "url": "https://imdb.com/title/tt0972028"
+    },
+    {
+     "label": "Santa Barbara Online",
+     "url": "https://santabarbara-online.com/marcello2.htm"
+    },
+    {
+     "label": "IMDb tt0972028",
+     "url": "https://www.imdb.com/title/tt0972028/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "3 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (IMDb · Ep #1.153, Santa Barbara Online, TMDB — Santa Barbara Season 2 episode guide, IMDb tt0972028); not independently re-read.",
+   "confidence_flag": "Medium · 2+ outside sources + Muse",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 301
+  },
+  {
+   "title": "Manmohini — S1E15 “Mohini bewitches Sunaina”",
+   "year": "2018",
+   "format": "tv",
+   "meta": "TV serial · India · Zee TV / ZEE5",
+   "categories": [
+    "india-control",
+    "forced-obedience",
+    "evil-female"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Female hypnosis / mind control — India”, “Forcibly hypnotized to obey”, “Supernatural female control — India & Indonesia” because Female hypnosis / mind control — India; a woman is forced into obedience by hypnosis, a spell or brainwashing. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Sunaina",
+   "summary": "Sunaina arrives to adorn Siya for the Karwa Chauth ritual; the witch Mohini hypnotises her (the ZEE5 synopsis uses the word “hypnotises”) so that Sunaina adorns Mohini instead, a step toward Mohini gaining control of Ram. Salt carried in Sunaina's bag breaks the spell; freed, Sunaina tells Devki everything she saw, and a furious Mohini strangles her to death. Added because Female hypnosis / mind control — India; a woman is forced into obedience by hypnosis, a spell or brainwashing (Witch's hypnosis, broken by salt); it fits the category tags “Female hypnosis / mind control — India”, “Forcibly hypnotized to obey”, “Supernatural female control — India & Indonesia”. Season/episode: Season 1, episode 15 (15 Dec 2018).",
+   "mechanism": "Witch's hypnosis, broken by salt",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnancy: none (she is killed). Children: none stated. Episode-beat record: the series-level Manmohini entry elsewhere in the catalog covers the series generally; this is the distinct S1E15 beat.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "sources": [
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "0 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (ZEE5 episode synopsis (E15), Tata Play Binge episode synopsis); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 360
+  },
+  {
+   "title": "Yehh Jadu Hai Jinn Ka! — S1E110 “Kabir Hypnotises Tabeezi”",
+   "year": "2020",
+   "format": "tv",
+   "meta": "TV serial · India · Star Plus",
+   "categories": [
+    "india-control",
+    "forced-obedience",
+    "villain",
+    "spirit"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Female hypnosis / mind control — India”, “Forcibly hypnotized to obey”, “Villain / tantrik control — India”, “Spirit / ghost / djinn possession” because Female hypnosis / mind control — India; a woman is forced into obedience by hypnosis, a spell or brainwashing. Loose fit: fewer than two independent outside source links were found.",
+   "character": "Tabeezi (female jinn, Jaswinder Gardner)",
+   "summary": "Kabir Junaid Khan (Arhaan Behl), a jinn, hypnotises Tabeezi (Jaswinder Gardner), a female jinn, to accuse the wrong person — using the hypnotized Tabeezi to make a false accusation that serves his revenge plot against Aman, while the family is confused by a battle between identical twins. The downstream outcome is not established in the episode synopsis and is not invented here. Added because Female hypnosis / mind control — India; a woman is forced into obedience by hypnosis, a spell or brainwashing (A jinn's hypnotic power); it fits the category tags “Female hypnosis / mind control — India”, “Forcibly hypnotized to obey”, “Villain / tantrik control — India”. Season/episode: Season 1, episode 110.",
+   "mechanism": "A jinn's hypnotic power",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnancy: none. Children: none stated. (Roshni is pregnant elsewhere in the series, but not in this beat.) Episode-beat record: series-level entries exist elsewhere in the catalog. Dec 8 2026 re-sweep re-found this exact S1E110 Tabeezi beat and proposed it as new; dedup at build time showed it is already on this page from the Nov 30 merge, so it is folded in place (villain and jinn/spirit cross-tags added), not duplicated.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "sources": [
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "evidence": "0 outside source link(s) + Muse.ai share. Plot fields and season/episode numbers come from the Muse record's researched note and cited sources (TMDB — S1E110 synopsis, EpisodeHive episode listing, Dec 8 2026 re-sweep · Lane 3 (India & regional)); not independently re-read.",
+   "confidence_flag": "Low · single or no outside link — loose fit",
+   "provenance": "Muse.ai share import, 13 Dec 2026 PT",
+   "muse_index": 407
+  }
+ ],
+ "dropped": [
+  {
+   "title": "A Viagem / The Journey",
+   "year": "1994",
+   "reason": "Possession, not hypnosis: the vengeful spirit of Alexandre Toledo takes over Guiomar; no hypnosis, spell or black magic is stated."
+  },
+  {
+   "title": "Deemak",
+   "year": "2025",
+   "reason": "Possession, not hypnosis: a jinn family possesses Kulsoom Begum; no hypnosis, spell or black magic is stated."
+  },
+  {
+   "title": "Supernatural — “Let It Bleed” Lisa Braeden possessed",
+   "year": "2011",
+   "reason": "Possession, not hypnosis: Crowley's demon possesses Lisa Braeden as a hostage; no hypnosis or spell."
+  },
+  {
+   "title": "我能听到妈妈的心声后 / When I Hear My Mom’s Thoughts",
+   "year": "2025",
+   "reason": "Already in catalog (main #2744): same Chinese vertical series 我能听到妈妈的心声后 / When I Hear My Mom's Thoughts (2025) — Muse lists it again under the English title."
+  },
+  {
+   "title": "Magiranger the Movie: Bride of Infershia",
+   "year": "2005",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Highway to the Grave",
+   "year": "2002",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Pregnant Widow",
+   "year": "~2023–24",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Bhabi Ji Ghar Par Hai! — E223–E224 “Vibhuti Hypnotises Angoori”",
+   "year": "2016",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Neethane Enthan Ponvasantham — E495 “Will Sharda and Anu Save Themselves?”",
+   "year": "2021",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Saatvya Mulichi Saatvi Mulgi — E633 “Ketaki Gets Hypnotised While Talking to Reema”",
+   "year": "2024",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "O Outro Lado do Paraíso — Laura, Caps 92/94",
+   "year": "2017–18",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Kyonyuu Kazoku Saimin / 巨乳家族催眠",
+   "year": "2014",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Kyonyuu Daikazoku Saimin / 巨乳大家族催眠",
+   "year": "2017–18",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "UZU-024 — Obedient Brainwashing Hypnotic Married Woman Fallen Chill Jun Suehiro",
+   "year": "2025",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Thousand Eyes of Dr. Mabuse / Die 1000 Augen des Dr. Mabuse",
+   "year": "1960",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Main Hoon Aparajita — E77–E78 “Veer Takes Chhavi Away”",
+   "year": "2022",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Daayan",
+   "year": "2018–19",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Pishachini",
+   "year": "2022",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Veerana",
+   "year": "1988",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Love You More Than I Can",
+   "year": "2019",
+   "reason": "Held in an earlier pass: Web novel; sources are novel chapters, not a film or series"
+  },
+  {
+   "title": "Al-Dabab (The Fog)",
+   "year": "1977 (year less strongly sourced)",
+   "reason": "Held in an earlier pass: Held: Muse gives an unnamed widowed character, IMDb tt21249564 and a YouTube link; year marked less strongly sourced. IMDb page could not be retrieved (HTTP 202 empty). No independent plot of a widow remarrying and becoming pregnant was confirmed. Not invented."
+  },
+  {
+   "title": "Two and a Half Men",
+   "year": "2003-2015",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Big Little Lies",
+   "year": "2017-2019",
+   "reason": "Held in an earlier pass: Held: secondary character pages describe Madeline Mackenzie as divorced from Nathan, married to Ed, with daughter Chloe by Ed, but Chloe is already school-age when the series begins. No sourced on-screen pregnancy-after-remarriage plot was confirmed from Wikipedia or press in this pass (Muse cited o"
+  },
+  {
+   "title": "Unnamed Chinese short (Xu Qiao)",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Keep holding: no confirmed official title or year."
+  },
+  {
+   "title": "The Barren Union / Seven Years of Difficulty Conceiving, She Has Twins After Remarriage",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Held year-n/a vertical: insufficient official source; may overlap an existing similarly titled card."
+  },
+  {
+   "title": "The Emperor's Barren Bride",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Held year-n/a vertical: insufficient official source."
+  },
+  {
+   "title": "Remarried the Rough Man",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Held year-n/a vertical: insufficient official source."
+  },
+  {
+   "title": "I Got Pregnant With Quadruplets After Remarriage",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Held year-n/a vertical: circulating 2025–26, no adequate official title/year/platform source; adulthood of the heroine not independently confirmed. Not added."
+  },
+  {
+   "title": "Second Marriage, Good Match / Divorced Mom Forced to Remarry",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Held year-n/a vertical: insufficient official source."
+  },
+  {
+   "title": "Remarried Into the Marquis's House",
+   "year": "n/a / circulating 2025–26",
+   "reason": "Held in an earlier pass: Held year-n/a vertical: insufficient official source; YouTube-only / unnamed heroine; adulthood not independently confirmed."
+  },
+  {
+   "title": "Dark Shadows — Maggie Evans / Dr Julia Hoffman",
+   "year": "1967",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Days of Our Lives — Allie Horton / Dr Marlena Evans",
+   "year": "2021",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Days of Our Lives — Ciara Brady / Dr Marlena Evans",
+   "year": "2021",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Days of Our Lives — Sarah Horton / Dr Marlena Evans",
+   "year": "2022",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Diagnosis: Murder — S4E19 “Delusions of Murder”",
+   "year": "1997",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Doctor Sleep / Close Your Eyes",
+   "year": "2002",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Freddy's Nightmares — S2E13 “What You Don't Know Can Kill You”",
+   "year": "1990",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Fright / Spell of the Hypnotist",
+   "year": "1956",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "General Hospital — Elizabeth Webber / Dr Kevin Collins",
+   "year": "2022",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Hitoriga The Animation / 独蛾",
+   "year": "2009–2010",
+   "reason": "Held in an earlier pass: Held: official/product listings and reviews identify Shirakawa Sumire as a 13-year-old / middle-school student. Minors are not added."
+  },
+  {
+   "title": "The Puppet / 꼭두각시",
+   "year": "2013",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Saimin / 催眠",
+   "year": "2000",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Santa Barbara — Sophia Capwell / Marcello Armonti",
+   "year": "1984–85",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Shock",
+   "year": "1946",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Young and the Restless — Ashley Abbott / Dr Alan Laurent",
+   "year": "2024",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "听老公的话",
+   "year": "circulating 2025 · year unverified",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Alya Sometimes Hides Her Feelings in Russian",
+   "year": "2024",
+   "reason": "Held in an earlier pass: Student/teen: classmate Masachika (teen) hypnotises schoolmate Masha."
+  },
+  {
+   "title": "Back to Fix My Husband",
+   "year": "",
+   "reason": "Held in an earlier pass: Tech mind control only (AI controls the wife's body), no hypnosis — excluded by the user's rule."
+  },
+  {
+   "title": "Confinement",
+   "year": "2026",
+   "reason": "Held in an earlier pass: Gaslighting / confinement thriller, no hypnosis — excluded by the user's rule."
+  },
+  {
+   "title": "Group Sex",
+   "year": "2025",
+   "reason": "Held in an earlier pass: Held: Korean synopsis says the heroine has just come of age (성인이 되자마자) in a sexual/hypnotherapy plot; age is too unclear for a sexual context."
+  },
+  {
+   "title": "Home for Unwed Mothers",
+   "year": "c. early 1980s",
+   "reason": "Held in an earlier pass: Held (not staged): Home for Unwed Mothers (c.1980s adult compilation) — \"young\" residents, ages not stated; not staged"
+  },
+  {
+   "title": "Jiureo Ganeun Gil",
+   "year": "2026",
+   "reason": "Held in an earlier pass: Teen: two pregnant high-school boarding-school roommates (teen pregnancy)."
+  },
+  {
+   "title": "KPop Demon Hunters",
+   "year": "2025",
+   "reason": "Held in an earlier pass: Held (not staged): KPop Demon Hunters (2025) — demon king casts a trance over the public incl. Mira and Zoey; PG animated, ages not stated for the adult-sexual context; not staged"
+  },
+  {
+   "title": "One Life to Live",
+   "year": "2004",
+   "reason": "Held in an earlier pass: Student victim: Jessica Buchanan is a university student hypnotised by her professor."
+  },
+  {
+   "title": "Por Amor",
+   "year": "1997–98",
+   "reason": "Held in an earlier pass: Age unclear: daughter Eduarda is pregnant at the same time as her mother; her age is not stated in the sources."
+  },
+  {
+   "title": "Pregnant Lust",
+   "year": "1975",
+   "reason": "Held in an earlier pass: Held: only piracy-forum listings (Color Climax Bestsellers 239 / Party Films loop); year 1970 vs Muse 1975 unresolved; no citable source."
+  },
+  {
+   "title": "Priest",
+   "year": "2018",
+   "reason": "Held in an earlier pass: Excluded: in Priest ep. 4 the hypnosis is an exorcism method for the possessed woman Song Mi So and the priest; the Muse claim that Ham Eun Ho is hypnotised is not supported by MyDramaList/Kordless/Xportsnews/Edaily recaps — possession context."
+  },
+  {
+   "title": "RLMP-031",
+   "year": "2026",
+   "reason": "Held in an earlier pass: Excluded: retail copy for RLMP-031 (sxx.co.jp) mentions 女子校生 (schoolgirl) victims, so a student/unclear-age victim cannot be ruled out."
+  },
+  {
+   "title": "Santo in Dracula's Treasure",
+   "year": "1968",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Case of Bridey Murphy",
+   "year": "2014",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Hypnotist Beside the Pillow / 枕边催眠师",
+   "year": "",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Other Within",
+   "year": "2025",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "催眠眼镜 / Hypnosis Glasses",
+   "year": "2026",
+   "reason": "Held in an earlier pass: Age/other: held earlier — AI-/teen-lead vertical; male lead invents hypnosis glasses, targets unclear ages."
+  },
+  {
+   "title": "Yatterman",
+   "year": "2008",
+   "reason": "Held in an earlier pass: Age unclear: Ai Kaminari (Yatterman-2) is a teenage-looking anime heroine forced toward marriage; age not stated, so held."
+  },
+  {
+   "title": "FJIN-125",
+   "year": "2026",
+   "reason": "Held in an earlier pass: Age unclear: \"ordinary, tomboyish girl\" Meguri — adulthood not stated by the sources."
+  },
+  {
+   "title": "SORA-606",
+   "year": "2025",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The All-New Super Friends Hour",
+   "year": "1977",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Scarlet Seduction",
+   "year": "2025",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Sleeping Beauty",
+   "year": "1987",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Requiem pour un vampire / Requiem for a Vampire",
+   "year": "1972",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Death Whisperer / Tee Yod",
+   "year": "2023",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Night Has a Thousand Desires / Mil sexos tiene la noche",
+   "year": "1984",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Death's Wearing High Heels: The Sequel / 3 Con la muerte en los tacones",
+   "year": "2025",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Kounodori / Dr. Storks / コウノドリ",
+   "year": "2015",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Janin Iblis Neraka / Devil’s Fetus of Hell",
+   "year": "2023",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Save the Mothers",
+   "year": "2023",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Zachariayude Garbhinikal / Zacharia’s Pregnant Women",
+   "year": "2013",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Class In Hypnosis",
+   "year": "2024",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "The Suite Life on Deck",
+   "year": "2009",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Distorted",
+   "year": "2018",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "The Lucy Show — “Lucy and Pat Collins” S5E11",
+   "year": "1966",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Game Shakers — “Hungry Hungry Hypno” S3E13",
+   "year": "2019",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "The Curse of the Vampire / La llamada del vampiro",
+   "year": "1972",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Kyonyuu Reijou MC Gakuen",
+   "year": "2017",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Nikuen / 肉園",
+   "year": "2025",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Miracle Baby / Bayi Ajaib",
+   "year": "1982",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Josephine",
+   "year": "2026",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "My Stepmom Fought for Me in Thanksgiving Day",
+   "year": "2026",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Acacia / Akasia",
+   "year": "2003",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Hunger Games: Catching Fire",
+   "year": "2013",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Breeder",
+   "year": "2026",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "The Hypnosis That Broke Our Princess-Knight Tale",
+   "year": "2026 · circulating; year not established",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Kill Blue",
+   "year": "2026",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Kage kara Mamoru! Episode 3",
+   "year": "2006",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Vir the Robot Boy — “Imli se muqabala”",
+   "year": "",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Unexpected",
+   "year": "2015",
+   "reason": "Held in an earlier pass: Held: Wikipedia states high-school student Jasmine is also unexpectedly pregnant alongside adult teacher Samantha Abbott (Cobie Smulders). Teen pregnancy is not added, even though the Muse ultrasound note is about Smulders."
+  },
+  {
+   "title": "Annapoorna",
+   "year": "2022–",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Yehh Jadu Hai Jinn Ka! — Roshni under Kabir's spell",
+   "year": "2019",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Kavach… Maha Shivratri (S2) — Sandhya possessed via tantriks",
+   "year": "2019",
+   "reason": "Excluded in the Dec 11 pass (teen/student/minor/age/tech/possession rules); still excluded."
+  },
+  {
+   "title": "Sai de Baixo",
+   "year": "1998",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Memory Reset With the Love Erased",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Yeh Rishta Kya Kehlata Hai",
+   "year": "2018",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "This Is Us",
+   "year": "2018",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "EastEnders",
+   "year": "2026",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "ER",
+   "year": "1999",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "La maternal",
+   "year": "2022",
+   "reason": "Held in an earlier pass: Keep holding: official synopses identify Carla as a 14-year-old pregnant girl."
+  },
+  {
+   "title": "The Handmaid's Tale S2E1 \"June\" / S2E6 \"First Blood\"",
+   "year": "2018",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "American Horror Story",
+   "year": "2011",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Hollyoaks",
+   "year": "2018",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Malhação ID",
+   "year": "2009",
+   "reason": "Held in an earlier pass: Keep holding: teen soap; adulthood not confirmed as adult-only."
+  },
+  {
+   "title": "Malhação – Viva a Diferença",
+   "year": "2017",
+   "reason": "Held in an earlier pass: Keep holding: teen soap; adulthood not confirmed as adult-only."
+  },
+  {
+   "title": "The Pregnancy Project",
+   "year": "2012",
+   "reason": "Held in an earlier pass: Keep holding: high-school senior (teen) faking a pregnancy."
+  },
+  {
+   "title": "The Big Bang Theory",
+   "year": "2016",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "I Love Paraisópolis",
+   "year": "2015",
+   "reason": "Held in an earlier pass: Held: Muse quoted Portuguese Wikipedia (‘Margot faz uma ultrassom e Grego a acompanha’), but the current pt.wikipedia.org article fetched 30 Nov 2026 does not contain that sentence (ultrassom appears only in a citation context; gravidez/grávida counts were 0). No second independent source was retrie"
+  },
+  {
+   "title": "Juno",
+   "year": "2007",
+   "reason": "Held in an earlier pass: Keep holding: official sources identify Juno MacGuff as a 16-year-old. Teen pregnancy is not added."
+  },
+  {
+   "title": "Kasautii Zindagii Kay 2",
+   "year": "2019",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Never Rarely Sometimes Always",
+   "year": "2020",
+   "reason": "Held in an earlier pass: Keep holding: follows a teenage girl seeking an abortion."
+  },
+  {
+   "title": "Plus belle la vie",
+   "year": "2004",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Positively Yours (아기가 생겼어요)",
+   "year": "2026",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Shameless (US) S6E4 \"Going Once, Going Twice\"",
+   "year": "2016",
+   "reason": "Held in an earlier pass: Held: Muse page had no usable sourced plot, and additional research did not fill one this pass. Not invented."
+  },
+  {
+   "title": "Sons of Anarchy S3",
+   "year": "2010",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "The Secret Life of the American Teenager",
+   "year": "2010",
+   "reason": "Held in an earlier pass: Keep holding: teen-drama about teenage pregnancy."
+  },
+  {
+   "title": "Anamika",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Thunderbolt: Magun",
+   "year": "2001",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "1920",
+   "year": "1920",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "1920: Evil Returns",
+   "year": "1920",
+   "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+  },
+  {
+   "title": "Raaz Reboot",
+   "year": "2016",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Nagavalli",
+   "year": "2010",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Ankahee Dastaan – Nazar",
+   "year": "2021",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Raat / Raatri",
+   "year": "1992",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Aatma",
+   "year": "2013",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Aranmanai 2",
+   "year": "2016",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Aval / Gruham",
+   "year": "2017",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Shock",
+   "year": "2004",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Bhoot – Part One: The Haunted Ship",
+   "year": "2020",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Bhool Bhulaiyaa 3",
+   "year": "2024",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Chandramukhi 2",
+   "year": "2023",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Aptharakshaka",
+   "year": "2010",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Ezra",
+   "year": "2017",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Dybbuk",
+   "year": "2021",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Abhinetri / Devi / Tutak Tutak Tutiya",
+   "year": "2016",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Vish — possible",
+   "year": "2019",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Yeh Vaada Raha",
+   "year": "2015–17",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Vish Ya Amrit: Sitara — possible",
+   "year": "2018–19",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Ankahee Dastaan – Nazar special episode",
+   "year": "2021",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Blood on Satan’s Claw",
+   "year": "1971",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Exorcist",
+   "year": "1973",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Suspiria",
+   "year": "1977",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Suspiria",
+   "year": "2018",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Craft",
+   "year": "1996",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Gorgon",
+   "year": "1964",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Entity",
+   "year": "1982",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Babadook",
+   "year": "2014",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Skeleton Key",
+   "year": "2005",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "AHS: Asylum",
+   "year": "2012",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Penny Dreadful",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Passions",
+   "year": "2000",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Stranger Things",
+   "year": "2022",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Ashes of Love",
+   "year": "2018",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Lisa",
+   "year": "1978",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Veendum Lisa",
+   "year": "1987",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Aakasha Ganga",
+   "year": "1999",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Mantra 2",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Dhilluku Dhuddu",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Masooda",
+   "year": "2022",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Roohi",
+   "year": "2021",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Kaal Bhairav Rahasya",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Priests",
+   "year": "2015",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Oh My Ghostess",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Guest",
+   "year": "2018",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "49 Days",
+   "year": "2011",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Master’s Sun",
+   "year": "2013",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Memento Mori",
+   "year": "1999",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Medium",
+   "year": "2021",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Buppah Rahtree",
+   "year": "2003",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Killer Bride",
+   "year": "2019",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Kambal, Karibal",
+   "year": "2017–18",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Hanggang sa Dulo ng Buhay Ko",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Clarita",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Encantadia",
+   "year": "2016",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Dabbe 4: Cin Çarpması",
+   "year": "2013",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Warda",
+   "year": "2014",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "La Chacala",
+   "year": "1997",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "El Habitante",
+   "year": "2017",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Karishika",
+   "year": "1996",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Dollhouse",
+   "year": "2009–10",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Orphan Black",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Star Trek episodes",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Westworld",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Black Mirror episodes",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "CTRL",
+   "year": "2024",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "One Life to Live",
+   "year": "2008",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "The Princess Bride — miracle pill",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "Bhaagamathie — feigned spirit control, boundary case",
+   "year": "2018",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  },
+  {
+   "title": "She Never Knew She Was In Love With A Demon Until She Became Pregnant For Her — Nollywood",
+   "year": "",
+   "reason": "On Deleted list; not re-added — excluded by the user."
+  }
+ ]
+}

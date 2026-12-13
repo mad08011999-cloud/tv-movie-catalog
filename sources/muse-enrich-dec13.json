@@ -1,0 +1,511 @@
+{
+ "id": "muse-enrich-dec13",
+ "label": "Muse.ai ig6qlxqxoxvcxla share enrichment (13 Dec 2026): season/episode numbers and fuller plot lines for existing cards",
+ "group_title": "Muse share enrichment 13 Dec 2026",
+ "description": "Enrichment only: every record names an existing main-catalog card (match_title/match_year) and overrides its summary (and fills an empty subtitle) with the season/episode numbers or fuller plot line from the live Muse record. No new cards, categories or Deleted-list entries.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "Buffy the Vampire Slayer — \"Buffy vs. Dracula\"",
+   "year": "2000",
+   "match_title": "Buffy the Vampire Slayer — \"Buffy vs. Dracula\"",
+   "match_year": "2000",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "S05E01",
+   "summary": "Dracula mesmerizes Buffy and holds her under his spell until she breaks it. Season/episode: Season 5, episode 1 (S05E01), “Buffy vs. Dracula”.",
+   "override_fields": [
+    "summary",
+    "subtitle"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Buffy_vs._Dracula"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0533404"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #265)",
+   "enrich_card_id": 265
+  },
+  {
+   "title": "Columbo",
+   "year": "1968",
+   "match_title": "Columbo",
+   "match_year": "1968",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "S4E06 “A Deadly State of Mind” · 27 Apr 1975",
+   "summary": "“A Deadly State of Mind” (1975): psychiatrist Dr. Mark Collier, who is having an affair with patient Nadia Donner, plants a post-hypnotic trigger that makes her jump from her balcony. The affair happens outside hypnosis, so the card is not tagged hypno-intimacy Season/episode: Season 4, episode 6 (S4E06), “A Deadly State of Mind”, first aired 27 Apr 1975.",
+   "override_fields": [
+    "summary",
+    "subtitle"
+   ],
+   "sources": [
+    {
+     "label": "Lieutenant Columbo",
+     "url": "https://lieutenantcolumbo.com/en/episodes/a-deadly-state-of-mind/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Columbo_season_4"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #1057)",
+   "enrich_card_id": 1057
+  },
+  {
+   "title": "Private Psycho Lesson",
+   "year": "1996",
+   "match_title": "Private Psycho Lesson",
+   "match_year": "1996",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "Ep 1 “Yuri” · 27 Sep 1996",
+   "summary": "In this hentai anime a woman uses a hypnotic trance on her patients and later hypnotises Yuri after turning the tables on her. Season/episode: Episode 1, “Yuri” (Kōjin Jugyō / Private Psycho Lesson, first released 27 Sep 1996).",
+   "override_fields": [
+    "summary",
+    "subtitle"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Private_Psycho_Lesson"
+    },
+    {
+     "label": "MyAnimeList",
+     "url": "https://myanimelist.net/anime/4161"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #3421)",
+   "enrich_card_id": 3421
+  },
+  {
+   "title": "Everybody Loves Raymond",
+   "year": "2004",
+   "match_title": "Everybody Loves Raymond",
+   "match_year": "2004",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "S9E7 “Debra’s Parents” · 22 Nov 2004",
+   "summary": "At Thanksgiving, Ray Barone goes to fetch better pillows from his own bedroom, where his father-in-law Warren (Robert Culp) is sleeping, and walks in on Warren and his divorced wife Lois (Katherine Helmond) having sex. Debra, delighted at a possible reconciliation, then walks in on them herself and erupts; Warren and Lois come downstairs wrapped in bed-sheets to calm her. Season/episode: Season 9, episode 7 (S9E7), “Debra’s Parents”, first aired 22 Nov 2004.",
+   "override_fields": [
+    "summary",
+    "subtitle"
+   ],
+   "sources": [
+    {
+     "label": "IMDb tt0574153",
+     "url": "https://www.imdb.com/title/tt0574153/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #4409)",
+   "enrich_card_id": 4409
+  },
+  {
+   "title": "Cuidado con el Ángel",
+   "year": "2008",
+   "match_title": "Cuidado con el Ángel",
+   "match_year": "2008",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "Eps 57, 59, 63",
+   "summary": "Psychoanalyst João Miguel suspects his wife Viviana is faking amnesia. He tells Eduardo he will hypnotize her, then does so without her noticing. Under hypnosis she confesses she never lost her memory, faked her own death, and reveals everything she did while away; afterwards she denies all of it. In a later episode he puts the counsellor Branca under hypnosis therapy to investigate her past. Season/episode: Episodes 57, 59 and 63 (2008–09 run).",
+   "override_fields": [
+    "summary",
+    "subtitle"
+   ],
+   "sources": [
+    {
+     "label": "TMDB",
+     "url": "https://www.themoviedb.org/tv/5459-cuidado-con-el-ngel/season/1?language=es-MX&sort_by=episode_number.asc"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Cuidado_con_el_ángel_(2008_TV_series)"
+    },
+    {
+     "label": "ViX",
+     "url": "https://vix.com/es-es/detail/video-2777720"
+    },
+    {
+     "label": "TMDB episode guide",
+     "url": "https://www.themoviedb.org/tv/5459-cuidado-con-el-ngel/episodes?person_id=525964c6760ee346619a1e11&language=es-MX&credit_id=5cf21b630e0a264876cc2ad3"
+    },
+    {
+     "label": "Noticias de TV",
+     "url": "https://noticiasdetv.com/2022/08/02/resumo-diario-novela-cuidado-com-o-anjo-03-08-2022-quarta-feira-sbt/"
+    },
+    {
+     "label": "Wikipedia (ES)",
+     "url": "https://es.wikipedia.org/wiki/Cuidado_con_el_%C3%A1ngel"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #2334)",
+   "enrich_card_id": 2334
+  },
+  {
+   "title": "May I Come In Madam?",
+   "year": "2024 (YouTube upload; series 2016–17)",
+   "match_title": "May I Come In Madam?",
+   "match_year": "2024 (YouTube upload; series 2016–17)",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "Clip: 'Sanjana hui hypnotize'",
+   "summary": "The hypnotized Sanjana (Sajan's boss) showers her love on Sajan, which leaves him worried instead of happy. Season/episode: Season 1, episodes 69–71 (the Sajan hypnosis arc; Sanjana is hypnotized in episode 69, Kashmira in episode 70).",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "TMDB — May I Come in Madam episodes",
+     "url": "https://www.themoviedb.org/tv/72522-may-i-come-in-madam/episodes"
+    },
+    {
+     "label": "Plex — S1E70",
+     "url": "https://watch.plex.tv/show/may-i-come-in-madam/season/1/episode/70"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #2996)",
+   "enrich_card_id": 2996
+  },
+  {
+   "title": "Mann Sundar",
+   "year": "2026",
+   "match_title": "Mann Sundar",
+   "match_year": "2026",
+   "format": "tv",
+   "categories": [],
+   "subtitle": "Eps 1611–1621 · 21–31 May 2026",
+   "summary": "Short of money after business losses, Yuvraj poses as Nahar, hypnotizes Nahar's wife Ruhi into obeying him and takes the household's property. Hypnotist: Yuvraj, a look-alike passing himself off as her husband Nahar. Gain: money, other (control of the family and its property). Method: hypnosis (a power he says a holy man gave him). Kids: unknown. Pregnancy: unknown — cited sources do not mention a pregnancy. Season/episode: Episodes 1611–1621 (21–31 May 2026).",
+   "override_fields": [
+    "summary",
+    "subtitle"
+   ],
+   "sources": [
+    {
+     "label": "SerialGossip · 31 May 2026",
+     "url": "https://www.serialgossip.com/mann-sundar-yuvrajs-fate-unknown-ruhinahars-miraculous-reunion-119675-a"
+    },
+    {
+     "label": "TellyBoosters · 26 May 2026",
+     "url": "https://www.tellyboosters.com/mann-sundar-26th-may-2026-written-update-roohi-under-yuvraajs-subjugation/"
+    },
+    {
+     "label": "TellyBoosters · 27 May 2026",
+     "url": "https://www.tellyboosters.com/mann-sundar-27th-may-2026-written-update-roohi-and-yuvraaj-as-nahaar-to-get-married/"
+    },
+    {
+     "label": "Wikipedia · Mann Sundar",
+     "url": "https://en.wikipedia.org/wiki/Mann_Sundar"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (season/episode numbers per the Muse record and its cited sources; main card #1513)",
+   "enrich_card_id": 1513
+  },
+  {
+   "title": "Black Magic",
+   "year": "1949",
+   "match_title": "Black Magic",
+   "match_year": "1949",
+   "format": "movie",
+   "categories": [],
+   "summary": "Cagliostro learns hypnosis from Dr. Mesmer and uses it for wealth and revenge. Lorenza has fallen completely under Cagliostro's power, forgetting her true love Gilbert de Rezel. After Gilbert runs away with her, Cagliostro recaptures her and marries her while she is hypnotised; he “makes Lorenza marry him but can never make her love him.” Later, at trial, Cagliostro hypnotizes her again into testifying she knows nothing; Dr. Mesmer then hypnotizes Cagliostro into confessing. Cagliostro escapes with the still-hypnotized Lorenza before Gilbert kills him in a sword fight. Listed under “Hypnotized to love”, “Hypnotized into crime”, “Forcibly hypnotized to obey” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia · Black Magic (1949 film)",
+     "url": "https://en.wikipedia.org/wiki/Black_Magic_(1949_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0041182"
+    },
+    {
+     "label": "Trailers from Hell",
+     "url": "https://trailersfromhell.com/cinesavant/black-magic/"
+    },
+    {
+     "label": "AFI Catalog",
+     "url": "https://catalog.afi.com/Catalog/moviedetails/27707"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #220 previously had a one-line plot)",
+   "enrich_card_id": 220
+  },
+  {
+   "title": "Lizzie",
+   "year": "1957",
+   "match_title": "Lizzie",
+   "match_year": "1957",
+   "format": "movie",
+   "categories": [],
+   "summary": "Elizabeth Richmond seeks out psychiatrist Dr Neal Wright for headaches and insomnia. He hypnotizes her at her appointment and over four or more weeks of treatment; deep trance reveals the Lizzie and Beth personalities. Listed under “Medical / therapeutic hypnosis” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Lizzie_(1957_film)"
+    },
+    {
+     "label": "AFI Catalog",
+     "url": "https://catalog.afi.com/Film/52265-LIZZIE"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #1476 previously had a one-line plot)",
+   "enrich_card_id": 1476
+  },
+  {
+   "title": "My Patient Is a Mermaid",
+   "year": "2026",
+   "match_title": "My Patient Is a Mermaid",
+   "match_year": "2026",
+   "format": "vertical series",
+   "categories": [],
+   "summary": "Elena Vance collapses at psychotherapist Daniel Sterling's clinic remembering only his name. As her psychiatrist he guides her into hypnosis by touch in episode 2 to recover her identity and discovers she is a siren; in episode 5 she agrees to deep hypnosis despite the pain, and her brother accuses him of abusing the hypnosis. Listed under “Fantasy enchantment”, “Medical / therapeutic hypnosis” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "PlotMoon",
+     "url": "https://plotmoon.com/drama/my-patient-is-a-mermaid-3-9j4149"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #3835 previously had a one-line plot)",
+   "enrich_card_id": 3835
+  },
+  {
+   "title": "O Beijo do Vampiro",
+   "year": "2002–03",
+   "match_title": "O Beijo do Vampiro",
+   "match_year": "2002–03",
+   "format": "tv",
+   "categories": [],
+   "summary": "Victor Victório hypnotizes Lara in a nightclub in Ep 10; they dance sensually and he is about to give her the vampire kiss when Rodrigo appears and knocks him down with a punch, and Lara comes out of the trance. Victor hypnotizes Ciça repeatedly through the run — in Ep 40 (10 Oct 2002) he hypnotizes her and sleeps with her (the conception beat), and in Eps 117 (8 Jan 2003), 130 (23 Jan 2003), 146 (11 Feb 2003) and 152 (18 Feb 2003) he hypnotizes her again, each time about to bite her, each time interrupted (Roger, Lara, and Antunes respectively; in Ep 146 she walks hypnotized to the cemetery to meet him). Ciça's pregnancy is only discovered in Ep 157 (24 Feb 2003), when Victor backs off from biting her because he realises she is pregnant. Listed under “Vampire mesmerism”, “Adult female hypnosis — R-rated-equivalent worldwide”, “Female controlled by husband / boyfriend / ex-partner” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "Amo Novelas · O Beijo do Vampiro resumo",
+     "url": "https://amonovelas.com.br/novelas/o-beijo-do-vampiro-resumo/amp/"
+    },
+    {
+     "label": "Novelas do Brasil · resumo",
+     "url": "https://novelasdobrasil.com/o-beijo-do-vampiro-resumo/"
+    },
+    {
+     "label": "Amo Novelas · caps 157–168",
+     "url": "https://amonovelas.com.br/novelas/o-beijo-do-vampiro-resumo-dos-capitulos-157-a-168-da-novela-da-globo/"
+    },
+    {
+     "label": "Wikipedia PT",
+     "url": "https://pt.wikipedia.org/wiki/O_Beijo_do_Vampiro"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #268 previously had a one-line plot)",
+   "enrich_card_id": 268
+  },
+  {
+   "title": "Shaitani Rasmein",
+   "year": "2024",
+   "match_title": "Shaitani Rasmein",
+   "match_year": "2024",
+   "format": "tv",
+   "categories": [],
+   "summary": "Character: Sumitra and Aarohi (Gehlot women) — both hypnotised; Vikram, Piyush and Pratik (males) also hypnotised in the same episode. Chaya (female dayan/villainess). Supernatural hypnosis — Chaya hypnotises the Gehlot family members one by one and orders them about. Chaya orders hypnotised Vikram to slap himself, orders Piyush to stop Nikki from intervening, sets Pratik and Piyush fighting each other, and declares everyone her slave; Nikki realises only Chaya can release her family. Sumitra and Aarohi are hypnotised as part of the same sequence. Listed under “Demonic / occult control”, “Female hypnosis / mind control — India”, “Fantasy enchantment” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #1751 previously had a one-line plot)",
+   "enrich_card_id": 1751
+  },
+  {
+   "title": "Pyaar Kii Ye Ek Kahaani",
+   "year": "2010–11",
+   "match_title": "Pyaar Kii Ye Ek Kahaani",
+   "match_year": "2010–11",
+   "format": "tv",
+   "categories": [],
+   "summary": "Tanushree — who is Maithili's vessel — hypnotises Dipanita, a friend of Piya (S9E18). Maithili, Abhay's vampiric ex-lover, casts a spell on Piya Jaiswal, the human heroine, rendering her helpless, then assumes Piya's identity (S9E29). Maithili also hypnotises Abhay (male — not counted). Piya is revived by Abhay and Maithili's schemes fail; Abhay is killed by Jeh, under Maithili's spell, and later revived by the vampire clan. Listed under “Vampire mesmerism”, “Female hypnosis / mind control — India”, “Human-villain control” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #1682 previously had a one-line plot)",
+   "enrich_card_id": 1682
+  },
+  {
+   "title": "Aruvi",
+   "year": "2016",
+   "match_title": "Aruvi",
+   "match_year": "2016",
+   "format": "movie",
+   "categories": [],
+   "summary": "Aruvi, a young woman from a middle-class family, later homeless and working as a tailor in an NGO, is hypnotized by an unnamed Swami — a temple / pranic-healing practitioner — under the guise of touch therapy / hypnosis to heal stress; the Swami hypnotizes and rapes her, one of three men who raped her. Her friend Emily takes her story to the confrontational reality show Solvathellam Sathyam, where Aruvi names the three men and reveals she is HIV positive; she holds the studio hostage with her grandfather's gun, forces an apology, then surrenders and is sent to a medical camp. Listed under “Medical / therapeutic hypnosis” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #3446 previously had a one-line plot)",
+   "enrich_card_id": 3446
+  },
+  {
+   "title": "The Mask of Diijon",
+   "year": "1946",
+   "match_title": "The Mask of Diijon",
+   "match_year": "1946",
+   "format": "movie",
+   "categories": [],
+   "summary": "Retired stage magician Diijon (Erich von Stroheim), embittered after his hypnotism nightclub act fails, discovers he can genuinely control minds — he first drives a neighbour, Danton, to suicide by hypnotic command. He then hypnotizes his wife Victoria “Vicky” Diijon (Jeanne Bates) and instructs her to take a loaded gun from Sheffield's magic shop and shoot her ex-lover, musician Tony Holliday, after her first number as a singer in Tony's band. She obeys but accidentally takes the wrong gun, loaded with blanks. Tony realises Diijon is behind it and calls the police, who trap Diijon at Sheffield's; in the shootout Diijon falls against his own trick guillotine and is killed. Listed under “Husband hypnotizes / mind-controls wife”, “Female controlled by husband / boyfriend / ex-partner”, “Hypnotized into crime” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "AFI Catalog",
+     "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/24872"
+    },
+    {
+     "label": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/m/mask_of_diijon"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0038731"
+    },
+    {
+     "label": "The Free Dictionary encyclopedia",
+     "url": "https://encyclopedia.thefreedictionary.com/The+Mask+of+Diijon"
+    },
+    {
+     "label": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Lo_sguardo_che_uccide_(film_1946)"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #58 previously had a one-line plot)",
+   "enrich_card_id": 58
+  },
+  {
+   "title": "Diya Aur Baati Hum",
+   "year": "2011–2016",
+   "match_title": "Diya Aur Baati Hum",
+   "match_year": "2011–2016",
+   "format": "tv",
+   "categories": [],
+   "summary": "Sooraj takes a 7-months-pregnant Sandhya for sonography; he and Bhabho watch the screen together as the doctor shows the twin babies, a warm family beat before the babies' arrival. Listed under “Romantic drama / family drama” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "tellyupdates.com",
+     "url": "https://www.tellyupdates.com/diya-aur-baati-hum-19th-march-2015-written-episode-update/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #3205 previously had a one-line plot)",
+   "enrich_card_id": 3205
+  },
+  {
+   "title": "Salaam Namaste",
+   "year": "2005",
+   "match_title": "Salaam Namaste",
+   "match_year": "2005",
+   "format": "movie",
+   "categories": [],
+   "summary": "Nick goes to the hospital for a blood test and the doctor gives him a sonography; the scan reveals Ambar is carrying twins, and looking at the sonography printout makes him realise he abandoned her through the pregnancy. Listed under “Romantic drama / family drama” because the plot above shows it.",
+   "override_fields": [
+    "summary"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0456166"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 13 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "provenance": "Muse.ai share enrichment, 13 Dec 2026 PT (fuller plot line from the Muse record; main card #3172 previously had a one-line plot)",
+   "enrich_card_id": 3172
+  }
+ ],
+ "dropped": []
+}

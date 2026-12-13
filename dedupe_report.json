@@ -2085,6 +2085,13 @@
      "subtitle": "",
      "year": "1946",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:15",
+     "title": "The Mask of Diijon",
+     "subtitle": "",
+     "year": "1946",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -7933,6 +7940,13 @@
      "subtitle": "",
      "year": "1949",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:8",
+     "title": "Black Magic",
+     "subtitle": "",
+     "year": "1949",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -9624,6 +9638,13 @@
      "subtitle": "",
      "year": "2000",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:1",
+     "title": "Buffy the Vampire Slayer — \"Buffy vs. Dracula\"",
+     "subtitle": "S05E01",
+     "year": "2000",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -9695,6 +9716,13 @@
     },
     {
      "rid": "muse-share-nov30:204",
+     "title": "O Beijo do Vampiro",
+     "subtitle": "",
+     "year": "2002–03",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:11",
      "title": "O Beijo do Vampiro",
      "subtitle": "",
      "year": "2002–03",
@@ -10259,6 +10287,13 @@
      "subtitle": "",
      "year": "2020",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-dec13:54",
+     "title": "Yehh Jadu Hai Jinn Ka! — S1E110 “Kabir Hypnotises Tabeezi”",
+     "subtitle": "",
+     "year": "2020",
+     "matched_by": "alias"
     }
    ]
   },
@@ -10510,6 +10545,13 @@
      "subtitle": "",
      "year": "2011–14",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-dec13:46",
+     "title": "Muhteşem Yüzyıl / Magnificent Century — Hürrem Sultan",
+     "subtitle": "",
+     "year": "2011–14",
+     "matched_by": "alias"
     }
    ]
   },
@@ -27769,6 +27811,13 @@
      "subtitle": "S04E06 · “A Deadly State of Mind”",
      "year": "1975",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:2",
+     "title": "Columbo",
+     "subtitle": "S4E06 “A Deadly State of Mind” · 27 Apr 1975",
+     "year": "1968",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -30971,6 +31020,13 @@
      "subtitle": "Honey & Billy Mitchell",
      "year": "2007",
      "matched_by": "same title+year"
+    },
+    {
+     "rid": "muse-dec13:19",
+     "title": "EastEnders — Tanya Branning pregnant with Oscar",
+     "subtitle": "",
+     "year": "2007",
+     "matched_by": "alias"
     }
    ]
   },
@@ -37913,6 +37969,13 @@
      "subtitle": "",
      "year": "1957",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:9",
+     "title": "Lizzie",
+     "subtitle": "",
+     "year": "1957",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -38675,6 +38738,13 @@
      "subtitle": "ep 2023",
      "year": "2023",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-dec13:50",
+     "title": "Maitree — E194 “The Serpent Hypnotises Maitree’s Family”",
+     "subtitle": "",
+     "year": "2023",
+     "matched_by": "alias"
     }
    ]
   },
@@ -38862,6 +38932,13 @@
      "rid": "wife-hypnosis-oct15:58",
      "title": "Mann Sundar",
      "subtitle": "",
+     "year": "2026",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:7",
+     "title": "Mann Sundar",
+     "subtitle": "Eps 1611–1621 · 21–31 May 2026",
      "year": "2026",
      "matched_by": "match_title"
     }
@@ -42958,6 +43035,13 @@
      "subtitle": "",
      "year": "2010",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "muse-enrich-dec13:13",
+     "title": "Pyaar Kii Ye Ek Kahaani",
+     "subtitle": "",
+     "year": "2010–11",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -44628,6 +44712,13 @@
      "subtitle": "",
      "year": "2024",
      "matched_by": "title+year"
+    },
+    {
+     "rid": "muse-enrich-dec13:12",
+     "title": "Shaitani Rasmein",
+     "subtitle": "",
+     "year": "2024",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -49333,6 +49424,13 @@
      "subtitle": "Forbidden Fruit · Yıldız / Halit arc",
      "year": "2018–2023",
      "matched_by": "same title+year"
+    },
+    {
+     "rid": "muse-dec13:47",
+     "title": "Yasak Elma / Forbidden Fruit — Yıldız Yılmaz",
+     "subtitle": "",
+     "year": "2018–2023",
+     "matched_by": "alias"
     }
    ]
   },
@@ -50012,6 +50110,26 @@
    ]
   },
   {
+   "kept_id": 1988,
+   "kept": "The Scent That Found Me (Unconfirmed)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "xla62ucxbx02u5:2003",
+     "title": "The Scent That Found Me",
+     "subtitle": "",
+     "year": "Unconfirmed"
+    },
+    {
+     "rid": "muse-dec13:48",
+     "title": "The Scent That Found Me — Vera pregnant again",
+     "subtitle": "",
+     "year": "",
+     "matched_by": "alias"
+    }
+   ]
+  },
+  {
    "kept_id": 2012,
    "kept": "Love's Enduring Promise (2004)",
    "scope": "cross-source",
@@ -50304,6 +50422,26 @@
    ]
   },
   {
+   "kept_id": 2156,
+   "kept": "The Young and the Restless (2014)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "xla62ucxbx02u5:2176",
+     "title": "The Young and the Restless",
+     "subtitle": "2014 · Mariah Copeland / Ian Ward arc",
+     "year": "2014"
+    },
+    {
+     "rid": "muse-dec13:41",
+     "title": "The Young and the Restless — Victoria Newman pregnant with Katie",
+     "subtitle": "",
+     "year": "2014",
+     "matched_by": "alias"
+    }
+   ]
+  },
+  {
    "kept_id": 2164,
    "kept": "Creepy (2016)",
    "scope": "cross-source",
@@ -50461,6 +50599,26 @@
      "subtitle": "",
      "year": "2002",
      "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 2195,
+   "kept": "Buffy the Vampire Slayer (1998)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "xla62ucxbx02u5:2215",
+     "title": "Buffy the Vampire Slayer",
+     "subtitle": "'Bewitched, Bothered and Bewildered' (S2E16)",
+     "year": "1998"
+    },
+    {
+     "rid": "muse-dec13:44",
+     "title": "Buffy the Vampire Slayer — “Band Candy” Joyce Summers",
+     "subtitle": "",
+     "year": "1998",
+     "matched_by": "alias"
     }
    ]
   },
@@ -52163,6 +52321,13 @@
      "rid": "muse-share-nov30:279",
      "title": "Cuidado con el Ángel",
      "subtitle": "",
+     "year": "2008",
+     "matched_by": "same title+year"
+    },
+    {
+     "rid": "muse-enrich-dec13:5",
+     "title": "Cuidado con el Ángel",
+     "subtitle": "Eps 57, 59, 63",
      "year": "2008",
      "matched_by": "same title+year"
     }
@@ -55666,6 +55831,13 @@
      "subtitle": "",
      "year": "2024 (YouTube upload; series 2016–17)",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:6",
+     "title": "May I Come In Madam?",
+     "subtitle": "Clip: 'Sanjana hui hypnotize'",
+     "year": "2024 (YouTube upload; series 2016–17)",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -56288,6 +56460,13 @@
      "subtitle": "",
      "year": "2005",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:17",
+     "title": "Salaam Namaste",
+     "subtitle": "",
+     "year": "2005",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -56344,6 +56523,13 @@
     },
     {
      "rid": "muse-share-nov30:715",
+     "title": "Diya Aur Baati Hum",
+     "subtitle": "",
+     "year": "2011–2016",
+     "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:16",
      "title": "Diya Aur Baati Hum",
      "subtitle": "",
      "year": "2011–2016",
@@ -56689,6 +56875,13 @@
      "subtitle": "Ep 1",
      "year": "1996",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:3",
+     "title": "Private Psycho Lesson",
+     "subtitle": "Ep 1 “Yuri” · 27 Sep 1996",
+     "year": "1996",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -56767,6 +56960,26 @@
      "title": "Midunu Vishwaya",
      "subtitle": "",
      "year": "2023",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 3446,
+   "kept": "Aruvi (2016)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "hypnosis-deep-oct25:27",
+     "title": "Aruvi",
+     "subtitle": "",
+     "year": "2016"
+    },
+    {
+     "rid": "muse-enrich-dec13:14",
+     "title": "Aruvi",
+     "subtitle": "",
+     "year": "2016",
      "matched_by": "match_title"
     }
    ]
@@ -57710,6 +57923,13 @@
      "subtitle": "",
      "year": "2026",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "muse-enrich-dec13:10",
+     "title": "My Patient Is a Mermaid",
+     "subtitle": "",
+     "year": "2026",
+     "matched_by": "match_title"
     }
    ]
   },
@@ -58176,6 +58396,26 @@
      "title": "Silsila Badalte Rishton Ka",
      "subtitle": "",
      "year": "2018-2019",
+     "matched_by": "match_title"
+    }
+   ]
+  },
+  {
+   "kept_id": 4409,
+   "kept": "Everybody Loves Raymond (2004)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "muse-import-dec06:83",
+     "title": "Everybody Loves Raymond",
+     "subtitle": "",
+     "year": "2004"
+    },
+    {
+     "rid": "muse-enrich-dec13:4",
+     "title": "Everybody Loves Raymond",
+     "subtitle": "S9E7 “Debra’s Parents” · 22 Nov 2004",
+     "year": "2004",
      "matched_by": "match_title"
     }
    ]
@@ -61799,12 +62039,14 @@
   "husband-hypno-series-dec08": 2,
   "husband-hypno-2000s-dec08": 3,
   "muse-dec11": 126,
-  "mothers-dec11": 17
+  "mothers-dec11": 17,
+  "muse-dec13": 54,
+  "muse-enrich-dec13": 17
  },
- "entry_count_after_dedupe": 4374,
+ "entry_count_after_dedupe": 4420,
  "within_source_groups": 4,
- "cross_source_groups": 2107,
+ "cross_source_groups": 2112,
  "index_only_records": 2,
- "local_only_records": 2257,
+ "local_only_records": 2303,
  "deleted_count": 365
 }
