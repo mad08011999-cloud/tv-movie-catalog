@@ -83,16 +83,50 @@
   //    then partial matches (all but one concept) when the first tiers are small. Dividers show the tiers.
   // Searches with no recognised term behave exactly as before (every word must appear).
   const low = v => String(v ?? '').toLowerCase();
+  // match a typed word at the start of a word ('preg' finds 'pregnant', but 'ant' does not find 'pregnant'); scripts written
+  // without spaces (CJK, Thai, …) fall back to a plain substring match
+  const escRe = v => v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const wordRe = w => /[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(w) ? {test: h => h.includes(w)} : new RegExp('(?:^|[^\\p{L}\\p{N}])' + escRe(w), 'u');
   const isYes = v => v === true || /^yes/.test(low(v));
   const hasCat = (e, keys) => e.categories.some(c => keys.includes(c));
   // plot text without the category labels (labels such as 'Wife hypnotized (by … vampire …)' would
   // otherwise make every wife record 'mention' vampires)
   D.entries.forEach(e => { let t = e._hay; e.categories.forEach(c => { const l = low(catLabel[c]); if (l) t = t.split(l).join(' '); }); e._txt = t; });
+  // plot evidence for concept terms: narrative fields only (no synthesized field labels such as 'pregnant by the end no'
+  // or 'already married when hypnotized', no category labels, no research/provenance notes), with negated mentions removed
+  // ('not pregnant', 'sources do not mention pregnancy', 'a potion instead of hypnosis') so they cannot count as a match
+  const NEGATED = /\b(?:not|no|never|non|nor|neither|without|isn't|isnt|wasn't|wasnt|aren't|doesn't|doesnt|didn't|didnt|unknown|unclear|fake[sd]?|faking|pretend\w*|instead of|rather than)\b[\s\-—–(:]*(?:(?!know|realis|realiz|aware|tell|told)[\p{L}']+[\s\-—–(:]+){0,2}?(?=pregnan|hypno|mesmeri|brainwash|mind[- ]?control|trance|expecting|birth|spell|potion|enchant|magic|vampir|control)[\p{L}-]+/gu;
+  const FIELD_LBL = /\b(?:outcome facts|(?:pregnan|kids?|child|married|hypno)[\p{L}]*(?: [\p{L}]+){0,3})\s*:/gu;   // 'pregnancy outcome:' style labels
+  const plotOf = e => [e.title, e.subtitle, e.summary, e.character, e.mechanism, e.note, e.fit_note, e.pregnancy_outcome, e.pregnancy_note,
+    e.pregnant_end_note, e.kids_note, e.kids_together_note, e.married_note, e.already_married_note, e.pregnancy_again_note, e.hypnotist, e.method,
+    ...[].concat(e.gain_motive || []), ...(e.episodes || []).map(x => x.gist), ...(e.merged_from || []).map(m => [m.label, m.summary, m.character, m.note].join(' '))]
+    .filter(Boolean).map(String).join(' . ').toLowerCase().replace(FIELD_LBL, ' ').replace(NEGATED, ' ');
+  D.entries.forEach(e => { e._plot = plotOf(e); });
+  // haystack for typed words that are not concepts: title, plot (cleaned as above), metadata, tags, category labels, streaming services
+  const plainHay = e => e._plain || (e._plain = [e.title, e.subtitle, e._plot, e.creator, e.year, e.meta, e.rating, ...(e.tags || []), ...e.categories.map(c => catLabel[c] || c),
+    ...(e.watch_links || []).map(l => [l.service, l.channel].join(' ')), ...(e.episodes || []).map(x => [x.episode, x.air_date].join(' '))].filter(Boolean).map(String).join(' \u0001 ').toLowerCase());
+  const sentsOf = e => e._sents || (e._sents = e._plot.split(/[.!?;\u0001]+(?:\s|$)|\n/).filter(x => x.length > 3));
+  // category labels for 'tagged together' evidence: parenthetical lists ('Wife hypnotized (by anyone — husband, …, vampire)') dropped
+  const stripParen = v => String(v ?? '').replace(/\([^)]*\)/g, ' ');
+  const catLab = Object.fromEntries(D.categories.map(c => [c.key, low(stripParen(c.label)) + (c.legend_label && c.legend_label !== c.label ? ' / ' + low(stripParen(c.legend_label)) : '')]));
   const geo = e => e._geo || (e._geo = [e.title, e.subtitle, e.meta, ...(e.merged_from || []).map(m => m.label)].join(' ').toLowerCase());   // provenance is per source batch, so it is not used for country
   const metaL = e => low(e.meta);
   const PREG_POS = ['becomes pregnant by the end', 'still pregnant at the end', 'pregnant', 'gives birth', 'gives birth (twins)', 'pregnant at start', 'pregnant before the hypnosis'];
   const PREG_CATS = D.categories.filter(c => /pregnan/i.test(c.key + ' ' + c.label)).map(c => c.key);
-  const HYP_CATS = D.categories.filter(c => /hypno|mesmer|trance|mind-control|mind control/i.test(c.label)).map(c => c.key);
+  // hypnosis / control categories: hypnosis, mesmerism, trance, mind control, spells, enchantment, brainwashing, potions
+  // (possession-only categories such as 'Spirit / ghost / djinn possession' are not control)
+  const HYP_LAB = /\b(?:hypno|mesmer|trance|mind[- ]?control|controll?(?:ed|s|ing)?\b|spell|enchant|brainwash|potion|black[- ]magic)/;
+  const HYP_CATS = D.categories.filter(c => HYP_LAB.test(low(stripParen(c.label)))).map(c => c.key);
+  const HYP_LIT = /\b(?:hypno|mesmer)/;   // literal hypnosis ranks above spells / potions / other control
+  // real pregnancies only: 'fake pregnancy exposed' and 'reversed roles / past trauma' categories are not
+  const PREG_STRONG = PREG_CATS.filter(k => !/fake pregnancy|reversed roles/i.test(catLabel[k] || ''));
+  const PREG_NOT = /^(?:not\b|no\b|none|unknown|unclear|n\/a|not applicable|fake|various)/;
+  const pregOut = e => { const o = low(e.pregnancy_outcome); return !!o && !PREG_NOT.test(o) && /pregnan|birth|born|expecting|twins|miscarr|baby/.test(o); };
+  // ranking only: pregnancy confirmed by the card's fields (+1) vs a card tagged pregnancy-related whose fields say she is not (-2)
+  const pregAdj = e => (pregOut(e) || isYes(e.pregnant_end) || PREG_DURING.test(e._plot)) ? 1 : (/^not\b|^no\b/.test(low(e.pregnancy_outcome)) || /^no\b/.test(low(e.pregnant_end))) ? -2 : 0;
+  const pregYes = e => pregOut(e) || isYes(e.pregnant_end) || !!e.pregnancy_again || !!e.pregnancy_highlight || hasCat(e, PREG_STRONG);
+  // pregnancy stated as the state she is in while controlled
+  const PREG_DURING = /\bpregnant (?:at (?:the )?start|before (?:the )?(?:hypno|trance|spell|control)|during (?:the )?(?:hypno|trance|spell|control))|\bwhile (?:she (?:is|was) |being |still )?pregnant\b|\b(?:already|heavily) pregnant\b|\b(?:hypno\w*|mesmeri[sz]\w*|controlled|entranced|bewitched) (?:during|throughout) (?:her|the) pregnan/;
   const pregKnown = e => { const o = low(e.pregnancy_outcome), p = low(e.pregnant_end);
     return (o && !/^(unknown|not stated)/.test(o)) || /^(yes|no)/.test(p); };
   const MOM_CATS = ['mother', 'mom-pregnancy', 'mom-partner-control', 'hypnotised-mother-marriage', 'pregnant-walkin', 'family', 'another-man', 'stepfather-control'];
@@ -144,7 +178,10 @@
   const R = (re, mk) => ({re, mk});
   // kind: 'hard' (filter, OR inside a group) | 'not' (exclusion) | 'concept' (strong test + weak text regex) | 'text'
   const C = (id, label, group, kind, test, weak) => ({id, label, group, kind, test, weak: weak || null});
-  const K = (id, label, strong, weak) => C(id, label, id, 'concept', strong, weak);
+  // concept: strong test (categories / structured fields), weak regex (the plot text, matched at word starts so 'trance' does
+  // not hit 'entrance'), optional lab regex (category labels, for 'tagged together' evidence; defaults to the weak regex)
+  const wordStart = re => re && new RegExp('\\b(?:' + re.source + ')', re.flags.replace('g', ''));
+  const K = (id, label, strong, weak, lab) => Object.assign(C(id, label, id, 'concept', strong, wordStart(weak)), {lab: wordStart(lab || weak) || null});
   const RULES = [
     // years (hard)
     R(/\b(?:from |between )?((?:18|19|20)\d\d)\s*(?:-|to|until|through|and|till)\s*((?:18|19|20)\d\d)\b/g, m => ['range', +m[1], +m[2]]),
@@ -161,7 +198,7 @@
     R(/\bmiscarr\w*|\blos(?:es|t|e) (?:the|her) baby\b/g, () => K('misc', 'Pregnancy: miscarriage', e => low(e.pregnancy_outcome) === 'miscarriage' || /miscarr/.test(low(e.pregnant_end) + low(e.pregnancy_note) + low(e.pregnant_end_note)) || e.pregnancy_again === 'miscarriage', /miscarr|lost (the|her) baby/)),
     R(/\bgives? birth\b|\bgave birth\b|\bhas the baby\b|\bbaby is born\b|\bchildbirth\b|\bdelivers? (?:the |a )?baby\b/g, () => K('birth', 'Pregnancy: gives birth', e => /birth/.test(low(e.pregnancy_outcome)) || /born|birth/.test(low(e.pregnant_end)) || e.pregnancy_again === 'birth', /gives birth|gave birth|giving birth|baby is born|childbirth|delivers (a|the|her) baby/)),
     R(/\bpregnan\w* (?:at|in|by) the end\b|\bpregnant at end\b|\bends? (?:up )?pregnant\b|\bbecomes? pregnant\b|\bgets? pregnant\b|\bfalls? pregnant\b/g, () => K('pregend', 'Pregnancy: pregnant at end', e => PREG_POS.slice(0, 5).includes(low(e.pregnancy_outcome)) || isYes(e.pregnant_end), /pregnant (at|by) the end|becomes pregnant|gets pregnant/)),
-    R(/\bpregnan\w*|\bexpecting\b|\bbaby bump\b|\bwith child\b|\bmother-to-be\b/g, () => K('preg', 'Pregnant', e => PREG_POS.includes(low(e.pregnancy_outcome)) || isYes(e.pregnant_end) || !!e.pregnancy_again || hasCat(e, PREG_CATS), /pregnan|expecting a baby|baby bump/)),
+    R(/\bpregnan\w*|\bexpect(?:ing|ant)\b|\bbaby bump\b|\bwith child\b|\bmother-to-be\b|\bconceiv\w*|\bcarrying (?:a |his |her |the )?(?:baby|child)\b|\bmaternity\b/g, () => Object.assign(K('preg', 'Pregnant', pregYes, /pregnan|expecting (?:a |his |her |their |the )?(?:baby|child|twins)|baby bump|with child\b|mother-to-be|expectant mother|conceiv\w*|carrying (?:a |his |her |the )?(?:baby|child)\b/), {cooc: PREG_DURING, adj: pregAdj})),
     R(/\badopt\w*/g, () => K('adopt', 'Adoption', e => hasCat(e, ['adopt-pregnancy']), /adopt/)),
     // who she is
     R(/\b(?:kids?|child(?:ren)?|sons?|daughters?)\s+(?:see|sees|saw|seeing|watch|watches|watching|witness\w*|notice\w*|catch\w*|find\w*)\b|\bchild witness\w*|\bwitness(?:ed)? by (?:her )?(?:kids|children)\b/g, () => K('witness', 'Child witness', e => !!e.child_witness || hasCat(e, ['walkin', 'pregnant-walkin']), /(kids?|child(ren)?|son|daughter)\W+(\w+\W+){0,3}?(see|sees|saw|watch\w*|witness\w*|notice\w*)/)),
@@ -191,19 +228,19 @@
     R(/\b(?:hypno)?therapists?\b|\bpsychiatrists?\b|\bpsychologists?\b|\bshrinks?\b|\bcounsel+ors?\b|\bhypnotherap\w*/g, () => K('therapist', 'Controller: therapist', e => hasCat(e, ['therapist-wife', 'medical']) || hyp(e, /therap|psychiat|psycholog/), /therap|psychiat|psycholog/)),
     R(/\bdoctors?\b|\bdr\b/g, () => K('doctor', 'Controller: doctor', e => hasCat(e, ['doctor-gain', 'medical']) || hyp(e, /doctor|\bdr\b|physician/), /doctor|\bdr\b/)),
     R(/\bvillains?\b|\bbad guy\b/g, () => K('villain', 'Controller: villain', e => hasCat(e, ['human', 'villain']))),
-    R(/\btantri[ck]\w*|\bblack magic\b|\bwitchcraft\b|\bsorcer\w*/g, () => K('magic', 'Tantrik / black magic', e => hasCat(e, ['tantrik', 'villain', 'occult']), /tantri|black magic|witchcraft|sorcer/)),
+    R(/\btantri[ck]\w*|\bblack[- ]magic\b|\bwitchcraft\b|\bsorcer\w*|\bvashikaran\b|\bjadu\b|\bjaadu\b|\bkala jadu\b/g, () => K('magic', 'Tantrik / black magic', e => hasCat(e, ['tantrik', 'villain', 'occult']), /tantri|black[- ]magic|witchcraft|sorcer|vashikaran|jaa?du/)),
     // why
     R(/\binherit\w*|\bestate\b/g, () => K('inherit', 'Motive: inheritance', e => gm(e, /inherit/), /inherit/)),
     R(/\bmoney\b|\bwealth\b|\bfortune\b|\bproperty\b|\binsurance\b|\bgreed\b/g, () => K('money', 'Motive: money', e => gm(e, /money|inherit|fraud/) || hasCat(e, ['index-49']), /\bmoney\b|fortune|property|insurance|inherit/)),
     R(/\bmarr(?:y|iage|ied|ies)\b|\bwedding\b/g, () => K('marriage', 'Marriage', e => gm(e, /marr/) || hasCat(e, ['hypnotized-to-marry', 'hypnotized-marriage', 'index-51', 'hypnotised-mother-marriage']) || isYes(e.married), /marr(y|iage|ies)|wedding/)),
-    R(/\blove potions?\b|\bpotions?\b|\blove spells?\b/g, () => K('potion', 'Love potion', e => hasCat(e, ['index-53']), /potion|love spell/)),
+    R(/\blove potions?\b|\bpotions?\b|\blove spells?\b|\blove charms?\b|\blove magic\b/g, () => K('potion', 'Love potion / spell', e => hasCat(e, ['index-53']) || /\b(?:potion|love spell|love charm|love magic|vashikaran)/.test(e._plot), /potion|love spell|love charm|love magic|vashikaran/)),
     R(/\blove\b|\bromance\b|\bromantic\b/g, () => K('love', 'Love', e => gm(e, /love/) || hasCat(e, ['love', 'index-51', 'index-53']))),
     R(/\bsex\w*|\blust\b|\bintima\w*|\bseduc\w*/g, () => K('sex', 'Sex / intimacy', e => gm(e, /sex/) || hasCat(e, ['hypno-intimacy', 'index-50', 'pregnant-sex', 'pregnant-intimate', 'pregnant-lesbian-intimate']), /\bsex|intima|seduc/)),
     R(/\bcrimes?\b|\bcriminal\b|\bmurder\w*|\bkill\w*|\brobber\w*|\bheist\b|\bfraud\b/g, () => K('crime', 'Crime', e => gm(e, /crime|fraud|murder/) || hasCat(e, ['crime']), /crime|murder|robber|heist|fraud/)),
     R(/\brevenge\b|\bvengeance\b/g, () => K('revenge', 'Revenge', e => gm(e, /revenge/) || hasCat(e, ['index-52']), /revenge|vengeance/)),
     // how
-    R(/\bmind[- ]?control\w*/g, () => K('mind', 'Mind control', e => hasCat(e, HYP_CATS), /mind[- ]?control|brainwash/)),
-    R(/\bhypno\w*|\bmesmeri[sz]\w*|\btrance\w*|\bspell-?bound\b/g, () => K('hypno', 'Hypnotized', e => hasCat(e, HYP_CATS), /hypno|mesmer|trance/)),
+    R(/\bmind[- ]?control\w*/g, () => K('mind', 'Mind control', e => hasCat(e, HYP_CATS), /mind[- ]?control|brainwash|hypno|mesmer|trance/, HYP_LAB)),
+    R(/\bhypno\w*|\bmesmeri[sz]\w*|\btrance\w*|\bentranced\b|\bspell-?bound\b|\bbewitch\w*|\bunder (?:a |his |her |the )?(?:spell|control)\b|\bcontroll?(?:ed|ing|s)?\b/g, () => Object.assign(K('hypno', 'Hypnotized / controlled', e => hasCat(e, HYP_CATS), /hypno|mesmer|trance|entranced|spell-?bound|mind[- ]?control|brainwash|bewitch|vashikaran|love spell|love potion|black magic|under (?:his|her|their|its|the|a) (?:control|spell|power|thrall)/, HYP_LAB), {lit: HYP_LIT})),
     R(/\bdevices?\b|\bgadgets?\b|\bmicrochip\w*|\bmachines?\b/g, () => K('device', 'Device / tech', e => hasCat(e, ['tech', 'scifi']), /device|chip|machine/)),
     R(/\bvampir\w*/g, () => K('vampire', 'Vampire', e => hasCat(e, ['vampire']), /vampir|dracula/)),
     R(/\bmagic\w*|\bspells?\b|\benchant\w*/g, () => K('spell', 'Magic / spell', e => hasCat(e, ['tantrik', 'fantasy', 'occult']), /magic|spell|enchant/)),
@@ -239,20 +276,46 @@
     for (const [label, qre, test] of COUNTRIES) s = s.replace(new RegExp(qre.source, 'g'), () => { push(C('geo:' + label, 'Country: ' + label, 'geo', 'hard', test)); return ' | '; });
     for (const {re, mk} of RULES) s = s.replace(re, (...a) => { const r = mk(a); if (Array.isArray(r)) { yearHit = true; if (r[1] !== null) lo = lo === null ? r[1] : Math.min(lo, r[1]); if (r[2] !== null) hi = hi === null ? r[2] : Math.max(hi, r[2]); } else push(r); return ' | '; });
     // category phrases taken from the site's own labels (whatever the concept rules did not already cover)
-    for (const [ph, key] of catPhrases) if (s.includes(' ' + ph + ' ')) { s = s.split(' ' + ph + ' ').join(' | '); push(K('cat:' + key, 'Category: ' + (legendLabel[key] || key), e => e.categories.includes(key))); }
+    for (const [ph, key] of catPhrases) if (s.includes(' ' + ph + ' ')) { s = s.split(' ' + ph + ' ').join(' | '); push(Object.assign(K('cat:' + key, 'Category: ' + (legendLabel[key] || key), e => e.categories.includes(key)), {lab: {test: l => l === catLab[key]}})); }
     if (yearHit) { const L = lo, H = hi; push(C('year', 'Years: ' + (L !== null && H !== null ? (L === H ? L : L + '–' + H) : L !== null ? L + ' or later' : 'up to ' + H), 'year', 'hard', e => e._year !== null && (L === null || e._year >= L) && (H === null || e._year <= H))); }
     const text = [...new Set(s.split(/[\s|]+/).map(w => w.replace(/^[-']+|[-']+$/g, '')).filter(w => w.length >= 3 && !STOP.has(w) && !/^\d+$/.test(w)))];
     text.forEach(w => { const stem = w.length > 4 ? w.replace(/(ies|es|s)$/, '') : w;
-      crit.push(C('text:' + w, '“' + w + '”', 'text:' + w, 'text', e => e._hay.includes(stem))); });
+      const re = wordRe(stem); crit.push(C('text:' + w, '“' + w + '”', 'text:' + w, 'text', e => re.test(plainHay(e)))); });
     parsedFor = q; parsed = crit; return crit;
   }
   // context mode whenever any recognised (non-text) term is present
   const smartOn = () => !!state.q && parseQuery(state.q).some(c => c.kind !== 'text');
-  const activeCrit = () => parseQuery(state.q).filter(c => !state.drop.has(c.id));
+  let critCache = {key: null, cs: null};
+  function activeCrit(){   // computed once per query (not once per card)
+    const key = state.q + '|' + [...state.drop].join(',');
+    if (critCache.key === key) return critCache.cs;
+    const cs = parseQuery(state.q).filter(c => !state.drop.has(c.id));
+    cs._titleWords = state.q.split(/[^\p{L}\p{N}']+/u).filter(x => x.length >= 3 && !STOP.has(x));
+    // categories whose own label covers every labelled concept at once (e.g. 'Pregnant woman hypnotized / mind-controlled'
+    // for 'hypnotized while pregnant', 'Husband hypnotizes / mind-controls wife' for 'wife hypnotized by husband')
+    const lab = cs.filter(c => c.kind === 'concept' && c.lab);
+    cs._labelled = lab.length;
+    cs._jointCats = lab.length >= 2 ? new Set(D.categories.map(c => c.key).filter(k => catLab[k] && lab.every(c => c.lab.test(catLab[k])))) : null;
+    // categories whose label contains every typed word (e.g. 'Pregnant woman hypnotized while pregnant — strict core')
+    const nz = v => v.replace(/([a-z]{3,}[tr])is(?=e|ed|es|ing|ation|\b)/g, '$1iz').replace(/hypno(?:sis|tiz\w*|tic\w*|tist\w*)/g, 'hypno');
+    const stems = cs._titleWords.map(x => nz(x.length > 5 && !/^hypno/.test(x) ? x.replace(/(?:ies|es|s|ed|ing)$/, '') : x));
+    cs._litCats = new Set(stems.length >= 2 ? D.categories.map(c => c.key).filter(k => stems.every(x => nz(catLab[k] || '').includes(x))) : []);
+    // categories whose label contains the whole typed phrase (e.g. 'hypnotized while pregnant')
+    const phrase = nz(state.q.replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ').trim());
+    cs._phraseCats = new Set(phrase.split(' ').length >= 2 ? D.categories.map(c => c.key).filter(k => nz(catLab[k] || '').includes(phrase)) : []);
+    critCache = {key, cs}; return cs;
+  }
   const idxs = (h, re) => { const g = new RegExp(re.source, 'g'), r = []; let m; while ((m = g.exec(h)) && r.length < 60) { r.push(m.index); if (!m[0]) g.lastIndex++; } return r; };
   const near = (h, a, b, d) => { const A = idxs(h, a), B = idxs(h, b); return A.some(i => B.some(j => Math.abs(i - j) <= d)); };
-  // tier 0 = title match, 1 = every concept strong, 2 = every concept matched (some only in the text),
-  // 3 = all but one concept matched (only shown when tiers 1+2 are small); -1 = excluded
+  // tier 0 = title match; 1 = every concept matched by the card's categories / fields AND tagged together (one category label
+  // covers them all, or one plot sentence / field states them together); 2 = every concept matched by categories / fields but
+  // separately; 3 = every concept matched, some only in the plot text (close together); 4 = all but one concept matched (only
+  // shown when tiers 0-3 are small); -1 = excluded. Cards missing a concept never reach tiers 0-3.
+  const together = (e, ks) => {   // one plot sentence (or field) mentions every concept, or the pregnancy is stated as 'during'
+    const ws = ks.filter(c => c.weak);
+    if (ws.length === ks.length && sentsOf(e).some(x => ws.every(c => c.weak.test(x)))) return true;
+    return ks.length === 2 && ks.some(c => c.cooc && c.cooc.test(e._plot));
+  };
   function tierOf(e, cs){
     const groups = {};
     for (const c of cs) if (c.kind === 'hard') (groups[c.group] = groups[c.group] || []).push(c);
@@ -265,32 +328,36 @@
     const titleHit = words.length && words.every(w => tl.includes(w));
     if (!ks.length) return titleHit ? [0, 9] : (text.length && !tHit ? [-1, 0] : [1, tHit]);
     const strong = [], weak = [], miss = [];
-    for (const c of ks) { if (c.test(e)) strong.push(c); else if (c.weak && c.weak.test(e._txt)) weak.push(c); else miss.push(c); }
+    for (const c of ks) { if (c.test(e)) strong.push(c); else if (c.weak && c.weak.test(e._plot)) weak.push(c); else miss.push(c); }
     // two or more concepts found only in the text must be mentioned close together
-    if (weak.length >= 2) for (const c of [...weak]) if (!weak.some(o => o !== c && near(e._txt, c.weak, o.weak, 160))) { weak.splice(weak.indexOf(c), 1); miss.push(c); }
-    const score = strong.length * 3 + weak.length + tHit * 0.5;
+    if (weak.length >= 2) for (const c of [...weak]) if (!weak.some(o => o !== c && near(e._plot, c.weak, o.weak, 160))) { weak.splice(weak.indexOf(c), 1); miss.push(c); }
+    let score = strong.length * 3 + weak.length + tHit * 0.5;
+    if (ks.some(c => c.lit && c.lit.test(e._plot))) score += 1;
+    for (const c of ks) if (c.adj) score += c.adj(e);   // the plot itself says hypnosis (not only a spell / possession)
+    if (cs._phraseCats && cs._phraseCats.size && e.categories.some(k => cs._phraseCats.has(k))) score += 2;
+    if (cs._litCats && cs._litCats.size && e.categories.some(k => cs._litCats.has(k))) score += 2;
+    if (miss.length) return (ks.length >= 3 && miss.length === 1 && strong.length >= 2) ? [4, score] : [-1, 0];
     if (titleHit) return [0, score];
-    if (!miss.length) return [weak.length ? 2 : 1, score];
-    if (ks.length >= 3 && miss.length === 1 && strong.length >= 2) return [3, score];
-    return [-1, 0];
+    if (weak.length) return [3, score];
+    if (ks.length === 1 || (cs._labelled || 0) < 2) return [1, score];
+    const jn = cs._jointCats ? e.categories.filter(k => cs._jointCats.has(k)).length : 0;
+    if (jn) return [1, score + 4];
+    if (together(e, ks)) return [1, score + 2];
+    return [2, score];
   }
   let tierCache = {key: null};
   function tierStats(cs){   // how many records reach tiers 1-2 for this query (ignoring the other UI filters)
     const key = state.q + '|' + [...state.drop].join(',');
-    if (tierCache.key !== key) { let n = 0; for (const e of D.entries) { const t = tierOf(e, cs)[0]; if (t === 0 || t === 1 || t === 2) n++; } tierCache = {key, n}; }
+    if (tierCache.key !== key) { let n = 0; for (const e of D.entries) { const t = tierOf(e, cs)[0]; if (t >= 0 && t <= 3) n++; } tierCache = {key, n}; }
     return tierCache.n;
   }
   function smartScore(e){
     const cs = activeCrit();
-    if (!cs._titleWords) {   // words a title would need to contain to count as a title match
-      const w = state.q.split(/[^\p{L}\p{N}']+/u).filter(x => x.length >= 3 && !STOP.has(x));
-      cs._titleWords = w.length ? w : [];
-    }
     const [t, s] = tierOf(e, cs);
-    if (t === 3 && tierStats(cs) >= 15) { e._tier = -1; return -1; }
+    if (t === 4 && tierStats(cs) >= 15) { e._tier = -1; return -1; }
     e._tier = t; return t < 0 ? -1 : s;
   }
-  const TIER_LABEL = ['Title matches', 'Best matches: every term matched by the catalog’s own categories / fields', 'Near matches: some terms found only in the plot text', 'Partial matches: all but one term'];
+  const TIER_LABEL = ['Title matches', 'Best matches: every term matched together by the card’s categories / plot', 'Good matches: every term matched by the card’s categories / fields, but separately', 'Near matches: some terms found only in the plot text', 'Partial matches: all but one term'];
   function renderChips(){
     const box = $('#chips');
     if (!smartOn()) { box.hidden = true; box.innerHTML = ''; return; }
@@ -325,7 +392,16 @@
     (state.src === 'all' || e.from_sources.includes(state.src)) &&
     (state.tag === 'all' || (e.tags || []).includes(state.tag)) &&
     (state.again === 'all' || (state.again === 'any' ? !!e.pregnancy_again : e.pregnancy_again === state.again)) &&
-    (!state.q || (smartOn() ? (e._score = smartScore(e)) >= 0 : state.q.split(/\s+/).every(t => e._hay.includes(t))));
+    (!state.q || (smartOn() ? (e._score = smartScore(e)) >= 0 : plainRes().every(r => r.test(plainHay(e)))));
+  let plainCache = {q: null, res: []};
+  function plainRes(){   // every typed word must start a word in the card text; filler words ('while', 'the', 'of') are ignored
+    if (plainCache.q !== state.q) {
+      const all = state.q.split(/\s+/).map(w => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')).filter(Boolean);
+      const kept = all.filter(w => !STOP.has(w));
+      plainCache = {q: state.q, res: (kept.length ? kept : all).map(wordRe)};
+    }
+    return plainCache.res;
+  }
   const LABEL_CATS = ['hardcore-adult', 'fan-made-roleplay'];
   const labelOk = e => !e.content_label || state.labelled || LABEL_CATS.includes(state.cat);
   const freeOk = e => labelOk(e) && (!state.free || (e.watch_links || []).length > 0);
@@ -407,7 +483,7 @@
   function render(){
     const grid = $('#grid');
     const smart = smartOn();
-    const hits = D.entries.filter(matches).sort(smart && state.view === 'grid' ? (x, y) => (x._tier - y._tier) || (y._score - x._score) || byEntry(x, y) : (state.cat !== 'all' ? byNewest : byEntry));
+    const hits = D.entries.filter(matches).sort(smart && state.view === 'grid' ? (x, y) => (x._tier - y._tier) || (y._score - x._score) || (state.cat !== 'all' ? byNewest(x, y) : byEntry(x, y)) : (state.cat !== 'all' ? byNewest : byEntry));
     periodCounts(); renderChips();
     $('#count').textContent = `${hits.length} record${hits.length === 1 ? '' : 's'}` + (hits.length !== D.entries.length ? ` of ${D.entries.length}` : '');
     if (!hits.length){ grid.innerHTML = '<div class="empty">No records match these filters.</div>'; return; }
