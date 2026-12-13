@@ -1,0 +1,560 @@
+{
+ "id": "imdb-ls099930129-dec13",
+ "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” re-check (13 Dec 2026): titles on the list not yet in the catalog",
+ "group_title": "IMDb list re-check 13 Dec 2026",
+ "description": "Re-check of IMDb list ls099930129 (Hypnotized Women in TV and Film, by sleep-71052) against data.json, adult/entries.json and deleted/data.json. IMDb’s AWS WAF challenge blocked every fetch of the live list on 13 Dec 2026, so the title set is the owner’s CSV export of 23 Oct 2026 (1,474 rows) and entries added to the list since are not covered. Candidates were checked with web-search plot excerpts and fetched plot pages. Existing categories only; adults only (not the controlled person); no games, Nigerian titles, live shows, tech-only control, possession-only or Deleted titles. Update 13 Dec 2026: 14 items from the live list added after the 23 Oct CSV were checked; one new card (Days of Our Lives — Allie Horton hypnosis) staged; outcomes listed in dropped.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "Run to Me (aka Running for Her Life)",
+   "year": "2016",
+   "format": "movie",
+   "meta": "TV movie · Canada/United States · English · Incendo · 100 min",
+   "categories": [
+    "therapist-wife",
+    "mother",
+    "doctor-gain"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Wife controlled by a therapist”, “Mother with child hypnotized / mind-controlled”, “Doctor hypnotizes female characters for personal gain” because a married mother is put under a trainer’s experimental hypnotherapy, which turns into possessive control of her.",
+   "character": "Alison Wynn (Claire Forlani), amateur triathlete, wife and mother of a daughter",
+   "summary": "Alison Wynn, an amateur triathlete with a husband and daughter, persuades controversial peak-performance trainer Dr. Laura Stevens (Michelle Nolden) to coach her. The programme pairs cutting-edge physical training with experimental hypnotherapy that forces Alison to dredge up the painful repressed memories of her mother’s suicide; her results soar, but her work, husband and daughter suffer, and Laura’s demands escalate until Laura will do whatever it takes to have Alison all to herself. Rotten Tomatoes puts it as Alison falling “under the spell” of the trainer; her daughter must help her see through the deception before they lose her for good. Added because a married mother is placed under a therapist’s hypnotherapy and then controlled by her; it fits the category tags “Wife controlled by a therapist”, “Mother with child hypnotized / mind-controlled”, “Doctor hypnotizes female characters for personal gain”.",
+   "mechanism": "Experimental hypnotherapy used by a performance trainer to dominate a client",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown (not mentioned in the plot synopses). Pregnant at the end: Unknown. Children before: a daughter (credited Kayla Wynn).",
+   "kids_status": "Has kids from before: Yes — a daughter (credited Kayla Wynn)",
+   "kids_together": "Yes — a daughter in the home with her husband (synopsis: “her husband and daughter”); not stated whether the child is the husband’s",
+   "sources": [
+    {
+     "label": "Incendo — Run to Me",
+     "url": "https://incendo.ca/title/run-to-me/"
+    },
+    {
+     "label": "TMDB — Run to Me (2016)",
+     "url": "https://www.themoviedb.org/movie/400525-run-to-me"
+    },
+    {
+     "label": "Rotten Tomatoes — Run to Me",
+     "url": "https://www.rottentomatoes.com/m/running_for_her_life"
+    },
+    {
+     "label": "IMDb — Running for Her Life (TV Movie 2016)",
+     "url": "https://www.imdb.com/title/tt5292240/"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; actress entry in owner's CSV export)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "3 outside plot sources read in full (Incendo, TMDB, Rotten Tomatoes) + IMDb title page + the IMDb list entry (“Running for Her Life”, Claire Forlani). Pregnancy fields are Unknown because no synopsis mentions it.",
+   "confidence_flag": "Medium · 3 outside sources; synopsis-level (film not viewed)",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list blocked by AWS WAF; worked from owner's CSV export of 23 Oct 2026 + web search)"
+  },
+  {
+   "title": "Love Me as I Am",
+   "year": "2013",
+   "format": "short",
+   "meta": "Short film · United States · English · 27 min · comedy-romance · dir. Kade Wise",
+   "categories": [
+    "partner-control",
+    "love"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Female controlled by husband / boyfriend / ex-partner”, “Hypnotized to love” because a boyfriend hypnotizes his workaholic girlfriend to change how she feels about him. Loose fit: played as a comedy and the hypnosis rests on a “sacred potion and mantra” from an infomercial; the sources describe only the premise, not how it ends.",
+   "character": "Cara Venito (Carly Brooke), workaholic girlfriend of Tommy Palarra (Ratnesh Dubey)",
+   "summary": "Unemployed writer Tommy, a “spiritual”, insecure man whose long-term relationship with workaholic girlfriend Cara Venito has gone cold, falls for an Indian infomercial and uses a sacred potion and mantra to hypnotize her, hoping to make her a better, more loving girlfriend (“Sometimes you get what you wish for… with hilarious results!”). Added because a boyfriend hypnotizes his girlfriend to remake her feelings; it fits the category tags “Female controlled by husband / boyfriend / ex-partner”, “Hypnotized to love”.",
+   "mechanism": "Hypnosis with a ‘sacred potion’ and mantra from an infomercial",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown (not mentioned). Pregnant at the end: Unknown. Children: none mentioned.",
+   "kids_status": "Has kids from before: Unknown (none mentioned)",
+   "kids_together": "Unknown (none mentioned)",
+   "sources": [
+    {
+     "label": "TMDB — Love Me as I Am (2013)",
+     "url": "https://www.themoviedb.org/movie/859338-love-me-as-i-am"
+    },
+    {
+     "label": "Kickstarter — Love Me as I Am",
+     "url": "https://www.kickstarter.com/projects/lovemeasiam/love-me-as-i-am-a-romantic-comedy-about-acceptance"
+    },
+    {
+     "label": "StarMovies — Love Me as I Am",
+     "url": "https://www.starmovies.org/Movies/Details/tt3157556"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; actress entry in owner's CSV export)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "3 outside synopsis sources (TMDB, Kickstarter, StarMovies) + the IMDb list entry (Carly Brooke). Synopsis-only; short not viewed.",
+   "confidence_flag": "Medium-low · loose fit (comedy; potion + mantra)",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list blocked by AWS WAF; worked from owner's CSV export of 23 Oct 2026 + web search)"
+  },
+  {
+   "title": "Evil Deeds: Full Circle",
+   "year": "2016",
+   "format": "movie",
+   "meta": "Anthology horror film · United States · English · Dark Night Films · 146 min · segment “Hello?”",
+   "categories": [
+    "crime",
+    "forced-obedience"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Hypnotized into crime”, “Forcibly hypnotized to obey” because one segment has women put in a hypnotic trance by a phone signal and ordered to kill their partners. Loose fit: the controlled women are unnamed victims in one segment of a four-tale anthology.",
+   "character": "Unnamed women entranced by a phone signal (segment “Hello?”); Jennifer Day is the listed actress on the IMDb list",
+   "summary": "Frame story: the Hermit is arrested and tells Detective Simms and his partner “tales of Evil Deeds”. In the segment “Hello?” two detectives hunting a serial killer find that a mysterious signal over the phone puts women into a hypnotic trance, after which a voice commands them to kill their significant others. The same tale is retold as S1E16 “Hello?” (23 Dec 2021) of the Evil Deeds series. Added because women are hypnotized by a phone signal into killing their partners; it fits the category tags “Hypnotized into crime”, “Forcibly hypnotized to obey”. (The catalog already has the Evil Deeds series as card #1210, which carries S1E4 “The Spiral”; this film and its “Hello?” segment are separate.)",
+   "mechanism": "Hypnotic trance triggered by a signal over the phone, then verbal commands",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown (not mentioned). Pregnant at the end: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "TheTVDB — Evil Deeds: Full Circle",
+     "url": "https://thetvdb.com/movies/evil-deeds-full-circle"
+    },
+    {
+     "label": "Kinorium — Evil Deeds: Full Circle (2016)",
+     "url": "https://en.kinorium.com/572958/"
+    },
+    {
+     "label": "Postcredit — Evil Deeds S1E16 “Hello?”",
+     "url": "https://postcredit.tv/tv/315930/season/1/episode/16"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; actress entry in owner's CSV export)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "TheTVDB page read in full; Kinorium and Postcredit synopses from search excerpts; the IMDb list entry (Jennifer Day). Women are unnamed in the sources.",
+   "confidence_flag": "Medium-low · loose fit (anthology segment, unnamed victims)",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list blocked by AWS WAF; worked from owner's CSV export of 23 Oct 2026 + web search)"
+  },
+  {
+   "title": "Heroines",
+   "year": "2012",
+   "format": "short",
+   "meta": "Short film · United States · English · 4 min · dir. Travis Geiger",
+   "categories": [
+    "other-control",
+    "forced-obedience"
+   ],
+   "tags": [
+    "loose fit"
+   ],
+   "fit_note": "Placed in “Other female hypnosis / mind control”, “Forcibly hypnotized to obey” because girls are lured into the trance of a rogue hypnotist. Loose fit: a 4-minute short with one synopsis repeated across aggregators; the characters’ ages and the outcome are not stated.",
+   "character": "Charlotte (Veeka Burns), Alice (Carly-Ann Giene), Aurore (Marine Lanctuit), Anna (Nicole Alexandra Shipley) and others, under a hypnotist (Michael Simpson)",
+   "summary": "“Unknowing girls are lured into the trance of a rogue hypnotist with sinister plans.” The film is a visual exploration of what it means to be under the total control of external forces and the horrors that can result. Added because women are hypnotized and controlled by a hypnotist; it fits the category tags “Other female hypnosis / mind control”, “Forcibly hypnotized to obey”. No sexual content is described.",
+   "mechanism": "Hypnotic trance induced by a rogue hypnotist",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown. Pregnant at the end: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "StarMovies — Heroines (2012)",
+     "url": "https://www.starmovies.org/Movies/Details/tt2293136"
+    },
+    {
+     "label": "Kinorium — Heroines (2012)",
+     "url": "https://en.kinorium.com/645856/"
+    },
+    {
+     "label": "Charmy Movies — Heroines (2012)",
+     "url": "https://movies.charmy.global/film/1588869"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; actress entry in owner's CSV export)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "Three aggregator pages carrying the same one-line synopsis + the IMDb list entry (Nicole Alexandra Shipley). Not viewed.",
+   "confidence_flag": "Low · loose fit (one synopsis, ages unstated)",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list blocked by AWS WAF; worked from owner's CSV export of 23 Oct 2026 + web search)"
+  },
+  {
+   "title": "The Willow Bend Mystery (The Mesmerist)",
+   "year": "1983",
+   "format": "tv",
+   "meta": "Australian children’s TV serial · ABC · English · Season 1, 5 episodes × 25 min (12–16 Sep 1983); made 1981 and also released as the 90-min film The Mesmerist",
+   "categories": [
+    "mom-partner-control",
+    "mother"
+   ],
+   "tags": [],
+   "fit_note": "Placed in “Mother controlled by current husband / boyfriend”, “Mother with child hypnotized / mind-controlled” because a mother’s new boyfriend is suspected of using hypnotic powers to control her.",
+   "character": "Linda (Rowena Wallace), mother of Kay; her new boyfriend is Adrian (Robin Ramsay)",
+   "summary": "Kay (Michelle Jarman) arrives at the old house Willow Bend and suspects her mother Linda’s new boyfriend Adrian has hypnotic powers; she tries to stop his supernatural control over her mother. Guide listings give episode 1 as “The House of Terror”; the five parts were later combined into the 90-minute film The Mesmerist. Added because a mother is controlled by her new boyfriend through hypnotic power; it fits the category tags “Mother controlled by current husband / boyfriend”, “Mother with child hypnotized / mind-controlled”. Season/episode: Season 1, Episodes 1–5 (the whole serial; only Episode 1 “The House of Terror” is titled in the sources). Kay is a young teenager but she is not the person controlled, and no sexual content is involved.",
+   "mechanism": "Hypnotic / mesmeric power used by the mother’s boyfriend",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown (not mentioned). Pregnant at the end: Unknown. Children before: daughter Kay.",
+   "kids_status": "Has kids from before: Yes — daughter Kay",
+   "kids_together": "No — Adrian is her new boyfriend; the child is from before",
+   "sources": [
+    {
+     "label": "Wikipedia — The Willow Bend Mystery",
+     "url": "https://en.wikipedia.org/wiki/The_Willow_Bend_Mystery"
+    },
+    {
+     "label": "BONZA — The Willow Bend Mystery",
+     "url": "https://www.bonzadb.com.au/production/view/1924"
+    },
+    {
+     "label": "Kinorium — The Mesmerist (1981)",
+     "url": "https://en.kinorium.com/656862/"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; actress entry in owner's CSV export)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "Wikipedia page read in full; BONZA and Kinorium from search excerpts; the IMDb list entry (Rowena Wallace). Ending (whether Linda is freed) not stated in the sources.",
+   "confidence_flag": "Medium · 3 outside sources; premise only, ending not stated",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list blocked by AWS WAF; worked from owner's CSV export of 23 Oct 2026 + web search)"
+  },
+  {
+   "title": "Chucky — “Dressed to Kill” S3E4",
+   "year": "2023",
+   "format": "tv",
+   "meta": "TV series · United States · English · USA Network / Syfy · Season 3, Episode 4",
+   "categories": [
+    "tantrik",
+    "forced-obedience"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Tantrik / black-magic control”, “Forcibly hypnotized to obey” because a woman is brainwashed into serving another through a voodoo-doll spell. Loose fit: the control is a voodoo spell cast with a doll, not literal hypnosis.",
+   "character": "Erica Dorsett (Rachael Ancheril), corrections officer at the Cutler Unit prison",
+   "summary": "At the Cutler Unit, Erica Dorsett (Rachael Ancheril) spits her gum into the dinner of new inmate Tiffany; Tiffany uses the gum to make a voodoo doll of Erica, and once the doll is enchanted the spell takes effect at once, brainwashing Erica into Tiffany’s slave. She fetches designer clothes, jewellery, makeup and bedding, takes Tiffany’s calls, and must collect personal items from the six guards between Tiffany and the front gate within three weeks. Erica is later killed in the episode “There Will Be Blood”. Added because a woman is brainwashed by a voodoo-doll spell and forced into obedience; it fits the category tags “Tantrik / black-magic control”, “Forcibly hypnotized to obey”. Season/episode: Season 3, Episode 4 “Dressed to Kill” (Erica’s first appearance).",
+   "mechanism": "Voodoo-doll spell (black magic)",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the control: Unknown (not mentioned). Pregnant at the end: Unknown (she is killed later in the season).",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Child’s Play Wiki — Erica Dorsett",
+     "url": "https://chucky.fandom.com/wiki/Erica_Dorsett"
+    },
+    {
+     "label": "Syfy Wire — Chucky S3E4 recap",
+     "url": "https://www.syfy.com/syfy-wire/recap-chucky-season-3-episode-4-halloween-party-prison-voodoo"
+    },
+    {
+     "label": "TV Tropes — Chucky S3E4 “Dressed to Kill” recap",
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/ChuckyS3E4DressedToKill"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; actress entry in owner's CSV export)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "Child’s Play Wiki page read in full; Syfy Wire and TV Tropes from search excerpts; the IMDb list entry (Rachael Ancheril, Chucky).",
+   "confidence_flag": "Medium · loose fit (voodoo spell); 3 outside sources",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list blocked by AWS WAF; worked from owner's CSV export of 23 Oct 2026 + web search)"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Dracula A.D. 1972",
+   "year": "1972",
+   "reason": "Already in the catalog (#264)."
+  },
+  {
+   "title": "The Adventure of Superseven",
+   "year": "2011",
+   "reason": "Already in the catalog (#876, The Adventures of Superseven)."
+  },
+  {
+   "title": "Love Potion #9",
+   "year": "1992",
+   "reason": "Already in the catalog (#2704 and adult entry, Love Potion No. 9)."
+  },
+  {
+   "title": "Captain Kronos – Vampire Hunter",
+   "year": "1974",
+   "reason": "Already in the catalog (#3668 / #2794)."
+  },
+  {
+   "title": "Icchapyaari Naagin",
+   "year": "2016",
+   "reason": "Already in the catalog (#1353 / #2849)."
+  },
+  {
+   "title": "The Mask of Dijon",
+   "year": "1946",
+   "reason": "Already in the catalog (#58, spelled Diijon)."
+  },
+  {
+   "title": "Witchcraft V: Dance with the Devil",
+   "year": "1993",
+   "reason": "Already in the catalog (#3494)."
+  },
+  {
+   "title": "Zorro: La espada y la rosa",
+   "year": "2007",
+   "reason": "Already in the catalog (#713)."
+  },
+  {
+   "title": "G.I. Joe: The Rise of Cobra",
+   "year": "2009",
+   "reason": "Already in the catalog (#3697)."
+  },
+  {
+   "title": "Deep in the Woods (Au fond des bois)",
+   "year": "2010",
+   "reason": "Already in the catalog (#930)."
+  },
+  {
+   "title": "Bigbug",
+   "year": "2022",
+   "reason": "Already in the catalog (#975)."
+  },
+  {
+   "title": "Joy à Moscou",
+   "year": "1992",
+   "reason": "Already in the catalog (#609)."
+  },
+  {
+   "title": "The Man in the Shadows (The Shadow Man)",
+   "year": "2015",
+   "reason": "Verified fit (pregnant Rachel hypnotized by William and left in a hypnotised state) but already in the catalog as #3448. Not re-added."
+  },
+  {
+   "title": "CSI — The Happy Place S9E2",
+   "year": "2008",
+   "reason": "Already in the catalog (#4797)."
+  },
+  {
+   "title": "Never Gonna Snow Again",
+   "year": "2020",
+   "reason": "Already in the catalog (#4643)."
+  },
+  {
+   "title": "Massacre Mania (Hipnos follia di massacro)",
+   "year": "1967",
+   "reason": "Already in the catalog (#3744)."
+  },
+  {
+   "title": "Haiwaan — E38 “Disha hypnotises Amrita”",
+   "year": "2019",
+   "reason": "Already in the catalog (#4924)."
+  },
+  {
+   "title": "The Dukes of Hazzard — Heiress Daisy Duke S6E13",
+   "year": "1984",
+   "reason": "Already in the catalog (#4836)."
+  },
+  {
+   "title": "Guardians of the Fatherland (Стражи Отчизны)",
+   "year": "2019",
+   "reason": "Already in the catalog (#1299)."
+  },
+  {
+   "title": "Carmilla Hyde",
+   "year": "2010",
+   "reason": "Millie is a university student, and the plot centres on her being drugged and date-raped; student-victim and sexual-assault context. Excluded."
+  },
+  {
+   "title": "The Magnetist’s Fifth Winter",
+   "year": "1999",
+   "reason": "Verified mesmerism-healing plot (Maria, blind daughter of Dr. Selander, treated by the “hypnotist and healer” Meisner), but Maria’s age is not stated and the plot includes rumours of rape. Held for the user’s decision."
+  },
+  {
+   "title": "Hercules and the Amazon Women",
+   "year": "1994",
+   "reason": "Wikipedia says the Amazons chose to side with Hera; only IMDb/a fan review say Hera controls or possesses Hippolyta. Not confirmed as control; held."
+  },
+  {
+   "title": "Forgotten Evil",
+   "year": "2017",
+   "reason": "Amnesia thriller; no source describes hypnosis of Renée. Not added."
+  },
+  {
+   "title": "Stargirl S1E12–13 “Stars and S.T.R.I.P.E.”",
+   "year": "2020",
+   "reason": "Barbara Whitmore and other Blue Valley adults are mind-controlled by Brainwave’s satellite dish: tech mind control. Excluded."
+  },
+  {
+   "title": "Muppets Tonight S2E3 (Heather Locklear)",
+   "year": "1997",
+   "reason": "Her good/evil swing is caused by Bunsen’s mood-altering food, not hypnosis. Excluded."
+  },
+  {
+   "title": "Up, Up and Away!",
+   "year": "2000",
+   "reason": "Disney teen film; hypnotic CD-ROM program (tech control). Excluded."
+  },
+  {
+   "title": "The Corporation (Subliminal Seduction)",
+   "year": "1996",
+   "reason": "Subliminal messages in video games: tech mind control. Excluded."
+  },
+  {
+   "title": "Sex Files: Pleasureville",
+   "year": "1998",
+   "reason": "Alien videotapes drive viewers to sex: tech/media control, no hypnotized woman. Excluded."
+  },
+  {
+   "title": "College Coeds vs. Zombie Housewives",
+   "year": "2015",
+   "reason": "A sexual-enhancement drug turns housewives into zombies; no hypnosis. Excluded."
+  },
+  {
+   "title": "Sapphire Girls",
+   "year": "2003",
+   "reason": "The hypnotic trance serum is meant for agents; no hypnotized woman confirmed. Not added."
+  },
+  {
+   "title": "Mark of the Witch",
+   "year": "2014",
+   "reason": "Heroine turns 18 in the opening and the story is demonic possession. Excluded (age; possession)."
+  },
+  {
+   "title": "Ransom — S2 finale “Semaphore”",
+   "year": "2018",
+   "reason": "Evie Beaumont (Morgan Kohan) is brainwashed by Damian Delaine, but her age is not confirmed and the control is coercive brainwashing. Held."
+  },
+  {
+   "title": "Dino Thunder / Greenhouse Academy / The Secret Circle / Tamara / Black as Night / The Girl in the Woods / The Suite Life on Deck / Liv and Maddie / V.R. Troopers / Supah Ninjas / Power Rangers (other series)",
+   "year": "various",
+   "reason": "The controlled women are students or teens. Excluded (minors/student victims)."
+  },
+  {
+   "title": "Command & Conquer: Red Alert 2 / Yuri’s Revenge",
+   "year": "2000–2001",
+   "reason": "Games. Excluded."
+  },
+  {
+   "title": "WWE SmackDown! / WWE Money in the Bank 2021",
+   "year": "2020–2021",
+   "reason": "Wrestling storylines, not a film or series with hypnosis of a character. Excluded."
+  },
+  {
+   "title": "The Aviary",
+   "year": "2022",
+   "reason": "Cult-leader coercion/brainwashing (psychological control only). Excluded."
+  },
+  {
+   "title": "Sorority House Massacre",
+   "year": "1986",
+   "reason": "Already in the catalog (#3496)."
+  },
+  {
+   "title": "Luz",
+   "year": "2018",
+   "reason": "Already in the catalog (#3495)."
+  },
+  {
+   "title": "The X-Files — “Piper Maru” S3E15 (1996)",
+   "year": "1996",
+   "reason": "Joan Gauthier (Kimberly Unger) is infected and controlled by the black oil, an alien organism: possession/infection, not hypnosis. Excluded (possession presented as control)."
+  },
+  {
+   "title": "Tsyganochka (Цыганочка) (2026)",
+   "year": "2026",
+   "reason": "Kristina Kukas plays Zlata, the hypnotist who helps investigators; no source shows a woman being hypnotized, and no season/episode is given. Not added (hypnotist, not victim)."
+  },
+  {
+   "title": "The Troop — “Vampsters” S1E18 (2010)",
+   "year": "2010",
+   "reason": "Lisa Gold (Jennifer Kosovic) is a high-school student controlled by the Vampsters’ gaze and by Jake in a teen comedy series. Excluded (student/teen victim)."
+  },
+  {
+   "title": "No Chance (2017)",
+   "year": "2017",
+   "reason": "Kacey Samiee plays Cheni (Chenny) Mantrixx, the commando’s daughter who is kidnapped; no hypnosis or control of her found. Not added."
+  },
+  {
+   "title": "616: Paranormal Incident (2013)",
+   "year": "2013",
+   "reason": "Emma Lockheart (Eve Mauro) is a possessed woman questioned by a parapsychologist. Excluded (possession presented as hypnosis)."
+  },
+  {
+   "title": "The Haunting of Cottonwood (2024)",
+   "year": "2024",
+   "reason": "Possession story about a possessed porcelain doll; Savannah Grace Elmer plays “Dawn”, with no hypnosis found. Excluded (possession)."
+  },
+  {
+   "title": "VisionQuest — “Deadlock” S1E6 (2026)",
+   "year": "2026",
+   "reason": "Lisa Molinari (Lauren Morais) is infected by one of Jocasta’s nanobots and controlled by Jocasta. Excluded (tech mind control)."
+  },
+  {
+   "title": "Days of Our Lives — Belle Black (Martha Madison)",
+   "year": "—",
+   "reason": "No source shows Belle herself hypnotized. In the Dec 2015 arc Andre brainwashes Chad to seduce Belle (Chad is the controlled person), and in 2021–22 the devil’s glamour disguises Jan as Belle. Held; ask the user which storyline the list refers to."
+  },
+  {
+   "title": "True Blood — “It Hurts Me Too” S3E3 (2010)",
+   "year": "2010",
+   "reason": "Caroline Compton (Shannon Lucio), Bill’s human wife and mother of his children, is glamoured by Bill (on Lorena’s orders) to forget his visit, in a flashback. Qualifying fit (vampire control of a married mother), but the series-level card #1881 already carries the scene note “Pam casts her hypnotic gaze”, and other episode cards exist; held as a possible episode card for the user’s call."
+  },
+  {
+   "title": "Supernatural — “Survival of the Fittest” S7E23 (2012)",
+   "year": "2012",
+   "reason": "Polly (Niki Wipf) is described as a young girl/young woman and a former cancer patient, drugged into obedience by the Leviathans and killed. Excluded (drug control; age unclear)."
+  },
+  {
+   "title": "Days of Our Lives — Marlena hypnotizes Allie Horton (28 Jan 2021)",
+   "year": "2021",
+   "format": "tv",
+   "meta": "Daytime soap opera · United States · English · NBC · episode aired 28 Jan 2021 (episode #13947 per the transcript source; TVmaze lists it as Season 2021, Episode 19 with overall number #14029)",
+   "categories": [
+    "medical",
+    "other-control"
+   ],
+   "tags": [
+    "loose fit",
+    "episode/arc card — distinct from existing series card"
+   ],
+   "fit_note": "Placed in “Medical / therapeutic hypnosis”, “Other female hypnosis / mind control” because a woman is hypnotized by a therapist to recover buried memories. Loose fit: consensual therapeutic hypnosis by her grandmother Marlena (a psychiatrist), with no control or obedience; the recovered memory is of a sexual assault.",
+   "character": "Allie Horton (Lindsay Arnold), daughter of Lucas Horton and Sami Brady; granddaughter of Marlena Evans",
+   "summary": "Allie Horton (Lindsay Arnold), who returned to Salem as a grown woman in 2020, cannot clearly remember the night she was assaulted in London and believes Tripp Dalton was responsible. On 28 January 2021 she agrees to hypnosis with her grandmother, psychiatrist Dr. Marlena Evans, who puts her under in her office to help her deal with what happened. Under hypnosis Allie recalls that Tripp took her home and behaved like a gentleman, then remembers Charlie entering her room, and realises that Charlie was the one who raped her. Added because an adult woman is hypnotized by a therapist to recover hidden memories; it fits the category tags “Medical / therapeutic hypnosis”, “Other female hypnosis / mind control”. Season/episode: episode aired Thursday 28 January 2021 (#13947 per the transcript; TVmaze: Season 2021, Episode 19 / #14029); the soap has no numbered seasons in the usual sense.",
+   "mechanism": "Consensual therapeutic hypnosis by a psychiatrist to recover memories",
+   "pregnant_end": "Unknown",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown (not mentioned in the recaps). Pregnant at the end: Unknown. Children: none mentioned.",
+   "kids_status": "Has kids from before: Unknown (none mentioned)",
+   "kids_together": "Unknown",
+   "sources": [
+    {
+     "label": "Celebrating The Soaps — recap 28 Jan 2021",
+     "url": "https://celebratingthesoaps.com/days-of-our-lives/days-of-our-lives-spoilers-and-recap-thursday-january-28-allie-remembers-that-charlie-raped-her-ciara-is-alive/"
+    },
+    {
+     "label": "TVmaze — Days of Our Lives 2021-01-28",
+     "url": "https://www.tvmaze.com/episodes/2010992/days-of-our-lives-2021-01-28-ep-14029"
+    },
+    {
+     "label": "TVMegaSite — Days transcript 28 Jan 2021",
+     "url": "https://www.tvmegasite.net/transcripts/days/older/2021/trans-da-01-28-21.shtml"
+    },
+    {
+     "label": "Soap Hub — Allie relives her nightmare",
+     "url": "https://soaphub.com/days-of-our-lives/days-of-our-lives-recap-allie-relives-her-nightmare-ciara-is-still-living-hers/"
+    },
+    {
+     "label": "IMDb list ls099930129 “Hypnotized Women in TV and Film” (listing; item added after 23 Oct 2026)",
+     "url": "https://www.imdb.com/list/ls099930129/"
+    }
+   ],
+   "evidence": "Recap, transcript header and TVmaze read via search excerpts + the IMDb list entry (Lindsay Arnold, “Days of Our Lives”). Episode not viewed. Allie is presented as an adult in 2020–21 (SORAS-aged; born 2007 on screen).",
+   "confidence_flag": "Medium · loose fit (therapeutic, consensual; assault-memory recovery)",
+   "provenance": "IMDb list ls099930129 re-check, 13 Dec 2026 PT (live list read in a browser: 1,486 items; items added after the 23 Oct 2026 CSV)",
+   "drop_reason": "Held: the sync auto-merges it into Deleted card #2188 (a different 2021 Days of Our Lives possession storyline); loose fit (therapeutic hypnosis, no control)."
+  }
+ ]
+}

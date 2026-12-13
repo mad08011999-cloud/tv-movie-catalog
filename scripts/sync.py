@@ -305,6 +305,7 @@ SOURCES = [
     {"id": "mothers-dec11", "label": "Worldwide search: mother with child hypnotized & mother pregnant again (11 Dec 2026)", "local": "sources/mothers-dec11.json", "required": True},
     {"id": "muse-dec13", "label": "Muse.ai ig6qlxqxoxvcxla share import (13 Dec 2026): titles on the live share not yet in the catalog", "local": "sources/muse-import-dec13.json", "required": True},
     {"id": "muse-enrich-dec13", "label": "Plot & season/episode enrichment from Muse.ai share (13 Dec 2026)", "local": "sources/muse-enrich-dec13.json", "required": True},
+    {"id": "imdb-ls099930129-dec13", "label": "IMDb list ls099930129 re-check (13 Dec 2026): titles on the list not yet in the catalog", "local": "sources/imdb-ls099930129-dec13.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
