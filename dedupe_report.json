@@ -62042,12 +62042,13 @@
   "mothers-dec11": 17,
   "muse-dec13": 54,
   "muse-enrich-dec13": 17,
-  "imdb-ls099930129-dec13": 6
+  "imdb-ls099930129-dec13": 6,
+  "weekly-dec14": 1
  },
- "entry_count_after_dedupe": 4426,
+ "entry_count_after_dedupe": 4427,
  "within_source_groups": 4,
  "cross_source_groups": 2112,
  "index_only_records": 2,
- "local_only_records": 2309,
+ "local_only_records": 2310,
  "deleted_count": 365
 }

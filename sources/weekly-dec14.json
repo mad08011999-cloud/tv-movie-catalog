@@ -1,0 +1,97 @@
+{
+ "id": "weekly-dec14",
+ "label": "Weekly sweep (14 Dec 2026)",
+ "group_title": "Weekly sweep — 14 Dec 2026",
+ "description": "Weekly routine sweep, 14 Dec 2026 PT. Adult women hypnotised, under vashikaran, black magic, a love spell, potion or charm, or mind-controlled in titles newly aired or newly listed between about 7 and 14 Dec 2026. Adults only; notes are non-explicit. Each record cites the channel or platform with a direct link. Checked against data.json, adult/entries.json and deleted/data.json.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "Lo Chudail Chali Sasural — Episode 23 (14 Dec 2026): Urvashi's magic turns Vimla's anger into affection (Vimla Patel)",
+   "year": "2026",
+   "format": "tv",
+   "meta": "TV serial · India · Hindi · Sony SAB / Sony LIV · supernatural family sitcom (Indian adaptation of Bewitched), created by Vipul D. Shah · Season 1, Episode 23, aired Mon 14 Dec 2026",
+   "character": "Vimla Patel, Aarav's mother and mother-in-law of Urvashi and Meenal",
+   "summary": "Urvashi, a chudail (witch) who has married Aarav Patel and joined his Gujarati joint family, accidentally burns the saree that her mother-in-law Vimla inherited from her late mother. Vimla scolds her and will not accept her apology. Urvashi then secretly uses magic on Vimla, and Vimla's anger suddenly turns into affection: she says she cannot bring herself to scold Urvashi, calls her a piece of her heart and 'more precious than a hundred sarees', blames the elder daughter-in-law Meenal instead, calls Urvashi her favourite daughter-in-law and keeps pampering her the next morning, and even orders her friend Rajni out after Rajni objects. Urvashi admits to the viewers that she used 'a little magic' to win her mother-in-law's love, then tells her mother Kamini that the magic has worked too well. Kamini warns that Vimla's growing obsession could cause bigger problems, and the precap shows Vimla's excessive affection continuing. Added because an adult woman, a mother, is put under a witch's spell that overrides her own feelings without her knowledge. It fits 'Female hypnosis / mind control — India', 'Indian-language female hypnotized against her will', 'Mother with child hypnotized / mind-controlled' and 'Fantasy enchantment'.",
+   "hypnotist": "Her daughter-in-law Urvashi, a chudail (witch), using her magic",
+   "method": "Witch's magic spell",
+   "mechanism": "Magic spell that turns the mother-in-law's anger into excessive affection",
+   "gain_motive": [
+    "win her mother-in-law's love and escape a scolding (played for comedy)"
+   ],
+   "categories": [
+    "india-control",
+    "indian-female-hypnosis",
+    "mother",
+    "fantasy"
+   ],
+   "fit": "loose",
+   "fit_note": "Loose fit: the control is a witch's magic spell rather than hypnosis, it is played for comedy, and it only turns Vimla's anger into affection for her daughter-in-law (no romance, crime or intimacy). Vimla does not know she is under the spell, so she is controlled against her will.",
+   "tags": [
+    "Hindi serial",
+    "supernatural",
+    "witch",
+    "comedy",
+    "loose fit",
+    "spell instead of hypnosis",
+    "weekly-dec14"
+   ],
+   "episodes": [
+    {
+     "episode": "S1 E23 (14 Dec 2026)",
+     "gist": "Urvashi secretly uses magic on Vimla after burning her late mother's saree; Vimla turns from angry to excessively affectionate, favours Urvashi over Meenal, and Kamini warns the obsession could cause trouble."
+    }
+   ],
+   "already_married": "yes",
+   "pregnant_during": "not stated",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Pregnant during the spell: not stated. Pregnant at the end: not stated (serial still airing).",
+   "kids_status": "Has kids from before: yes. She is Aarav's mother (Urvashi's husband) and Meenal is her elder daughter-in-law.",
+   "kids_together": "Yes. Aarav is her son with her husband, Urvashi's father-in-law (Sony LIV E22 synopsis).",
+   "kids_note": "Sources mention no new pregnancy or new child for Vimla.",
+   "sources": [
+    {
+     "label": "Sony LIV (official streaming service, Sony SAB) — Lo Chudail Chali Sasural show page",
+     "url": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924"
+    },
+    {
+     "label": "Sony LIV — E22 'Urvashi's Magical Makeover Plan' (sets up Urvashi's bid to become the favourite daughter-in-law)",
+     "url": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924/urvashi-s-magical-makeover-plan-1090559118"
+    },
+    {
+     "label": "TV Guide (UK) — Sony SAB listing: Lo Chudail Chali Sasural, Season 1 Episode 23, Monday 14 December",
+     "url": "https://www.tvguide.co.uk/schedule/1c1767f4-9352-5ae0-8ebc-78a10913f0e8/lo-chudail-chali-sasural"
+    },
+    {
+     "label": "JustShowBiz — Lo Chudail Chali Sasural 14th December 2026 written update",
+     "url": "https://www.justshowbiz.net/lo-chudail-chali-sasural-14th-december-2026-written-update-will-meenal-tolerate-vimlas-growing-affection-towards-urvashi/"
+    },
+    {
+     "label": "Tellyexpress — Lo Chudail Chali Sasural 14th December 2026 written update",
+     "url": "https://www.tellyexpress.com/lo-chudail-chali-sasural-14th-december-2026-written-update-will-vimlas-excessive-love-for-urvashi-create-problems-for-the-family/"
+    }
+  ],
+   "evidence": "The JustShowBiz written update for 14 Dec 2026 says 'Urvashi's magic starts working on Vimla' and quotes Urvashi admitting she 'secretly used a little magic to win her mother-in-law's love', then telling Kamini the magic 'has worked too well'. The Tellyexpress written update for the same day describes the same episode. The TV Guide UK listing confirms Sony SAB aired Season 1 Episode 23 on Monday 14 December. The Sony LIV show page is the official streaming home.",
+   "confidence_flag": "Medium · 2 independent written updates + official listing (episode not watched)",
+   "provenance": "Weekly sweep, 14 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+   "adult": "no",
+   "note": "Vimla is an adult married mother. The show was rejected twice before (weekly-nov23: a love spell on Aarav, a man; weekly-nov30: Kamini's spell on the family only to talk to Aarav), so this is its first card."
+  }
+ ],
+ "dropped": [
+  {"title": "Lo Chudail Chali Sasural Ep 22 (12 Dec 2026)", "reason": "Urvashi uses magic on her father-in-law, a man; folded into the Ep 23 card for context only"},
+  {"title": "Witch Detectives S1E8 'The Case of the Puppet Master' (CBBC, 9 Dec 2026)", "reason": "Repeat of a 12 Oct 2026 release; children's show with no named adult female victim"},
+  {"title": "Virtuous Women / Virtuosas (Netflix US, 10 Dec 2026)", "reason": "Cult-style religious indoctrination at a retreat; psychological manipulation and coercion only, with no hypnosis, magic or mind control"},
+  {"title": "Hypnosen / The Hypnosis (SVT Play, 14 Dec 2026)", "reason": "Already in the catalog (card 699)"},
+  {"title": "Fixation (2026, VOD 11 Dec 2026)", "reason": "On the Deleted list"},
+  {"title": "My Patient Is a Mermaid (ReelShort, online 13 Dec 2026)", "reason": "Already in the catalog (card 3835)"},
+  {"title": "My Hypnotist Is My Husband's Boss (ReelPine, KO subtitles added to DramaDünyam 11 Dec 2026)", "reason": "Held back: the English title was listed well before the window, and the synopsis describes her attending a hypnosis clinic and becoming attached to the hypnotist without saying that she is controlled"},
+  {"title": "DM ka vashikaran eps 8–10 (X/Qissola Red, 7–9 Dec 2026)", "reason": "Rejected again: still only titles and hashtags, and no source says a woman is put under vashikaran"},
+  {"title": "Hello, I Am a Witch... ep 10 (7 Dec 2026)", "reason": "Show already in the catalog (weekly-nov16); no new love-potion control of a woman reported"},
+  {"title": "Lakshmi Niwas (Zee TV, 8 Dec 2026) — Devika 'brainwashes' Niya", "reason": "Psychological manipulation of a student; no hypnosis or magic"},
+  {"title": "Apsara (13–14 Dec 2026)", "reason": "Saira's magic boundary and plots against Sunheri; no woman is put under control"},
+  {"title": "Naagin 7 (Dec 2026 episodes)", "reason": "No hypnosis or spell on a woman in the week's synopses"},
+  {"title": "After Acquiring a Hypnosis System I Hypnotized My Entire Family (51PAPAYA AI short)", "reason": "Released 30 Nov 2026, outside the window"},
+  {"title": "Menembus Mata Batin The Series eps 110 (ANTV Facebook clip)", "reason": "Series already in the catalog (card 1531); the clip is an old episode, not new this week"}
+ ]
+}
