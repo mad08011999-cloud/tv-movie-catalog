@@ -308,6 +308,7 @@ SOURCES = [
     {"id": "imdb-ls099930129-dec13", "label": "IMDb list ls099930129 re-check (13 Dec 2026): titles on the list not yet in the catalog", "local": "sources/imdb-ls099930129-dec13.json", "required": True},
     {"id": "weekly-dec14", "label": "Weekly sweep (14 Dec 2026)", "local": "sources/weekly-dec14.json", "required": True},
     {"id": "indian-dec15", "label": "Indian movies & serials follow-up (15 Dec 2026)", "local": "sources/indian-dec15.json", "required": True},
+    {"id": "deep-cats-dec15", "label": "Deep category search (15 Dec 2026): all dropdown categories, worldwide", "local": "sources/deep-cats-dec15.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

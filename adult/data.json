@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "categories": [
   {
    "key": "hypnosis-mind-control",
@@ -9,12 +9,12 @@
   {
    "key": "pregnancy-motherhood",
    "label": "Pregnancy / motherhood storyline",
-   "entry_count": 73
+   "entry_count": 74
   },
   {
    "key": "widow-divorcee",
    "label": "Widow / divorcee",
-   "entry_count": 162
+   "entry_count": 164
   },
   {
    "key": "anthology",
@@ -24,22 +24,22 @@
   {
    "key": "period",
    "label": "Period / historical",
-   "entry_count": 130
+   "entry_count": 137
   },
   {
    "key": "erotic-horror",
    "label": "Erotic horror / supernatural",
-   "entry_count": 251
+   "entry_count": 252
   },
   {
    "key": "erotic-thriller",
    "label": "Erotic thriller / crime / femme fatale",
-   "entry_count": 705
+   "entry_count": 707
   },
   {
    "key": "sapphic",
    "label": "Women-loving-women / bisexual stories",
-   "entry_count": 236
+   "entry_count": 246
   },
   {
    "key": "bdsm",
@@ -54,12 +54,12 @@
   {
    "key": "affair",
    "label": "Affair / infidelity (married woman)",
-   "entry_count": 397
+   "entry_count": 408
   },
   {
    "key": "sex-comedy",
    "label": "Sex comedy",
-   "entry_count": 853
+   "entry_count": 855
   },
   {
    "key": "exploitation-pink",
@@ -69,11 +69,11 @@
   {
    "key": "erotic-romance-drama",
    "label": "Erotic romance / drama",
-   "entry_count": 650
+   "entry_count": 659
   }
  ],
  "formats": {
-  "Movie": 2601,
+  "Movie": 2617,
   "TV series": 79,
   "Short film": 27,
   "Web series": 128,
@@ -5286,6 +5286,39 @@
    "id": 129
   },
   {
+   "title": "Aimée & Jaguar",
+   "year": "1999",
+   "format": "Movie",
+   "meta": "Movie · Germany · German · dir. Max Färberböck · set in WWII Berlin",
+   "summary": "Lilly Wust, a married mother of four whose husband is at the front, falls in love with Felice, a Jewish woman in the underground resistance. Added because a married mother has a same-sex affair in a historical setting; it fits 'Women-loving-women / bisexual stories', 'Period / historical' and 'Affair / infidelity (married woman)'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Yes, with her husband: four sons",
+   "kids_before": "No",
+   "tags": [
+    "lesbian / bisexual",
+    "period",
+    "married woman"
+   ],
+   "categories": [
+    "sapphic",
+    "period",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Aimée & Jaguar",
+     "url": "https://en.wikipedia.org/wiki/Aimée_&_Jaguar"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0130444/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2867
+  },
+  {
    "title": "Ajnabee",
    "year": "2001",
    "format": "Movie",
@@ -6199,6 +6232,40 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 150
+  },
+  {
+   "title": "Ammonite",
+   "year": "2020",
+   "format": "Movie",
+   "meta": "Movie · United Kingdom · English · dir. Francis Lee · set in 1840s Lyme Regis",
+   "summary": "Married Charlotte Murchison is left in the care of palaeontologist Mary Anning while her husband travels, and the two women begin an intense sexual relationship. Added because a married woman has a same-sex affair in a period setting; it fits 'Women-loving-women / bisexual stories', 'Period / historical', 'Affair / infidelity (married woman)' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No (Charlotte has suffered a miscarriage before the story; not pregnant at the end)",
+   "kids_together": "No",
+   "kids_before": "No",
+   "tags": [
+    "lesbian / bisexual",
+    "period",
+    "married woman"
+   ],
+   "categories": [
+    "sapphic",
+    "period",
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Ammonite (film)",
+     "url": "https://en.wikipedia.org/wiki/Ammonite_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt9435974/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2868
   },
   {
    "title": "Amore libero - Free Love",
@@ -9953,6 +10020,39 @@
    "id": 234
   },
   {
+   "title": "Better Than Chocolate",
+   "year": "1999",
+   "format": "Movie",
+   "meta": "Movie · Canada · English · dir. Anne Wheeler",
+   "summary": "Maggie's new romance with artist Kim is complicated when her recently divorced mother Lila and teenage brother move in with her. Added as a lesbian sex comedy that also features a divorced mother; it fits 'Women-loving-women / bisexual stories', 'Sex comedy' and 'Widow / divorcee'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Not applicable",
+   "kids_before": "Lila (the divorcee) has two children from her marriage, Maggie and Paul",
+   "tags": [
+    "lesbian / bisexual",
+    "comedy",
+    "divorcee"
+   ],
+   "categories": [
+    "sapphic",
+    "sex-comedy",
+    "widow-divorcee"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Better Than Chocolate",
+     "url": "https://en.wikipedia.org/wiki/Better_Than_Chocolate"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0168987/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2869
+  },
+  {
    "title": "Bettie Page Reveals All",
    "year": "2012",
    "format": "Movie",
@@ -12192,6 +12292,37 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 290
+  },
+  {
+   "title": "Blood Simple",
+   "year": "1984",
+   "format": "Movie",
+   "meta": "Movie · United States · English · dir. Joel and Ethan Coen",
+   "summary": "Abby, the wife of Texas bar owner Marty, has an affair with bartender Ray; Marty hires a private detective to kill them, setting off a chain of double-crosses. Added because a married woman's affair triggers a murder plot; it fits 'Affair / infidelity (married woman)' and 'Erotic thriller / crime / femme fatale'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "No",
+   "kids_before": "No",
+   "tags": [
+    "affair",
+    "neo-noir"
+   ],
+   "categories": [
+    "affair",
+    "erotic-thriller"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Blood Simple",
+     "url": "https://en.wikipedia.org/wiki/Blood_Simple"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0086979/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2870
   },
   {
    "title": "Bloodlust",
@@ -21903,6 +22034,40 @@
    "id": 508
   },
   {
+   "title": "Desert Hearts",
+   "year": "1985",
+   "format": "Movie",
+   "meta": "Movie · United States · English · dir. Donna Deitch · set in 1959 Reno",
+   "summary": "Professor Vivian Bell comes to Reno to get a quick divorce and falls in love with Cay, a free-spirited younger woman. Added because a divorcing woman begins a same-sex romance in a period setting; it fits 'Widow / divorcee', 'Women-loving-women / bisexual stories', 'Period / historical' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Unknown (not stated in the plot summaries)",
+   "kids_before": "No",
+   "tags": [
+    "divorcee",
+    "lesbian / bisexual",
+    "period"
+   ],
+   "categories": [
+    "widow-divorcee",
+    "sapphic",
+    "period",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Desert Hearts",
+     "url": "https://en.wikipedia.org/wiki/Desert_Hearts"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0089015/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2871
+  },
+  {
    "title": "Design for Living",
    "year": "1933",
    "format": "Movie",
@@ -25085,6 +25250,39 @@
    "id": 584
   },
   {
+   "title": "Elena Undone",
+   "year": "2010",
+   "format": "Movie",
+   "meta": "Movie · United States · English · dir. Nicole Conn",
+   "summary": "Elena, the wife of a conservative pastor and mother of a teenage son, is trying to conceive again when she meets writer Peyton; the two women fall in love and Elena's marriage unravels. Added because a married mother has a same-sex affair; it fits 'Women-loving-women / bisexual stories', 'Affair / infidelity (married woman)' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No (she is trying to get pregnant with her husband at the start, but does not end pregnant)",
+   "kids_together": "Yes, with her husband: a son, Nash",
+   "kids_before": "No other kids from before",
+   "tags": [
+    "lesbian / bisexual",
+    "married woman",
+    "affair"
+   ],
+   "categories": [
+    "sapphic",
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Elena Undone",
+     "url": "https://en.wikipedia.org/wiki/Elena_Undone"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1575539/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2872
+  },
+  {
    "title": "Eleven Days, Eleven Nights",
    "year": "1986",
    "format": "Movie",
@@ -25985,6 +26183,40 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 601
+  },
+  {
+   "title": "Empire of Passion (Ai no Bōrei)",
+   "year": "1978",
+   "format": "Movie",
+   "meta": "Movie · Japan / France · Japanese · dir. Nagisa Ōshima · set in Meiji-era Japan",
+   "summary": "In a rural village, married woman Seki begins an affair with young ex-soldier Toyoji; they murder her rickshaw-driver husband and dump him in a well, and his ghost returns to haunt them. Added because a married woman's affair turns into erotic supernatural horror in a historical setting; it fits 'Erotic horror / supernatural', 'Affair / infidelity (married woman)' and 'Period / historical'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned in the plot summaries",
+   "kids_together": "Unknown (not stated in the plot summaries)",
+   "kids_before": "Yes (Seki has children with her husband, per synopses)",
+   "tags": [
+    "affair",
+    "ghost",
+    "period",
+    "Japanese"
+   ],
+   "categories": [
+    "erotic-horror",
+    "affair",
+    "period"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Empire of Passion",
+     "url": "https://en.wikipedia.org/wiki/Empire_of_Passion"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0077132/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2873
   },
   {
    "title": "Enactone",
@@ -31493,6 +31725,38 @@
    "id": 722
   },
   {
+   "title": "Gemma Bovery",
+   "year": "2014",
+   "format": "Movie",
+   "meta": "Movie · France · French / English · dir. Anne Fontaine",
+   "summary": "Married Englishwoman Gemma moves to Normandy with her husband, and the local baker, obsessed with Madame Bovary, watches her begin an affair with a young aristocrat. Added because a married woman's affair is told as an erotic comedy-drama; it fits 'Affair / infidelity (married woman)' and 'Sex comedy'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "No",
+   "kids_before": "No",
+   "tags": [
+    "affair",
+    "married woman",
+    "French"
+   ],
+   "categories": [
+    "affair",
+    "sex-comedy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Gemma Bovery (film)",
+     "url": "https://en.wikipedia.org/wiki/Gemma_Bovery_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt2788556/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2874
+  },
+  {
    "title": "Gentlemen Prefer Blondes",
    "year": "1953",
    "format": "Movie",
@@ -32211,6 +32475,37 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 737
+  },
+  {
+   "title": "Go Fish",
+   "year": "1994",
+   "format": "Movie",
+   "meta": "Movie · United States · English · dir. Rose Troche",
+   "summary": "In Chicago, Max, who has been single for a while, is set up by her friends with the older Ely, and the women's circle of friends talk sex and relationships. Added as an independent lesbian romantic comedy-drama; it fits 'Women-loving-women / bisexual stories' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Unknown (not stated in the plot summaries)",
+   "kids_before": "Unknown (not stated in the plot summaries)",
+   "tags": [
+    "lesbian / bisexual",
+    "indie"
+   ],
+   "categories": [
+    "sapphic",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Go Fish (film)",
+     "url": "https://en.wikipedia.org/wiki/Go_Fish_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0109913/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2875
   },
   {
    "title": "Goa",
@@ -38419,6 +38714,39 @@
    "id": 880
   },
   {
+   "title": "Imagine Me & You",
+   "year": "2005",
+   "format": "Movie",
+   "meta": "Movie · United Kingdom · English · dir. Ol Parker",
+   "summary": "On her wedding day, Rachel meets florist Luce and is instantly drawn to her; the newlywed's attraction grows into an affair that ends her marriage. Added because a newly married woman falls for another woman; it fits 'Women-loving-women / bisexual stories', 'Affair / infidelity (married woman)' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "No",
+   "kids_before": "No",
+   "tags": [
+    "lesbian / bisexual",
+    "newlywed",
+    "affair"
+   ],
+   "categories": [
+    "sapphic",
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Imagine Me & You",
+     "url": "https://en.wikipedia.org/wiki/Imagine_Me_&_You"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0421994/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2876
+  },
+  {
    "title": "Immaculate",
    "year": "2024",
    "format": "Movie",
@@ -41143,6 +41471,42 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 943
+  },
+  {
+   "title": "Ju Dou",
+   "year": "1990",
+   "format": "Movie",
+   "meta": "Movie · China / Japan · Mandarin · dir. Zhang Yimou · set in 1920s rural China",
+   "summary": "Ju Dou, the abused young wife of elderly dye-mill owner Jinshan, begins an affair with his nephew Tianqing and bears a son, Tianbai, whom Jinshan believes is his own. Added because a married woman's affair produces a child in a period setting; it fits 'Affair / infidelity (married woman)', 'Period / historical', 'Pregnancy / motherhood storyline' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026). Prior rejection (agegap-marriage source): 'excluded: no intimacy between the couple' — that was for the age-gap category only; here it is staged for adult affair/period/pregnancy, where the wife's affair with Tianqing fits. Kept, flagged for review.",
+   "pregnant_end": "Yes, pregnant by Tianqing (her husband's nephew); she gives birth to Tianbai",
+   "kids_together": "Yes, with her lover Tianqing: son Tianbai",
+   "kids_before": "No",
+   "tags": [
+    "affair",
+    "pregnancy",
+    "period",
+    "Chinese"
+   ],
+   "categories": [
+    "affair",
+    "period",
+    "pregnancy-motherhood",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Ju Dou",
+     "url": "https://en.wikipedia.org/wiki/Ju_Dou"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0099902/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "prior_rejection": "Prior rejection (agegap-marriage source): 'excluded: no intimacy between the couple' — that was for the age-gap category only; here it is staged for adult affair/period/pregnancy, where the wife's affair with Tianqing fits. Kept, flagged for review.",
+   "id": 2877
   },
   {
    "title": "Judas Kiss",
@@ -46843,6 +47207,40 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 1062
+  },
+  {
+   "title": "Lianna",
+   "year": "1983",
+   "format": "Movie",
+   "meta": "Movie · United States · English · dir. John Sayles",
+   "summary": "Lianna, the wife of a philandering film professor and mother of two, falls in love with her female night-class teacher Ruth and leaves her marriage. Added because a married mother has a same-sex affair; it fits 'Women-loving-women / bisexual stories', 'Affair / infidelity (married woman)' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026). Prior rejection (lesbian-pregnancy source): 'rejected: no pregnancy' — that was for a pregnancy category only; staged here for sapphic/affair, not pregnancy. Kept, flagged for review.",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Yes, with her husband: two children",
+   "kids_before": "No",
+   "tags": [
+    "lesbian / bisexual",
+    "married woman",
+    "affair"
+   ],
+   "categories": [
+    "sapphic",
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Lianna",
+     "url": "https://en.wikipedia.org/wiki/Lianna"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0085838/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "prior_rejection": "Prior rejection (lesbian-pregnancy source): 'rejected: no pregnancy' — that was for a pregnancy category only; staged here for sapphic/affair, not pregnancy. Kept, flagged for review.",
+   "id": 2878
   },
   {
    "title": "Liar's Edge",
@@ -65557,6 +65955,39 @@
    "id": 1514
   },
   {
+   "title": "Portrait of a Beauty",
+   "year": "2008",
+   "format": "Movie",
+   "meta": "Movie · South Korea · Korean · dir. Jeon Yun-su · set in Joseon-era Korea",
+   "summary": "Painter Shin Yun-bok, a woman disguised as a man, paints erotic scenes of Joseon life and is caught in a love triangle with her mentor Kim Hong-do and a mirror-maker, while sharing an intimate bond with the gisaeng Seol-hwa. Added as a period erotic romance with a women-loving-women thread; it fits 'Period / historical', 'Erotic romance / drama' and 'Women-loving-women / bisexual stories'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Unknown (not stated in the plot summaries)",
+   "kids_before": "No",
+   "tags": [
+    "period",
+    "Korean",
+    "erotic art"
+   ],
+   "categories": [
+    "period",
+    "erotic-romance-drama",
+    "sapphic"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Portrait of a Beauty",
+     "url": "https://en.wikipedia.org/wiki/Portrait_of_a_Beauty"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1330206/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2879
+  },
+  {
    "title": "Portrait of a Call Girl",
    "year": "2011",
    "format": "Movie",
@@ -79631,6 +80062,38 @@
    "id": 1819
   },
   {
+   "title": "Tell It to the Bees",
+   "year": "2018",
+   "format": "Movie",
+   "meta": "Movie · United Kingdom · English · dir. Annabel Jankel · set in 1950s Scotland",
+   "summary": "Lydia, a mill worker whose husband has left her, and her young son Charlie move in with the town's new doctor, Jean, and the two women fall in love despite small-town hostility. Added because a separated mother begins a same-sex romance in a period setting; it fits 'Women-loving-women / bisexual stories' and 'Period / historical'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No (Lydia is not pregnant at the end)",
+   "kids_together": "Yes, with her estranged husband: a son, Charlie",
+   "kids_before": "No",
+   "tags": [
+    "lesbian / bisexual",
+    "period",
+    "separated mother"
+   ],
+   "categories": [
+    "sapphic",
+    "period"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Tell It to the Bees",
+     "url": "https://en.wikipedia.org/wiki/Tell_It_to_the_Bees"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt7241926/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2880
+  },
+  {
    "title": "Terrifying Girls' High School",
    "year": "",
    "format": "Movie",
@@ -86943,6 +87406,38 @@
    "id": 1979
   },
   {
+   "title": "The Lovers (Les Amants)",
+   "year": "1958",
+   "format": "Movie",
+   "meta": "Movie · France · French · dir. Louis Malle",
+   "summary": "Jeanne Tournier, a bored provincial wife and mother who has a lover in Paris, meets a young archaeologist, spends one passionate night with him and leaves her husband and daughter to go away with him. Added because a married mother has an affair (the film's love scene led to a US obscenity case); it fits 'Affair / infidelity (married woman)' and 'Erotic romance / drama'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "Yes, with her husband: a daughter",
+   "kids_before": "No",
+   "tags": [
+    "affair",
+    "married woman",
+    "French"
+   ],
+   "categories": [
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — The Lovers (1958 film)",
+     "url": "https://en.wikipedia.org/wiki/The_Lovers_(1958_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0052556/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2881
+  },
+  {
    "title": "The Mad Love Life of a Hot Vampire",
    "year": "1971",
    "format": "Movie",
@@ -93658,6 +94153,38 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 2127
+  },
+  {
+   "title": "Thérèse Raquin (The Adultress)",
+   "year": "1953",
+   "format": "Movie",
+   "meta": "Movie · France / Italy · French · dir. Marcel Carné",
+   "summary": "Thérèse, trapped in a loveless marriage to her sickly cousin Camille, begins an affair with truck driver Laurent; they kill Camille and are then blackmailed by a witness. Added because a married woman's affair leads to murder; it fits 'Affair / infidelity (married woman)' and 'Erotic thriller / crime / femme fatale'.",
+   "note": "Added from the deep category search, batch 4 (15 Dec 2026).",
+   "pregnant_end": "No pregnancy mentioned",
+   "kids_together": "No",
+   "kids_before": "No",
+   "tags": [
+    "affair",
+    "murder",
+    "French"
+   ],
+   "categories": [
+    "affair",
+    "erotic-thriller"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Thérèse Raquin (1953 film)",
+     "url": "https://en.wikipedia.org/wiki/Thérèse_Raquin_(1953_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0046429/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; pregnancy and kids fields read from the plot (not viewed). No hypnosis in the plot, so 'pregnant during hypnosis' is not applicable.",
+   "id": 2882
   },
   {
    "title": "Ticked-Off Trannies with Knives",

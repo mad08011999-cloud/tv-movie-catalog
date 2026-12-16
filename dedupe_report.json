@@ -62064,12 +62064,13 @@
   "muse-enrich-dec13": 17,
   "imdb-ls099930129-dec13": 6,
   "weekly-dec14": 1,
-  "indian-dec15": 1
+  "indian-dec15": 1,
+  "deep-cats-dec15": 52
  },
- "entry_count_after_dedupe": 4427,
+ "entry_count_after_dedupe": 4479,
  "within_source_groups": 4,
  "cross_source_groups": 2113,
  "index_only_records": 2,
- "local_only_records": 2310,
+ "local_only_records": 2362,
  "deleted_count": 365
 }
