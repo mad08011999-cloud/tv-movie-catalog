@@ -1,0 +1,57 @@
+{
+ "id": "indian-dec15",
+ "label": "Indian movies & serials follow-up (15 Dec 2026 PT)",
+ "group_title": "Indian movies & serials follow-up (15 Dec 2026)",
+ "description": "Follow-up to the 8 Dec Indian pass: titles newly aired since 8 Dec, a re-check of the unverified 8 Dec leads, and searches in regional languages (Bengali, Odia, Telugu, Tamil, Kannada, Malayalam, Marathi and Hindi script) plus Kannada, Malayalam and Telugu films. Only one item passed verification: the 15 Dec 2026 episode of Lo Chudail Chali Sasural, added to its existing card.",
+ "category_labels": {},
+ "dropped": [],
+ "records": [
+  {
+   "title": "Lo Chudail Chali Sasural",
+   "year": "2026",
+   "match_title": "Lo Chudail Chali Sasural — Episode 23 (14 Dec 2026): Urvashi's magic turns Vimla's anger into affection (Vimla Patel)",
+   "match_year": "2026",
+   "categories": [
+    "india-control",
+    "fantasy"
+   ],
+   "character": "Vimla Patel (Kanchan Gupta), Aarav's mother and Urvashi's mother-in-law",
+   "hypnotist": "Urvashi (Hiba Nawab), a chudail (witch) married into the family",
+   "method": "Witch's spell",
+   "fit_note": "Existing card, new episode: in the 15 Dec 2026 episode the spell from Episode 23 is still on Vimla. Urvashi tries to remove it and fails. Vimla keeps fawning over Urvashi: she gives her the best seat, serves her halwa, keeps sending Meenal off to roast papads for her and brushes off every complaint, until the family say they are being treated like servants. Tellychakkar's 15 Dec preview says the spell has made her 'excessively fond' of Urvashi, to the point of planning a palace in her name. Female hypnosis / mind control — India: an adult woman's feelings are overridden by magic. Fantasy enchantment: the control is a witch's spell, not hypnosis (loose fit for that reason; comedic).",
+   "fit": "loose",
+   "pregnant_during": "not stated",
+   "pregnant_end": "not stated",
+   "pregnancy_note": "No pregnancy for Vimla is mentioned in the 15 Dec written update or the preview.",
+   "kids_status": "yes",
+   "kids_note": "Yes. She is the mother of Aarav (Urvashi's husband), and Meenal is her elder daughter-in-law.",
+   "kids_together": "not stated",
+   "confidence_flag": "Medium · written update plus channel-sourced preview",
+   "sources": [
+    {
+     "label": "Sony LIV — Lo Chudail Chali Sasural",
+     "url": "https://www.sonyliv.com/shows/lo-chudail-chali-sasural-1790007924"
+    },
+    {
+     "label": "JustShowbiz — 15 Dec 2026 written update",
+     "url": "https://www.justshowbiz.net/lo-chudail-chali-sasural-15th-december-2026-written-update-will-meenals-plan-to-expose-urvashis-mistakes-backfire/"
+    },
+    {
+     "label": "Tellychakkar — Hiba Nawab's magic backfires as Vimla's love for Urvashi goes overboard (15 Dec 2026)",
+     "url": "https://www.tellychakkar.com/tv/tv-news/hiba-nawab-s-magic-backfires-vimla-s-love-urvashi-goes-overboard-lo-chudail-chali"
+    }
+   ],
+   "tags": [
+    "indian-dec15"
+   ],
+   "episodes": [
+    {
+     "episode": "15 Dec 2026 episode",
+     "air_date": "2026-12-15",
+     "gist": "Urvashi fails to undo the spell; Vimla's obsessive affection for her continues"
+    }
+   ],
+   "provenance": "Indian movies & serials follow-up (15 Dec 2026 PT) — existing card, new episode"
+  }
+ ]
+}

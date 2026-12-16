@@ -58419,6 +58419,26 @@
      "matched_by": "match_title"
     }
    ]
+  },
+  {
+   "kept_id": 4934,
+   "kept": "Lo Chudail Chali Sasural — Episode 23 (14 Dec 2026): Urvashi's magic turns Vimla's anger into affection (Vimla Patel) (2026)",
+   "scope": "cross-source",
+   "members": [
+    {
+     "rid": "weekly-dec14:1",
+     "title": "Lo Chudail Chali Sasural — Episode 23 (14 Dec 2026): Urvashi's magic turns Vimla's anger into affection (Vimla Patel)",
+     "subtitle": "",
+     "year": "2026"
+    },
+    {
+     "rid": "indian-dec15:1",
+     "title": "Lo Chudail Chali Sasural",
+     "subtitle": "",
+     "year": "2026",
+     "matched_by": "match_title"
+    }
+   ]
   }
  ],
  "same_title_year_merges": [
@@ -62043,11 +62063,12 @@
   "muse-dec13": 54,
   "muse-enrich-dec13": 17,
   "imdb-ls099930129-dec13": 6,
-  "weekly-dec14": 1
+  "weekly-dec14": 1,
+  "indian-dec15": 1
  },
  "entry_count_after_dedupe": 4427,
  "within_source_groups": 4,
- "cross_source_groups": 2112,
+ "cross_source_groups": 2113,
  "index_only_records": 2,
  "local_only_records": 2310,
  "deleted_count": 365
