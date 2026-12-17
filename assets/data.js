@@ -28222,6 +28222,230 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-themes-dec17",
+   "label": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+   "kind": "local",
+   "share_url": "sources/deep-themes-dec17.json",
+   "description": "Five-theme deep search, 17 Dec 2026 PT. Staged only.",
+   "dropped": [
+    {
+     "title": "Marked by a Mystery Alpha, Pregnant with the Mafia Uncle's Baby (DramaBox)",
+     "year": "",
+     "reason": "No source shows both characters are adults; ages unverified."
+    },
+    {
+     "title": "In Love With My Ex's Uncle (DramaBox)",
+     "year": "",
+     "reason": "No source shows both characters are adults; ages unverified."
+    },
+    {
+     "title": "Betrayed, she went to seduce his infertility uncle CEO, but she got pregnant after that night! (YouTube vertical)",
+     "year": "",
+     "reason": "No source shows both characters are adults; ages unverified."
+    },
+    {
+     "title": "Being Mary Jane",
+     "year": "2013",
+     "reason": "Season/episode of the pregnant intimacy scene not found; left out."
+    },
+    {
+     "title": "Innocent Crush",
+     "year": "2014",
+     "reason": "Teacher/student, high-school framing."
+    },
+    {
+     "title": "A Heavenly Vintage",
+     "year": "2009",
+     "reason": "Same film as The Vintner's Luck (main #1922); duplicate."
+    },
+    {
+     "title": "The Pier (El embarcadero)",
+     "year": "2019",
+     "reason": "TV series; no episode for the pregnant sex beat found."
+    },
+    {
+     "title": "Koblic",
+     "year": "2016",
+     "reason": "Older-man sex beat not supported by sources."
+    },
+    {
+     "title": "Birds Without Names",
+     "year": "2017",
+     "reason": "No sourced sex scene with the older Jinji."
+    },
+    {
+     "title": "Harem",
+     "year": "1986",
+     "reason": "No plot source found."
+    },
+    {
+     "title": "The Russian Bride",
+     "year": "2019",
+     "reason": "No plot source found."
+    },
+    {
+     "title": "Toda una dama",
+     "year": "2007",
+     "reason": "Imperio is 16 (minor)."
+    },
+    {
+     "title": "Becoming Astrid",
+     "year": "2018",
+     "reason": "Teen pregnancy (18)."
+    },
+    {
+     "title": "Angélique, Marquise des Anges",
+     "year": "1964",
+     "reason": "Heroine is 17 at marriage."
+    },
+    {
+     "title": "Elegy",
+     "year": "2008",
+     "reason": "Former student of the older professor."
+    },
+    {
+     "title": "Lover for a Day",
+     "year": "2017",
+     "reason": "Student of the older professor."
+    },
+    {
+     "title": "Breezy / Blame It on Rio / Carried Away / Fish Tank / An Easy Girl / Valmont / Queen Charlotte",
+     "year": "",
+     "reason": "Minor or teen heroine."
+    },
+    {
+     "title": "Effi Briest",
+     "year": "1974",
+     "reason": "Heroine is 17 at marriage."
+    },
+    {
+     "title": "Raise the Red Lantern",
+     "year": "1991",
+     "reason": "Heroine is 19 (teen) and a former student."
+    },
+    {
+     "title": "White Teeth",
+     "year": "2002",
+     "reason": "Clara is 19 (teen)."
+    },
+    {
+     "title": "Molkki / Na Umra Ki Seema Ho / Ab Kar Meri Rafugari / Shikwa / Howa wa heya",
+     "year": "",
+     "reason": "Age-gap marriage only; no sourced sex scene or pregnancy by the older man."
+    },
+    {
+     "title": "EastEnders (Priya Nandra-Hart / Max Branning)",
+     "year": "",
+     "reason": "EastEnders already has card #76; no second card for the same title."
+    },
+    {
+     "title": "Privorot. Black Wedding (Dark Spell)",
+     "year": "2021",
+     "reason": "Already on drop list deep-cats-dec08."
+    },
+    {
+     "title": "Red Roses of Passion",
+     "year": "1966",
+     "reason": "Plot not verified."
+    },
+    {
+     "title": "The Ninja Wars",
+     "year": "1982",
+     "reason": "Plot not verified."
+    },
+    {
+     "title": "URE-061",
+     "year": "",
+     "reason": "催眠性指導 series: school setting."
+    },
+    {
+     "title": "ANX-054",
+     "year": "2015",
+     "reason": "School-swimsuit costume framing."
+    },
+    {
+     "title": "ANX-055",
+     "year": "2015",
+     "reason": "Gym-clothes costume framing."
+    },
+    {
+     "title": "HYPN-002",
+     "year": "2019",
+     "reason": "Victim is a former pupil (教え子)."
+    },
+    {
+     "title": "MUDR-052",
+     "year": "",
+     "reason": "Schoolgirl-uniform label."
+    },
+    {
+     "title": "DASD-568",
+     "year": "",
+     "reason": "Girlfriend's younger sisters; unclear age."
+    },
+    {
+     "title": "STARS-558",
+     "year": "",
+     "reason": "Bully's younger sister; unclear age."
+    },
+    {
+     "title": "ZUKO-119",
+     "year": "",
+     "reason": "Family hypnosis / incest framing."
+    },
+    {
+     "title": "SDDE-490",
+     "year": "",
+     "reason": "Family hypnosis framing."
+    },
+    {
+     "title": "NACR-289",
+     "year": "",
+     "reason": "Sibling incest; no hypnosis."
+    },
+    {
+     "title": "DASD-558",
+     "year": "",
+     "reason": "Sisters; age framing unclear."
+    },
+    {
+     "title": "SDDE-709",
+     "year": "",
+     "reason": "\"小娘達\" (young girls) framing."
+    },
+    {
+     "title": "SSNI-530",
+     "year": "",
+     "reason": "Possible student framing."
+    },
+    {
+     "title": "DMS-NET 催眠洗脳淫語 孕ませ中出し三者面談",
+     "year": "",
+     "reason": "Parent-teacher meeting (student) framing."
+    },
+    {
+     "title": "妊活！催●x寝取られ巨乳人妻 (doujin)",
+     "year": "",
+     "reason": "Format unclear (possible CG/game); not verified."
+    },
+    {
+     "title": "1START-344 催●ブライダルエステ",
+     "year": "2026",
+     "reason": "Only aphrodisiac mist confirmed; single source."
+    },
+    {
+     "title": "ZIZG-012 / ZIZG-018",
+     "year": "",
+     "reason": "Live-action adaptations of a game; not hypnosis-core."
+    }
+   ],
+   "check": {
+    "raw_count": 22,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28384,10 +28608,11 @@ window.CATALOG = {
   "deep-cats-dec15": 52,
   "muse-import-dec17": 115,
   "failed-hypnosis-dec17": 2,
-  "reconsidered-dec17": 3
+  "reconsidered-dec17": 3,
+  "deep-themes-dec17": 22
  },
- "raw_total": 9609,
- "entry_count": 4598,
+ "raw_total": 9631,
+ "entry_count": 4620,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28429,7 +28654,7 @@ window.CATALOG = {
    "key": "index-61",
    "label": "Crime / fraud — fake pregnancy exposed",
    "legend_label": "Crime / fraud — fake pregnancy exposed",
-   "entry_count": 90
+   "entry_count": 91
   },
   {
    "key": "cult",
@@ -28597,7 +28822,7 @@ window.CATALOG = {
    "key": "erotic-mainstream",
    "label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
    "legend_label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
-   "entry_count": 141
+   "entry_count": 151
   },
   {
    "key": "medical",
@@ -28663,7 +28888,7 @@ window.CATALOG = {
    "key": "index-57",
    "label": "Paternity / infidelity mystery",
    "legend_label": "Paternity / infidelity mystery",
-   "entry_count": 40
+   "entry_count": 42
   },
   {
    "key": "polygamy",
@@ -28705,7 +28930,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 136
+   "entry_count": 143
   },
   {
    "key": "belly-kissed",
@@ -28723,7 +28948,7 @@ window.CATALOG = {
    "key": "pregnant-sex",
    "label": "Pregnant characters having sex",
    "legend_label": "Pregnant characters having sex",
-   "entry_count": 84
+   "entry_count": 90
   },
   {
    "key": "pregnant-female",
@@ -28849,7 +29074,7 @@ window.CATALOG = {
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 38
+   "entry_count": 50
   },
   {
    "key": "scifi",
@@ -28975,7 +29200,7 @@ window.CATALOG = {
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 54
+   "entry_count": 62
   }
  ],
  "formats": [
@@ -745716,6 +745941,2042 @@ window.CATALOG = {
      "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)"
     }
    }
+  },
+  {
+   "id": 5106,
+   "title": "The Private Lives of Pippa Lee",
+   "subtitle": "",
+   "year": "2009",
+   "meta": "Movie · USA · English · dir. Rebecca Miller",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Young Pippa, after a chaotic youth, meets publisher Herb Lee, 30 years older and married; their romance leads to marriage and two children, and decades later the couple drifts apart in a Connecticut retirement community. Why added: a young adult woman is in a sexual relationship with, marries and has children by a man 30 years older (themes 1 and 5).",
+   "character": "Pippa Lee (Robin Wright / Blake Lively)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No (children born earlier in the marriage) (by Herb Lee (30 years older))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No (children born earlier in the marriage); by whom: Herb Lee (30 years older). Kids together: Yes, two children. Kids from before: No.",
+   "tags": [
+    "theme 1, 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Yes, two children",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 1, 5.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Private_Lives_of_Pippa_Lee"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1134629/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:1": {
+     "title": "The Private Lives of Pippa Lee",
+     "year": "2009",
+     "format": "movie",
+     "meta": "Movie · USA · English · dir. Rebecca Miller",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "theme 1, 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 1, 5.",
+     "character": "Pippa Lee (Robin Wright / Blake Lively)",
+     "summary": "Young Pippa, after a chaotic youth, meets publisher Herb Lee, 30 years older and married; their romance leads to marriage and two children, and decades later the couple drifts apart in a Connecticut retirement community. Why added: a young adult woman is in a sexual relationship with, marries and has children by a man 30 years older (themes 1 and 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No (children born earlier in the marriage) (by Herb Lee (30 years older))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No (children born earlier in the marriage); by whom: Herb Lee (30 years older). Kids together: Yes, two children. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Yes, two children",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Private_Lives_of_Pippa_Lee"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt1134629/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5107,
+   "title": "Tara Road",
+   "subtitle": "",
+   "year": "2005",
+   "meta": "Movie · Ireland/UK · English · dir. Gillies MacKinnon",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "In Dublin, Ria Lynch's husband Danny leaves her for the younger Bernadette, who is pregnant by him; Ria swaps houses with grieving American Marilyn. Why added: a younger woman is pregnant by the older, married Danny (theme 1).",
+   "character": "Bernadette (Danny's younger lover)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Danny Lynch (older married man))",
+   "pregnancy_note": "Pregnant during: Not applicable. Ends pregnant: Yes; by whom: Danny Lynch (older married man). Kids together: Yes, the expected baby. Kids from before: Unknown.",
+   "tags": [
+    "theme 1"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Yes, the expected baby",
+   "pregnant_end": "yes",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 1.",
+   "format": "movie",
+   "categories": [
+    "pregnant",
+    "index-57",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tara_Road_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0429153/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:2": {
+     "title": "Tara Road",
+     "year": "2005",
+     "format": "movie",
+     "meta": "Movie · Ireland/UK · English · dir. Gillies MacKinnon",
+     "categories": [
+      "pregnant",
+      "index-57",
+      "index-63"
+     ],
+     "tags": [
+      "theme 1"
+     ],
+     "fit_note": "Placed in existing categories for theme 1.",
+     "character": "Bernadette (Danny's younger lover)",
+     "summary": "In Dublin, Ria Lynch's husband Danny leaves her for the younger Bernadette, who is pregnant by him; Ria swaps houses with grieving American Marilyn. Why added: a younger woman is pregnant by the older, married Danny (theme 1).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Not applicable",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Danny Lynch (older married man))",
+     "pregnancy_note": "Pregnant during: Not applicable. Ends pregnant: Yes; by whom: Danny Lynch (older married man). Kids together: Yes, the expected baby. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Yes, the expected baby",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Tara_Road_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0429153/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5108,
+   "title": "Sandeep Aur Pinky Faraar",
+   "subtitle": "",
+   "year": "2021",
+   "meta": "Movie · India · Hindi · dir. Dibakar Banerjee",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Banker Sandy, three months pregnant after an affair with her married boss Parichay, goes on the run with suspended cop Pinky after a hit is ordered on her. Why added: a young banker is pregnant by her married senior boss (theme 1).",
+   "character": "Sandy (Sandeep Walia)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Parichay, her married boss)",
+   "pregnancy_note": "Pregnant during: Not applicable. Ends pregnant: Yes; by whom: Parichay, her married boss. Kids together: No (affair). Kids from before: No.",
+   "tags": [
+    "theme 1",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No (affair)",
+   "pregnant_end": "yes",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: sources call him her married boss but do not state the age gap; \"older\" rests on his seniority and casting.",
+   "format": "movie",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Sandeep_Aur_Pinky_Faraar"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt7094488/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:3": {
+     "title": "Sandeep Aur Pinky Faraar",
+     "year": "2021",
+     "format": "movie",
+     "meta": "Movie · India · Hindi · dir. Dibakar Banerjee",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "theme 1",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: sources call him her married boss but do not state the age gap; \"older\" rests on his seniority and casting.",
+     "character": "Sandy (Sandeep Walia)",
+     "summary": "Banker Sandy, three months pregnant after an affair with her married boss Parichay, goes on the run with suspended cop Pinky after a hit is ordered on her. Why added: a young banker is pregnant by her married senior boss (theme 1).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Not applicable",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Parichay, her married boss)",
+     "pregnancy_note": "Pregnant during: Not applicable. Ends pregnant: Yes; by whom: Parichay, her married boss. Kids together: No (affair). Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No (affair)",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Sandeep_Aur_Pinky_Faraar"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt7094488/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5109,
+   "title": "Tulip Fever",
+   "subtitle": "",
+   "year": "2017",
+   "meta": "Movie · UK/USA · English · dir. Justin Chadwick",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Orphan Sophia marries the far-older spice merchant Cornelis Sandvoort, who lies with her nightly in pursuit of an heir; she begins an affair with a young painter and fakes a pregnancy using her maid Maria's. Why added: a young wife has repeated sexual scenes with her far-older husband (theme 5); also a fake pregnancy plot.",
+   "character": "Sophia Sandvoort (Alicia Vikander)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No (her pregnancy is faked)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No (her pregnancy is faked); by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream",
+    "index-61"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Tulip_Fever_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0491203/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:4": {
+     "title": "Tulip Fever",
+     "year": "2017",
+     "format": "movie",
+     "meta": "Movie · UK/USA · English · dir. Justin Chadwick",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream",
+      "index-61"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Sophia Sandvoort (Alicia Vikander)",
+     "summary": "Orphan Sophia marries the far-older spice merchant Cornelis Sandvoort, who lies with her nightly in pursuit of an heir; she begins an affair with a young painter and fakes a pregnancy using her maid Maria's. Why added: a young wife has repeated sexual scenes with her far-older husband (theme 5); also a fake pregnancy plot.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No (her pregnancy is faked)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No (her pregnancy is faked); by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Tulip_Fever_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0491203/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5110,
+   "title": "Afterglow",
+   "subtitle": "",
+   "year": "1997",
+   "meta": "Movie · USA/Canada · English · dir. Alan Rudolph",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Two unhappy Montreal marriages intertwine: Marianne, a young wife who wants children and is neglected by her husband Jeffrey, begins an affair with the older handyman Lucky Mann. Why added: a young wife has an affair with a much older man (theme 5).",
+   "character": "Marianne Byron (Lara Flynn Boyle)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Afterglow_(1997_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0118566/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:5": {
+     "title": "Afterglow",
+     "year": "1997",
+     "format": "movie",
+     "meta": "Movie · USA/Canada · English · dir. Alan Rudolph",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Marianne Byron (Lara Flynn Boyle)",
+     "summary": "Two unhappy Montreal marriages intertwine: Marianne, a young wife who wants children and is neglected by her husband Jeffrey, begins an affair with the older handyman Lucky Mann. Why added: a young wife has an affair with a much older man (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Afterglow_(1997_film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0118566/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5111,
+   "title": "The Best Offer",
+   "subtitle": "",
+   "year": "2013",
+   "meta": "Movie · Italy · English · dir. Giuseppe Tornatore",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Ageing auctioneer Virgil Oldman falls in love with the reclusive young heiress Claire and they become lovers before the con against him is revealed. Why added: a young woman becomes the lover of a much older man (theme 5).",
+   "character": "Claire Ibbetson (Sylvia Hoeks)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Best_Offer"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1924396/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:6": {
+     "title": "The Best Offer",
+     "year": "2013",
+     "format": "movie",
+     "meta": "Movie · Italy · English · dir. Giuseppe Tornatore",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Claire Ibbetson (Sylvia Hoeks)",
+     "summary": "Ageing auctioneer Virgil Oldman falls in love with the reclusive young heiress Claire and they become lovers before the con against him is revealed. Why added: a young woman becomes the lover of a much older man (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Best_Offer"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt1924396/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5112,
+   "title": "White Mischief",
+   "subtitle": "",
+   "year": "1987",
+   "meta": "Movie · UK · English · dir. Michael Radford",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Diana marries Sir Jock Delves Broughton, thirty years her senior, and moves to Kenya's Happy Valley set, where she takes the Earl of Erroll as a lover. Why added: a young wife in a marriage with a man thirty years older (theme 5).",
+   "character": "Diana Broughton (Greta Scacchi)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/White_Mischief_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0094317/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:7": {
+     "title": "White Mischief",
+     "year": "1987",
+     "format": "movie",
+     "meta": "Movie · UK · English · dir. Michael Radford",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Diana Broughton (Greta Scacchi)",
+     "summary": "Diana marries Sir Jock Delves Broughton, thirty years her senior, and moves to Kenya's Happy Valley set, where she takes the Earl of Erroll as a lover. Why added: a young wife in a marriage with a man thirty years older (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/White_Mischief_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0094317/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5113,
+   "title": "The Worst Person in the World",
+   "subtitle": "",
+   "year": "2021",
+   "meta": "Movie · Norway · Norwegian · dir. Joachim Trier",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "In her late twenties Julie begins a relationship with comic artist Aksel, fifteen years older, and lives with him before leaving him for Eivind; she later discovers she is pregnant. Why added: a young woman in a sexual relationship with a man fifteen years older (theme 5).",
+   "character": "Julie (Renate Reinsve)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown (pregnancy comes after she leaves Aksel))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown (pregnancy comes after she leaves Aksel). Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "index-63",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Worst_Person_in_the_World"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt10370710/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:8": {
+     "title": "The Worst Person in the World",
+     "year": "2021",
+     "format": "movie",
+     "meta": "Movie · Norway · Norwegian · dir. Joachim Trier",
+     "categories": [
+      "index-63",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Julie (Renate Reinsve)",
+     "summary": "In her late twenties Julie begins a relationship with comic artist Aksel, fifteen years older, and lives with him before leaving him for Eivind; she later discovers she is pregnant. Why added: a young woman in a sexual relationship with a man fifteen years older (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (by Unknown (pregnancy comes after she leaves Aksel))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown (pregnancy comes after she leaves Aksel). Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Worst_Person_in_the_World"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt10370710/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5114,
+   "title": "The Savages",
+   "subtitle": "",
+   "year": "2007",
+   "meta": "Movie · USA · English · dir. Tamara Jenkins",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "While caring for their failing father, Wendy is sleeping with an unattainable married man thirteen years her senior, before breaking it off. Why added: a woman in a sexual affair with a man thirteen years older (theme 5).",
+   "character": "Wendy Savage (Laura Linney)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Savages_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0775529/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:9": {
+     "title": "The Savages",
+     "year": "2007",
+     "format": "movie",
+     "meta": "Movie · USA · English · dir. Tamara Jenkins",
+     "categories": [
+      "index-63"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Wendy Savage (Laura Linney)",
+     "summary": "While caring for their failing father, Wendy is sleeping with an unattainable married man thirteen years her senior, before breaking it off. Why added: a woman in a sexual affair with a man thirteen years older (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Savages_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0775529/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5115,
+   "title": "The Easiest Way",
+   "subtitle": "",
+   "year": "1931",
+   "meta": "Movie · USA · English · dir. Jack Conway",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Laura rejects the boy next door to become the kept woman of William Brockton, a wealthy man many years her senior, then tries to leave him for Jack. Why added: a young woman lives as the mistress of a much older man (theme 5).",
+   "character": "Laura Murdock (Constance Bennett)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Easiest_Way_(1931_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0021825/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:10"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:10": {
+     "title": "The Easiest Way",
+     "year": "1931",
+     "format": "movie",
+     "meta": "Movie · USA · English · dir. Jack Conway",
+     "categories": [
+      "index-63"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Laura Murdock (Constance Bennett)",
+     "summary": "Laura rejects the boy next door to become the kept woman of William Brockton, a wealthy man many years her senior, then tries to leave him for Jack. Why added: a young woman lives as the mistress of a much older man (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Easiest_Way_(1931_film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0021825/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5116,
+   "title": "The Peasants",
+   "subtitle": "",
+   "year": "2023",
+   "meta": "Animated movie · Poland · Polish · dir. DK & Hugh Welchman",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "In the village of Lipce, young Jagna, lover of Antek Boryna, is married off to his widowed father Maciej Boryna, the richest farmer. Why added: a young woman is married to and shares a marital bed with a much older widower (theme 5).",
+   "character": "Jagna Paczesiówna",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Peasants_(2023_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt10651230/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:11"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:11": {
+     "title": "The Peasants",
+     "year": "2023",
+     "format": "movie",
+     "meta": "Animated movie · Poland · Polish · dir. DK & Hugh Welchman",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Jagna Paczesiówna",
+     "summary": "In the village of Lipce, young Jagna, lover of Antek Boryna, is married off to his widowed father Maciej Boryna, the richest farmer. Why added: a young woman is married to and shares a marital bed with a much older widower (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Peasants_(2023_film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt10651230/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5117,
+   "title": "Becoming Colette",
+   "subtitle": "",
+   "year": "1991",
+   "meta": "Movie · USA/Germany/UK · English · dir. Danny Huston",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "Colette goes from ingénue in Burgundy to Paris novelist through her marriage to the older libertine Willy, who publishes her novels under his name. Why added: a young woman married to and sexually involved with an older libertine (theme 5).",
+   "character": "Colette (Mathilda May)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Becoming_Colette"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0101416/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:12"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:12": {
+     "title": "Becoming Colette",
+     "year": "1991",
+     "format": "movie",
+     "meta": "Movie · USA/Germany/UK · English · dir. Danny Huston",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Colette (Mathilda May)",
+     "summary": "Colette goes from ingénue in Burgundy to Paris novelist through her marriage to the older libertine Willy, who publishes her novels under his name. Why added: a young woman married to and sexually involved with an older libertine (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Becoming_Colette"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0101416/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5118,
+   "title": "Elizabeth Harvest",
+   "subtitle": "",
+   "year": "2018",
+   "meta": "Movie · USA · English · dir. Sebastian Gutierrez",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · Wikipedia plot + IMDb",
+   "summary": "New bride Elizabeth is brought home by her much older husband, scientist Henry Kellenberg, and finds a forbidden room full of her own clones. Why added: a young bride in a sexual marriage with an older scientist (theme 5).",
+   "character": "Elizabeth (Abbey Lee)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Placed in existing categories for theme 5.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Harvest"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt6852872/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:13"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:13": {
+     "title": "Elizabeth Harvest",
+     "year": "2018",
+     "format": "movie",
+     "meta": "Movie · USA · English · dir. Sebastian Gutierrez",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "theme 5"
+     ],
+     "fit_note": "Placed in existing categories for theme 5.",
+     "character": "Elizabeth (Abbey Lee)",
+     "summary": "New bride Elizabeth is brought home by her much older husband, scientist Henry Kellenberg, and finds a forbidden room full of her own clones. Why added: a young bride in a sexual marriage with an older scientist (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Elizabeth_Harvest"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt6852872/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Medium · Wikipedia plot + IMDb",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5119,
+   "title": "Love Life (Liebesleben)",
+   "subtitle": "",
+   "year": "2007",
+   "meta": "Movie · Germany/Israel · Hebrew/English · dir. Maria Schrader",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "From Zeruya Shalev's novel: young married academic Ya'ara falls into an obsessive sexual affair with Arie, an older friend of her father. Why added: a young married woman in a sexual affair with a much older man (theme 5).",
+   "character": "Ya'ara (Netta Garti)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+   "tags": [
+    "theme 5",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: the Wikipedia article lists the cast only; the age gap and affair come from the novel's premise, not a sourced plot.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Love_Life_(2007_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0443570/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:14"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:14": {
+     "title": "Love Life (Liebesleben)",
+     "year": "2007",
+     "format": "movie",
+     "meta": "Movie · Germany/Israel · Hebrew/English · dir. Maria Schrader",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "theme 5",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the Wikipedia article lists the cast only; the age gap and affair come from the novel's premise, not a sourced plot.",
+     "character": "Ya'ara (Netta Garti)",
+     "summary": "From Zeruya Shalev's novel: young married academic Ya'ara falls into an obsessive sexual affair with Arie, an older friend of her father. Why added: a young married woman in a sexual affair with a much older man (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Love_Life_(2007_film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0443570/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5120,
+   "title": "Picture Bride",
+   "subtitle": "",
+   "year": "1994",
+   "meta": "Movie · USA · Japanese/English · dir. Kayo Hatta",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Picture bride Riyo arrives in Hawaii to find her husband Matsuji is twenty years older than his photo; she plans to leave, but they slowly reach intimacy in bed. Why added: a young bride married to a man twenty years older, with tentative marital intimacy (theme 5).",
+   "character": "Riyo (Youki Kudoh)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "theme 5",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: intimacy is only tentative and implied (she reaches out to him in bed); no explicit sex scene sourced.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Picture_Bride_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0114129/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:15"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:15": {
+     "title": "Picture Bride",
+     "year": "1994",
+     "format": "movie",
+     "meta": "Movie · USA · Japanese/English · dir. Kayo Hatta",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "theme 5",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: intimacy is only tentative and implied (she reaches out to him in bed); no explicit sex scene sourced.",
+     "character": "Riyo (Youki Kudoh)",
+     "summary": "Picture bride Riyo arrives in Hawaii to find her husband Matsuji is twenty years older than his photo; she plans to leave, but they slowly reach intimacy in bed. Why added: a young bride married to a man twenty years older, with tentative marital intimacy (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Picture_Bride_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0114129/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5121,
+   "title": "Georgy Girl",
+   "subtitle": "",
+   "year": "1966",
+   "meta": "Movie · UK · English · dir. Silvio Narizzano",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Meredith is pregnant by Jos and later abandons the baby; Georgy, to keep the child, accepts the long-standing proposal of her parents' much older employer James Leamington. Why added: a young woman marries a much older man (theme 5).",
+   "character": "Georgy Parkin (Lynn Redgrave)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No (she raises Meredith's baby). Kids from before: No.",
+   "tags": [
+    "theme 5",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No (she raises Meredith's baby)",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: the marriage to the older James is sourced, but no sex scene with him is.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Georgy_Girl"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0060453/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:16"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:16": {
+     "title": "Georgy Girl",
+     "year": "1966",
+     "format": "movie",
+     "meta": "Movie · UK · English · dir. Silvio Narizzano",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "theme 5",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the marriage to the older James is sourced, but no sex scene with him is.",
+     "character": "Georgy Parkin (Lynn Redgrave)",
+     "summary": "Meredith is pregnant by Jos and later abandons the baby; Georgy, to keep the child, accepts the long-standing proposal of her parents' much older employer James Leamington. Why added: a young woman marries a much older man (theme 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No (she raises Meredith's baby). Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No (she raises Meredith's baby)",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Georgy_Girl"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0060453/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5122,
+   "title": "Three (Drei)",
+   "subtitle": "",
+   "year": "2010",
+   "meta": "Movie · Germany · German · dir. Tom Tykwer",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Long-time Berlin couple Hanna and Simon each begin an affair with the same man, Adam; Hanna becomes pregnant, unsure whether by Adam or Simon. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+   "character": "Hanna (Sophie Rois)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Adam or Simon (uncertain))",
+   "pregnancy_note": "Pregnant during: Yes (later in the film). Ends pregnant: Yes; by whom: Adam or Simon (uncertain). Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "theme 3",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "BestSimilar tag; Wikipedia; IMDb",
+   "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Three_(2010_film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1517177/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:17"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:17": {
+     "title": "Three (Drei)",
+     "year": "2010",
+     "format": "movie",
+     "meta": "Movie · Germany · German · dir. Tom Tykwer",
+     "categories": [
+      "pregnant-sex",
+      "pregnant"
+     ],
+     "tags": [
+      "theme 3",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+     "character": "Hanna (Sophie Rois)",
+     "summary": "Long-time Berlin couple Hanna and Simon each begin an affair with the same man, Adam; Hanna becomes pregnant, unsure whether by Adam or Simon. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes (later in the film)",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Adam or Simon (uncertain))",
+     "pregnancy_note": "Pregnant during: Yes (later in the film). Ends pregnant: Yes; by whom: Adam or Simon (uncertain). Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Three_(2010_film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt1517177/"
+      }
+     ],
+     "evidence": "BestSimilar tag; Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5123,
+   "title": "Fertile Ground",
+   "subtitle": "",
+   "year": "2011",
+   "meta": "TV movie · USA · English · dir. Adam Gierasch",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "After a miscarriage, Emily and Nate move to his family's country house; she becomes pregnant again and is confined to bed rest while the house's violent past takes hold of Nate. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+   "character": "Emily Weaver (Leisha Hailey)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Nate Weaver (husband))",
+   "pregnancy_note": "Pregnant during: Yes. Ends pregnant: Yes; by whom: Nate Weaver (husband). Kids together: Yes, the expected baby. Kids from before: No.",
+   "tags": [
+    "theme 3",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Yes, the expected baby",
+   "pregnant_end": "yes",
+   "evidence": "BestSimilar tag; Wikipedia",
+   "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+   "format": "TV movie",
+   "categories": [
+    "pregnant-sex",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Fertile_Ground_(film)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:18"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:18": {
+     "title": "Fertile Ground",
+     "year": "2011",
+     "format": "TV movie",
+     "meta": "TV movie · USA · English · dir. Adam Gierasch",
+     "categories": [
+      "pregnant-sex",
+      "pregnant"
+     ],
+     "tags": [
+      "theme 3",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+     "character": "Emily Weaver (Leisha Hailey)",
+     "summary": "After a miscarriage, Emily and Nate move to his family's country house; she becomes pregnant again and is confined to bed rest while the house's violent past takes hold of Nate. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Nate Weaver (husband))",
+     "pregnancy_note": "Pregnant during: Yes. Ends pregnant: Yes; by whom: Nate Weaver (husband). Kids together: Yes, the expected baby. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Yes, the expected baby",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Fertile_Ground_(film)"
+      }
+     ],
+     "evidence": "BestSimilar tag; Wikipedia",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5124,
+   "title": "The Ones Below",
+   "subtitle": "",
+   "year": "2015",
+   "meta": "Movie · UK · English · dir. David Farr",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Expectant couple Kate and Justin befriend new downstairs neighbours Jon and Theresa, also expecting; after Theresa loses her baby, a sinister plot targets Kate's. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+   "character": "Kate (Clémence Poésy)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No (gives birth) (by Justin (husband))",
+   "pregnancy_note": "Pregnant during: Yes. Ends pregnant: No (gives birth); by whom: Justin (husband). Kids together: Yes, a son. Kids from before: No.",
+   "tags": [
+    "theme 3",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Yes, a son",
+   "pregnant_end": "no",
+   "evidence": "BestSimilar tag; Wikipedia; IMDb",
+   "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Ones_Below"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt4126438/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:19"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:19": {
+     "title": "The Ones Below",
+     "year": "2015",
+     "format": "movie",
+     "meta": "Movie · UK · English · dir. David Farr",
+     "categories": [
+      "pregnant-sex",
+      "pregnant"
+     ],
+     "tags": [
+      "theme 3",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+     "character": "Kate (Clémence Poésy)",
+     "summary": "Expectant couple Kate and Justin befriend new downstairs neighbours Jon and Theresa, also expecting; after Theresa loses her baby, a sinister plot targets Kate's. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No (gives birth) (by Justin (husband))",
+     "pregnancy_note": "Pregnant during: Yes. Ends pregnant: No (gives birth); by whom: Justin (husband). Kids together: Yes, a son. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Yes, a son",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Ones_Below"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt4126438/"
+      }
+     ],
+     "evidence": "BestSimilar tag; Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5125,
+   "title": "You Carry Me (Ti mene nosiš)",
+   "subtitle": "",
+   "year": "2015",
+   "meta": "Movie · Croatia/Montenegro · Croatian · dir. Ivona Juka",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Three interlinked women in the crew of a Zagreb soap opera deal with family crises; BestSimilar lists an older man/younger woman sex storyline and sex with a pregnant woman. Why added: BestSimilar tags it for sex with a pregnant woman and older man/younger woman sex (themes 3 and 5).",
+   "character": "Ensemble (Ives, Lidija, Dora)",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "theme 3",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "BestSimilar tag; Wikipedia; IMDb",
+   "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/You_Carry_Me_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt2486856/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:20"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:20": {
+     "title": "You Carry Me (Ti mene nosiš)",
+     "year": "2015",
+     "format": "movie",
+     "meta": "Movie · Croatia/Montenegro · Croatian · dir. Ivona Juka",
+     "categories": [
+      "pregnant-sex",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "theme 3",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+     "character": "Ensemble (Ives, Lidija, Dora)",
+     "summary": "Three interlinked women in the crew of a Zagreb soap opera deal with family crises; BestSimilar lists an older man/younger woman sex storyline and sex with a pregnant woman. Why added: BestSimilar tags it for sex with a pregnant woman and older man/younger woman sex (themes 3 and 5).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/You_Carry_Me_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt2486856/"
+      }
+     ],
+     "evidence": "BestSimilar tag; Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5126,
+   "title": "Rough Winds (Los aires difíciles)",
+   "subtitle": "",
+   "year": "2006",
+   "meta": "Movie · Spain · Spanish · dir. Gerardo Herrero",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Juan Olmedo flees a family tragedy to an Andalusian coastal village with his disabled brother and niece and begins a sexual relationship with the maid Maribel. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+   "character": "Maribel / Sara",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown (Maribel tagged as single mother).",
+   "tags": [
+    "theme 3",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown (Maribel tagged as single mother)",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "BestSimilar tag; Wikipedia; IMDb",
+   "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Rough_Winds"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0465140/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:21"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:21": {
+     "title": "Rough Winds (Los aires difíciles)",
+     "year": "2006",
+     "format": "movie",
+     "meta": "Movie · Spain · Spanish · dir. Gerardo Herrero",
+     "categories": [
+      "pregnant-sex",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "theme 3",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: single source: BestSimilar tag \"sex with a pregnant woman\"; the other source only confirms the title, not the scene.",
+     "character": "Maribel / Sara",
+     "summary": "Juan Olmedo flees a family tragedy to an Andalusian coastal village with his disabled brother and niece and begins a sexual relationship with the maid Maribel. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown (Maribel tagged as single mother).",
+     "kids_status": "Has kids from before: Unknown (Maribel tagged as single mother)",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Rough_Winds"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0465140/"
+      }
+     ],
+     "evidence": "BestSimilar tag; Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5127,
+   "title": "Miłość",
+   "subtitle": "",
+   "year": "2012",
+   "meta": "Movie · Poland · Polish · dir. Sławomir Fabicki",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "BestSimilar lists rape, pregnancy, a mayor, jealousy and baptism in this Polish drama of a married couple; plot detail not otherwise sourced. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+   "character": "Maria",
+   "provenance": "Deep themes pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "theme 3",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "BestSimilar tag; BestSimilar film page",
+   "fit_note": "Loose fit: single source: BestSimilar tag; no independent plot found (the IMDb/Wikipedia hits were for Haneke's Amour).",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "pregnant",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "BestSimilar film page",
+     "url": "https://bestsimilar.com/movies/42659-milosc"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec17"
+   ],
+   "source_records": [
+    "deep-themes-dec17:22"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec17:22": {
+     "title": "Miłość",
+     "year": "2012",
+     "format": "movie",
+     "meta": "Movie · Poland · Polish · dir. Sławomir Fabicki",
+     "categories": [
+      "pregnant-sex",
+      "pregnant",
+      "index-57"
+     ],
+     "tags": [
+      "theme 3",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: single source: BestSimilar tag; no independent plot found (the IMDb/Wikipedia hits were for Haneke's Amour).",
+     "character": "Maria",
+     "summary": "BestSimilar lists rape, pregnancy, a mayor, jealousy and baptism in this Polish drama of a married couple; plot detail not otherwise sourced. Why added: BestSimilar tags it for sex with a pregnant woman (theme 3).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "BestSimilar film page",
+       "url": "https://bestsimilar.com/movies/42659-milosc"
+      }
+     ],
+     "evidence": "BestSimilar tag; BestSimilar film page",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep themes pass, 17 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -753417,7 +755678,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "deep-themes-dec17"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 12,
@@ -753427,7 +755689,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "deep-themes-dec17": null
    },
    "groups": [
     {
@@ -753845,6 +756108,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5109,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ]
   },
@@ -782969,7 +785243,8 @@ window.CATALOG = {
     "deep-refresh-nov25",
     "female-hypno-nov26",
     "muse-share-nov30",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "deep-themes-dec17"
    ],
    "declared_count_by_source": {
     "mainstream-erotic": null,
@@ -782985,7 +785260,8 @@ window.CATALOG = {
     "deep-refresh-nov25": null,
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "deep-themes-dec17": null
    },
    "groups": [
     {
@@ -783663,6 +785939,53 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5110,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5117,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5111,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5118,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5119,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5126,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5109,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5112,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5113,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5125,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ]
   },
@@ -794621,7 +796944,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec15",
     "muse-import-dec17",
-    "failed-hypnosis-dec17"
+    "failed-hypnosis-dec17",
+    "deep-themes-dec17"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 3,
@@ -794633,7 +796957,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
-    "failed-hypnosis-dec17": null
+    "failed-hypnosis-dec17": null,
+    "deep-themes-dec17": null
    },
    "groups": [
     {
@@ -794865,6 +797190,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "failed-hypnosis-dec17"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5127,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5107,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ]
   },
@@ -797018,7 +799358,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "deep-themes-dec17"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -797040,7 +799381,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "deep-themes-dec17": null
    },
    "groups": [
     {
@@ -797712,6 +800054,41 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5123,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5127,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5124,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5106,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5108,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5107,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5122,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ]
   },
@@ -798132,7 +800509,8 @@ window.CATALOG = {
     "pregnant-intimate-imdb-oct25",
     "pregnant-intimacy-nov11",
     "muse-share-nov30",
-    "muse-import-dec06"
+    "muse-import-dec06",
+    "deep-themes-dec17"
    ],
    "groups": [
     {
@@ -799202,6 +801580,37 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec06"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5123,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5127,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5124,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5126,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5122,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5125,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -799215,7 +801624,8 @@ window.CATALOG = {
     "pregnant-intimate-imdb-oct25": null,
     "pregnant-intimacy-nov11": null,
     "muse-share-nov30": null,
-    "muse-import-dec06": null
+    "muse-import-dec06": null,
+    "deep-themes-dec17": null
    }
   },
   {
@@ -806386,14 +808796,16 @@ window.CATALOG = {
     "pregnancy-yt-oct15",
     "muse-share-nov30",
     "muse-import-dec06",
-    "muse-dec11"
+    "muse-dec11",
+    "deep-themes-dec17"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
     "pregnancy-yt-oct15": null,
     "muse-share-nov30": null,
     "muse-import-dec06": null,
-    "muse-dec11": null
+    "muse-dec11": null,
+    "deep-themes-dec17": null
    },
    "groups": [
     {
@@ -806582,6 +808994,61 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-dec11"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5110,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5111,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5115,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5121,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5119,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5116,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5120,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5106,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5108,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5114,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5107,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5113,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ]
   },
@@ -827150,7 +829617,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "deep-cats-dec08",
     "muse-dec11",
-    "deep-cats-dec15"
+    "deep-cats-dec15",
+    "deep-themes-dec17"
    ],
    "groups": [
     {
@@ -827663,6 +830131,45 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec15"
+    },
+    {
+     "title": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance",
+     "notes": [],
+     "items": [
+      {
+       "id": 5117,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5118,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5121,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5116,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5120,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5106,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5109,
+       "from_source": "deep-themes-dec17"
+      },
+      {
+       "id": 5112,
+       "from_source": "deep-themes-dec17"
+      }
+     ],
+     "from_source": "deep-themes-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -827672,7 +830179,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "deep-cats-dec08": null,
     "muse-dec11": null,
-    "deep-cats-dec15": null
+    "deep-cats-dec15": null,
+    "deep-themes-dec17": null
    }
   }
  ],

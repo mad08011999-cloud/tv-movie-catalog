@@ -62075,12 +62075,13 @@
   "deep-cats-dec15": 52,
   "muse-import-dec17": 115,
   "failed-hypnosis-dec17": 2,
-  "reconsidered-dec17": 3
+  "reconsidered-dec17": 3,
+  "deep-themes-dec17": 22
  },
- "entry_count_after_dedupe": 4598,
+ "entry_count_after_dedupe": 4620,
  "within_source_groups": 4,
  "cross_source_groups": 2113,
  "index_only_records": 2,
- "local_only_records": 2481,
+ "local_only_records": 2503,
  "deleted_count": 365
 }

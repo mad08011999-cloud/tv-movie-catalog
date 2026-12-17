@@ -312,6 +312,7 @@ SOURCES = [
     {"id": "muse-import-dec17", "label": "muse.ai share import (17 Dec 2026)", "local": "sources/muse-import-dec17.json", "required": True},
     {"id": "failed-hypnosis-dec17", "label": "Attempted but failed hypnosis (17 Dec 2026)", "local": "sources/failed-hypnosis-dec17.json", "required": True},
     {"id": "reconsidered-dec17", "label": "Reconsidered titles (17 Dec 2026)", "local": "sources/reconsidered-dec17.json", "required": True},
+    {"id": "deep-themes-dec17", "label": "Deep themes search (17 Dec 2026): pregnant by older man, sex while pregnant/hypnotised, older-man romance", "local": "sources/deep-themes-dec17.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
