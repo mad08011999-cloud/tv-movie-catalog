@@ -28075,6 +28075,140 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "failed-hypnosis-dec17",
+   "label": "Attempted but failed hypnosis (17 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/failed-hypnosis-dec17.json",
+   "description": "Titles previously dropped only because hypnosis or control of a woman was attempted but failed, refused, did not take, or was only pretended. Staged only; not synced.",
+   "dropped": [
+    {
+     "title": "His Hypnosis Never Worked!",
+     "year": "2024",
+     "reason": "Already in main catalog (#4840); duplicate."
+    },
+    {
+     "title": "The Last Thirty Days of Being No One",
+     "year": "2026",
+     "reason": "Also excluded for unverified/unclear age (and stays out per instructions)."
+    },
+    {
+     "title": "My Sister Wished Me Gone. My Parents Said Yes",
+     "year": "2026",
+     "reason": "Dropped for unclear age; stays out."
+    },
+    {
+     "title": "Ninnu Kori — Shalini hypnosis plan",
+     "year": "2025",
+     "reason": "Duplicate: main #2303."
+    },
+    {
+     "title": "Noyontara",
+     "year": "",
+     "reason": "Card exists (deleted #2993 / main #2907); one note says the failed attempts were on a male target."
+    },
+    {
+     "title": "De Mesmer con amor",
+     "year": "2002",
+     "reason": "Already in main (#1112). Also, the hypnosis worked the first time, so it did not simply fail."
+    },
+    {
+     "title": "Health Nutz",
+     "year": "2011",
+     "reason": "Already in main (#1317)."
+    },
+    {
+     "title": "Nicky, Ricky, Dicky & Dawn",
+     "year": "2014",
+     "reason": "Already in main (#1591)."
+    },
+    {
+     "title": "Sen Çal Kapımı E39",
+     "year": "2021",
+     "reason": "Already in main (#586)."
+    },
+    {
+     "title": "The Brittas Empire — \"Mr Brittas Changes Trains\"",
+     "year": "1994",
+     "reason": "Already in main (#2239)."
+    },
+    {
+     "title": "Susana y Mariano — \"El Hipnotizador\"",
+     "year": "",
+     "reason": "Already in main (#2419)."
+    },
+    {
+     "title": "The Flintstones — \"The Hypnotist\"",
+     "year": "1961",
+     "reason": "Already in main (#4218); also, the failed attempt hit Barney, a man."
+    },
+    {
+     "title": "Felix the Hypnotist",
+     "year": "1921",
+     "reason": "Animated short with animal (cat) characters, not a woman."
+    },
+    {
+     "title": "Dr. Phil — husband tried to hypnotize wife",
+     "year": "",
+     "reason": "Real-life talk show, not fiction."
+    },
+    {
+     "title": "Tales of Terror (Valdemar segment)",
+     "year": "1962",
+     "reason": "Wikipedia plot says the hypnotist 'tries to force' Helene to marry him and attacks her when she refuses; it does not say he tried to hypnotise her. Not a confirmed attempted hypnosis."
+    },
+    {
+     "title": "Once Upon a Mattress",
+     "year": "",
+     "reason": "Could not verify any hypnosis attempt: the Wikipedia and plot-summary sources describe opium and a lullaby before the pea test, not hypnosis. Not staged."
+    },
+    {
+     "title": "婚潮无眠觉醒：反向拿捏大哥",
+     "year": "2026",
+     "reason": "Could not find a plot source; the only web hits are download listings. The earlier drop says the heroine only pretends to be hypnotized. Not staged without a source."
+    },
+    {
+     "title": "Ahli Hipnotis Terbaik: Pacar Brengsek Menyewa Muridku untuk Menghipnotisku",
+     "year": "",
+     "reason": "Could not find a plot source. The earlier drop says the heroine, a master hypnotist, only pretends to agree. Not staged without a source."
+    },
+    {
+     "title": "Em Gái Giả Vờ Bị Thôi Miên (Vietnam)",
+     "year": "",
+     "reason": "Web results show a Vietnamese web novel (a read, not a screen work); also held earlier."
+    },
+    {
+     "title": "Undercover Agent Sylviana's Pretend to Be Hypnotized is About to Be Discovered",
+     "year": "2026",
+     "reason": "Not a video work (game/comic); on the Deleted list (#3802)."
+    },
+    {
+     "title": "Hell Bank Presents: Running Ghost",
+     "year": "",
+     "reason": "Also held for unclear adulthood."
+    },
+    {
+     "title": "Justice Sung Begins ep 10",
+     "year": "2024",
+     "reason": "Matched only on 'Retried'; also dropped because the character's age is unsourced."
+    },
+    {
+     "title": "Family 'pretend hypnosis' vlogs",
+     "year": "",
+     "reason": "Unscripted pretend-play, not scripted media."
+    },
+    {
+     "title": "Dogeza: I Tried Asking While Kowtowing",
+     "year": "2017",
+     "reason": "Matched only on 'Tried'; also excluded for unclear ages in a sexual context."
+    }
+   ],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28235,10 +28369,11 @@ window.CATALOG = {
   "weekly-dec14": 1,
   "indian-dec15": 1,
   "deep-cats-dec15": 52,
-  "muse-import-dec17": 115
+  "muse-import-dec17": 115,
+  "failed-hypnosis-dec17": 2
  },
- "raw_total": 9604,
- "entry_count": 4593,
+ "raw_total": 9606,
+ "entry_count": 4595,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28328,13 +28463,13 @@ window.CATALOG = {
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 115
+   "entry_count": 116
   },
   {
    "key": "india-control",
    "label": "Female hypnosis / mind control — India",
    "legend_label": "Female hypnosis / mind control — India",
-   "entry_count": 221
+   "entry_count": 222
   },
   {
    "key": "hypnotized-to-marry",
@@ -28424,7 +28559,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 263
+   "entry_count": 264
   },
   {
    "key": "hypno-intimacy",
@@ -28436,7 +28571,7 @@ window.CATALOG = {
    "key": "indian-female-hypnosis",
    "label": "Indian-language female hypnotized against her will",
    "legend_label": "Indian-language female hypnotized against her will",
-   "entry_count": 57
+   "entry_count": 58
   },
   {
    "key": "lesbian-couple-pregnancy",
@@ -28484,7 +28619,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 504
+   "entry_count": 505
   },
   {
    "key": "parents-sleeping",
@@ -28514,7 +28649,7 @@ window.CATALOG = {
    "key": "index-57",
    "label": "Paternity / infidelity mystery",
    "legend_label": "Paternity / infidelity mystery",
-   "entry_count": 39
+   "entry_count": 40
   },
   {
    "key": "polygamy",
@@ -744994,6 +745129,207 @@ window.CATALOG = {
      "episode": "None sourced"
     }
    }
+  },
+  {
+   "id": 5101,
+   "title": "He Begged for Me After I Married His Rival",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · DramaBox · 48 episodes · English",
+   "mechanism": "Attempted hypnosis (refused)",
+   "confidence_flag": "Medium · synopsis-level sources",
+   "summary": "Branded a mistress's daughter, Yoon Seol-a falls for chaebol heir Kwon Jae-jun, whose love turns out to be revenge; after a sex-tape leak and violence she goes abroad and marries Lee Yun-gi. Jae-jun learns Seol-a saved him as a child, ruins his fiancée, abducts Seol-a and tries to win her back through hypnosis; she refuses. He dies in prison and she chooses Yun-gi. Why added: hypnosis/control is attempted but fails — Jae-jun tries to win her back through hypnosis and she refuses. Previously dropped from the 17 Dec Muse import only because the hypnosis was attempted but did not work.",
+   "character": "Yoon Seol-a",
+   "provenance": "Failed-hypnosis pass, 17 Dec 2026 PT (muse #838)",
+   "note": "",
+   "pregnancy_outcome": "Unknown (plot does not say)",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "attempted hypnosis"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "DramaBox synopsis (copied on ShortDramaDB, MicroDramaList and GoodShort): Jae-jun 'tries to win her back through hypnosis; she refuses'. Not episode-verified.",
+   "fit_note": "Placed in “Hypnotized to love”, “Female controlled by husband / boyfriend / ex-partner”, “Other female hypnosis / mind control” because Kwon Jae-jun tries to win Yoon Seol-a back through hypnosis, but she refuses.",
+   "format": "vertical short drama",
+   "categories": [
+    "love",
+    "partner-control",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "DramaBox",
+     "url": "https://www.dramabox.com/tag/82318/240"
+    },
+    {
+     "label": "ShortDramaDB",
+     "url": "https://shortdramadb.com/dramas/59871-he-begged-for-me-after-i-married-his-rival"
+    },
+    {
+     "label": "MicroDramaList",
+     "url": "https://microdramalist.com/drama/he-begged-for-me-after-i-married-his-rival"
+    },
+    {
+     "label": "GoodShort",
+     "url": "https://www.goodshort.com/drama/he-begged-for-me-after-i-married-his-rival-31002022536"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "failed-hypnosis-dec17"
+   ],
+   "source_records": [
+    "failed-hypnosis-dec17:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "failed-hypnosis-dec17:1": {
+     "title": "He Begged for Me After I Married His Rival",
+     "year": "2026",
+     "format": "vertical short drama",
+     "meta": "Vertical short drama · DramaBox · 48 episodes · English",
+     "categories": [
+      "love",
+      "partner-control",
+      "other-control"
+     ],
+     "tags": [
+      "attempted hypnosis"
+     ],
+     "fit_note": "Placed in “Hypnotized to love”, “Female controlled by husband / boyfriend / ex-partner”, “Other female hypnosis / mind control” because Kwon Jae-jun tries to win Yoon Seol-a back through hypnosis, but she refuses.",
+     "character": "Yoon Seol-a",
+     "summary": "Branded a mistress's daughter, Yoon Seol-a falls for chaebol heir Kwon Jae-jun, whose love turns out to be revenge; after a sex-tape leak and violence she goes abroad and marries Lee Yun-gi. Jae-jun learns Seol-a saved him as a child, ruins his fiancée, abducts Seol-a and tries to win her back through hypnosis; she refuses. He dies in prison and she chooses Yun-gi. Why added: hypnosis/control is attempted but fails — Jae-jun tries to win her back through hypnosis and she refuses. Previously dropped from the 17 Dec Muse import only because the hypnosis was attempted but did not work.",
+     "mechanism": "Attempted hypnosis (refused)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (plot does not say)",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Not stated",
+     "episode": "None sourced (48-episode vertical drama)",
+     "sources": [
+      {
+       "label": "DramaBox",
+       "url": "https://www.dramabox.com/tag/82318/240"
+      },
+      {
+       "label": "ShortDramaDB",
+       "url": "https://shortdramadb.com/dramas/59871-he-begged-for-me-after-i-married-his-rival"
+      },
+      {
+       "label": "MicroDramaList",
+       "url": "https://microdramalist.com/drama/he-begged-for-me-after-i-married-his-rival"
+      },
+      {
+       "label": "GoodShort",
+       "url": "https://www.goodshort.com/drama/he-begged-for-me-after-i-married-his-rival-31002022536"
+      }
+     ],
+     "evidence": "DramaBox synopsis (copied on ShortDramaDB, MicroDramaList and GoodShort): Jae-jun 'tries to win her back through hypnosis; she refuses'. Not episode-verified.",
+     "confidence_flag": "Medium · synopsis-level sources",
+     "provenance": "Failed-hypnosis pass, 17 Dec 2026 PT (muse #838)",
+     "muse_index": 838
+    }
+   }
+  },
+  {
+   "id": 5102,
+   "title": "Veguli Penn",
+   "subtitle": "",
+   "year": "1971",
+   "meta": "Movie · India · Tamil · dir. S. S. Devadoss",
+   "mechanism": "Attempted hypnosis by psychologist Manohar",
+   "confidence_flag": "Medium · Wikipedia plot + film listing",
+   "summary": "Inspector Ramu and Janaki have been married ten years without children; Janaki's younger sister Radha lives with them. Radha stops at the home of Manohar, a psychologist, where he tries to hypnotise her. Later Muthu, Ramu's brother, drugs Radha's drink and goes into her room; three months on, Radha is found to be pregnant and gives birth to a boy, Babu. The family tries to learn who the father is, and Muthu is finally confirmed. Why added: hypnosis/control is attempted but fails — Manohar tries to hypnotise Radha, with no trance confirmed. Previously dropped (female-hypno-nov26) because Manohar only 'tries to hypnotise' her and no trance was confirmed.",
+   "character": "Radha (Devika), younger sister of Janaki",
+   "provenance": "Failed-hypnosis pass, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Radha becomes pregnant later, by Muthu (after he drugs her); she delivers a son, Babu.",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No (delivered). Pregnant by: Muthu. Kids together: No. Kids from before: No.",
+   "tags": [
+    "attempted hypnosis",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia plot: 'Radha stops at Manohar's place, where he tries to hypnotise her'; later pregnancy and paternity from the same plot. Indiancine.ma confirms the 1971 Tamil film details.",
+   "fit_note": "Loose fit: the hypnosis is only attempted ('tries to hypnotise'), and no trance is confirmed. Placed in “Female hypnosis / mind control — India”, “Indian-language female hypnotized against her will”, “Paternity / infidelity mystery”.",
+   "format": "movie",
+   "categories": [
+    "india-control",
+    "indian-female-hypnosis",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Veguli Penn",
+     "url": "https://en.wikipedia.org/wiki/Veguli_Penn"
+    },
+    {
+     "label": "Indiancine.ma — Veguli Penn",
+     "url": "https://indiancine.ma/OTY/info"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "failed-hypnosis-dec17"
+   ],
+   "source_records": [
+    "failed-hypnosis-dec17:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "failed-hypnosis-dec17:2": {
+     "title": "Veguli Penn",
+     "year": "1971",
+     "format": "movie",
+     "meta": "Movie · India · Tamil · dir. S. S. Devadoss",
+     "categories": [
+      "india-control",
+      "indian-female-hypnosis",
+      "index-57"
+     ],
+     "tags": [
+      "attempted hypnosis",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: the hypnosis is only attempted ('tries to hypnotise'), and no trance is confirmed. Placed in “Female hypnosis / mind control — India”, “Indian-language female hypnotized against her will”, “Paternity / infidelity mystery”.",
+     "character": "Radha (Devika), younger sister of Janaki",
+     "summary": "Inspector Ramu and Janaki have been married ten years without children; Janaki's younger sister Radha lives with them. Radha stops at the home of Manohar, a psychologist, where he tries to hypnotise her. Later Muthu, Ramu's brother, drugs Radha's drink and goes into her room; three months on, Radha is found to be pregnant and gives birth to a boy, Babu. The family tries to learn who the father is, and Muthu is finally confirmed. Why added: hypnosis/control is attempted but fails — Manohar tries to hypnotise Radha, with no trance confirmed. Previously dropped (female-hypno-nov26) because Manohar only 'tries to hypnotise' her and no trance was confirmed.",
+     "mechanism": "Attempted hypnosis by psychologist Manohar",
+     "pregnant_during": "No (hypnosis attempt comes before the pregnancy)",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "Radha becomes pregnant later, by Muthu (after he drugs her); she delivers a son, Babu.",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No (delivered). Pregnant by: Muthu. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "sources": [
+      {
+       "label": "Wikipedia — Veguli Penn",
+       "url": "https://en.wikipedia.org/wiki/Veguli_Penn"
+      },
+      {
+       "label": "Indiancine.ma — Veguli Penn",
+       "url": "https://indiancine.ma/OTY/info"
+      }
+     ],
+     "evidence": "Wikipedia plot: 'Radha stops at Manohar's place, where he tries to hypnotise her'; later pregnancy and paternity from the same plot. Indiancine.ma confirms the 1971 Tamil film details.",
+     "confidence_flag": "Medium · Wikipedia plot + film listing",
+     "provenance": "Failed-hypnosis pass, 17 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -761050,7 +761386,8 @@ window.CATALOG = {
     "muse-dec13",
     "weekly-dec14",
     "indian-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "failed-hypnosis-dec17"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 57,
@@ -761095,7 +761432,8 @@ window.CATALOG = {
     "muse-dec13": null,
     "weekly-dec14": null,
     "indian-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "failed-hypnosis-dec17": null
    },
    "groups": [
     {
@@ -762521,6 +762859,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Attempted but failed hypnosis (17 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5102,
+       "from_source": "failed-hypnosis-dec17"
+      }
+     ],
+     "from_source": "failed-hypnosis-dec17"
     }
    ]
   },
@@ -762582,7 +762931,8 @@ window.CATALOG = {
     "husband-hypno-2000s-dec08",
     "muse-dec11",
     "imdb-ls099930129-dec13",
-    "deep-cats-dec15"
+    "deep-cats-dec15",
+    "failed-hypnosis-dec17"
    ],
    "groups": [
     {
@@ -763999,6 +764349,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec15"
+    },
+    {
+     "title": "Attempted but failed hypnosis (17 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5101,
+       "from_source": "failed-hypnosis-dec17"
+      }
+     ],
+     "from_source": "failed-hypnosis-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -764042,7 +764403,8 @@ window.CATALOG = {
     "husband-hypno-2000s-dec08": null,
     "muse-dec11": null,
     "imdb-ls099930129-dec13": null,
-    "deep-cats-dec15": null
+    "deep-cats-dec15": null,
+    "failed-hypnosis-dec17": null
    }
   },
   {
@@ -776931,7 +777293,8 @@ window.CATALOG = {
     "muse-import-dec06",
     "deep-cats-dec08",
     "muse-dec11",
-    "imdb-ls099930129-dec13"
+    "imdb-ls099930129-dec13",
+    "failed-hypnosis-dec17"
    ],
    "groups": [
     {
@@ -779851,6 +780214,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "imdb-ls099930129-dec13"
+    },
+    {
+     "title": "Attempted but failed hypnosis (17 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5101,
+       "from_source": "failed-hypnosis-dec17"
+      }
+     ],
+     "from_source": "failed-hypnosis-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -779902,7 +780276,8 @@ window.CATALOG = {
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
     "muse-dec11": null,
-    "imdb-ls099930129-dec13": null
+    "imdb-ls099930129-dec13": null,
+    "failed-hypnosis-dec17": null
    }
   },
   {
@@ -780856,7 +781231,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-dec08",
     "weekly-dec14",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "failed-hypnosis-dec17"
    ],
    "declared_count_by_source": {
     "indian-langs-oct14": null,
@@ -780868,7 +781244,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-dec08": null,
     "weekly-dec14": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "failed-hypnosis-dec17": null
    },
    "groups": [
     {
@@ -781144,6 +781521,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Attempted but failed hypnosis (17 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5102,
+       "from_source": "failed-hypnosis-dec17"
+      }
+     ],
+     "from_source": "failed-hypnosis-dec17"
     }
    ]
   },
@@ -789656,7 +790044,8 @@ window.CATALOG = {
     "muse-dec11",
     "imdb-ls099930129-dec13",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "failed-hypnosis-dec17"
    ],
    "groups": [
     {
@@ -793165,6 +793554,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Attempted but failed hypnosis (17 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5101,
+       "from_source": "failed-hypnosis-dec17"
+      }
+     ],
+     "from_source": "failed-hypnosis-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -793219,7 +793619,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "imdb-ls099930129-dec13": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "failed-hypnosis-dec17": null
    }
   },
   {
@@ -793721,7 +794122,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "failed-hypnosis-dec17"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 3,
@@ -793732,7 +794134,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "failed-hypnosis-dec17": null
    },
    "groups": [
     {
@@ -793953,6 +794356,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Attempted but failed hypnosis (17 Dec 2026)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5102,
+       "from_source": "failed-hypnosis-dec17"
+      }
+     ],
+     "from_source": "failed-hypnosis-dec17"
     }
    ]
   },
