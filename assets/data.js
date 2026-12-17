@@ -28209,6 +28209,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "reconsidered-dec17",
+   "label": "Reconsidered titles (17 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/reconsidered-dec17.json",
+   "description": "Titles held out of the 15 Dec 2026 deep category search because of earlier review rejections (Which is Witch? as a teen series; Taken (2002) flagged for minor/teen content), which the user asked to add on 17 Dec 2026. In all three the character under the spell or control is an adult woman. Main catalog only. Staged only; not synced.",
+   "dropped": [],
+   "check": {
+    "raw_count": 3,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28370,10 +28383,11 @@ window.CATALOG = {
   "indian-dec15": 1,
   "deep-cats-dec15": 52,
   "muse-import-dec17": 115,
-  "failed-hypnosis-dec17": 2
+  "failed-hypnosis-dec17": 2,
+  "reconsidered-dec17": 3
  },
- "raw_total": 9606,
- "entry_count": 4595,
+ "raw_total": 9609,
+ "entry_count": 4598,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28451,13 +28465,13 @@ window.CATALOG = {
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 336
+   "entry_count": 338
   },
   {
    "key": "child-controller",
    "label": "Female character controlled by a child / teen",
    "legend_label": "Female character controlled by a child / teen",
-   "entry_count": 83
+   "entry_count": 84
   },
   {
    "key": "partner-control",
@@ -28475,13 +28489,13 @@ window.CATALOG = {
    "key": "hypnotized-to-marry",
    "label": "Female hypnotized into marriage",
    "legend_label": "Female hypnotized into marriage",
-   "entry_count": 38
+   "entry_count": 39
   },
   {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 437
+   "entry_count": 438
   },
   {
    "key": "index-56",
@@ -28529,7 +28543,7 @@ window.CATALOG = {
    "key": "hypnotized-marriage",
    "label": "Hypnotised / spell-bound into marriage (or married while under control)",
    "legend_label": "Hypnotised / spell-bound into marriage (or married while under control)",
-   "entry_count": 58
+   "entry_count": 59
   },
   {
    "key": "cheat-control",
@@ -28559,7 +28573,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 264
+   "entry_count": 265
   },
   {
    "key": "hypno-intimacy",
@@ -28601,19 +28615,19 @@ window.CATALOG = {
    "key": "mother",
    "label": "Mother with child hypnotized / mind-controlled",
    "legend_label": "Mother with child hypnotized / mind-controlled",
-   "entry_count": 143
+   "entry_count": 145
   },
   {
    "key": "mom-pregnancy",
    "label": "Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)",
    "legend_label": "Mother pregnant again",
-   "entry_count": 257
+   "entry_count": 258
   },
   {
    "key": "hypnotised-mother-marriage",
    "label": "Mother with existing children hypnotised / spell-bound into marriage",
    "legend_label": "Mother with existing children hypnotised / spell-bound into marriage",
-   "entry_count": 4
+   "entry_count": 5
   },
   {
    "key": "other-control",
@@ -745330,6 +745344,378 @@ window.CATALOG = {
      "provenance": "Failed-hypnosis pass, 17 Dec 2026 PT"
     }
    }
+  },
+  {
+   "id": 5103,
+   "title": "Which is Witch? (Sorcières, mais pas trop !) — S1E13 “Madly in Love” (Folle amoureuse)",
+   "subtitle": "",
+   "year": "2013–2014",
+   "meta": "TV series · Belgium / France / UK · English (French dub) · RTBF / Gulli · Season 1, Episode 13 “Madly in Love” (Folle amoureuse)",
+   "mechanism": "Love spell cast by the fairy Violette",
+   "confidence_flag": "Medium-high · episode plot from Mental Block, episode numbering from 3 listings",
+   "summary": "Season 1, Episode 13 “Madly in Love” (Folle amoureuse). The fairy Violette casts a love spell on Jack's mother Nicole that makes her fall in love with the next man she sees. The man who turns up at the door is the odious Mr. Wilkie, and the spellbound Nicole is about to run off and marry him until Jack and his friends find a way to undo the spell. Why added: an adult mother is put under a love spell (a spell instead of hypnosis) that makes her fall in love with a man she would not choose and nearly pushes her into marrying him, but the spell is broken before the wedding; it fits “Hypnotized to love”, “Hypnotised / spell-bound into marriage (or married while under control)”, “Female hypnotized into marriage”, “Mother with existing children hypnotised / spell-bound into marriage”, “Mother with child hypnotized / mind-controlled” and “Fantasy enchantment”. Non-sexual family show; the person under the spell is the adult mother. Previously held out because the series was rejected earlier as a teen series; added at the user's request on 17 Dec 2026.",
+   "character": "Nicole Hooper (Joanna Bobin), Jack's mother and head of Riverdale High School",
+   "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)",
+   "note": "",
+   "pregnancy_outcome": "Unknown (sources do not mention a pregnancy)",
+   "pregnancy_note": "Pregnant during the spell: No (not mentioned). Ends pregnant: not stated. Pregnant by: Unknown. Kids together: Unknown (no husband or partner is mentioned in the synopses). Kids from before: Yes, her son Jack.",
+   "tags": [
+    "TV episode",
+    "love spell",
+    "spell instead of hypnosis",
+    "marriage attempted / averted (spell broken before the wedding)",
+    "kids' fantasy series (non-sexual)",
+    "Reconsidered, added 17 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: Yes, her teenage son Jack",
+   "kids_together": "Unknown (no husband or partner mentioned in the synopses)",
+   "pregnant_end": "not stated",
+   "evidence": "Mental Block gives the episode plot: Violette's spell makes Nicole fall in love with the next man she sees, Mr. Wilkie arrives, and the gang must undo the spell before she runs off and marries him. French Wikipedia, AlloCiné and spin-off.fr confirm the series and list “Folle amoureuse” as episode 13 of season 1.",
+   "fit_note": "Spell instead of hypnosis. The marriage is only threatened: Nicole is about to run off and marry Mr. Wilkie, but the spell is undone first, so the marriage categories fit under the 17 Dec rule that attempted-but-unsuccessful control counts. The victim is the adult mother; the young fairy is the spell-caster, not a victim. Episode number: Mental Block, French Wikipedia, AlloCiné and spin-off.fr all list Folle amoureuse as episode 13.",
+   "format": "tv",
+   "categories": [
+    "love",
+    "hypnotized-marriage",
+    "hypnotized-to-marry",
+    "hypnotised-mother-marriage",
+    "mother",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "Mental Block wiki — Which is Witch? (Madly in Love, S1E13)",
+     "url": "https://mentalblock.miraheze.org/wiki/Which_is_Witch%3F"
+    },
+    {
+     "label": "Wikipedia (fr) — Sorcières, mais pas trop ! (episode list: 13. Folle amoureuse)",
+     "url": "https://fr.wikipedia.org/wiki/Sorci%C3%A8res,_mais_pas_trop_!"
+    },
+    {
+     "label": "AlloCiné — Sorcières, mais pas trop ! saison 1 (S01E13 Folle amoureuse)",
+     "url": "https://www.allocine.fr/series/ficheserie-21451/saison-30286/"
+    },
+    {
+     "label": "spin-off.fr — Which is Witch? saison 1 (Épisode 13 Folle amoureuse)",
+     "url": "https://www.spin-off.fr/saison1-32119-Which-is-Witch.html"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "reconsidered-dec17"
+   ],
+   "source_records": [
+    "reconsidered-dec17:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "reconsidered-dec17:1": {
+     "title": "Which is Witch? (Sorcières, mais pas trop !) — S1E13 “Madly in Love” (Folle amoureuse)",
+     "year": "2013–2014",
+     "format": "tv",
+     "meta": "TV series · Belgium / France / UK · English (French dub) · RTBF / Gulli · Season 1, Episode 13 “Madly in Love” (Folle amoureuse)",
+     "season": "1",
+     "episode": "13",
+     "character": "Nicole Hooper (Joanna Bobin), Jack's mother and head of Riverdale High School",
+     "summary": "Season 1, Episode 13 “Madly in Love” (Folle amoureuse). The fairy Violette casts a love spell on Jack's mother Nicole that makes her fall in love with the next man she sees. The man who turns up at the door is the odious Mr. Wilkie, and the spellbound Nicole is about to run off and marry him until Jack and his friends find a way to undo the spell. Why added: an adult mother is put under a love spell (a spell instead of hypnosis) that makes her fall in love with a man she would not choose and nearly pushes her into marrying him, but the spell is broken before the wedding; it fits “Hypnotized to love”, “Hypnotised / spell-bound into marriage (or married while under control)”, “Female hypnotized into marriage”, “Mother with existing children hypnotised / spell-bound into marriage”, “Mother with child hypnotized / mind-controlled” and “Fantasy enchantment”. Non-sexual family show; the person under the spell is the adult mother. Previously held out because the series was rejected earlier as a teen series; added at the user's request on 17 Dec 2026.",
+     "mechanism": "Love spell cast by the fairy Violette",
+     "categories": [
+      "love",
+      "hypnotized-marriage",
+      "hypnotized-to-marry",
+      "hypnotised-mother-marriage",
+      "mother",
+      "fantasy"
+     ],
+     "tags": [
+      "TV episode",
+      "love spell",
+      "spell instead of hypnosis",
+      "marriage attempted / averted (spell broken before the wedding)",
+      "kids' fantasy series (non-sexual)",
+      "Reconsidered, added 17 Dec 2026"
+     ],
+     "fit_note": "Spell instead of hypnosis. The marriage is only threatened: Nicole is about to run off and marry Mr. Wilkie, but the spell is undone first, so the marriage categories fit under the 17 Dec rule that attempted-but-unsuccessful control counts. The victim is the adult mother; the young fairy is the spell-caster, not a victim. Episode number: Mental Block, French Wikipedia, AlloCiné and spin-off.fr all list Folle amoureuse as episode 13.",
+     "pregnant_during": "No (no pregnancy is mentioned in the episode plot)",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (sources do not mention a pregnancy)",
+     "pregnancy_note": "Pregnant during the spell: No (not mentioned). Ends pregnant: not stated. Pregnant by: Unknown. Kids together: Unknown (no husband or partner is mentioned in the synopses). Kids from before: Yes, her son Jack.",
+     "kids_together": "Unknown (no husband or partner mentioned in the synopses)",
+     "kids_status": "Has kids from before: Yes, her teenage son Jack",
+     "sources": [
+      {
+       "label": "Mental Block wiki — Which is Witch? (Madly in Love, S1E13)",
+       "url": "https://mentalblock.miraheze.org/wiki/Which_is_Witch%3F"
+      },
+      {
+       "label": "Wikipedia (fr) — Sorcières, mais pas trop ! (episode list: 13. Folle amoureuse)",
+       "url": "https://fr.wikipedia.org/wiki/Sorci%C3%A8res,_mais_pas_trop_!"
+      },
+      {
+       "label": "AlloCiné — Sorcières, mais pas trop ! saison 1 (S01E13 Folle amoureuse)",
+       "url": "https://www.allocine.fr/series/ficheserie-21451/saison-30286/"
+      },
+      {
+       "label": "spin-off.fr — Which is Witch? saison 1 (Épisode 13 Folle amoureuse)",
+       "url": "https://www.spin-off.fr/saison1-32119-Which-is-Witch.html"
+      }
+     ],
+     "evidence": "Mental Block gives the episode plot: Violette's spell makes Nicole fall in love with the next man she sees, Mr. Wilkie arrives, and the gang must undo the spell before she runs off and marries him. French Wikipedia, AlloCiné and spin-off.fr confirm the series and list “Folle amoureuse” as episode 13 of season 1.",
+     "confidence_flag": "Medium-high · episode plot from Mental Block, episode numbering from 3 listings",
+     "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)"
+    }
+   }
+  },
+  {
+   "id": 5104,
+   "title": "Which is Witch? (Sorcières, mais pas trop !) — S1E21 “Yes, Jack” (Oui, Jack)",
+   "subtitle": "",
+   "year": "2013–2014",
+   "meta": "TV series · Belgium / France / UK · English (French dub) · RTBF / Gulli · Season 1, Episode 21 “Yes, Jack” (Oui, Jack)",
+   "mechanism": "Obedience spell cast by the witch Gina",
+   "confidence_flag": "Medium-high · episode plot from Mental Block + RTBF, episode numbering from listings",
+   "summary": "Season 1, Episode 21 “Yes, Jack” (Oui, Jack). Jack is upset that his mother Nicole has turned down an idea of his. The witch Gina casts a spell on Nicole that makes her agree to anything Jack wants, such as letting him play his drums in the flat. The spell then spreads by touch until everyone at school, Gina included, is under Jack's sway, and Violette and Gilbert have to break it. Why added: an adult mother is put under a magic spell (a spell instead of hypnosis) that forces her to obey her teenage son's wishes; it fits “Mother with child hypnotized / mind-controlled”, “Female character controlled by a child / teen” (the teen is the one who benefits, not a victim), “Forcibly hypnotized to obey” and “Fantasy enchantment”. Non-sexual family show; the person under the spell is the adult mother. Previously held out because the series was rejected earlier as a teen series; added at the user's request on 17 Dec 2026.",
+   "character": "Nicole Hooper (Joanna Bobin), Jack's mother and head of Riverdale High School",
+   "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)",
+   "note": "",
+   "pregnancy_outcome": "Unknown (sources do not mention a pregnancy)",
+   "pregnancy_note": "Pregnant during the spell: No (not mentioned). Ends pregnant: not stated. Pregnant by: Unknown. Kids together: Unknown (no husband or partner is mentioned in the synopses). Kids from before: Yes, her son Jack.",
+   "tags": [
+    "TV episode",
+    "obedience spell",
+    "spell instead of hypnosis",
+    "kids' fantasy series (non-sexual)",
+    "Reconsidered, added 17 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: Yes, her teenage son Jack",
+   "kids_together": "Unknown (no husband or partner mentioned in the synopses)",
+   "pregnant_end": "not stated",
+   "evidence": "Mental Block gives the episode plot: Gina casts a spell on Nicole to make her agree to anything Jack wants, and the spell spreads by touch. RTBF confirms the episode “Oui, Jack” and the mother's refusal. French Wikipedia, AlloCiné and spin-off.fr list “Oui Jack” as episode 21 of season 1.",
+   "fit_note": "Spell instead of hypnosis. The spell is cast by the young witch Gina so that Nicole agrees to whatever her son Jack wants. The victim is the adult mother. RTBF's blurb for “Oui, Jack” says Jack is disappointed that his mother turns down an idea of his.",
+   "format": "tv",
+   "categories": [
+    "mother",
+    "child-controller",
+    "forced-obedience",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "Mental Block wiki — Which is Witch? (Yes, Jack, S1E21)",
+     "url": "https://mentalblock.miraheze.org/wiki/Which_is_Witch%3F"
+    },
+    {
+     "label": "RTBF — 'Sorcières mais pas trop!: magie en rafale!' (Oui, Jack)",
+     "url": "https://www.rtbf.be/article/sorcieres-mais-pas-trop-magie-en-rafale-8192223"
+    },
+    {
+     "label": "Wikipedia (fr) — Sorcières, mais pas trop ! (episode list: 21. Oui Jack)",
+     "url": "https://fr.wikipedia.org/wiki/Sorci%C3%A8res,_mais_pas_trop_!"
+    },
+    {
+     "label": "AlloCiné — Sorcières, mais pas trop ! saison 1 (S01E21 Oui Jack)",
+     "url": "https://www.allocine.fr/series/ficheserie-21451/saison-30286/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "reconsidered-dec17"
+   ],
+   "source_records": [
+    "reconsidered-dec17:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "reconsidered-dec17:2": {
+     "title": "Which is Witch? (Sorcières, mais pas trop !) — S1E21 “Yes, Jack” (Oui, Jack)",
+     "year": "2013–2014",
+     "format": "tv",
+     "meta": "TV series · Belgium / France / UK · English (French dub) · RTBF / Gulli · Season 1, Episode 21 “Yes, Jack” (Oui, Jack)",
+     "season": "1",
+     "episode": "21",
+     "character": "Nicole Hooper (Joanna Bobin), Jack's mother and head of Riverdale High School",
+     "summary": "Season 1, Episode 21 “Yes, Jack” (Oui, Jack). Jack is upset that his mother Nicole has turned down an idea of his. The witch Gina casts a spell on Nicole that makes her agree to anything Jack wants, such as letting him play his drums in the flat. The spell then spreads by touch until everyone at school, Gina included, is under Jack's sway, and Violette and Gilbert have to break it. Why added: an adult mother is put under a magic spell (a spell instead of hypnosis) that forces her to obey her teenage son's wishes; it fits “Mother with child hypnotized / mind-controlled”, “Female character controlled by a child / teen” (the teen is the one who benefits, not a victim), “Forcibly hypnotized to obey” and “Fantasy enchantment”. Non-sexual family show; the person under the spell is the adult mother. Previously held out because the series was rejected earlier as a teen series; added at the user's request on 17 Dec 2026.",
+     "mechanism": "Obedience spell cast by the witch Gina",
+     "categories": [
+      "mother",
+      "child-controller",
+      "forced-obedience",
+      "fantasy"
+     ],
+     "tags": [
+      "TV episode",
+      "obedience spell",
+      "spell instead of hypnosis",
+      "kids' fantasy series (non-sexual)",
+      "Reconsidered, added 17 Dec 2026"
+     ],
+     "fit_note": "Spell instead of hypnosis. The spell is cast by the young witch Gina so that Nicole agrees to whatever her son Jack wants. The victim is the adult mother. RTBF's blurb for “Oui, Jack” says Jack is disappointed that his mother turns down an idea of his.",
+     "pregnant_during": "No (no pregnancy is mentioned in the episode plot)",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (sources do not mention a pregnancy)",
+     "pregnancy_note": "Pregnant during the spell: No (not mentioned). Ends pregnant: not stated. Pregnant by: Unknown. Kids together: Unknown (no husband or partner is mentioned in the synopses). Kids from before: Yes, her son Jack.",
+     "kids_together": "Unknown (no husband or partner mentioned in the synopses)",
+     "kids_status": "Has kids from before: Yes, her teenage son Jack",
+     "sources": [
+      {
+       "label": "Mental Block wiki — Which is Witch? (Yes, Jack, S1E21)",
+       "url": "https://mentalblock.miraheze.org/wiki/Which_is_Witch%3F"
+      },
+      {
+       "label": "RTBF — 'Sorcières mais pas trop!: magie en rafale!' (Oui, Jack)",
+       "url": "https://www.rtbf.be/article/sorcieres-mais-pas-trop-magie-en-rafale-8192223"
+      },
+      {
+       "label": "Wikipedia (fr) — Sorcières, mais pas trop ! (episode list: 21. Oui Jack)",
+       "url": "https://fr.wikipedia.org/wiki/Sorci%C3%A8res,_mais_pas_trop_!"
+      },
+      {
+       "label": "AlloCiné — Sorcières, mais pas trop ! saison 1 (S01E21 Oui Jack)",
+       "url": "https://www.allocine.fr/series/ficheserie-21451/saison-30286/"
+      }
+     ],
+     "evidence": "Mental Block gives the episode plot: Gina casts a spell on Nicole to make her agree to anything Jack wants, and the spell spreads by touch. RTBF confirms the episode “Oui, Jack” and the mother's refusal. French Wikipedia, AlloCiné and spin-off.fr list “Oui Jack” as episode 21 of season 1.",
+     "confidence_flag": "Medium-high · episode plot from Mental Block + RTBF, episode numbering from listings",
+     "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)"
+    }
+   }
+  },
+  {
+   "id": 5105,
+   "title": "Taken (Steven Spielberg Presents Taken) — Episode 1 “Beyond the Sky” (Sally Clarke and John)",
+   "subtitle": "",
+   "year": "2002",
+   "meta": "TV miniseries · USA · English · Sci-Fi Channel · DreamWorks Television · Episode 1 “Beyond the Sky” (1947 storyline)",
+   "mechanism": "None described for Sally: sources say she is seduced by / forms a bond with the alien John",
+   "confidence_flag": "Medium · plot well sourced, but no control of Sally is documented (loose fit)",
+   "summary": "Episode 1 “Beyond the Sky”. After the 1947 Roswell crash, a surviving alien who takes human form and calls himself John turns up injured at the farm of Sally Clarke, a lonely housewife whose husband Fred is often away. Sally takes him in. The BBC episode guide says the lonely mother is “seduced by a mysterious stranger who is gentle, kind, and not who he seems”. Sally and John form a close bond, and she becomes pregnant by him with a human-alien hybrid son, Jacob, whom she raises with her other children. Why added: a married mother becomes pregnant by an alien visitor after a brief encounter; it fits “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Loose fit: none of the sources consulted describes hypnosis or mind control of Sally; they describe a seduction and a bond, and the alien-control angle rests only on the aliens' general ability to create hallucinations in humans. The card is about the adult Sally; other parts of the miniseries involve younger characters. Previously held out as 'minor / teen content flagged'; added at the user's request on 17 Dec 2026.",
+   "character": "Sally Clarke (Catherine Dent), married housewife and mother",
+   "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)",
+   "note": "",
+   "pregnancy_outcome": "Yes: Sally becomes pregnant by the alien visitor John and gives birth to their hybrid son Jacob (born February 1948, per the character list).",
+   "pregnancy_note": "Pregnant during control: No (no control described). Ends pregnant: Yes, by the alien John. Kids together: Yes, Jacob. Kids from before: Yes, her son Tom (a young child in Episode 1) and her daughter Becky, Jacob's older sister.",
+   "tags": [
+    "TV episode",
+    "miniseries",
+    "loose fit",
+    "married woman",
+    "alien visitor",
+    "Reconsidered, added 17 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: Yes, Tom and Becky (children with her husband Fred)",
+   "kids_together": "Yes: Jacob, Sally and John's hybrid son",
+   "pregnant_end": "yes",
+   "evidence": "Wikipedia: 'an alien visitor impregnates an unhappily married Sally Clarke'; John 'was given shelter by Sally Clarke'. Character list: 'they form a special bond ... She becomes pregnant with Jacob'; Jacob was born February 1948. BBC episode guide: 'a lonely mother (Catherine Dent) is seduced by a mysterious stranger'. BBC Clarke Family page: she 'spends a night of passion with John' and raises Jacob with his half-siblings Tom and Becky. No source mentions hypnosis or control of Sally.",
+   "fit_note": "Loose fit: no source found describes hypnosis, a spell or mind control of Sally Clarke. Wikipedia says they 'form a special bond', the BBC episode guide says she is 'seduced by a mysterious stranger', and TV Tropes calls it an interspecies romance. The story is sci-fi, but no alien control of Sally is documented, so the card is placed only in the mother-pregnancy category.",
+   "format": "tv",
+   "categories": [
+    "mom-pregnancy"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Taken (miniseries)",
+     "url": "https://en.wikipedia.org/wiki/Taken_%28TV_miniseries%29"
+    },
+    {
+     "label": "Wikipedia — List of Taken characters (Sally Clarke, John, Tom, Becky)",
+     "url": "https://en.wikipedia.org/wiki/List_of_Taken_characters"
+    },
+    {
+     "label": "BBC Cult — Taken: The Clarke Family",
+     "url": "https://www.bbc.com/cult/taken/characters/clarkes.shtml"
+    },
+    {
+     "label": "BBC Cult — Taken Episode Guide (Episode One)",
+     "url": "https://www.bbc.com/cult/taken/episodeguide/printpage.html"
+    },
+    {
+     "label": "Wikipedia — Tom Clarke (Taken), Episode 1",
+     "url": "https://en.wikipedia.org/wiki/Tom_Clarke_(Taken)"
+    },
+    {
+     "label": "TVmaze — Taken episode guide (1x01 Beyond the Sky)",
+     "url": "https://www.tvmaze.com/shows/1889/taken/episodeguide"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "reconsidered-dec17"
+   ],
+   "source_records": [
+    "reconsidered-dec17:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "reconsidered-dec17:3": {
+     "title": "Taken (Steven Spielberg Presents Taken) — Episode 1 “Beyond the Sky” (Sally Clarke and John)",
+     "year": "2002",
+     "format": "tv",
+     "meta": "TV miniseries · USA · English · Sci-Fi Channel · DreamWorks Television · Episode 1 “Beyond the Sky” (1947 storyline)",
+     "season": "1",
+     "episode": "1",
+     "character": "Sally Clarke (Catherine Dent), married housewife and mother",
+     "summary": "Episode 1 “Beyond the Sky”. After the 1947 Roswell crash, a surviving alien who takes human form and calls himself John turns up injured at the farm of Sally Clarke, a lonely housewife whose husband Fred is often away. Sally takes him in. The BBC episode guide says the lonely mother is “seduced by a mysterious stranger who is gentle, kind, and not who he seems”. Sally and John form a close bond, and she becomes pregnant by him with a human-alien hybrid son, Jacob, whom she raises with her other children. Why added: a married mother becomes pregnant by an alien visitor after a brief encounter; it fits “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”. Loose fit: none of the sources consulted describes hypnosis or mind control of Sally; they describe a seduction and a bond, and the alien-control angle rests only on the aliens' general ability to create hallucinations in humans. The card is about the adult Sally; other parts of the miniseries involve younger characters. Previously held out as 'minor / teen content flagged'; added at the user's request on 17 Dec 2026.",
+     "mechanism": "None described for Sally: sources say she is seduced by / forms a bond with the alien John",
+     "categories": [
+      "mom-pregnancy"
+     ],
+     "tags": [
+      "TV episode",
+      "miniseries",
+      "loose fit",
+      "married woman",
+      "alien visitor",
+      "Reconsidered, added 17 Dec 2026"
+     ],
+     "fit_note": "Loose fit: no source found describes hypnosis, a spell or mind control of Sally Clarke. Wikipedia says they 'form a special bond', the BBC episode guide says she is 'seduced by a mysterious stranger', and TV Tropes calls it an interspecies romance. The story is sci-fi, but no alien control of Sally is documented, so the card is placed only in the mother-pregnancy category.",
+     "pregnant_during": "No (no control of Sally is described, and no source says she was pregnant when she met John)",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes: Sally becomes pregnant by the alien visitor John and gives birth to their hybrid son Jacob (born February 1948, per the character list).",
+     "pregnancy_note": "Pregnant during control: No (no control described). Ends pregnant: Yes, by the alien John. Kids together: Yes, Jacob. Kids from before: Yes, her son Tom (a young child in Episode 1) and her daughter Becky, Jacob's older sister.",
+     "kids_together": "Yes: Jacob, Sally and John's hybrid son",
+     "kids_status": "Has kids from before: Yes, Tom and Becky (children with her husband Fred)",
+     "sources": [
+      {
+       "label": "Wikipedia — Taken (miniseries)",
+       "url": "https://en.wikipedia.org/wiki/Taken_%28TV_miniseries%29"
+      },
+      {
+       "label": "Wikipedia — List of Taken characters (Sally Clarke, John, Tom, Becky)",
+       "url": "https://en.wikipedia.org/wiki/List_of_Taken_characters"
+      },
+      {
+       "label": "BBC Cult — Taken: The Clarke Family",
+       "url": "https://www.bbc.com/cult/taken/characters/clarkes.shtml"
+      },
+      {
+       "label": "BBC Cult — Taken Episode Guide (Episode One)",
+       "url": "https://www.bbc.com/cult/taken/episodeguide/printpage.html"
+      },
+      {
+       "label": "Wikipedia — Tom Clarke (Taken), Episode 1",
+       "url": "https://en.wikipedia.org/wiki/Tom_Clarke_(Taken)"
+      },
+      {
+       "label": "TVmaze — Taken episode guide (1x01 Beyond the Sky)",
+       "url": "https://www.tvmaze.com/shows/1889/taken/episodeguide"
+      }
+     ],
+     "evidence": "Wikipedia: 'an alien visitor impregnates an unhappily married Sally Clarke'; John 'was given shelter by Sally Clarke'. Character list: 'they form a special bond ... She becomes pregnant with Jacob'; Jacob was born February 1948. BBC episode guide: 'a lonely mother (Catherine Dent) is seduced by a mysterious stranger'. BBC Clarke Family page: she 'spends a night of passion with John' and raises Jacob with his half-siblings Tom and Becky. No source mentions hypnosis or control of Sally.",
+     "confidence_flag": "Medium · plot well sourced, but no control of Sally is documented (loose fit)",
+     "provenance": "Reconsidered titles, 17 Dec 2026 PT (held from deep-cats-dec15)"
+    }
+   }
   }
  ],
  "sections": [
@@ -757091,7 +757477,8 @@ window.CATALOG = {
     "weekly-dec14",
     "indian-dec15",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -759772,6 +760159,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5103,
+       "from_source": "reconsidered-dec17"
+      },
+      {
+       "id": 5104,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -759832,7 +760234,8 @@ window.CATALOG = {
     "weekly-dec14": null,
     "indian-dec15": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "reconsidered-dec17": null
    }
   },
   {
@@ -759853,7 +760256,8 @@ window.CATALOG = {
     "muse-dec08",
     "deep-cats-dec08",
     "muse-dec13",
-    "deep-cats-dec15"
+    "deep-cats-dec15",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -761321,6 +761725,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec15"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5104,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -761335,7 +761750,8 @@ window.CATALOG = {
     "muse-dec08": null,
     "deep-cats-dec08": null,
     "muse-dec13": null,
-    "deep-cats-dec15": null
+    "deep-cats-dec15": null,
+    "reconsidered-dec17": null
    }
   },
   {
@@ -764430,7 +764846,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-dec08",
     "deep-cats-dec08",
-    "muse-dec11"
+    "muse-dec11",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -764861,6 +765278,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-dec11"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5103,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -764874,7 +765302,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-dec08": null,
     "deep-cats-dec08": null,
-    "muse-dec11": null
+    "muse-dec11": null,
+    "reconsidered-dec17": null
    }
   },
   {
@@ -773995,7 +774424,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-dec08",
     "deep-cats-dec08",
-    "husband-hypno-dec08"
+    "husband-hypno-dec08",
+    "reconsidered-dec17"
    ],
    "declared_count_by_source": {
     "hypnotized-marriage": null,
@@ -774014,7 +774444,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-dec08": null,
     "deep-cats-dec08": null,
-    "husband-hypno-dec08": null
+    "husband-hypno-dec08": null,
+    "reconsidered-dec17": null
    },
    "groups": [
     {
@@ -774339,6 +774770,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "husband-hypno-dec08"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5103,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ]
   },
@@ -777294,7 +777736,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "imdb-ls099930129-dec13",
-    "failed-hypnosis-dec17"
+    "failed-hypnosis-dec17",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -780225,6 +780668,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "failed-hypnosis-dec17"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5103,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -780277,7 +780731,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "imdb-ls099930129-dec13": null,
-    "failed-hypnosis-dec17": null
+    "failed-hypnosis-dec17": null,
+    "reconsidered-dec17": null
    }
   },
   {
@@ -786222,7 +786677,8 @@ window.CATALOG = {
     "imdb-ls099930129-dec13",
     "weekly-dec14",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -787746,6 +788202,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5103,
+       "from_source": "reconsidered-dec17"
+      },
+      {
+       "id": 5104,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -787784,7 +788255,8 @@ window.CATALOG = {
     "imdb-ls099930129-dec13": null,
     "weekly-dec14": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "reconsidered-dec17": null
    }
   },
   {
@@ -787811,7 +788283,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "mothers-dec11",
     "muse-dec13",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -789917,6 +790390,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5105,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -789937,7 +790421,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "mothers-dec11": null,
     "muse-dec13": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "reconsidered-dec17": null
    }
   },
   {
@@ -789947,11 +790432,13 @@ window.CATALOG = {
    "notes": [],
    "from_sources": [
     "hypnotized-marriage",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "reconsidered-dec17"
    ],
    "declared_count_by_source": {
     "hypnotized-marriage": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "reconsidered-dec17": null
    },
    "groups": [
     {
@@ -789983,6 +790470,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "hypnotized-marriage"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5103,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ]
   },
@@ -819277,7 +819775,8 @@ window.CATALOG = {
     "muse-dec13",
     "imdb-ls099930129-dec13",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "reconsidered-dec17"
    ],
    "groups": [
     {
@@ -822858,6 +823357,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Reconsidered titles 17 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5104,
+       "from_source": "reconsidered-dec17"
+      }
+     ],
+     "from_source": "reconsidered-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -822919,7 +823429,8 @@ window.CATALOG = {
     "muse-dec13": null,
     "imdb-ls099930129-dec13": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "reconsidered-dec17": null
    }
   },
   {
