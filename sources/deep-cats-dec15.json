@@ -1,0 +1,2522 @@
+{
+ "id": "deep-cats-dec15",
+ "label": "Deep category search (15 Dec 2026): all dropdown categories, worldwide",
+ "group_title": "Deep category search 15 Dec 2026",
+ "description": "Very deep worldwide search of every dropdown category on 15 Dec 2026 (4 batches, 2 rounds each); deduped against main, adult, Deleted and earlier rejection lists.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "Tin & Tina",
+   "year": "2023",
+   "format": "movie",
+   "meta": "Film · Spain / USA / Romania · Spanish · Netflix · psychological horror-thriller, dir. Rubin Stein (feature version of his 2013 short)",
+   "character": "Lola (Milena Smit)",
+   "summary": "In early-1980s Spain, Lola miscarries on her wedding day and is told she cannot have children again. Her husband Adolfo talks her into adopting Tin and Tina, older twins from the convent orphanage whose literal reading of the Bible turns frightening. Lola then faints on New Year's Eve and learns she is pregnant after all; the twins become obsessed with the coming sibling, tie her up and try to inject her to 'feed the baby', and her waters break. She delivers the baby. Why added: a couple adopts after being told she is infertile and she then becomes pregnant, which is exactly the 'Adopt a child, then become pregnant' category.",
+   "categories": [
+    "adopt-pregnancy"
+   ],
+   "tags": [
+    "Spanish film",
+    "Netflix",
+    "adoption then pregnancy",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Textbook adoption-then-pregnancy plot, confirmed by Wikipedia, IMDb and two ending explainers. No hypnosis or control element; placed only in the pregnancy category.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant by her husband Adolfo after the adoption; she gives birth to the baby.",
+   "pregnancy_note": "Pregnant at the start (miscarried on her wedding day), then pregnant again after adopting the twins; no hypnosis or control in the film, so 'pregnant during control' does not apply.",
+   "kids_together": "Yes: the newborn baby with Adolfo, plus the adopted twins Tin and Tina (later returned to the orphanage, per Collider/DMTalkies).",
+   "kids_status": "No children from before (her first pregnancy miscarried).",
+   "sources": [
+    {
+     "label": "Wikipedia — Tin & Tina",
+     "url": "https://en.wikipedia.org/wiki/Tin_%26_Tina"
+    },
+    {
+     "label": "IMDb — plot summary",
+     "url": "https://www.imdb.com/title/tt7354440/plotsummary/"
+    },
+    {
+     "label": "Netflix — Tin & Tina",
+     "url": "https://www.netflix.com/title/81483306"
+    },
+    {
+     "label": "Collider — ending explained",
+     "url": "https://collider.com/tin-tina-ending-explained/"
+    },
+    {
+     "label": "DMTalkies — ending explained",
+     "url": "https://dmtalkies.com/tin-and-tina-ending-explained-2023-netflix-spanish-drama-horror-film/"
+    }
+   ],
+   "evidence": "Wikipedia plot: miscarriage, told she cannot have children, adoption of the twins, then 'finds out that she is pregnant'; IMDb summary and the explainers agree."
+  },
+  {
+   "title": "Out of This World — S2E18 \"Futile Attraction\"",
+   "year": "1989",
+   "format": "tv",
+   "meta": "TV episode · USA · English · first-run syndication (MCA/Universal) · fantasy sitcom · Season 2, Episode 18, aired 11 Mar 1989",
+   "character": "the women Beano meets (adult women, unnamed)",
+   "summary": "When Uncle Beano feels he has lost 'that old Beano magic' with the ladies, half-alien Evie uses her powers ('gleeps') on his new cologne, and it makes women become submissively in love with him; the attention goes to his head until it is undone. Why added: adult women are put under a supernatural love compulsion (a magically altered cologne acting as a love potion), which fits Fantasy enchantment.",
+   "categories": [
+    "fantasy"
+   ],
+   "tags": [
+    "TV episode",
+    "sitcom",
+    "love potion instead of hypnosis",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Love-potion style enchantment rather than hypnosis; non-sexual family sitcom. IMDb, TVmaze and Mental Block all give the same plot.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "No pregnancy mentioned during or after the enchantment.",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "IMDb — Futile Attraction (S2.E18)",
+     "url": "https://www.imdb.com/title/tt0988449/"
+    },
+    {
+     "label": "TVmaze — Out of This World 2x18",
+     "url": "https://www.tvmaze.com/episodes/417273/out-of-this-world-2x18-futile-attraction"
+    },
+    {
+     "label": "Mental Block — Out of This World",
+     "url": "https://mentalblock.miraheze.org/wiki/Out_of_This_World"
+    }
+   ],
+   "evidence": "IMDb synopsis: Evie gleeps his new cologne to attract women; Mental Block adds 'causing women to become submissively in love with him'."
+  },
+  {
+   "title": "St. Denis Medical — S2E1 \"Aloha, Everyone\"",
+   "year": "2025",
+   "format": "tv",
+   "meta": "TV episode · USA · English · NBC / Peacock · workplace mockumentary sitcom · Season 2, Episode 1, aired 3 Nov 2025",
+   "character": "the expectant mother at the gender-reveal party (unnamed patient couple)",
+   "summary": "The season opens with an expecting couple's gender-reveal party gone horribly wrong: the fireworks go off in the father's face and the parents-to-be end up in the ER with Alex and the staff. Why added: the episode centres a baby-gender reveal for a pregnant woman, which fits the Gender reveal / baby-gender ultrasound category.",
+   "categories": [
+    "index-56"
+   ],
+   "tags": [
+    "TV episode",
+    "sitcom",
+    "gender reveal",
+    "loose fit: gender reveal shown as a comic accident, no ultrasound scene confirmed",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Gender reveal B-plot only; no ultrasound scene confirmed. Two independent sources (NBC clip page, Reel Mockery recap).",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "The expectant mother is pregnant by her partner (the burned father-to-be); birth not shown in sources.",
+   "pregnancy_note": "Pregnant throughout; no hypnosis or control.",
+   "kids_together": "Expecting their baby (sources do not say whether it is their first)",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "NBC — 'Gender Reveal Goes Horribly Wrong' clip (S2 E1)",
+     "url": "https://www.nbc.com/st-denis-medical/video/gender-reveal-goes-horribly-wrong-st-denis-medical-nbc/NBCE820677747"
+    },
+    {
+     "label": "Reel Mockery — Season 2 Episode 1 recap",
+     "url": "https://reelmockery.com/st-denis-medical-season-2-episode-1-recap/"
+    },
+    {
+     "label": "TvT transcript — s02e01 Aloha, Everyone",
+     "url": "https://tvshowtranscripts.ourboard.org/viewtopic.php?f=2388&t=75535"
+    }
+   ],
+   "evidence": "NBC: 'expecting parents come in for a gender reveal party gone wrong'; Reel Mockery: burns 'sustained during a gender reveal party'."
+  },
+  {
+   "title": "Egg God (蛋神第) — Season 2, Episode 5",
+   "year": "Unknown (Chinese web series, season 2)",
+   "format": "tv",
+   "meta": "Web series · China · Mandarin · children's fantasy · Season 2, Episode 5 (蛋神第2季 第5集)",
+   "character": "Xiao Qin's teacher (adult woman)",
+   "summary": "The frozen-age invaders Bruta and Bakr try to conquer Earth. When Shi Mulong and friends work on the class blackboard newspaper, Bakr casts a spell on their teacher and makes her drive Shi Mulong out of school, and an enchanted Xiao Qin ruins the blackboard. Why added: an adult woman (the teacher) is put under a villain's magic spell and made to act against her will, which fits Fantasy enchantment.",
+   "categories": [
+    "fantasy"
+   ],
+   "tags": [
+    "TV episode",
+    "Chinese kids' web series",
+    "spell instead of hypnosis",
+    "loose fit: only one outside source (Mental Block)",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Only the adult teacher is counted; the enchanted pupil is not the reason for the card. Low confidence: single source.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "No pregnancy mentioned.",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Mental Block — Egg God (蛋神第)",
+     "url": "https://mentalblock.miraheze.org/wiki/Egg_God_(%E8%9B%8B%E7%A5%9E%E7%AC%AC)"
+    }
+   ],
+   "evidence": "Low confidence: Mental Block episode description only."
+  },
+  {
+   "title": "Fatalna godzina (Doktor Murski)",
+   "year": "1914",
+   "format": "movie",
+   "meta": "Silent film · Poland (Kingdom of Poland) · Polish · Kosmofilm · premiered 20 Mar 1914 · lost film",
+   "character": "Wanda Świetliczowa (Halina Starska), wife of the doctor's friend Świetlicz",
+   "summary": "Doctor Murski, who studies hypnosis scientifically, falls in love with Wanda, the wife of his friend Świetlicz. Under hypnosis he orders her to come to him every Wednesday and give herself to him 'willingly', and she keeps the weekly trysts. The split life breaks her nerves; her husband takes her to the country and finally asks Murski for advice, and Murski hypnotizes her again and orders her to obey her husband, but it does not help. She dies, and on the next Wednesday her apparition appears at the doctor's door. Why added: a doctor hypnotizes a married woman for his own gain (Doctor hypnotizes female characters for personal gain), forcing her to obey (Forcibly hypnotized to obey) and into an affair behind her husband's back (Hypnotized / controlled into infidelity), an adult-only hypnosis plot (Adult female hypnosis) by a human villain (Human-villain control).",
+   "categories": [
+    "doctor-gain",
+    "forced-obedience",
+    "cheat-control",
+    "adult-hypnosis",
+    "human"
+   ],
+   "tags": [
+    "Polish silent film",
+    "lost film",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Plot from FilmPolski's preserved synopsis and Polish Wikipedia; film itself is lost.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Not stated whether she was pregnant during the hypnosis; no pregnancy at the end (she dies).",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "FilmPolski.pl — Fatalna godzina",
+     "url": "https://filmpolski.pl/fp/index.php?film=2289"
+    },
+    {
+     "label": "Wikipedia (PL) — Fatalna godzina",
+     "url": "https://pl.wikipedia.org/wiki/Fatalna_godzina"
+    },
+    {
+     "label": "Filmweb — Fatalna godzina (1914)",
+     "url": "https://www.filmweb.pl/film/Fatalna+godzina-1914-36487"
+    },
+    {
+     "label": "Filmaster — Fatalna godzina / Doktor Murski",
+     "url": "https://filmaster.com/film/fatalna-godzina/"
+    }
+   ],
+   "evidence": "FilmPolski: 'Nakazuje jej pod hipnozą, aby co środa przychodziła do niego i oddawała mu się'; Filmaster: 'Doktor Murski wykorzystuje hipnozę do uwiedzenia żony przyjaciela'."
+  },
+  {
+   "title": "Hartwig Seeler – Gefährliche Erinnerung",
+   "year": "2019",
+   "format": "movie",
+   "meta": "TV film · Germany · German · ARD Das Erste / ARD Degeto · crime drama, dir. Johannes Fabrick · first aired 11 May 2019",
+   "character": "Evelyn Kepler (adult daughter of the client)",
+   "summary": "Private detective Hartwig Seeler is hired to find Felix Kepler's missing adult daughter Evelyn. He traces her to a Croatian island where she has joined a sect built around the guru Aljoscha; members undergo sessions and hypnosis meant to bring the unconscious to light, and Evelyn, guided by her minder Amanda, is in a very fragile state, with a 'memory' that may come from the hypnosis therapy. Why added: an adult woman is drawn into a guru cult that uses hypnosis on its members, which fits Cult / coercive brainwashing.",
+   "categories": [
+    "cult"
+   ],
+   "tags": [
+    "German TV film",
+    "cult hypnosis",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Cult with hypnosis sessions; German Wikipedia, tittelbach.tv and prisma.de describe the hypnosis therapy.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "No pregnancy mentioned during or after the cult hypnosis.",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia (DE) — Hartwig Seeler – Gefährliche Erinnerung",
+     "url": "https://de.wikipedia.org/wiki/Hartwig_Seeler_%E2%80%93_Gef%C3%A4hrliche_Erinnerung"
+    },
+    {
+     "label": "tittelbach.tv — review",
+     "url": "https://www.tittelbach.tv/kritiken/hartwig-seeler-gefaehrliche-erinnerung/"
+    },
+    {
+     "label": "prisma.de — review",
+     "url": "https://www.prisma.de/news/Hartwig-Seeler-Gefaehrliche-Erinnerung-Kritik-zum-Film"
+    },
+    {
+     "label": "ARD Degeto — film page",
+     "url": "https://www.degeto.de/film/hartwig-seeler-gefaehrliche-erinnerung/"
+    }
+   ],
+   "evidence": "de.wikipedia: 'Dazu gehören Sitzungen und auch Hypnose'; prisma: the 'memory' may result from 'Hypnose-Therapien, die Evelyn gemeinsam mit ihrer Betreuerin Amanda durchgeführt hat'."
+  },
+  {
+   "title": "Kaala Jadu (Kala Jadoo) — Season 1",
+   "year": "2011–2012",
+   "format": "tv",
+   "meta": "TV serial · Pakistan · Urdu · ARY Digital · horror drama, written by Rukhsana Nigar, dir. Mohsin Mirza · Season 1 (premiered 8 Nov 2011); Saman's divorce and second marriage arc in the early episodes (exact episode numbers not stated)",
+   "character": "Saman",
+   "summary": "Two women (Saba Hameed and Sana Askari) obsessed with black magic go to the 'baba' Qutub Sahab, whose 'magic formulas', voodoo dolls and spooky lockets break up innocent Saman's marriage and bring about her second marriage. Why added: black magic is used to control a married woman's fate and marriages (Demonic / occult control).",
+   "categories": [
+    "occult"
+   ],
+   "tags": [
+    "Pakistani serial",
+    "black magic instead of hypnosis",
+    "loose fit: the sources do not say the magic controls Saman's mind, only her marriages",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Loose fit: black magic, not hypnosis, and the review only says the magic broke her marriage and brought her a second one. Episode numbers not available.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "No pregnancy mentioned.",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "DRAMA PAKISTANI — Kaala Jadu review (2012)",
+     "url": "https://dramapakistani.com/kaala-jadu-review/"
+    },
+    {
+     "label": "nettv4u — Kaala Jadu Season 1 synopsis",
+     "url": "https://nettv4u.com/about/urdu/tv-serials/kaala-jadu-season-1"
+    },
+    {
+     "label": "India Forums — Kaala Jadoo (ARY) review",
+     "url": "https://www.indiaforums.com/forum/pakistani-serials/2747187/kaala-jadoo-ary-review"
+    }
+   ],
+   "evidence": "Review: the 'magic formulas' given by Qutub Sahab 'breaks up the marriage of innocent Saman and ensures her subsequent second marriage'."
+  },
+  {
+   "title": "Cinderella Game (신데렐라 게임) — Episode 76",
+   "year": "2024–2025",
+   "format": "tv",
+   "meta": "TV daily drama · South Korea · Korean · KBS2 · Episode 76, aired 21 Mar 2025",
+   "character": "Yoon Se-young (Park Ri-won)",
+   "summary": "Yoon Se-young pretends to be pregnant with Hwang Jin-gu's child so he will marry her. Gu Ha-na (Han Groo), who already knows, exposes the fake pregnancy right before the wedding; the ceremony is cancelled and Jin-gu breaks up with her. Why added: a fake pregnancy used to secure a marriage is exposed, which fits Crime / fraud — fake pregnancy exposed.",
+   "categories": [
+    "index-61"
+   ],
+   "tags": [
+    "Korean daily drama",
+    "fake pregnancy",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Fake-pregnancy reveal confirmed by three Korean news recaps.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant: the pregnancy was faked.",
+   "pregnancy_note": "No hypnosis; she was never pregnant.",
+   "kids_together": "No",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "TV Daily — 박리원 가짜 임신 들통",
+     "url": "http://m.tvdaily.co.kr/article.php?aid=17425548841745344002"
+    },
+    {
+     "label": "TV Report — ep 76 recap",
+     "url": "https://tvreport.co.kr/broadcast/article/891614/"
+    },
+    {
+     "label": "Tenasia — 거짓임신 폭로",
+     "url": "https://www.tenasia.co.kr/article/2025031954424"
+    },
+    {
+     "label": "Apple TV — Cinderella Game",
+     "url": "https://tv.apple.com/us/episode/cinderella-game/umc.cmc.261giuqq7ox0kk5ok98130k9z"
+    }
+   ],
+   "evidence": "TV Daily: 윤세영은 황진구와 결혼하기 위해 진구 아이를 임신한 척… 결혼식 직전 가짜 임신 사실을 폭로 (ep 76)."
+  },
+  {
+   "title": "Jaane Anjaane Hum Mile — Unnati's fake pregnancy arc",
+   "year": "2025",
+   "format": "tv",
+   "meta": "TV serial · India · Hindi · Zee TV / ZEE5 · Season 1, Episode 108 (19 Mar 2025, 'Reet Learns about Unnati's Pretence') to the June 2025 exposure episodes",
+   "character": "Unnati",
+   "summary": "Unnati faints during a festive dance and claims to be pregnant, later blaming Reet for a 'miscarriage'. Reet learns of her pretence, investigates at the hospital, brings in witnesses and exposes the fake pregnancy; Unnati confesses and Dhruv slaps her. Why added: a faked pregnancy (and faked miscarriage) used to manipulate the family is exposed, which fits Crime / fraud — fake pregnancy exposed.",
+   "categories": [
+    "index-61"
+   ],
+   "tags": [
+    "Hindi serial",
+    "ZEE5",
+    "fake pregnancy",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "ZEE5 episode page, ZEE5 blog and IWMBuzz/SerialGossip updates agree on the fake pregnancy reveal.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant: the pregnancy was faked.",
+   "pregnancy_note": "No hypnosis; pregnancy and miscarriage were both pretended.",
+   "kids_together": "No",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "ZEE5 — Episode 108: Reet Learns about Unnati's Pretence",
+     "url": "https://www.zee5.com/global/tv-shows/details/jaane-anjaane-hum-mile/0-6-4z5646159/reet-learns-about-unnatis-pretence/0-1-6z5722108"
+    },
+    {
+     "label": "ZEE5 blog — Reet Exposes Unnati's Fake Pregnancy",
+     "url": "https://www.zee5.com/global/blog/whats-next-on-jaane-anjaan-hum-mile-reet-exposes-unnatis-fake-pregnancy/"
+    },
+    {
+     "label": "IWMBuzz — Unnati confesses the truth",
+     "url": "https://www.iwmbuzz.com/television/spoilers/jaane-anjaane-hum-mile-upcoming-twist-omg-unnati-confesses-the-truth-dhruv-slaps-unnati/2025/06/16"
+    }
+   ],
+   "evidence": "ZEE5 blog (16 Jun 2025): 'Reet Exposes Unnati's Fake Pregnancy'; IWMBuzz: 'Unnati confesses the truth; Dhruv slaps Unnati'."
+  },
+  {
+   "title": "Mann Mast Malang — Wafa's fake pregnancy",
+   "year": "2025",
+   "format": "tv",
+   "meta": "TV serial · Pakistan · Urdu · 56 episodes (2025); fake-pregnancy arc in the closing episodes up to the finale, Episode 56",
+   "character": "Wafa",
+   "summary": "Wafa repeatedly claims to be pregnant and stages a fake 'pregnancy operation' storyline, which unravels by the finale; TV host Nadia Khan mocked the plot's endless 'she's pregnant' dialogue. Why added: a faked pregnancy is used to manipulate the family and is exposed, which fits Crime / fraud — fake pregnancy exposed.",
+   "categories": [
+    "index-61"
+   ],
+   "tags": [
+    "Pakistani serial",
+    "fake pregnancy",
+    "loose fit: plot known only from finale reviews",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Loose fit: details come from two press pieces about the finale; exact exposure episode not stated.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant: the pregnancy was faked (per press reports).",
+   "pregnancy_note": "No hypnosis.",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "The Current — 'Fake pregnancy operation': Nadia Khan mocks Maan Mast Malang",
+     "url": "https://thecurrent.pk/fake-pregnancy-operation-nadia-khan-mocks-repetitive-dialogue-in-hit-drama-maan-mast-malang"
+    },
+    {
+     "label": "24 News HD — Nadia Khan mocks Mann Mast Malang plotline",
+     "url": "https://www.24newshd.tv/05-Jul-2025/nadia-khan-mocks-mann-mast-malang-plotline-clips-goes-viral"
+    },
+    {
+     "label": "Wikipedia — Mann Mast Malang",
+     "url": "https://en.wikipedia.org/wiki/Mann_Mast_Malang"
+    }
+   ],
+   "evidence": "Low-medium: The Current headline 'Fake pregnancy operation'; 24 News on the repeated pregnancy dialogue."
+  },
+  {
+   "title": "开局假孕被揭穿，我直接认爹 (Fake Pregnancy Exposed at the Start? I'll Just Call Him Dad)",
+   "year": "2026",
+   "format": "vertical",
+   "meta": "Vertical short drama · China · Mandarin · 79 episodes · released 24 Apr 2026 · 星曜阁剧场 · adapted from the web novel by 摸一下你的猫",
+   "character": "Wen Yao (唐七七)",
+   "summary": "Comatose Wen Yao is bound to a book-transmigration 'system' and wakes inside a novel as the villainous side character who married the male lead Fu Jinzhi by faking a pregnancy. She arrives just after the fake pregnancy has been exposed, facing his revenge and her family's rejection, and must turn her fate around. Why added: the plot is built on a fake pregnancy used to force a marriage and its exposure, which fits Crime / fraud — fake pregnancy exposed.",
+   "categories": [
+    "index-61"
+   ],
+   "tags": [
+    "vertical microdrama",
+    "fake pregnancy",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Duanjubaike and Wukong listing give the same synopsis; novel page confirms.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Not pregnant at the start (pregnancy was faked); whether she later becomes pregnant is Unknown.",
+   "pregnancy_note": "No hypnosis.",
+   "kids_together": "Unknown",
+   "kids_status": "No children from before (the pregnancy was fake).",
+   "sources": [
+    {
+     "label": "短剧百科 — 开局假孕被揭穿，我直接认爹",
+     "url": "https://www.duanjubaike.net/duanju/info-7632321910033878078.html"
+    },
+    {
+     "label": "悟空视频 — listing and synopsis",
+     "url": "https://www.wukongshipin.com/duanju/kai-ju-jia-yun-bei-jie-chuan-wo-zhi-jie-ren-die-2409129"
+    },
+    {
+     "label": "推书网 — source novel",
+     "url": "https://www.tuishu.net/tui/621166/"
+    }
+   ],
+   "evidence": "Synopsis: '一个靠着假孕嫁给男主的炮灰女配。因假孕暴露，她被男主报复、被家族抛弃'."
+  },
+  {
+   "title": "Mistresses (US) — Season 1 (Savi's paternity storyline, E1–E13)",
+   "year": "2013",
+   "format": "tv",
+   "meta": "TV series · USA · English · ABC · Season 1, Episodes 1–13 (father revealed in E13 “I Choose You”)",
+   "character": "Savi Davis (Alyssa Milano)",
+   "summary": "Lawyer Savi, trying for a baby with husband Harry, sleeps with her colleague Dominic and then learns she is pregnant; she spends the season unsure whether Harry or Dominic is the father, secretly seeking DNA proof, and the finale reveals Dominic is the father. Added because a married woman's pregnancy turns into a paternity/infidelity mystery, which fits 'Paternity / infidelity mystery' and 'pregnant'.",
+   "categories": [
+    "index-57",
+    "pregnant"
+   ],
+   "tags": [
+    "TV series"
+   ],
+   "fit_note": "Not in main, adult or Deleted.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant by her lover Dominic (revealed in S1E13), not her husband Harry",
+   "pregnancy_note": "No control involved.",
+   "kids_together": "No (with Harry); the baby is Dominic's",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "HuffPost: 'Mistresses': Baby Daddy Drama For Savi",
+     "url": "https://www.huffpost.com/entry/mistresses-baby-daddy-savi_n_3497977"
+    },
+    {
+     "label": "TVLine: Mistresses season finale recap — Dom is the father",
+     "url": "https://www.tvline.com/news/mistresses-season-finale-savi-death-dom-is-father-457037/"
+    },
+    {
+     "label": "uInterview: Mistresses season finale recap",
+     "url": "https://uinterview.com/reviews/tv/mistresses-season-finale-recap-and-review-dominic-is-the-father-of-savis-baby-karen-is-held-at-gunpoint/"
+    }
+   ],
+   "evidence": "Three outlets describe the Harry-or-Dominic paternity question and the finale reveal."
+  },
+  {
+   "title": "Falcon Crest — Season 2 (Melissa's baby: Lance or Cole?), incl. S2E16 “Deliberate Disclosure”",
+   "year": "1982–1983",
+   "format": "tv",
+   "meta": "TV series · USA · English · CBS · Season 2 (paternity arc; S2E16 “Deliberate Disclosure”, aired 28 Jan 1983)",
+   "character": "Melissa Agretti (Ana Alicia)",
+   "summary": "Melissa, married to Lance Cumson, becomes pregnant while also involved with her former lover Cole Gioberti; the question of whose baby it is drives the season until the New Globe publicly names Cole as the father and Lance files for divorce, and her son Joseph turns out to be Cole's. Added because a wife's pregnancy becomes a paternity and infidelity mystery, which fits 'Paternity / infidelity mystery' and 'pregnant'.",
+   "categories": [
+    "index-57",
+    "pregnant"
+   ],
+   "tags": [
+    "TV series",
+    "soap opera"
+   ],
+   "fit_note": "Not in main, adult or Deleted.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant by her lover Cole Gioberti (son Joseph), not husband Lance",
+   "pregnancy_note": "No control involved.",
+   "kids_together": "With Cole: Yes (Joseph); with Lance: No",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Apple TV: Falcon Crest S2E16 Deliberate Disclosure",
+     "url": "https://tv.apple.com/ca/episode/deliberate-disclosure/umc.cmc.3il2n6otiymck5trjt"
+    },
+    {
+     "label": "TheTVDB: Falcon Crest — Deliberate Disclosure",
+     "url": "https://thetvdb.com/series/falcon-crest/episodes/229835"
+    },
+    {
+     "label": "Falcon Crest Wiki: Joseph Gioberti",
+     "url": "https://falconcrest.fandom.com/wiki/Joseph_Gioberti"
+    }
+   ],
+   "evidence": "Apple TV episode synopsis plus the fandom wiki (Joseph is the son of Melissa and Cole)."
+  },
+  {
+   "title": "Saajan Chale Sasural",
+   "year": "1996",
+   "format": "movie",
+   "meta": "Film · India · Hindi · dir. David Dhawan",
+   "character": "Pooja and Divya, Shyamsundar's two wives",
+   "summary": "Village singer Shyamsundar (Govinda) leaves his wife Pooja to try his luck in Bombay; believing she died in a flood, he marries Divya, the record-company owner's daughter, then finds Pooja alive and juggles two wives in two homes. Added because the comedy is built on one man's two simultaneous marriages, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: Unknown",
+   "sources": [
+    {
+     "label": "IMDb: Saajan Chale Sasural plot",
+     "url": "https://www.imdb.com/title/tt0246905/plotsummary/"
+    },
+    {
+     "label": "India Forums: Saajan Chale Sasural story",
+     "url": "https://www.indiaforums.com/movie/saajan-chale-sasural_1161/story"
+    },
+    {
+     "label": "Wikipedia: Saajan Chale Sasural",
+     "url": "https://en.wikipedia.org/wiki/Saajan_Chale_Sasural"
+    }
+   ],
+   "evidence": "IMDb and India Forums synopses describe the two-wife setup."
+  },
+  {
+   "title": "Judaai",
+   "year": "1997",
+   "format": "movie",
+   "meta": "Film · India · Hindi · dir. Raj Kanwar",
+   "character": "Kajal (Sridevi) and Janhvi (Urmila Matondkar)",
+   "summary": "Money-hungry Kajal agrees to 'sell' her husband Raj to the rich Janhvi, who loves him; Raj marries Janhvi while Kajal stays in the house, so he lives with two wives. Kajal and Raj already have two children, who come to call Janhvi 'Maa', and Janhvi later becomes pregnant with Raj's child. Added because the plot is a two-wife household in which the second wife becomes pregnant, which fits 'polygamy' and 'pregnant'.",
+   "categories": [
+    "polygamy",
+    "pregnant"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "yes (Janhvi)",
+   "pregnancy_outcome": "Janhvi pregnant by her husband Raj",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Kajal & Raj: Yes (two children); Janhvi & Raj: expecting",
+   "kids_status": "Has kids from before: Kajal yes (two children with Raj); Janhvi no",
+   "sources": [
+    {
+     "label": "IMDb: Judaai plot",
+     "url": "https://www.imdb.com/title/tt0119427/plotsummary/"
+    },
+    {
+     "label": "Plot Explained: Judaai (1997)",
+     "url": "https://www.plotexplained.com/movie/judaai-1997"
+    },
+    {
+     "label": "Wikipedia: Judaai (1997 film)",
+     "url": "https://en.wikipedia.org/wiki/Judaai_(1997_film)"
+    }
+   ],
+   "evidence": "IMDb plot states Janhvi is expecting Raj's child; Plot Explained describes the children calling Janhvi 'Maa'."
+  },
+  {
+   "title": "Ayat-Ayat Cinta (Verses of Love)",
+   "year": "2008",
+   "format": "movie",
+   "meta": "Film · Indonesia · Indonesian / Arabic · MD Pictures · dir. Hanung Bramantyo",
+   "character": "Aisha (Rianti Cartwright) and Maria (Carissa Putri)",
+   "summary": "Indonesian student Fahri marries Aisha in Cairo; when Maria, who loves him, falls gravely ill and is the only witness who can clear him of a false rape charge, Aisha urges Fahri to take Maria as a second wife, and the three live together while Aisha is pregnant. Added because the story centres on a polygamous marriage during the first wife's pregnancy, which fits 'polygamy' and 'pregnant'.",
+   "categories": [
+    "polygamy",
+    "pregnant"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "yes (Aisha)",
+   "pregnancy_outcome": "Aisha pregnant by her husband Fahri",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Aisha & Fahri: expecting",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Wikipedia (Indonesian): Ayat-Ayat Cinta (film)",
+     "url": "https://id.wikipedia.org/wiki/Ayat-Ayat_Cinta_(film)"
+    },
+    {
+     "label": "Viu: Sinopsis Ayat-Ayat Cinta",
+     "url": "https://www.viu.com/ott/id/articles/sinopsis-ayat-ayat-cinta/"
+    },
+    {
+     "label": "Lukman Hakim, analysis of the film Ayat-ayat Cinta (PDF)",
+     "url": "https://pdfs.semanticscholar.org/d3fa/39c1cce9f65e6b6214389fbaf820c11b91f8.pdf"
+    }
+   ],
+   "evidence": "Indonesian Wikipedia and the Viu synopsis cover the second marriage; Aisha's pregnancy is from the film plot (medium confidence)."
+  },
+  {
+   "title": "The Family of Hajj Metwalli (عائلة الحاج متولي / Ailat El Hag Metwali)",
+   "year": "2001",
+   "format": "tv",
+   "meta": "TV serial · Egypt · Arabic · Ramadan 2001 · starring Nour El-Sherif · Season 1 (single season, about 30 episodes)",
+   "character": "Metwalli's four wives",
+   "summary": "Self-made textile merchant Metwalli marries his late employer's widow and goes on to take four wives, managing their rivalries and households; the hit Ramadan serial sparked a national debate on polygamy. Added because the whole serial is about one man's four simultaneous marriages, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "TV serial",
+    "Egyptian",
+    "Ramadan series"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: Yes for the first wife (the widow); others Unknown",
+   "sources": [
+    {
+     "label": "IMDb: El Hag Metwali's Family",
+     "url": "https://www.imdb.com/title/tt5722088/"
+    },
+    {
+     "label": "ESOA works database: The Family of Hajj Metwalli (2001)",
+     "url": "https://www.esoa.eg/en/works/title.aspx?id=11332"
+    },
+    {
+     "label": "Los Angeles Times: The TV Polygamist They Love to Hate (14 Dec 2001)",
+     "url": "https://www.latimes.com/archives/la-xpm-2001-dec-14-mn-14787-story.html"
+    }
+   ],
+   "evidence": "LA Times and ESOA describe the polygamous premise."
+  },
+  {
+   "title": "Paint Your Wagon",
+   "year": "1969",
+   "format": "movie",
+   "meta": "Film · USA · English · Paramount · musical western, dir. Joshua Logan",
+   "character": "Elizabeth (Jean Seberg)",
+   "summary": "In an all-male gold-rush camp a Mormon arrives with two wives and auctions one, Elizabeth, to the highest bidder; Ben Rumson buys and marries her, and she then also falls for his partner Pardner and openly lives in a marriage with both men. Added because it shows a Mormon two-wife marriage and then a one-woman, two-husband household, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "DVD Savant review: Paint Your Wagon",
+     "url": "https://www.dvdtalk.com/dvdsavant/s391wagon.html"
+    },
+    {
+     "label": "Poly-ish Movie Reviews: Episode 15 — Paint Your Wagon",
+     "url": "https://www.polyishmoviereviews.com/show-notes/episode-15-paint-your-wagon"
+    },
+    {
+     "label": "Common Sense Media: Paint Your Wagon",
+     "url": "https://www.commonsensemedia.org/movie-reviews/paint-your-wagon"
+    }
+   ],
+   "evidence": "DVD Savant and Poly-ish describe the Mormon with two wives and Elizabeth's two husbands."
+  },
+  {
+   "title": "The Bigamist",
+   "year": "1953",
+   "format": "movie",
+   "meta": "Film · USA · English · The Filmakers · dir. Ida Lupino",
+   "character": "Eve Graham (Joan Fontaine) and Phyllis Martin (Ida Lupino)",
+   "summary": "Salesman Harry Graham, married to career-focused Eve, who cannot have children, starts an affair with waitress Phyllis in Los Angeles; when Phyllis becomes pregnant he marries her too, living as a husband in two cities with Phyllis's baby son Danny until an adoption investigator uncovers the bigamy. Added because it is a two-wife bigamy drama driven by the second woman's pregnancy, which fits 'polygamy' and 'pregnant'.",
+   "categories": [
+    "polygamy",
+    "pregnant"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "yes (Phyllis, gives birth to Danny)",
+   "pregnancy_outcome": "Phyllis pregnant by Harry Graham",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Phyllis & Harry: Yes (Danny); Eve & Harry: No (Eve is infertile)",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "TCM: The Bigamist",
+     "url": "https://www.tcm.com/articles/159664/the-bigamist"
+    },
+    {
+     "label": "Movie Crash Course: The Bigamist (1953)",
+     "url": "https://moviecrashcourse.com/2020/04/10/the-bigamist-1953/"
+    },
+    {
+     "label": "Fandor Keyframe: Double Infidelity — Ida Lupino's The Bigamist",
+     "url": "https://keyframe.fandor.com/double-infidelity-ida-lupinos-the-bigamist-1953/"
+    }
+   ],
+   "evidence": "Movie Crash Course (Eve's infertility, meeting Phyllis) and a second review describe the second wife Phyllis and baby Danny."
+  },
+  {
+   "title": "Dona Flor and Her Two Husbands (Dona Flor e Seus Dois Maridos)",
+   "year": "1976",
+   "format": "movie",
+   "meta": "Film · Brazil · Portuguese · dir. Bruno Barreto · from the Jorge Amado novel",
+   "character": "Dona Flor (Sônia Braga)",
+   "summary": "Cooking teacher Flor, widowed when her reckless, sensual husband Vadinho drops dead at Carnival, marries the dull, kind pharmacist Teodoro; Vadinho's naked ghost returns to her bed, and Flor ends up keeping both husbands at once. Added because a woman lives a marriage with two husbands (one a ghost) with sensual scenes, which fits 'polygamy' as a loose fit.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie",
+    "loose fit",
+    "loose fit: second 'husband' is a ghost"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "NYS Writers Institute film notes: Dona Flor and Her Two Husbands",
+     "url": "https://www.albany.edu/writers-inst/webpages4/filmnotes/fnf00n7.html"
+    },
+    {
+     "label": "Letterboxd review: Dona Flor and Her Two Husbands",
+     "url": "https://letterboxd.com/gdw/film/dona-flor-and-her-two-husbands/"
+    }
+   ],
+   "evidence": "Two sources on the two-husband premise."
+  },
+  {
+   "title": "Under the Banner of Heaven",
+   "year": "2022",
+   "format": "tv",
+   "meta": "TV miniseries · USA · English · FX on Hulu · Season 1, Episodes 1–7 (polygamy origins in Episode 4)",
+   "character": "Brenda Wright Lafferty (Daisy Edgar-Jones)",
+   "summary": "Detective Jeb Pyre investigates the 1984 murders of Brenda Lafferty and her baby daughter; the trail leads to her brothers-in-law Ron and Dan Lafferty, who embraced Mormon fundamentalism and plural marriage, and Episode 4 ties Joseph Smith's adoption of polygamy to their crimes. Added because the brothers' turn to plural marriage drives the story, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "TV miniseries",
+    "true crime"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Yes (Brenda and Allen's baby daughter Erica)",
+   "kids_status": "Has kids from before: Brenda has a baby daughter with her husband Allen",
+   "sources": [
+    {
+     "label": "Decider: Under the Banner of Heaven Episode 4 and Mormon polygamy",
+     "url": "https://decider.com/2022/05/12/under-the-banner-of-heaven-episode-4-mormon-fundamentalism/"
+    },
+    {
+     "label": "Wikipedia: Under the Banner of Heaven (miniseries)",
+     "url": "https://en.wikipedia.org/wiki/Under_the_Banner_of_Heaven_(TV_series)"
+    },
+    {
+     "label": "TIME: The true story behind Under the Banner of Heaven",
+     "url": "https://time.com/6171741/under-the-banner-of-heaven-true-story/"
+    }
+   ],
+   "evidence": "Decider and Wikipedia describe the fundamentalist and polygamy storyline."
+  },
+  {
+   "title": "Zubeidaa",
+   "year": "2001",
+   "format": "movie",
+   "meta": "Film · India · Hindi · dir. Shyam Benegal",
+   "character": "Zubeidaa (Karisma Kapoor)",
+   "summary": "Aspiring actress Zubeidaa, divorced after a forced first marriage and mother of a son, Riyaz, becomes the second wife of Maharaja Vijayendra Singh, whose first wife Mandira (Rekha) remains his queen; the rivalry and her restlessness end in tragedy. Added because she lives as a royal second wife beside the first, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "No (with the Maharaja)",
+   "kids_status": "Has kids from before: Yes, son Riyaz from her first marriage",
+   "sources": [
+    {
+     "label": "IMDb: Zubeidaa plot",
+     "url": "https://www.imdb.com/title/tt0255713/plotsummary/"
+    },
+    {
+     "label": "Yash Raj Films: Zubeidaa",
+     "url": "https://www.yashrajfilms.com/movies/zubeidaa"
+    }
+   ],
+   "evidence": "IMDb summary: 'marries a Sikh prince to become his second wife'; Riyaz is her son."
+  },
+  {
+   "title": "My Favorite Wife",
+   "year": "1940",
+   "format": "movie",
+   "meta": "Film · USA · English · RKO · dir. Garson Kanin",
+   "character": "Ellen Arden (Irene Dunne)",
+   "summary": "Seven years after Ellen is shipwrecked, her husband Nick has her declared dead and marries Bianca the same day, but Ellen returns home to Nick and their two children; Nick ends up with two wives, and a judge has to untangle the bigamy. Added because the comedy is built on an accidental two-wife marriage, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Yes (two children with Nick)",
+   "kids_status": "Has kids from before: Yes, two children with Nick",
+   "sources": [
+    {
+     "label": "IMDb: My Favorite Wife plot",
+     "url": "https://www.imdb.com/title/tt0029284/plotsummary/"
+    },
+    {
+     "label": "Wikipedia: My Favorite Wife",
+     "url": "https://en.wikipedia.org/wiki/My_Favorite_Wife"
+    },
+    {
+     "label": "The Legionnaire: My Favorite Wife review",
+     "url": "https://thelegionnaire.net/2024/07/12/my-favorite-wife-by-albert-w-vogt-iii/"
+    }
+   ],
+   "evidence": "Plot sources agree on the declaration of death, the same-day marriage to Bianca and Ellen's return."
+  },
+  {
+   "title": "Move Over, Darling",
+   "year": "1963",
+   "format": "movie",
+   "meta": "Film · USA · English · 20th Century Fox · dir. Michael Gordon (remake of My Favorite Wife)",
+   "character": "Ellen Arden (Doris Day)",
+   "summary": "Ellen, missing for five years after a plane crash, returns on the day her husband Nick marries Bianca; Nick is caught between two wives, and the bigamy charge is settled in court. Ellen and Nick have two young daughters. Added because of the accidental two-wife marriage, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Yes (two daughters)",
+   "kids_status": "Has kids from before: Yes, two daughters with Nick",
+   "sources": [
+    {
+     "label": "AFI Catalog: Move Over, Darling",
+     "url": "https://catalog.afi.com/Film/18450-MOVE-OVERDARLING"
+    },
+    {
+     "label": "Plot Explained: Move Over, Darling (1963)",
+     "url": "https://www.plotexplained.com/movie/move-overdarling-1963/"
+    }
+   ],
+   "evidence": "AFI synopsis and Plot Explained describe the bigamy charge."
+  },
+  {
+   "title": "Too Many Husbands",
+   "year": "1940",
+   "format": "movie",
+   "meta": "Film · USA · English · Columbia · dir. Wesley Ruggles",
+   "character": "Vicky Lowndes (Jean Arthur)",
+   "summary": "A year after her husband Bill is presumed drowned, Vicky marries his business partner Henry; Bill returns from a desert island, and Vicky finds herself with two husbands competing for her. Added because a woman is married to two men at once, which fits 'polygamy'.",
+   "categories": [
+    "polygamy"
+   ],
+   "tags": [
+    "movie"
+   ],
+   "fit_note": "No hypnosis; polygamy/bigamy category only. Not in main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not say)",
+   "pregnancy_note": "No mind control involved.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Obscure Hollywood: Too Many Husbands (1940)",
+     "url": "https://obscurehollywood.net/films/too-many-husbands-1940"
+    },
+    {
+     "label": "Sony Pictures Museum: Too Many Husbands",
+     "url": "https://www.sonypicturesmuseum.com/collection/film/757/too-many-husbands.html"
+    },
+    {
+     "label": "Wikipedia: Too Many Husbands (1940 film)",
+     "url": "https://en.wikipedia.org/wiki/Too_Many_Husbands_(1940_film)"
+    }
+   ],
+   "evidence": "Both synopses describe Vicky's two simultaneous husbands."
+  },
+  {
+   "title": "Ullozhukku (The Undercurrent)",
+   "year": "2024",
+   "format": "movie",
+   "meta": "Film · India · Malayalam · dir. Christo Tomy · RSVP Movies / Prime Video",
+   "character": "Anju (Parvathy Thiruvothu)",
+   "summary": "In flooded Kuttanad, Anju, forced into marriage with the chronically ill Thomaskutty after her parents broke up her romance with Rajeev, carries on an affair with Rajeev and realises she is pregnant with his child; Thomaskutty dies, and her secret pregnancy and its true father become the crisis between Anju and her mother-in-law Leelamma. Added because a married woman's pregnancy by her lover drives an infidelity and paternity secret, which fits 'Paternity / infidelity mystery' and 'pregnant'.",
+   "categories": [
+    "index-57",
+    "pregnant"
+   ],
+   "tags": [
+    "movie",
+    "Malayalam"
+   ],
+   "fit_note": "No hypnosis. Not in main, adult, Deleted or the earlier-rejections list.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant by her lover Rajeev, not her husband Thomaskutty",
+   "pregnancy_note": "No control involved; the pregnancy is discovered while her husband is dying.",
+   "kids_together": "With Thomaskutty: No; with Rajeev: expecting",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Wikipedia: Ullozhukku",
+     "url": "https://en.wikipedia.org/wiki/Ullozhukku"
+    },
+    {
+     "label": "Indian Express: Ullozhukku movie review",
+     "url": "https://indianexpress.com/article/entertainment/movie-review/ullozhukku-movie-review-a-subtle-and-profound-drama-backed-by-incredible-urvashi-and-parvathy-9406251/"
+    },
+    {
+     "label": "Cinema Express: Ullozhukku review",
+     "url": "https://www.cinemaexpress.com/malayalam/review/2024/Jun/21/ullozhukku-movie-review-an-in-depth-exploration-of-complex-themes"
+    },
+    {
+     "label": "Rediff: Ullozhukku review",
+     "url": "https://www.rediff.com/movies/review/ullozhukku-review/20240624.htm"
+    }
+   ],
+   "evidence": "The Wikipedia plot states Anju realises she is pregnant with Rajeev's child; the reviews confirm the affair and the dying husband."
+  },
+  {
+   "title": "Ekaterina (Екатерина) — Season 1 (2014), the heir-paternity arc (incl. episode “The Heir”)",
+   "year": "2014",
+   "format": "tv",
+   "meta": "TV series · Russia · Russian · Russia-1 · Season 1 (12 episodes), paternity arc in the middle episodes incl. “The Heir”",
+   "character": "Catherine / Sophie of Anhalt-Zerbst (Marina Aleksandrova)",
+   "summary": "In the loveless marriage to Grand Duke Peter, Catherine is pushed by Empress Elizabeth to produce an heir and takes Sergei Saltykov as a lover; when she gives birth to Paul, the series raises whether Saltykov rather than her husband is the father, and Elizabeth takes the baby away. Added because the pregnancy at the centre of the dynasty is an infidelity and paternity question, which fits 'Paternity / infidelity mystery' and 'pregnant'.",
+   "categories": [
+    "index-57",
+    "pregnant"
+   ],
+   "tags": [
+    "TV series",
+    "Russian historical drama"
+   ],
+   "fit_note": "Historians (AiF) dispute the series' suggestion of Saltykov's paternity; the card follows the show's plot. Not in main, adult, Deleted or the earlier-rejections list.",
+   "pregnant_end": "yes (gives birth to Paul)",
+   "pregnancy_outcome": "Father of Paul presented as uncertain: husband Peter or lover Sergei Saltykov",
+   "pregnancy_note": "No mind control.",
+   "kids_together": "With Peter: Paul (officially)",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Argumenty i Fakty: truth and myths in the series «Ekaterina»",
+     "url": "https://aif.ru/society/history/shalnaya_imperatrica_pravda_i_mify_v_seriale_ekaterina"
+    },
+    {
+     "label": "Russian Wikipedia: Екатерина (телесериал)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0_(%D1%82%D0%B5%D0%BB%D0%B5%D1%81%D0%B5%D1%80%D0%B8%D0%B0%D0%BB)"
+    },
+    {
+     "label": "Apple TV: Ekaterina — The Heir",
+     "url": "https://tv.apple.com/us/episode/the-heir/umc.cmc.12yjc5u3mhskmqb1t41gi8zlg?showId=umc.cmc.4xobkey7zdi6vhpg3g7hrg7f"
+    }
+   ],
+   "evidence": "AiF's fact-check addresses the series' treatment of Paul's paternity and Catherine's infidelity; medium confidence on the exact episode numbers."
+  },
+  {
+   "title": "Essas Mulheres — Mila hypnotized by Dr. Augusto (chapters c. 48–75)",
+   "year": "2005",
+   "format": "tv",
+   "meta": "Telenovela · Brazil · Portuguese · RecordTV · Season 1 (single season), hypnosis sessions in chapters c. 48–75 (Jun–Jul 2005; rerun 2018)",
+   "character": "Mila Duarte (Miriam Freeland)",
+   "summary": "In this 19th-century Rio novela based on José de Alencar's novels, the ailing young Mila goes to Dr. Augusto, who promises to cure her illness and puts her under hypnosis in repeated sessions, until she refuses to be hypnotized again. Added because a doctor uses hypnosis on a female patient as treatment, which fits 'Medical / therapeutic hypnosis'.",
+   "categories": [
+    "medical"
+   ],
+   "tags": [
+    "telenovela",
+    "Brazilian"
+   ],
+   "fit_note": "Not in main, adult, Deleted or the earlier-rejections list.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant (not stated)",
+   "pregnancy_note": "Pregnant during the hypnosis: No (not stated).",
+   "kids_together": "No",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "RecordTV R7: Mila é hipnotizada pelo doutor Augusto",
+     "url": "https://record.r7.com/essas-mulheres/videos/mila-e-hipnotizada-pelo-doutor-augusto-18012024/"
+    },
+    {
+     "label": "RecordTV R7: Dr. Augusto promete curar doença de Mila",
+     "url": "https://record.r7.com/essas-mulheres/videos/dr-augusto-promete-curar-doenca-de-mila-18012024/"
+    },
+    {
+     "label": "Amo Novelas: Essas Mulheres chapters 61–75 summary",
+     "url": "https://amonovelas.com.br/novelas/essas-mulheres-resumo-dos-capitulos-61-a-75-da-novela-da-record/"
+    }
+   ],
+   "evidence": "Official Record clips name the hypnosis and the promised cure; Amo Novelas chapter summaries mention further Augusto–Mila sessions."
+  },
+  {
+   "title": "Гипнозис (Gipnozis / Hypnosis) — Season 1, Episode 1 “Пропажа наличных” (Zhanna under hypnosis)",
+   "year": "2025",
+   "format": "tv",
+   "meta": "TV series · Russia · Russian · mystical thriller · Season 1, Episode 1, aired 3 Apr 2025",
+   "character": "Zhanna (a young woman)",
+   "summary": "Private detective Vitaly Belozerov, a mind-reader, meets a young woman named Zhanna in a bar; once inside his flat she secretly photographs everything, and when he catches her it turns out she acted under hypnosis without knowing what she was doing. The same episode opens with a female hypnotist emptying an armoured cash van. Added because a woman is hypnotized into covert theft and spying, which fits 'Hypnotized into crime'.",
+   "categories": [
+    "crime",
+    "other-control"
+   ],
+   "tags": [
+    "TV episode",
+    "Russian"
+   ],
+   "fit_note": "Not in main, adult, Deleted or the earlier-rejections list.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant (not stated)",
+   "pregnancy_note": "Pregnant during the hypnosis: Unknown.",
+   "kids_together": "No",
+   "kids_status": "Has kids from before: Unknown",
+   "sources": [
+    {
+     "label": "TVFilm.ru: Гипнозис episode guide",
+     "url": "https://tvfilm.ru/serial/c/gipnozis-234694/soderzhanie/"
+    },
+    {
+     "label": "Vokrug TV: Гипнозис season 1 episode 1",
+     "url": "https://www.vokrug.tv/product/show/17005456671/episode/153104/"
+    },
+    {
+     "label": "Sports.ru blog: Гипнозис episode recaps",
+     "url": "https://cyber.sports.ru/cinema/blogs/3319345.html"
+    }
+   ],
+   "evidence": "TVFilm's episode 1 synopsis states Zhanna acted under hypnosis; a second recap carries the same detail."
+  },
+  {
+   "title": "Getih Ireng (Black Blood)",
+   "year": "2025",
+   "format": "movie",
+   "meta": "Movie · Indonesia · Indonesian/Javanese · Hitmaker Studios · theatrical release 16 Oct 2025 · dir. Tommy Dewo · LSF 17+",
+   "character": "Rina (Titi Kamal), newly married wife of Pram (Darius Sinathrya)",
+   "summary": "Set in 1980, newlywed Rina moves with her husband Pram to a tea-estate bungalow in Wonosobo, Central Java, where a black-clad old man and a hideous entity torment her. A santet (black-magic) curse aimed at her bloodline has the entity try to control her. When she becomes pregnant, she dreams in her seventh week that the entity eats the fetus, and she miscarries. A local shaman, Narto, finds black magic was cast on her and gives her protective totems. After Pram throws them away the entity returns. Rina becomes pregnant a second time while they hunt for who cast the curse; her vengeful ex Yudi turns out to be dead, so the real culprit is someone else. Added because a pregnant married woman is targeted and controlled by a santet entity while pregnant, which fits 'Pregnant women controlled / possessed by evil forces' (pregnancy-evil), the India & Indonesia regional pregnancy key (regional-pregnancy), and the supernatural horror reveal of who cast the curse (index-60).",
+   "categories": [
+    "pregnancy-evil",
+    "regional-pregnancy",
+    "index-60"
+   ],
+   "tags": [
+    "Indonesian horror",
+    "santet / black magic",
+    "pregnancy horror",
+    "miscarriage",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Black magic (santet) rather than hypnosis, which is allowed for these keys. Not on main, adult or Deleted.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "First pregnancy (by husband Pram) lost to miscarriage under the curse; second pregnancy by Pram begins mid-film, and its final outcome is not stated in the sources read",
+   "pregnancy_note": "Pregnant DURING the black-magic control: yes, twice (first pregnancy miscarried at about 7 weeks; second pregnancy under way during the hunt for the curser).",
+   "kids_together": "Unknown (first baby lost; outcome of second pregnancy not stated)",
+   "kids_status": "No kids from before (newly married; no prior children mentioned)",
+   "sources": [
+    {
+     "label": "Hitmaker Studios — Getih Ireng official page",
+     "url": "https://hitmakerstudios.com/getih-ireng/"
+    },
+    {
+     "label": "Katadata — Sinopsis Film Getih Ireng",
+     "url": "https://katadata.co.id/lifestyle/varia/68ef3fb44eeb5/sinopsis-film-getih-ireng-kisah-pasangan-hadapi-santet-dari-garis-keturunan"
+    },
+    {
+     "label": "Film Fugitives — Black Blood ending explained",
+     "url": "https://fugitives.com/black-blood-movie-ending-explained-2026/"
+    },
+    {
+     "label": "Lembaga Sensor Film — Getih Ireng",
+     "url": "https://lsf.go.id/film/getih-ireng/617"
+    }
+   ],
+   "evidence": "Medium-high: official studio page, Katadata and Gowapos synopses (newlywed couple wanting a child, santet causing miscarriages) plus the Film Fugitives recap (entity wants to control Rina; 7-week miscarriage; shaman confirms black magic; second pregnancy). Film not watched."
+  },
+  {
+   "title": "Two Witches",
+   "year": "2021",
+   "format": "movie",
+   "meta": "Movie · USA · English · anthology horror (Chapter 1 'The Boogeywoman') · dir. Pierre Tsigaridis · premiered Mile High Horror Film Festival 2021",
+   "character": "Sarah Johnson (Belle Adams), pregnant girlfriend of Simon",
+   "summary": "In the first chapter, pregnant young woman Sarah is stared down at a restaurant by a strange elderly woman, a witch who gives her the evil eye. Sarah has nightmarish visions, and at a friend's country house, after a failed séance to banish the witch, she is found in a trancelike state. That night, seemingly possessed and under the witch's control, she attacks her boyfriend Simon. He sees the fetus of their unborn child in the bathtub and dies of a heart attack; Sarah goes missing, and the witch is later shown eating a soup containing the couple's unborn fetus. Added because a pregnant woman is put into a trance and controlled by a witch who preys on her unborn child, which fits 'Pregnant women controlled / possessed by evil forces' (pregnancy-evil) and the supernatural horror reveal of the witch taking the fetus (index-60).",
+   "categories": [
+    "pregnancy-evil",
+    "index-60"
+   ],
+   "tags": [
+    "witchcraft / evil eye",
+    "pregnancy horror",
+    "anthology",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Witch's curse and trance control rather than stage hypnosis, which is allowed for the evil-forces key. Only Chapter 1 is relevant.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Pregnant by boyfriend Simon at the start; the witch takes and eats the unborn fetus, so she does not end pregnant",
+   "pregnancy_note": "Pregnant DURING the witch's control: yes.",
+   "kids_together": "No (their unborn child is lost; Simon dies)",
+   "kids_status": "Unknown (no earlier children mentioned)",
+   "sources": [
+    {
+     "label": "Wikipedia — Two Witches (film)",
+     "url": "https://en.wikipedia.org/wiki/Two_Witches_(film)"
+    },
+    {
+     "label": "Mile High Horror Film Festival 2021 (Eventive) — Two Witches",
+     "url": "https://watch.eventive.org/mhhff2021/play/6153664a36cbe40045a0e34e"
+    },
+    {
+     "label": "Grimoire of Horror — Two Witches review",
+     "url": "https://www.grimoireofhorror.com/the-banshee/two-witches-2021-film-review/"
+    }
+   ],
+   "evidence": "High: Wikipedia plot (pregnant Sarah, evil eye, trancelike state, possessed attack, fetus eaten) matches the festival synopsis (young pregnant woman given the evil eye by an old woman)."
+  },
+  {
+   "title": "King of the Hill — \"Fun with Jane and Jane\" (S6E17)",
+   "year": "2002",
+   "format": "tv",
+   "meta": "TV series (animated) · USA · English · Fox · Season 6, Episode 17",
+   "character": "Peggy Hill (wife and mother) and her niece Luanne Platter",
+   "categories": [
+    "cult",
+    "wife-hypnotized",
+    "mother"
+   ],
+   "summary": "Luanne joins a cult that tries to brainwash her into thinking like its members. After she escapes, Peggy encourages her to go back, and Peggy herself joins and falls under the cult's sway. When Dale tells Hank about the cult, Hank uses meat to bring his wife and niece back to their senses. Added because a married mother is drawn into coercive cult brainwashing (cult), as a wife who comes under outside control (wife-hypnotized) while she is the mother of Bobby (mother).",
+   "tags": [
+    "cult brainwashing",
+    "animated sitcom",
+    "TV episode",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Brainwashing by a cult (allowed), not stage hypnosis.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the brainwashing: no indication.",
+   "kids_together": "Yes — Peggy and Hank have a son, Bobby",
+   "kids_status": "Peggy: son Bobby with Hank; Luanne: no kids at this point",
+   "sources": [
+    {
+     "label": "Mental Block wiki — King of the Hill",
+     "url": "https://mentalblock.miraheze.org/wiki/King_of_the_Hill"
+    },
+    {
+     "label": "King of the Hill Wiki (Fandom) — Fun with Jane and Jane",
+     "url": "https://kingofthehill.fandom.com/wiki/Fun_with_Jane_and_Jane"
+    },
+    {
+     "label": "IMDb — Fun with Jane and Jane (2002)",
+     "url": "https://www.imdb.com/title/tt0620224/"
+    }
+   ],
+   "evidence": "Mental Block gives the cult-brainwashing plot; the fandom wiki, IMDb and Apple TV confirm S6E17 (2002)."
+  },
+  {
+   "title": "Goldie Gold and Action Jack — \"The Goddess of the Black Pearl\" (S1E13)",
+   "year": "1981",
+   "format": "tv",
+   "meta": "TV series (animated) · USA · English · ABC / Ruby-Spears · Season 1, Episode 13",
+   "character": "Goldie Gold, 'the richest girl in the world' (an adult heiress and newspaper publisher)",
+   "categories": [
+    "index-49",
+    "forced-obedience",
+    "human"
+   ],
+   "summary": "Goldie learns she looks exactly like an ancient goddess. Two goons notice too: they kidnap her and brainwash her into believing she is the returned Goddess, so she can get them into a secret trove of black pearls. Jack and Sam have to save her. Added because a super-rich woman is brainwashed by human villains for treasure (index-49, rich woman hypnotized for money; human) and made to obey (forced-obedience).",
+   "tags": [
+    "rich heiress",
+    "brainwashing",
+    "Saturday-morning cartoon",
+    "TV episode",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Brainwashing by criminals; Goldie is an adult heiress running her own newspaper.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: Unknown (not mentioned).",
+   "kids_together": "Unknown",
+   "kids_status": "No (single heiress)",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Goldie Gold and Action Jack",
+     "url": "https://mentalblock.miraheze.org/wiki/Goldie_Gold_and_Action_Jack"
+    },
+    {
+     "label": "TVmaze — Goldie Gold and Action Jack 1x13",
+     "url": "https://www.tvmaze.com/episodes/1605212/goldie-gold-and-action-jack-1x13-the-goddess-of-the-black-pearl"
+    },
+    {
+     "label": "BCDB — The Goddess of the Black Pearl (1981)",
+     "url": "https://www.bcdb.com/cartoon/26419-the-goddess-of-the-black-pearl"
+    }
+   ],
+   "evidence": "Mental Block gives the brainwashing plot; TVmaze, BCDB and epguides confirm the episode."
+  },
+  {
+   "title": "Fangface — \"The Invisible Menace Mix-Up\" (S1E9)",
+   "year": "1978",
+   "format": "tv",
+   "meta": "TV series (animated) · USA · English · ABC / Ruby-Spears · Season 1, Episode 9",
+   "character": "Su Cheng, air-show pilot",
+   "categories": [
+    "forced-obedience",
+    "crime",
+    "human"
+   ],
+   "summary": "The Sky Ghost captures air-show pilot Su Cheng, a friend of the gang, and hypnotizes her with a green-glowing orb into revealing where her uncle has hidden the world's largest black pearl, which he needs for his invisibility machine. Added because an adult woman is forcibly hypnotized (forced-obedience) by a human villain (human) to help with a theft (crime).",
+   "tags": [
+    "hypnotic orb",
+    "Saturday-morning cartoon",
+    "TV episode",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Traditional hypnosis with an orb; the victim is an adult professional pilot.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: Unknown (not mentioned).",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Fangface",
+     "url": "https://mentalblock.miraheze.org/wiki/Fangface"
+    },
+    {
+     "label": "Saturday Morning Archives — The Invisible Menace Mix-Up",
+     "url": "http://saturdaymorningarchives.blogspot.com/2024/10/spooktober-invisible-menace-mix-up.html"
+    },
+    {
+     "label": "IMDb — Fangface episode list",
+     "url": "https://www.imdb.com/title/tt0144194/episodes/"
+    }
+   ],
+   "evidence": "Mental Block and the Saturday Morning Archives episode review both describe the episode."
+  },
+  {
+   "title": "Kong: The Animated Series — \"Dark Force Rising\" (S1E4)",
+   "year": "2000",
+   "format": "tv",
+   "meta": "TV series (animated) · USA/Canada · English · BKN · Season 1, Episode 4",
+   "character": "Lua, island shaman",
+   "categories": [
+    "occult",
+    "forced-obedience",
+    "fantasy"
+   ],
+   "summary": "The Primal Stones are stolen, threatening to awaken the ancient demon Chiros. Lua goes alone to his ruined temple to imprison him, but she is captured and brainwashed by Chiros' servant Harpy into helping free the demon. Added because an adult woman is mind-controlled by demonic forces (occult) and made to serve them (forced-obedience) through supernatural means (fantasy).",
+   "tags": [
+    "demonic mind control",
+    "animated series",
+    "TV episode",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Supernatural brainwashing, not possession.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: Unknown (not mentioned).",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Kong: The Animated Series",
+     "url": "https://mentalblock.miraheze.org/wiki/Kong%3A_The_Animated_Series"
+    },
+    {
+     "label": "TheTVDB — Kong: The Animated Series, Dark Force Rising",
+     "url": "https://thetvdb.com/series/kong-the-animated-series/episodes/259550"
+    }
+   ],
+   "evidence": "Mental Block and TheTVDB (captured and brainwashed by Harpy) agree."
+  },
+  {
+   "title": "Grachi — \"Buenos contra malos\" (S1E52)",
+   "year": "2011",
+   "format": "tv",
+   "meta": "TV series · USA/Colombia · Spanish · Nickelodeon Latin America · Season 1, Episode 52",
+   "character": "Cussy, Grachi's adult teacher and magic tutor",
+   "categories": [
+    "forced-obedience",
+    "fantasy",
+    "child-controller"
+   ],
+   "summary": "Grachi gives her teacher and magic tutor Cussy a magical tome for safekeeping, but the teenage wizard Sibilo has Cussy under hypnotic control and makes her hand the book over to him. Added because an adult woman is magically hypnotized to obey (forced-obedience, fantasy) by a teenage controller (child-controller). It is a non-sexual family show and the victim is the adult.",
+   "tags": [
+    "magical hypnosis",
+    "telenovela (youth)",
+    "TV episode",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "The victim is the adult teacher; the teen is the hypnotist, not a victim.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: Unknown (not mentioned).",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Grachi",
+     "url": "https://mentalblock.miraheze.org/wiki/Grachi"
+    },
+    {
+     "label": "TVmaze — Grachi 1x52 Buenos Contra Malos",
+     "url": "https://www.tvmaze.com/episodes/2342876/grachi-1x52-buenos-contra-malos"
+    },
+    {
+     "label": "Grachi Magia blog — Episodio 52",
+     "url": "http://grachimagia.blogspot.com/2011/07/episodio-52.html"
+    }
+   ],
+   "evidence": "Mental Block gives the plot; TVmaze and the fan episode blog confirm the episode."
+  },
+  {
+   "title": "Hi Hi Puffy AmiYumi — \"Opera Yumi\" (S1E6)",
+   "year": "2004",
+   "format": "tv",
+   "meta": "TV series (animated) · USA/Japan · English · Cartoon Network · Season 1, Episode 6",
+   "character": "Yumi, adult rock musician",
+   "categories": [
+    "forced-obedience",
+    "other-control"
+   ],
+   "summary": "Yumi's old opera teacher returns and hypnotizes her with a whistle to drag her back into the opera business. Added because an adult woman is hypnotized to obey (forced-obedience) by her former teacher (other-control).",
+   "tags": [
+    "whistle hypnosis",
+    "animated series",
+    "TV episode",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Comedic hypnosis of an adult singer.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: Unknown (not mentioned).",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Hi Hi Puffy AmiYumi",
+     "url": "https://mentalblock.miraheze.org/wiki/Hi_Hi_Puffy_AmiYumi"
+    },
+    {
+     "label": "TV Tropes recap — S1E6 Opera Yumi",
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/HiHiPuffyAmiYumiS1E6OperaYumiSaveTheFarmPenPal"
+    },
+    {
+     "label": "Plex — Opera Yumi",
+     "url": "https://watch.plex.tv/show/hi-hi-puffy-amiyumi/season/1/episode/16"
+    }
+   ],
+   "evidence": "Mental Block plus the TV Tropes recap and the Plex listing."
+  },
+  {
+   "title": "Fist of the North Star (Hokuto no Ken) — Episode 10 (\"The Raging Flame Reverse Flow Punch!\")",
+   "year": "1984",
+   "format": "tv",
+   "meta": "Anime TV series · Japan · Japanese · Fuji TV / Toei Animation · Season 1, Episode 10",
+   "character": "Mika, a young woman Ken saved from bandits",
+   "categories": [
+    "forced-obedience",
+    "fantasy",
+    "human"
+   ],
+   "summary": "The sorceress Madam Patra captures and enslaves Mika, a young woman Ken had saved from bandits, planning to sell her at auction. Mika snaps out of Patra's control when she sees her lover wounded trying to save her. Added because an adult woman is magically enslaved (fantasy) and made to obey (forced-obedience) by a human villain (human).",
+   "tags": [
+    "sorcery control",
+    "anime",
+    "loose fit",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Loose fit: only one outside source (Mental Block) describes the control.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: Unknown (not mentioned).",
+   "kids_together": "Unknown",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Fist of the North Star",
+     "url": "https://mentalblock.miraheze.org/wiki/Fist_of_the_North_Star"
+    }
+   ],
+   "evidence": "Low: single wiki source."
+  },
+  {
+   "title": "Siccîn 3: Cürmü Aşk (Sijjin 3: Forbidden Love)",
+   "year": "2016",
+   "format": "movie",
+   "meta": "Movie · Turkey · Turkish · TME · dir. Alper Mestçi · released 2 Sep 2016",
+   "character": "Kader (Büşra Ayaydın), Orhan's wife",
+   "categories": [
+    "spirit",
+    "tantrik",
+    "partner-control"
+   ],
+   "summary": "Factory boss Orhan marries his friend Sedat's sister Kader. After a fired employee's widow curses him, a car accident kills Kader and leaves Sedat's son disabled. The grieving Orhan turns to black magic to bring Kader back as a djinn-like simulacrum bound to him, planting spells around the family home. Kader's mother finds one taped behind a shaking mirror, and a hodja finally exposes what Orhan did. Added because the husband uses black magic to bind and control his wife's returned form (tantrik, partner-control) through djinn forces (spirit).",
+   "tags": [
+    "black magic",
+    "djinn",
+    "Turkish horror",
+    "loose fit",
+    "Added 15 Dec 2026"
+   ],
+   "fit_note": "Loose fit: the control comes from black magic over a resurrected or djinn form, not hypnosis, and only Film Blitz describes the spell in detail.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Unknown (sources do not mention pregnancy)",
+   "pregnancy_note": "Pregnant DURING the control: not mentioned.",
+   "kids_together": "Unknown (none mentioned)",
+   "kids_status": "Unknown",
+   "sources": [
+    {
+     "label": "Film Blitz — Siccin 3: Forbidden Love (2016)",
+     "url": "https://filmblitz.org/siccin-3-forbidden-love-2016/"
+    },
+    {
+     "label": "TSA Türk Sineması Araştırmaları — Siccin 3",
+     "url": "https://www.tsa.org.tr/tr/film/filmgoster/8479/siccin-3-curmu-ask"
+    },
+    {
+     "label": "Wikipedia (tr) — Siccîn 3: Cürmü Aşk",
+     "url": "https://tr.wikipedia.org/wiki/Sicc%C3%AEn_3:_C%C3%BCrm%C3%BC_A%C5%9Fk"
+    }
+   ],
+   "evidence": "TSA and Wikipedia confirm the setup and cast; the Film Blitz review describes Orhan's black magic."
+  },
+  {
+   "title": "Vicky Donor",
+   "year": "2012",
+   "format": "movie",
+   "meta": "Movie · India · Hindi · dir. Shoojit Sircar · Eros International",
+   "character": "Ashima Roy",
+   "summary": "Delhi man Vicky becomes a prolific sperm donor for fertility doctor Baldev Chaddha's clinic and marries Ashima, a Bengali divorcee. When Ashima learns she is infertile and that Vicky has fathered dozens of children through the clinic, the marriage nearly breaks, until the couple adopt Niyati, an orphaned girl conceived from Vicky's donation. Added because the whole story is built around a fertility clinic, sperm donation and infertility; it fits 'Surrogacy / IVF / fertility drama'.",
+   "categories": [
+    "index-59"
+   ],
+   "tags": [
+    "fertility clinic",
+    "sperm donor",
+    "infertility",
+    "divorcee remarries",
+    "adoption",
+    "Indian film"
+   ],
+   "fit_note": "Fertility-clinic comedy-drama; no hypnosis. Ashima is a divorcee who remarries but does not become pregnant, so it is not placed in the remarry-pregnant category.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant (Ashima is infertile)",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis or control). Ends pregnant: no.",
+   "kids_together": "Yes, adopted (Niyati, the child conceived from Vicky's donation)",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Wikipedia — Vicky Donor",
+     "url": "https://en.wikipedia.org/wiki/Vicky_Donor"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt2317337/"
+    }
+   ],
+   "evidence": "Wikipedia plot + IMDb listing; plot read, not viewed."
+  },
+  {
+   "title": "Mala Aai Vhhaychay!",
+   "year": "2011",
+   "format": "movie",
+   "meta": "Movie · India · Marathi · dir. Samruoddhi Porey · National Film Award for Best Marathi Feature Film (the source story of Mimi, 2021)",
+   "character": "Yashoda",
+   "summary": "Poor village woman Yashoda agrees to be a paid surrogate for Mary, an American woman who cannot carry a child. When the baby boy is born with a different complexion than expected, Mary abandons him, and Yashoda raises him as her own; years later Mary returns to claim the son. Added because it is a surrogacy drama about commercial surrogacy in India; it fits 'Surrogacy / IVF / fertility drama' and 'surrogacy-ivf-adopt'.",
+   "categories": [
+    "index-59",
+    "surrogacy-ivf-adopt"
+   ],
+   "tags": [
+    "surrogacy",
+    "surrogate mother",
+    "custody",
+    "Indian film",
+    "Marathi"
+   ],
+   "fit_note": "Surrogacy drama; not already in the catalog under either spelling (Mala Aai Vhaychay / Vhhaychay).",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant as a surrogate with the commissioning couple's child (Mary and her partner)",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis). She carries and delivers the surrogate baby.",
+   "kids_together": "No (she is the surrogate, not a couple with the father)",
+   "kids_status": "Has kids from before: Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Mala Aai Vhhaychay!",
+     "url": "https://en.wikipedia.org/wiki/Mala_Aai_Vhhaychy!"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1772303/"
+    }
+   ],
+   "evidence": "Wikipedia + IMDb; plot details from Wikipedia summary."
+  },
+  {
+   "title": "Kuttram 23",
+   "year": "2017",
+   "format": "movie",
+   "meta": "Movie · India · Tamil · dir. Arivazhagan · medical-crime thriller",
+   "character": "the pregnant women treated at the fertility clinic (incl. the hero's sister-in-law)",
+   "summary": "ACP Vetrimaaran investigates a string of murders and the deaths of pregnant women that lead back to a fertility hospital running an IVF racket, in which donor sperm is used on childless women without their knowledge; his own childless sister-in-law has conceived through the clinic. Added because the plot is a crime story built around IVF and infertility treatment; it fits 'Surrogacy / IVF / fertility drama'.",
+   "categories": [
+    "index-59"
+   ],
+   "tags": [
+    "IVF",
+    "fertility clinic",
+    "medical crime",
+    "Indian film",
+    "Tamil"
+   ],
+   "fit_note": "Medical-crime thriller about an IVF racket; no hypnosis.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Several women are pregnant through the clinic's IVF (donor not their husbands)",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis).",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No (the treated women are childless couples)",
+   "sources": [
+    {
+     "label": "Wikipedia — Kuttram 23",
+     "url": "https://en.wikipedia.org/wiki/Kuttram_23"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt6594758/"
+    }
+   ],
+   "evidence": "Wikipedia + IMDb listing; plot read, not viewed."
+  },
+  {
+   "title": "Kaderimin Yazıldığı Gün (A Part of Me) — Season 1–2 (2014–2015)",
+   "year": "2014",
+   "format": "tv",
+   "meta": "TV series · Turkey · Turkish · Kanal D · O3 Medya · Season 1–2, surrogacy arc from Season 1",
+   "character": "Elif",
+   "summary": "Childless couple Defne and Kahraman make village girl Elif, who works at their family mansion, their surrogate; by mistake Elif's own eggs are used, so the baby she carries is hers and Kahraman's. Defne discovers the truth, goes mad with jealousy and allies with Maksut to break up Elif and Kahraman, who have fallen in love. Added because the central arc is a surrogacy and IVF mix-up; it fits 'Surrogacy / IVF / fertility drama' and 'surrogacy-ivf-adopt'.",
+   "categories": [
+    "index-59",
+    "surrogacy-ivf-adopt"
+   ],
+   "tags": [
+    "surrogacy",
+    "IVF mix-up",
+    "Turkish dizi"
+   ],
+   "fit_note": "Turkish dizi; surrogacy is the main storyline from the first season.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant with Kahraman's child (her own egg used by mistake)",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis).",
+   "kids_together": "Yes (the surrogate baby is biologically Elif and Kahraman's)",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "O3 Medya — A Part of Me (synopsis)",
+     "url": "https://www.o3medya.com/en/portfolio/a-part-of-me"
+    },
+    {
+     "label": "TVmaze — Kaderimin Yazıldığı Gün",
+     "url": "https://www.tvmaze.com/shows/18741/kaderimin-yazildigi-gun"
+    },
+    {
+     "label": "Turkish Wikipedia",
+     "url": "https://tr.wikipedia.org/wiki/_Kaderimin_Yaz%C4%B1ld%C4%B1%C4%9F%C4%B1_G%C3%BCn"
+    }
+   ],
+   "evidence": "Distributor synopsis + TVmaze + Turkish Wikipedia; exact episode numbers of the mix-up reveal not stated in sources."
+  },
+  {
+   "title": "Prima Donnas — Season 1 (2019–2020), surrogacy backstory",
+   "year": "2019",
+   "format": "tv",
+   "meta": "TV series · Philippines · Filipino · GMA Network · Season 1 (from Episode 1), surrogacy arc",
+   "character": "Lilian Escalante (surrogate) and Maita Claveria",
+   "summary": "Wealthy couple Jaime and Maita Claveria cannot conceive and hire Lilian, daughter of their trusted house helper, to be the surrogate for their child; the surrogacy and the later fight over the children drive the series. Added because the whole drama starts from a surrogacy arrangement; it fits 'Surrogacy / IVF / fertility drama' and 'surrogacy-ivf-adopt'. (The title heroines are children; no sexual content, family drama only.)",
+   "categories": [
+    "index-59",
+    "surrogacy-ivf-adopt"
+   ],
+   "tags": [
+    "surrogacy",
+    "teleserye",
+    "Philippines"
+   ],
+   "fit_note": "Family teleserye; placed only in fertility/surrogacy categories.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Lilian is pregnant as the Claverias' surrogate (Jaime's child)",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis).",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Prima Donnas",
+     "url": "https://en.wikipedia.org/wiki/Prima_Donnas"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt10826852/"
+    },
+    {
+     "label": "PEP.ph — Five teleseryes that tackled surrogacy",
+     "url": "https://www.pep.ph/news/local/146232/five-teleseryes-that-tackled-surrogacy-a724-20190920-lfrm"
+    }
+   ],
+   "evidence": "Wikipedia + IMDb + PEP.ph article."
+  },
+  {
+   "title": "Baba Baby O",
+   "year": "2022",
+   "format": "movie",
+   "meta": "Movie · India · Bengali · Windows Production · streaming on Hoichoi",
+   "character": "the surrogate mother of the twins",
+   "summary": "A single man, Joy, decides to become a father through surrogacy and raises the twins born to a surrogate on his own, facing family and social pressure. Added because it is a surrogacy-parenthood drama; it fits 'Surrogacy / IVF / fertility drama'.",
+   "categories": [
+    "index-59"
+   ],
+   "tags": [
+    "surrogacy",
+    "single father",
+    "Bengali film",
+    "Hoichoi"
+   ],
+   "fit_note": "Surrogacy drama; no hypnosis.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "The surrogate carries Joy's twins",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis).",
+   "kids_together": "No",
+   "kids_status": "Has kids from before: Unknown",
+   "sources": [
+    {
+     "label": "Wikipedia — Baba Baby O",
+     "url": "https://en.wikipedia.org/wiki/Baba_Baby_O"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt16118488/"
+    },
+    {
+     "label": "High On Films — review (Hoichoi)",
+     "url": "https://www.highonfilms.com/baba-baby-o-2022-hoichoi-review/"
+    }
+   ],
+   "evidence": "Wikipedia + IMDb + review."
+  },
+  {
+   "title": "Antormahal — Season 1",
+   "year": "2023",
+   "format": "tv",
+   "meta": "Web series · India · Bengali · Hoichoi · Season 1 (all episodes)",
+   "character": "Riti",
+   "summary": "Married couple Riti and Indro try to have a child, and their quest for parenthood runs into traditional family and social expectations, straining the marriage as ego and self-respect clash. Added because the series is a fertility and parenthood drama about a married couple; it fits 'Surrogacy / IVF / fertility drama'.",
+   "categories": [
+    "index-59"
+   ],
+   "tags": [
+    "fertility",
+    "parenthood",
+    "marriage drama",
+    "Bengali web series",
+    "Hoichoi",
+    "loose fit"
+   ],
+   "fit_note": "Loose fit: sources describe a 'quest for parenthood' but do not name the exact treatment (IVF or surrogacy). Year approximate (c. 2023, from the press feature); not confirmed on the streaming page.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis). Ends pregnant: Unknown.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No (they are trying for a first child)",
+   "sources": [
+    {
+     "label": "Hoichoi — Antormahal",
+     "url": "https://hoichoi.tv/shows/antormahal"
+    },
+    {
+     "label": "Telegraph India — Antormahal addresses struggles of conjugal life",
+     "url": "https://www.telegraphindia.com/my-kolkata/try-this/watch/antormahal-starring-ishaa-saha-and-sourav-chakraborty-addresses-struggles-of-conjugal-life/cid/1980934"
+    }
+   ],
+   "evidence": "Streaming page + press feature; outcome not stated (low-medium confidence)."
+  },
+  {
+   "title": "Mystery and Imagination — \"Dracula\" (Series 5, 1968)",
+   "year": "1968",
+   "format": "tv",
+   "meta": "TV anthology episode · UK · English · ITV (Thames/ABC) · Series 5, episode 'Dracula' (Denholm Elliott as Dracula), 1968",
+   "character": "Lucy Weston and Mina",
+   "summary": "In this TV adaptation of Bram Stoker's novel, Dracula preys on Lucy, who falls under his spell and becomes a vampire, then comes for Mina; Lucy, now a vampire, insists to Mina that she is happy and ecstatic and offers her the same 'joy' as she bites her, while Van Helsing uses hypnosis on the patient to recover what happened. Added because women fall under a vampire's thrall; it fits 'Vampire mesmerism'.",
+   "categories": [
+    "vampire"
+   ],
+   "tags": [
+    "Dracula",
+    "vampire thrall",
+    "anthology episode",
+    "British TV"
+   ],
+   "fit_note": "Episode-specific card; the anthology series itself is not in the catalog.",
+   "pregnant_end": "no",
+   "pregnancy_outcome": "Not pregnant",
+   "pregnancy_note": "Pregnant during the control: No (not mentioned). Ends pregnant: no.",
+   "kids_together": "No",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Wikipedia — Mystery and Imagination",
+     "url": "https://en.wikipedia.org/wiki/Mystery_and_Imagination"
+    },
+    {
+     "label": "Mental Block wiki — Mystery And Imagination",
+     "url": "https://mentalblock.miraheze.org/wiki/Mystery_And_Imagination"
+    },
+    {
+     "label": "IMDb — Mystery and Imagination",
+     "url": "https://www.imdb.com/title/tt0165050/"
+    }
+   ],
+   "evidence": "Wikipedia episode list + Mental Block scene notes; the series-5 episode order number is not given in these sources."
+  },
+  {
+   "title": "Da Shu, Jie Hun Ma (大叔，结婚吗)",
+   "year": "2025",
+   "format": "vertical",
+   "meta": "Vertical microdrama · China · Mandarin · 2025 (full series, all episodes)",
+   "character": "Zhao Xiao Ya",
+   "summary": "After escaping a cheating fiancé and a parasitic family, 21-year-old Zhao Xiao Ya impulsively marries Fu Zhen Ting, a man 18 years older than her, and only then discovers who he really is as he starts to dote on her. Added because the story is a young bride married to a much older, rich husband; it fits 'Young wife, older / rich husband'.",
+   "categories": [
+    "agegap-marriage"
+   ],
+   "tags": [
+    "age-gap marriage",
+    "flash marriage",
+    "Chinese short drama",
+    "loose fit"
+   ],
+   "fit_note": "Loose fit: one outside source (MyDramaList) only.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis). Ends pregnant: Unknown.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "MyDramaList — Da Shu, Jie Hun Ma",
+     "url": "https://mydramalist.com/800670-da-shu-jie-hun-ma"
+    }
+   ],
+   "evidence": "Single listing synopsis (low confidence)."
+  },
+  {
+   "title": "My 50-Year-Old Hubby's Family Spoils Me Silly",
+   "year": "2025",
+   "format": "vertical",
+   "meta": "Vertical microdrama · China (English-subtitled release) · shortseries.tv · released 10 Feb 2025 (full series)",
+   "character": "Lin Xiaoman",
+   "summary": "25-year-old office worker Lin Xiaoman impulsively marries 50-year-old business tycoon Gu Zhenting, expecting a marriage of convenience, and is instead spoiled by her husband and his family. Added because it is a young wife married to a much older, rich husband; it fits 'Young wife, older / rich husband'.",
+   "categories": [
+    "agegap-marriage"
+   ],
+   "tags": [
+    "age-gap marriage",
+    "tycoon husband",
+    "vertical drama",
+    "loose fit"
+   ],
+   "fit_note": "Loose fit: one outside source only.",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis). Ends pregnant: Unknown.",
+   "kids_together": "Unknown",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "shortseries.tv — My 50-Year-Old Hubby's Family Spoils Me Silly",
+     "url": "http://shortseries.tv/play/19519.html"
+    }
+   ],
+   "evidence": "Single streaming listing (low confidence)."
+  },
+  {
+   "title": "The Billionaire and My Triplets (Accidental Triplets with the Billionaire)",
+   "year": "2025",
+   "format": "vertical",
+   "meta": "Vertical microdrama · USA · English · ReelShort · 92 episodes (Ep 1 onward)",
+   "character": "Phoebe",
+   "summary": "Phoebe, who was set to be a surrogate mother for John and Nora, is accidentally inseminated with billionaire Oscar's sperm after a clinic mishap and becomes pregnant with triplets; Oscar proposes a contract marriage to secure an heir and a wife for his family business. Added because the plot hinges on a surrogacy/insemination mix-up; it fits 'Surrogacy / IVF / fertility drama' and 'surrogacy-ivf-adopt'.",
+   "categories": [
+    "index-59",
+    "surrogacy-ivf-adopt"
+   ],
+   "tags": [
+    "surrogacy",
+    "insemination mix-up",
+    "contract marriage",
+    "ReelShort",
+    "loose fit"
+   ],
+   "fit_note": "Loose fit: only the ReelShort listing describes it. Phoebe is a college student (adult); no hypnosis or sexual content involving minors.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant with Oscar's triplets (accidental insemination)",
+   "pregnancy_note": "Pregnant during any control: not applicable (no hypnosis).",
+   "kids_together": "Yes (triplets, Oscar is the father)",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "ReelShort — The Billionaire and My Triplets",
+     "url": "https://www.reelshort.com/full-episodes/the-billionaire-and-my-triplets-680756c56f852549da0789fa"
+    }
+   ],
+   "evidence": "Single official listing (low confidence)."
+  },
+  {
+   "title": "Akibat Guna-guna Istri Muda (Because of Second Wife's Witchcraft)",
+   "year": "1988",
+   "format": "movie",
+   "meta": "Movie · Indonesia · Indonesian · dir. Imam Putra Piliang · remastered on KlikFilm",
+   "character": "Lisa (daughter of Hermawan)",
+   "summary": "Two black-magic dukun battle each other on behalf of their clients: employee Harris asks the dukun Ninik Tumbal to use guna-guna (love witchcraft) so that Lisa, his boss Hermawan's daughter, will want him even though she is dating the chauffeur Ronny, while Hermawan's young second wife Mirna has the dukun Mbah Roso work on Harris so he becomes her lover. Harris is killed in the duel and Ronny's father defeats both dukun. Added because a man hires a dukun to bend a woman's will with black magic; it fits 'Tantrik / black-magic control'.",
+   "categories": [
+    "tantrik"
+   ],
+   "tags": [
+    "black magic",
+    "guna-guna",
+    "dukun",
+    "Indonesian horror",
+    "loose fit"
+   ],
+   "fit_note": "Loose fit: the synopses say Harris has the dukun target Lisa but do not describe how far she falls under the spell. Different film from Guna-Guna Istri Muda (1977/2024), which is already in the catalog (#190).",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during the control: Unknown (not mentioned). Ends pregnant: Unknown.",
+   "kids_together": "No",
+   "kids_status": "Has kids from before: No (Lisa is an unmarried daughter)",
+   "sources": [
+    {
+     "label": "filmindonesia.or.id — Akibat Guna-guna Istri Muda",
+     "url": "https://filmindonesia.or.id/film/lf-a024-88-775982"
+    },
+    {
+     "label": "Kompas — synopsis (KlikFilm re-release)",
+     "url": "https://www.kompas.com/hype/read/2022/12/06/151539766/sinopsis-akibat-guna-guna-istri-muda-pertarungan-antara-dua-dukun"
+    },
+    {
+     "label": "TMDB",
+     "url": "https://www.themoviedb.org/movie/589841-akibat-guna-guna-istri-muda"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/because-of-second-wifes-witchcraft/"
+    }
+   ],
+   "evidence": "National film catalogue + Kompas synopsis; effect on Lisa not detailed (medium-low confidence)."
+  },
+  {
+   "title": "Nagamandala",
+   "year": "1997",
+   "format": "movie",
+   "meta": "Movie · India · Kannada · dir. T. S. Nagabharana · based on Girish Karnad's play",
+   "character": "Rani",
+   "summary": "Newly married Rani is neglected by her husband Appanna, who spends his nights with a prostitute. A blind neighbour gives her a magic root to mix into his milk to win his love; Rani pours it on an anthill instead, and the cobra that drinks it starts visiting her at night in Appanna's form. Rani falls in love with this 'husband', consummates the marriage with him and becomes pregnant, while the real Appanna accuses her of adultery and she must prove her chastity in a snake ordeal. Added because a wife becomes pregnant by someone other than her husband (a shape-shifting naga in his form) after a love-root spell; it fits 'Wife … pregnant by another man' and the supernatural-reveal category.",
+   "categories": [
+    "another-man",
+    "index-60"
+   ],
+   "tags": [
+    "love potion",
+    "naga",
+    "pregnant by another",
+    "Kannada film",
+    "loose fit"
+   ],
+   "fit_note": "Loose fit: Rani has no children before this pregnancy (the category label says 'wife with children'), and the father is a shape-shifted cobra rather than a human man; the spell is a love root, not hypnosis.",
+   "pregnant_end": "yes",
+   "pregnancy_outcome": "Pregnant by the Naga (cobra) who visits her in her husband Appanna's form",
+   "pregnancy_note": "Pregnant during the enchantment: she conceives during the Naga's night visits. Ends pregnant: yes.",
+   "kids_together": "With her husband Appanna: No (the child is the Naga's, though Appanna is forced to accept it). With the Naga: Yes, the baby she carries.",
+   "kids_status": "Has kids from before: No",
+   "sources": [
+    {
+     "label": "Wikipedia — Nagamandala",
+     "url": "https://en.wikipedia.org/wiki/Nagamandala"
+    },
+    {
+     "label": "Filmibeat — Nagamandala story",
+     "url": "https://www.filmibeat.com/kannada/movies/nagamandala/story.html"
+    }
+   ],
+   "evidence": "Wikipedia plot + Filmibeat synopsis."
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Which is Witch? (Sorcières, mais pas trop !) — S1 \"Yes, Jack\" (Oui, Jack) and \"Madly in Love\" (Folle amoureuse)",
+   "year": "2013–2014",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "The Woman Eater (Womaneater)",
+   "year": "1958",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "The Return of Dracula",
+   "year": "1958",
+   "reason": "Entranced victim Rachel is a teenager (excluded: teen victims)."
+  },
+  {
+   "title": "Popular — 'Slumber Party Massacre'",
+   "year": "1999",
+   "reason": "Hypnotized girl is at her 16th birthday party (minor)."
+  },
+  {
+   "title": "Nachtwacht — 'Sirene'",
+   "year": "2015",
+   "reason": "Main hypnotized characters are teens."
+  },
+  {
+   "title": "Intouchable (男神执事团)",
+   "year": "",
+   "reason": "Heroine is a high school girl."
+  },
+  {
+   "title": "Strange Behavior / Tamara / Devil's Domain",
+   "year": "1981/2005/2016",
+   "reason": "Teen victims (Devil's Domain is a teen devil-deal pregnancy: excluded teen pregnancy)."
+  },
+  {
+   "title": "Clone Action / The Storm of Broadcast / Rox S2E7",
+   "year": "",
+   "reason": "Drug or technology mind control only (new tech-only titles excluded)."
+  },
+  {
+   "title": "Bell, Book and Candle",
+   "year": "1958",
+   "reason": "Spell victim is a man; no female controlled."
+  },
+  {
+   "title": "Alien Nation: The Udara Legacy",
+   "year": "1997",
+   "reason": "Could not confirm a female victim (Susan is described as one of the brainwashers); not staged."
+  },
+  {
+   "title": "Ittaa Kittaa",
+   "year": "2024",
+   "reason": "Adoption confirmed but no source confirms Kavya later becomes pregnant."
+  },
+  {
+   "title": "Unexpected",
+   "year": "2023",
+   "reason": "Adoption comedy; no pregnancy after adoption confirmed."
+  },
+  {
+   "title": "Instant Family",
+   "year": "2018",
+   "reason": "Only TV Tropes mentions a pregnancy after fostering; not confirmed."
+  },
+  {
+   "title": "My Hypnotist Is My Husband's Boss",
+   "year": "2026",
+   "reason": "Hypnosis clinic is romantic, no control confirmed; single site."
+  },
+  {
+   "title": "Kaboum / Power Rangers / Super Sentai / Wizards of Waverly Place / Side Hustle / Suite Life on Deck etc.",
+   "year": "",
+   "reason": "Mental Block pages not in catalog, but victims are teens/children or adulthood unclear."
+  },
+  {
+   "title": "Suman Indori (Kritika pregnancy, Apr 2025)",
+   "year": "2025",
+   "reason": "Kritika turns out to be really pregnant; not a fake pregnancy."
+  },
+  {
+   "title": "Manthrikam (Asianet)",
+   "year": "2021",
+   "reason": "Malayalam dub of Nazar, already in catalog."
+  },
+  {
+   "title": "Naa Ninna Bidalaare",
+   "year": "2025",
+   "reason": "Spirit possession of Durga (possession excluded)."
+  },
+  {
+   "title": "Vashikaran (Mastram)",
+   "year": "2024",
+   "reason": "Official synopsis never shows vashikaran on Sarika; only pirate sites otherwise."
+  },
+  {
+   "title": "ครรภ์ลวงชำระแค้น",
+   "year": "2026",
+   "reason": "Not a fake pregnancy (real pregnancy terminated); no control element."
+  },
+  {
+   "title": "Love Potion of Fate / Hipnozdaki Kocam",
+   "year": "2026",
+   "reason": "Male drinks the potion / male hypnotized; no female controlled."
+  },
+  {
+   "title": "Under His Hypnosis",
+   "year": "2026",
+   "reason": "Same leads and story as 被催眠的她 (#56), already in catalog."
+  },
+  {
+   "title": "Problemat profesora Czelawy",
+   "year": "1986",
+   "reason": "Husband's double/split personality, not hypnosis."
+  },
+  {
+   "title": "Montra Maha Saneh (มนตรามหาเสน่ห์)",
+   "year": "2019",
+   "reason": "Beauty charm on the dancer herself; no woman controlled confirmed."
+  },
+  {
+   "title": "被催眠的她 (The Hypnotized Her / Bei Cuimian de Ta)",
+   "year": "2026",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "Which is Witch? (Sorcières, mais pas trop !) — S1E13 “Madly in Love / Folle amoureuse” & S1E21 “Yes, Jack”",
+   "year": "2013–2014",
+   "reason": "Previously dropped by catalog review ('removed in review 2: teen series'); not re-staged. The mother Nicole is an adult, so the user could reconsider."
+  },
+  {
+   "title": "L'Appart du 5e — Season 4, Episodes 9, 10, 12 & 14 (Marianne under Hans Schmitt's hypnotic control)",
+   "year": "2016",
+   "reason": "Previously dropped by catalog review ('children's series')."
+  },
+  {
+   "title": "Gallery Fake — Episode 9 “Invitation to El Dorado” (黄金郷への誘い)",
+   "year": "2005",
+   "reason": "Previously dropped: only Mental Block mentions hypnosis; Sara's age not stated."
+  },
+  {
+   "title": "The Woman Eater (Womaneater)",
+   "year": "1958",
+   "reason": "Duplicate: main #4495 'Womaneater' (1958)."
+  },
+  {
+   "title": "Imaginário — Episode 8 “Boto”",
+   "year": "2016",
+   "reason": "Previously dropped: victim described as a 'girl', age unclear."
+  },
+  {
+   "title": "Ah! My Goddess: The Movie (劇場版 ああっ女神さまっ)",
+   "year": "2000",
+   "reason": "Previously dropped: main sources say a memory-erasing virus, not hypnosis."
+  },
+  {
+   "title": "It's Alive",
+   "year": "1974",
+   "reason": "Previously dropped: monstrous pregnancy with no control of the mother."
+  },
+  {
+   "title": "It Lives Again (It's Alive 2)",
+   "year": "1978",
+   "reason": "Previously dropped: monstrous pregnancy with no control of the mother."
+  },
+  {
+   "title": "Prometheus",
+   "year": "2012",
+   "reason": "Previously dropped: monstrous pregnancy with no control of the mother."
+  },
+  {
+   "title": "Taken (Steven Spielberg Presents Taken) — Episode 1 “Beyond the Sky” (Sally Clarke and John)",
+   "year": "2002",
+   "reason": "Previously dropped by catalog review ('minor / teen content flagged'). Sally Clarke's arc is adult, so the user could reconsider."
+  },
+  {
+   "title": "Karn Sangini (Ep 72, Urvi hypnotised by tantrik)",
+   "year": "2019",
+   "reason": "Duplicate: series already in main (#1412)"
+  },
+  {
+   "title": "Tarkan: Altın Madalyon",
+   "year": "1972",
+   "reason": "Duplicate: main #3073"
+  },
+  {
+   "title": "Aami Dakini Ep 63",
+   "year": "2025",
+   "reason": "Duplicate: main #868"
+  },
+  {
+   "title": "Sasural Simar Ka — Amar hypnotizes Simar",
+   "year": "2011–18",
+   "reason": "Duplicate: series cards #155/#2203/#3007"
+  },
+  {
+   "title": "Ninnu Kori — Shalini hypnosis plan",
+   "year": "2025",
+   "reason": "Duplicate: main #2303 (and the plan fails)"
+  },
+  {
+   "title": "Mukkupudaka — Maya hypnotises Jaganmohini",
+   "year": "2025",
+   "reason": "Duplicate: main #2969/#3068"
+  },
+  {
+   "title": "El extraño retorno de Diana Salazar E60 'Hipnotizada'",
+   "year": "1988",
+   "reason": "On Deleted (#2147) / 2024 version in main #696"
+  },
+  {
+   "title": "Bajo la Hipnosis",
+   "year": "2026",
+   "reason": "Duplicate: main #4864"
+  },
+  {
+   "title": "The Dark Tower",
+   "year": "1943",
+   "reason": "Duplicate: main #1102"
+  },
+  {
+   "title": "Intouchable (男神执事团) Ep 7",
+   "year": "2015",
+   "reason": "Excluded: victim Tian Na is a high-school student"
+  },
+  {
+   "title": "Alien Exorcism (6 Giorni sulla Terra)",
+   "year": "2011",
+   "reason": "Excluded: hypnotised Saturnia is a teenager"
+  },
+  {
+   "title": "Devil's Domain",
+   "year": "2016",
+   "reason": "Excluded: teen victims in a sexual context"
+  },
+  {
+   "title": "Hemlock Grove",
+   "year": "2013",
+   "reason": "Excluded: Letha is a high-school student"
+  },
+  {
+   "title": "Visitors of the Night",
+   "year": "1995",
+   "reason": "Excluded: teen daughter abductee"
+  },
+  {
+   "title": "Scrapped Princess / Cross Ange / Tsubasa / The Seven Deadly Sins",
+   "year": "various",
+   "reason": "Excluded: teen princesses"
+  },
+  {
+   "title": "Power Rangers / Super Sentai / Yu-Gi-Oh! / Saint Seiya entries on Mental Block",
+   "year": "various",
+   "reason": "Excluded: teen/child victims or kids' shows"
+  },
+  {
+   "title": "Clone Action; The Storm of Broadcast",
+   "year": "various",
+   "reason": "Excluded: serum/drug or tech mind control only"
+  },
+  {
+   "title": "The Woman in Green; Fear in the Night; The Witching Hour",
+   "year": "1945/1947/1934",
+   "reason": "Excluded: hypnotised victims are men"
+  },
+  {
+   "title": "Bell, Book and Candle; Merlin (Catrina/Uther)",
+   "year": "1958/2009",
+   "reason": "Excluded: the spell-bound victim is a man"
+  },
+  {
+   "title": "Il bigamo",
+   "year": "1956",
+   "reason": "Not staged: bigamy accusation, details unverified"
+  },
+  {
+   "title": "Aruna's Magic S1E5; The Eternal Love 2x02; Ancient Love Poetry Ep 43",
+   "year": "2023/2018/2021",
+   "reason": "Not staged: too little detail to confirm an adult female victim"
+  },
+  {
+   "title": "Muhteşem Yüzyıl: Kösem (harem pregnancies, S1 E9–12)",
+   "year": "2015–2016",
+   "reason": "Not staged: the harem arc starts with Kösem as a newly captured very young girl, so her age in the pregnancy/intimacy storyline is unclear"
+  },
+  {
+   "title": "Bab al-Hara (Abu Issam's second marriage)",
+   "year": "2006–2019",
+   "reason": "Not staged: polygamy is confirmed, but I could not confirm which season, as the rules require"
+  },
+  {
+   "title": "จิตสะกดแค้น / Hypnotic (Thai, ONE31)",
+   "year": "2025",
+   "reason": "Not staged: a hypnotist's revenge drama, but sources don't confirm which woman is hypnotized or how"
+  },
+  {
+   "title": "최면교실 / Class in Hypnosis (Vigloo)",
+   "year": "2024",
+   "reason": "Excluded: school-bullying setting with student victims"
+  },
+  {
+   "title": "催眠曲 (12-episode short drama)",
+   "year": "2025",
+   "reason": "Not staged: listings give three conflicting plots"
+  },
+  {
+   "title": "Hipnozdaki Kocam",
+   "year": "2025",
+   "reason": "On earlier-rejections list: hypnotized lead is a man"
+  },
+  {
+   "title": "Hipnoterapist ailenin gözdesi (The Beloved Nanny of Zorn S2)",
+   "year": "2026",
+   "reason": "Not staged: the hypnotherapist heroine treats an insomniac heir; no hypnotized woman"
+  },
+  {
+   "title": "The World of the Married; Sihirli Annem",
+   "year": "2020/2003",
+   "reason": "On earlier-rejections list"
+  },
+  {
+   "title": "Empire of the Ants",
+   "year": "1977",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "Which Is Witch? (Sorcières, mais pas trop !) — \"Madly in Love\" (S1E13) / \"Yes, Jack\" (S1E21)",
+   "year": "2013–2014",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "Ripley's Believe It or Not! (animated) — \"Love's Many Charms\" (S1E10)",
+   "year": "1999",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "Ah! My Goddess: The Movie (劇場版 ああっ女神さまっ)",
+   "year": "2000",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "Jabang Mayit",
+   "year": "2025",
+   "reason": "Baby-eating ghost takes Hujan's newborn; no control of a pregnant woman shown in synopses"
+  },
+  {
+   "title": "Üç Harfliler: Nazar",
+   "year": "2024",
+   "reason": "Djinn pact targets granddaughter Nazar at her first period (minor)"
+  },
+  {
+   "title": "Siccîn 5 / Siccîn 6 / Siccîn 7",
+   "year": "2018–2024",
+   "reason": "Black magic/djinn victims are children or young girls of unclear age (Hale, Efsun, Rüya)"
+  },
+  {
+   "title": "Siccîn 3: Cürmü Aşk / Siccîn 4 / Siccîn 8",
+   "year": "2016–2025",
+   "reason": "Synopses do not show a woman controlled by black magic clearly enough for these keys; not verified in time"
+  },
+  {
+   "title": "Kara Cin Laneti",
+   "year": "2024",
+   "reason": "Curse passes to İnci as a small child; possession/curse without clear control of an adult woman"
+  },
+  {
+   "title": "The Eternal Love S2E2 (双世宠妃)",
+   "year": "2018",
+   "reason": "Sorceress hypnotizes Qu Xiaotan, described as 'the young girl' — age unclear, so held under the minors rule"
+  },
+  {
+   "title": "Visitors of the Night",
+   "year": "1995",
+   "reason": "Alien abduction involves the teen daughter; held under the minors rule"
+  },
+  {
+   "title": "Have Gun – Will Travel (wealthy widow and hypnotist episode)",
+   "year": "1957–63",
+   "reason": "A VHS catalog mentions it, but the episode could not be identified with a second source"
+  },
+  {
+   "title": "Dabbe 4 / Dabbe 5",
+   "year": "2013–2014",
+   "reason": "On the Deleted list"
+  },
+  {
+   "title": "The Night of the Hunter",
+   "year": "1955",
+   "reason": "Psychological manipulation only (excluded for new titles)"
+  },
+  {
+   "title": "Strange Behavior / Stay Tuned for Terror / The Brain (1988)",
+   "year": "1981–1988",
+   "reason": "Tech/serum/TV-signal mind control, with teen or child victims"
+  },
+  {
+   "title": "Mental Block 'Hypnotized Female' sweep",
+   "year": "",
+   "reason": "325 titles were not in the catalog; nearly all are kids' cartoons, comics, games or anime with student heroines, all excluded or outside batch 3's keys"
+  },
+  {
+   "title": "Siccîn 4",
+   "year": "2017",
+   "reason": "Djinn haunting of the grandmother's house with no named woman controlled (possession-no-hypnosis)"
+  },
+  {
+   "title": "Siccîn 8",
+   "year": "2025",
+   "reason": "Paranormal return of the mother from a nursing home; no hypnosis or black-magic control of a woman described"
+  },
+  {
+   "title": "A Caverna Encantada (cap. 102)",
+   "year": "2024",
+   "reason": "Lavínia is called 'a menina' (a child) — minors rule"
+  },
+  {
+   "title": "المحظية بين الحمل والسحر / The Enchanted Concubine (ShortMax)",
+   "year": "2026",
+   "reason": "Vertical drama: she is falsely accused of witchcraft; no control"
+  },
+  {
+   "title": "她从深渊来 / 被催眠的她",
+   "year": "2025",
+   "reason": "Already in the catalog (#3937, #56/#3982)"
+  },
+  {
+   "title": "Jhaad Phoonk, El extraño retorno de Diana Salazar, Maalaala Mo Kaya 'Gayuma', Magpakailanman",
+   "year": "",
+   "reason": "Already in the catalog"
+  },
+  {
+   "title": "Mental Block screen (685 not in catalog)",
+   "year": "",
+   "reason": "Most are kids' shows with child or teen victims, games, comics or manga; tech mind control (WordGirl, Rambo, The Storm of Broadcast drugs) and possession-only titles (Art of the Dead) were excluded; Queen's Blade, Fortune Arterial, Ninja Scroll and Jushin Liger were held because the victim's age is unclear or the context is sexualized"
+  },
+  {
+   "title": "The Reborn",
+   "year": "2025",
+   "reason": "merge check: duplicate, earlier rejection, unclear age, or held for the user"
+  },
+  {
+   "title": "The Surrogate Woman (Ssibaji)",
+   "year": "1987",
+   "reason": "Surrogate heroine is a teenage girl (teen pregnancy exclusion)"
+  },
+  {
+   "title": "Anandabhadram / Ananthabhadram",
+   "year": "2005",
+   "reason": "Already in catalog (#618)"
+  },
+  {
+   "title": "Billy the Kid Versus Dracula",
+   "year": "1966",
+   "reason": "Already in catalog (#978)"
+  },
+  {
+   "title": "Tarkan: Altın Madalyon",
+   "year": "1972",
+   "reason": "Already in catalog (#3073)"
+  },
+  {
+   "title": "A Virgin Surrogate for the Billionaire",
+   "year": "2025",
+   "reason": "Already in catalog as The Billionaire's Virgin Surrogate (#4700)"
+  },
+  {
+   "title": "All Ladies Do It / Così fan tutte; The Key (La chiave); The Unfaithful Wife (La Femme infidèle)",
+   "year": "1992/1983/1969",
+   "reason": "Already on adult page (#138, #1955, #2085)"
+  },
+  {
+   "title": "Karn Sangini; Vashikaranam; Vishesham; Sumala; The Devil's Child; Cuckoo's Nest/Two Mothers; Whirlpool",
+   "year": "",
+   "reason": "Already in catalog"
+  },
+  {
+   "title": "Blue Is the Warmest Colour; Water Lilies; My Summer of Love; Lost and Delirious; Loving Annabelle; Circumstance; Malèna; Bilitis; Une vraie jeune fille; À ma soeur!; Jeune & Jolie; Rasbhari; Samaritan Girl; Les Valseuses; Sweet Movie",
+   "year": "",
+   "reason": "Minors / teen characters in sexual context (excluded)"
+  },
+  {
+   "title": "Moebius; Pieta; Sitcom",
+   "year": "",
+   "reason": "Incest content (excluded)"
+  },
+  {
+   "title": "The Handmaiden; The Night Porter; Wife to Be Sacrificed; Red Sorghum; Oasis; Bad Guy",
+   "year": "",
+   "reason": "Child abuse backstory, rape or coercion central (excluded)"
+  },
+  {
+   "title": "Anatomy of Hell; 9 Songs",
+   "year": "",
+   "reason": "Unsimulated/hardcore content (adult page excludes hardcore)"
+  },
+  {
+   "title": "Snack Bar Budapest",
+   "year": "1988",
+   "reason": "Involves a very young girl of unclear age (excluded)"
+  },
+  {
+   "title": "Personal Best; Thelma; Margarita with a Straw",
+   "year": "",
+   "reason": "Student protagonists / unclear fit (held back)"
+  },
+  {
+   "title": "Babygirl (2024)",
+   "year": "2024",
+   "reason": "Fits affair/BDSM but could not confirm sources this run (Wikipedia page lookup failed); not staged"
+  },
+  {
+   "title": "Las Vampiras (1969); Counterstrike vampire-coach episode; Imaginário boto episode",
+   "year": "",
+   "reason": "Victims mainly men or ages unclear; not staged"
+  },
+  {
+   "title": "Aap Ke Aa Jane Se; Udne Ki Asha; Cahim (2025); Flash Marriage to Mature Tycoon",
+   "year": "",
+   "reason": "Control is aimed at the husband/mother-in-law, or plot could not be verified"
+  },
+  {
+   "title": "The Return of Dracula",
+   "year": "1958",
+   "reason": "User instruction 15 Dec: Rachel is a teen; also previously dropped in widow-divorcee-oct14 ('widowed Cora is not hypnotised; Dracula targets daughter Rachel')"
+  },
+  {
+   "title": "Jamón jamón",
+   "year": "1992",
+   "reason": "Previously rejected in deep-cats-dec08: 'minor / teen content flagged in plot or categories' (also pregnant-scenes-oct25 dropped list)"
+  },
+  {
+   "title": "Naked Killer",
+   "year": "1992",
+   "reason": "Previously rejected in deep-cats-dec08: 'minor / child-abuse or incest content in plot'"
+  },
+  {
+   "title": "Afternoon Delight",
+   "year": "2013",
+   "reason": "Previously rejected in deep-cats-dec08: 'no erotic/adult evidence in categories or plot text'"
+  },
+  {
+   "title": "Racun Sangga: Santet Pemisah Rumah Tangga",
+   "year": "2024",
+   "reason": "Black magic targets the husband Andi (wife Maya is pregnant but is not the one controlled); out of scope"
+  },
+  {
+   "title": "Thai lakorns Raem Phitsawat, Ruean Roi Rak, Buang, Buang Barp, Likit Risaya",
+   "year": "",
+   "reason": "Women cast the love charms on men (reversed control), the same reason Pelet Kuntilanak was rejected before"
+  },
+  {
+   "title": "Tantra (2024, Telugu)",
+   "year": "2024",
+   "reason": "Heroine Rekha is a college student (student victim exclusion)"
+  },
+  {
+   "title": "Hypnotized Wife: I Lost Love, Kept My Pride",
+   "year": "",
+   "reason": "Web novel, not a screen work"
+  },
+  {
+   "title": "Pacto con el diablo por un bebé (vertical)",
+   "year": "2026",
+   "reason": "No devil pact; a mother conceives a sibling donor baby"
+  },
+  {
+   "title": "The Professor's Wife: Lessons of Transgression (ReelShort)",
+   "year": "",
+   "reason": "No hypnosis or control"
+  },
+  {
+   "title": "Habibi Naiman (2008, Egypt); House No. 13 (1952, Egypt); İki Ruhlu Kadın (1971, Turkey)",
+   "year": "",
+   "reason": "Hypnotized character is a man, or no hypnosis/control"
+  },
+  {
+   "title": "Saimin Hitoduma (2024); Hitozuma Saimin: Nure Tsubomi (2001); Masui; Magpakailanman 'Mag-asawa, Ginayuma'; Dheere Dheere Se; Jaadu Teri Nazar; Sosok Ketiga; O Outro Lado do Paraíso; Insomnia",
+   "year": "",
+   "reason": "Already in catalog (#4518, #4008, #1962, #4231, #4525, #3003, #2253, #2723, #3793)"
+  }
+ ]
+}

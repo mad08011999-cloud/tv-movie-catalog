@@ -309,6 +309,7 @@ SOURCES = [
     {"id": "weekly-dec14", "label": "Weekly sweep (14 Dec 2026)", "local": "sources/weekly-dec14.json", "required": True},
     {"id": "indian-dec15", "label": "Indian movies & serials follow-up (15 Dec 2026)", "local": "sources/indian-dec15.json", "required": True},
     {"id": "deep-cats-dec15", "label": "Deep category search (15 Dec 2026): all dropdown categories, worldwide", "local": "sources/deep-cats-dec15.json", "required": True},
+    {"id": "muse-import-dec17", "label": "muse.ai share import (17 Dec 2026)", "local": "sources/muse-import-dec17.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
