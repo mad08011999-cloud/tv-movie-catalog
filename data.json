@@ -28446,6 +28446,35 @@
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-themes-loose-dec17",
+   "label": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+   "kind": "local",
+   "share_url": "sources/deep-themes-loose-dec17.json",
+   "description": "Loose-fit cards approved by the user on 17 Dec 2026. Staged only.",
+   "dropped": [
+    {
+     "title": "Shikwa",
+     "year": "2014",
+     "reason": "Meher is described as \"a college student\" and \"a pretty, young girl\" (Reviewit.pk); student / unclear-age framing, excluded by the user."
+    },
+    {
+     "title": "The Ninja Wars (伊賀忍法帖)",
+     "year": "1982",
+     "reason": "Sources call the heroine \"the girl\" / the lord's daughter and give no age; unclear-age woman in a sexual-control plot (aphrodisiac made by assaulting women)."
+    },
+    {
+     "title": "Red Roses of Passion",
+     "year": "1966",
+     "reason": "BestSimilar tags it \"Brother sister incest\" (Martha and her brother, who plays Pan); incest-framed, excluded by the user."
+    }
+   ],
+   "check": {
+    "raw_count": 10,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28609,10 +28638,11 @@
   "muse-import-dec17": 115,
   "failed-hypnosis-dec17": 2,
   "reconsidered-dec17": 3,
-  "deep-themes-dec17": 22
+  "deep-themes-dec17": 22,
+  "deep-themes-loose-dec17": 10
  },
- "raw_total": 9631,
- "entry_count": 4620,
+ "raw_total": 9641,
+ "entry_count": 4630,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28822,7 +28852,7 @@
    "key": "erotic-mainstream",
    "label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
    "legend_label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
-   "entry_count": 151
+   "entry_count": 154
   },
   {
    "key": "medical",
@@ -28948,7 +28978,7 @@
    "key": "pregnant-sex",
    "label": "Pregnant characters having sex",
    "legend_label": "Pregnant characters having sex",
-   "entry_count": 90
+   "entry_count": 92
   },
   {
    "key": "pregnant-female",
@@ -28960,13 +28990,13 @@
    "key": "pregnant-intimate",
    "label": "Pregnant intimate scenes",
    "legend_label": "Pregnant intimate scenes",
-   "entry_count": 32
+   "entry_count": 33
   },
   {
    "key": "pregnant-lesbian-intimate",
    "label": "Pregnant lesbian couple — intimate/sex scene",
    "legend_label": "Pregnant lesbian couple — intimate/sex scene",
-   "entry_count": 14
+   "entry_count": 15
   },
   {
    "key": "pregnant-walkin",
@@ -29074,7 +29104,7 @@
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 50
+   "entry_count": 58
   },
   {
    "key": "scifi",
@@ -29200,7 +29230,7 @@
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 62
+   "entry_count": 66
   }
  ],
  "formats": [
@@ -747977,6 +748007,956 @@
      "provenance": "Deep themes pass, 17 Dec 2026 PT"
     }
    }
+  },
+  {
+   "id": 5128,
+   "title": "Being Mary Jane — series finale TV film (2019)",
+   "subtitle": "",
+   "year": "2013–2019",
+   "meta": "TV series · USA · English · BET · created by Mara Brock Akil",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "In the two-hour series-finale TV film (aired 23 April 2019), Mary Jane, in her third trimester of pregnancy, has an explicit intimate sex scene with an ex-boyfriend who is not the baby's biological father. Why added: a scene of a woman having sex while pregnant (theme 3, \"Pregnant characters having sex\"). Loose fit: season/episode not found: the scene is in the two-hour series-finale TV film, which carries no regular season/episode number.",
+   "character": "Mary Jane Paul (Gabrielle Union)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant at the scene); birth in the finale (by Not the ex-boyfriend she sleeps with (biological father not named in sources))",
+   "pregnancy_note": "Pregnant during: Yes (third trimester). Ends pregnant: Yes (already pregnant at the scene); birth in the finale; by whom: Not the ex-boyfriend she sleeps with (biological father not named in sources). Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "loose fit",
+    "theme 3"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "Rolling Out; Wikipedia; IMDb",
+   "fit_note": "Loose fit: season/episode not found: the scene is in the two-hour series-finale TV film, which carries no regular season/episode number.",
+   "format": "TV series (series finale TV film)",
+   "categories": [
+    "pregnant-sex",
+    "pregnant-intimate"
+   ],
+   "sources": [
+    {
+     "label": "Rolling Out",
+     "url": "https://rollingout.com/2019/04/25/being-mary-jane-pushed-network-boundaries-with-intimate-pregnancy-scenes/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Being_Mary_Jane"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt2345481/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:1": {
+     "title": "Being Mary Jane — series finale TV film (2019)",
+     "year": "2013–2019",
+     "format": "TV series (series finale TV film)",
+     "meta": "TV series · USA · English · BET · created by Mara Brock Akil",
+     "categories": [
+      "pregnant-sex",
+      "pregnant-intimate"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 3"
+     ],
+     "fit_note": "Loose fit: season/episode not found: the scene is in the two-hour series-finale TV film, which carries no regular season/episode number.",
+     "character": "Mary Jane Paul (Gabrielle Union)",
+     "summary": "In the two-hour series-finale TV film (aired 23 April 2019), Mary Jane, in her third trimester of pregnancy, has an explicit intimate sex scene with an ex-boyfriend who is not the baby's biological father. Why added: a scene of a woman having sex while pregnant (theme 3, \"Pregnant characters having sex\"). Loose fit: season/episode not found: the scene is in the two-hour series-finale TV film, which carries no regular season/episode number.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes (third trimester)",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (already pregnant at the scene); birth in the finale (by Not the ex-boyfriend she sleeps with (biological father not named in sources))",
+     "pregnancy_note": "Pregnant during: Yes (third trimester). Ends pregnant: Yes (already pregnant at the scene); birth in the finale; by whom: Not the ex-boyfriend she sleeps with (biological father not named in sources). Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Series finale TV film (no season number)",
+     "episode": "Series finale TV film, 23 Apr 2019 (no episode number)",
+     "sources": [
+      {
+       "label": "Rolling Out",
+       "url": "https://rollingout.com/2019/04/25/being-mary-jane-pushed-network-boundaries-with-intimate-pregnancy-scenes/"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Being_Mary_Jane"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt2345481/"
+      }
+     ],
+     "evidence": "Rolling Out; Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5129,
+   "title": "The Pier (El embarcadero)",
+   "subtitle": "",
+   "year": "2019",
+   "meta": "TV series · Spain · Spanish · Movistar+ · Atresmedia Studios",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Architect Alejandra discovers after her husband Óscar's death that he led a double life with Verónica in the Albufera; posing as \"Martina\" she befriends Verónica, and the two women bond and become lovers. BestSimilar tags the series for sex with a pregnant woman. Why added: BestSimilar tags it for sex with a pregnant woman, and the series shows intimacy between the two women (theme 3). Loose fit: episode not found: the pregnant sex beat is only in the BestSimilar tag and no episode is identified; the central intimacy is between two women.",
+   "character": "Alejandra (Verónica Sánchez) and Verónica (Irene Arcos)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown (Katia, a colleague, is pregnant by her boss; the leads' pregnancy is not stated)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown (Katia, a colleague, is pregnant by her boss; the leads' pregnancy is not stated); by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit",
+    "theme 3"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "BestSimilar tag; Wikipedia; IMDb",
+   "fit_note": "Loose fit: episode not found: the pregnant sex beat is only in the BestSimilar tag and no episode is identified; the central intimacy is between two women.",
+   "format": "TV series",
+   "categories": [
+    "pregnant-lesbian-intimate",
+    "pregnant-sex"
+   ],
+   "sources": [
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/El_embarcadero"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt8297022/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:2": {
+     "title": "The Pier (El embarcadero)",
+     "year": "2019",
+     "format": "TV series",
+     "meta": "TV series · Spain · Spanish · Movistar+ · Atresmedia Studios",
+     "categories": [
+      "pregnant-lesbian-intimate",
+      "pregnant-sex"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 3"
+     ],
+     "fit_note": "Loose fit: episode not found: the pregnant sex beat is only in the BestSimilar tag and no episode is identified; the central intimacy is between two women.",
+     "character": "Alejandra (Verónica Sánchez) and Verónica (Irene Arcos)",
+     "summary": "Architect Alejandra discovers after her husband Óscar's death that he led a double life with Verónica in the Albufera; posing as \"Martina\" she befriends Verónica, and the two women bond and become lovers. BestSimilar tags the series for sex with a pregnant woman. Why added: BestSimilar tags it for sex with a pregnant woman, and the series shows intimacy between the two women (theme 3). Loose fit: episode not found: the pregnant sex beat is only in the BestSimilar tag and no episode is identified; the central intimacy is between two women.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown (Katia, a colleague, is pregnant by her boss; the leads' pregnancy is not stated)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown (Katia, a colleague, is pregnant by her boss; the leads' pregnancy is not stated); by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Unknown",
+     "episode": "Unknown",
+     "sources": [
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/31590-sex-with-a-pregnant-woman"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/El_embarcadero"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt8297022/"
+      }
+     ],
+     "evidence": "BestSimilar tag; Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5130,
+   "title": "Kóblic",
+   "subtitle": "",
+   "year": "2016",
+   "meta": "Movie · Argentina/Spain · Spanish · dir. Sebastián Borensztein",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "In 1977 naval pilot Tomás Kóblic (Ricardo Darín), fleeing the junta's death flights, hides in the small town of Colonia Elena, where he becomes involved with Nancy, the young woman who runs the local petrol station, amid intrigue with the corrupt police chief Velarde. Why added: BestSimilar lists it under older man/younger woman sex; Nancy is a young woman and Kóblic an older man (theme 5). Loose fit: sex scene not confirmed by a second source: Wikipedia and reviews describe the relationship only as intrigue; only the BestSimilar tag supports a sexual relationship.",
+   "character": "Nancy (Inma Cuesta)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia (es); FilmAffinity; BestSimilar tag",
+   "fit_note": "Loose fit: sex scene not confirmed by a second source: Wikipedia and reviews describe the relationship only as intrigue; only the BestSimilar tag supports a sexual relationship.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (es)",
+     "url": "https://es.wikipedia.org/wiki/K%C3%B3blic"
+    },
+    {
+     "label": "FilmAffinity",
+     "url": "https://www.filmaffinity.com/ar/reviews/3/844219.html"
+    },
+    {
+     "label": "BestSimilar tag",
+     "url": "https://bestsimilar.com/tag/15256-older-man-younger-woman-sex"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:3": {
+     "title": "Kóblic",
+     "year": "2016",
+     "format": "movie",
+     "meta": "Movie · Argentina/Spain · Spanish · dir. Sebastián Borensztein",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene not confirmed by a second source: Wikipedia and reviews describe the relationship only as intrigue; only the BestSimilar tag supports a sexual relationship.",
+     "character": "Nancy (Inma Cuesta)",
+     "summary": "In 1977 naval pilot Tomás Kóblic (Ricardo Darín), fleeing the junta's death flights, hides in the small town of Colonia Elena, where he becomes involved with Nancy, the young woman who runs the local petrol station, amid intrigue with the corrupt police chief Velarde. Why added: BestSimilar lists it under older man/younger woman sex; Nancy is a young woman and Kóblic an older man (theme 5). Loose fit: sex scene not confirmed by a second source: Wikipedia and reviews describe the relationship only as intrigue; only the BestSimilar tag supports a sexual relationship.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia (es)",
+       "url": "https://es.wikipedia.org/wiki/K%C3%B3blic"
+      },
+      {
+       "label": "FilmAffinity",
+       "url": "https://www.filmaffinity.com/ar/reviews/3/844219.html"
+      },
+      {
+       "label": "BestSimilar tag",
+       "url": "https://bestsimilar.com/tag/15256-older-man-younger-woman-sex"
+      }
+     ],
+     "evidence": "Wikipedia (es); FilmAffinity; BestSimilar tag",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5131,
+   "title": "Birds Without Names (彼女がその名を知らない鳥たち)",
+   "subtitle": "",
+   "year": "2017",
+   "meta": "Movie · Japan · Japanese · dir. Kazuya Shiraishi",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Towako lives with Jinji Sano, a man in his fifties about fifteen years her senior, whom she belittles; she has an affair with Makoto Mizushima and is haunted by her former lover Kurosaki, whose disappearance may involve Jinji. Why added: an adult woman living with and partnered to a man fifteen years older (theme 5). Loose fit: sex scene with the older man not confirmed: reviews describe sexual encounters with her lover Mizushima, not a sex scene with the older Jinji.",
+   "character": "Towako Kitahara (Yu Aoi)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb; psychocinematography review",
+   "fit_note": "Loose fit: sex scene with the older man not confirmed: reviews describe sexual encounters with her lover Mizushima, not a sex scene with the older Jinji.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Birds_Without_Names"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt6493644/"
+    },
+    {
+     "label": "psychocinematography review",
+     "url": "https://psychocinematography.com/2023/01/21/birds-without-names-2017-review/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:4": {
+     "title": "Birds Without Names (彼女がその名を知らない鳥たち)",
+     "year": "2017",
+     "format": "movie",
+     "meta": "Movie · Japan · Japanese · dir. Kazuya Shiraishi",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene with the older man not confirmed: reviews describe sexual encounters with her lover Mizushima, not a sex scene with the older Jinji.",
+     "character": "Towako Kitahara (Yu Aoi)",
+     "summary": "Towako lives with Jinji Sano, a man in his fifties about fifteen years her senior, whom she belittles; she has an affair with Makoto Mizushima and is haunted by her former lover Kurosaki, whose disappearance may involve Jinji. Why added: an adult woman living with and partnered to a man fifteen years older (theme 5). Loose fit: sex scene with the older man not confirmed: reviews describe sexual encounters with her lover Mizushima, not a sex scene with the older Jinji.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Birds_Without_Names"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt6493644/"
+      },
+      {
+       "label": "psychocinematography review",
+       "url": "https://psychocinematography.com/2023/01/21/birds-without-names-2017-review/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb; psychocinematography review",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5132,
+   "title": "Harem",
+   "subtitle": "",
+   "year": "1985",
+   "meta": "Movie · USA · English · dir. Arthur Joffé",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Wall Street trader Diane is drugged and kidnapped by Sheikh Selim, ruler of an oil-rich Gulf state, and brought to his harem; despite her protests the two come to appreciate each other and fall in love. Why added: a young woman taken by an older sheikh, with love scenes between them (theme 5). Loose fit: sex scene not confirmed by a second source: the Wikipedia plot says they fall in love but does not describe a sex scene; the sheikh's age relative to Diane is not stated.",
+   "character": "Diane (Nastassja Kinski)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: sex scene not confirmed by a second source: the Wikipedia plot says they fall in love but does not describe a sex scene; the sheikh's age relative to Diane is not stated.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Harem_(film)"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0089256/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:5": {
+     "title": "Harem",
+     "year": "1985",
+     "format": "movie",
+     "meta": "Movie · USA · English · dir. Arthur Joffé",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene not confirmed by a second source: the Wikipedia plot says they fall in love but does not describe a sex scene; the sheikh's age relative to Diane is not stated.",
+     "character": "Diane (Nastassja Kinski)",
+     "summary": "Wall Street trader Diane is drugged and kidnapped by Sheikh Selim, ruler of an oil-rich Gulf state, and brought to his harem; despite her protests the two come to appreciate each other and fall in love. Why added: a young woman taken by an older sheikh, with love scenes between them (theme 5). Loose fit: sex scene not confirmed by a second source: the Wikipedia plot says they fall in love but does not describe a sex scene; the sheikh's age relative to Diane is not stated.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Harem_(film)"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0089256/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5133,
+   "title": "The Russian Bride (Русская невеста)",
+   "subtitle": "",
+   "year": "2019",
+   "meta": "Movie · USA · English/Russian · dir. Michael S. Ojeda",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Single mother Nina, who lives with her 11-year-old daughter Dasha in Livny, is contacted by Carl, an elderly wealthy retired plastic surgeon in the US; she moves to his secluded estate, where she ends up locked in a storeroom and finds the body of his first wife. Why added: a young mother who goes to marry an elderly rich man (theme 5, older-man marriage). Loose fit: sex scene not confirmed by a second source: the plot describes a thriller of captivity and murder, not a sex scene.",
+   "character": "Nina",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: Yes, daughter Dasha (11).",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: Yes, daughter Dasha (11)",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia (ru); IMDb",
+   "fit_note": "Loose fit: sex scene not confirmed by a second source: the plot describes a thriller of captivity and murder, not a sex scene.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (ru)",
+     "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B0"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt6214468/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:6": {
+     "title": "The Russian Bride (Русская невеста)",
+     "year": "2019",
+     "format": "movie",
+     "meta": "Movie · USA · English/Russian · dir. Michael S. Ojeda",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene not confirmed by a second source: the plot describes a thriller of captivity and murder, not a sex scene.",
+     "character": "Nina",
+     "summary": "Single mother Nina, who lives with her 11-year-old daughter Dasha in Livny, is contacted by Carl, an elderly wealthy retired plastic surgeon in the US; she moves to his secluded estate, where she ends up locked in a storeroom and finds the body of his first wife. Why added: a young mother who goes to marry an elderly rich man (theme 5, older-man marriage). Loose fit: sex scene not confirmed by a second source: the plot describes a thriller of captivity and murder, not a sex scene.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: Yes, daughter Dasha (11).",
+     "kids_status": "Has kids from before: Yes, daughter Dasha (11)",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia (ru)",
+       "url": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B0"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt6214468/"
+      }
+     ],
+     "evidence": "Wikipedia (ru); IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5134,
+   "title": "Molkki",
+   "subtitle": "",
+   "year": "2020–2022",
+   "meta": "TV serial · India · Hindi · Colors TV",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Purvi is married off to Virendra, a widowed father of two and village head in Rewari district, Haryana; she gradually brings him closer to his children and later uncovers her brother-in-law's scheme that put him in prison. Why added: a young woman married to an older widower (theme 5, older-man marriage). Loose fit: sex scene not confirmed by a second source: the sourced plot covers the marriage and family story only.",
+   "character": "Purvi (Priyal Gor)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No (Virendra has two children from his first marriage).",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No (Virendra has two children from his first marriage)",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: sex scene not confirmed by a second source: the sourced plot covers the marriage and family story only.",
+   "format": "TV series",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Molkki"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt13300018/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:7": {
+     "title": "Molkki",
+     "year": "2020–2022",
+     "format": "TV series",
+     "meta": "TV serial · India · Hindi · Colors TV",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene not confirmed by a second source: the sourced plot covers the marriage and family story only.",
+     "character": "Purvi (Priyal Gor)",
+     "summary": "Purvi is married off to Virendra, a widowed father of two and village head in Rewari district, Haryana; she gradually brings him closer to his children and later uncovers her brother-in-law's scheme that put him in prison. Why added: a young woman married to an older widower (theme 5, older-man marriage). Loose fit: sex scene not confirmed by a second source: the sourced plot covers the marriage and family story only.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No (Virendra has two children from his first marriage).",
+     "kids_status": "Has kids from before: No (Virendra has two children from his first marriage)",
+     "kids_together": "Unknown",
+     "season": "Not applicable (daily serial)",
+     "episode": "Unknown",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Molkki"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt13300018/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5135,
+   "title": "Na Umra Ki Seema Ho",
+   "subtitle": "",
+   "year": "2022–2023",
+   "meta": "TV serial · India · Hindi · StarPlus",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Vidhi, 21, falls in love with Dev (Dheeraj Dhoopar), a 45-year-old businessman; despite their families' objections over the age gap they marry, and later episodes show Vidhi's pregnancy. Why added: a young adult woman who marries a man 24 years older and later becomes pregnant (themes 5 and 1). Loose fit: sex scene not confirmed by a second source; the pregnancy episode is not identified.",
+   "character": "Vidhi Sharma (Rupali Ganguly)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (later in the series) (by Unknown (presumably husband Dev; not stated in sources))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes (later in the series); by whom: Unknown (presumably husband Dev; not stated in sources). Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: sex scene not confirmed by a second source; the pregnancy episode is not identified.",
+   "format": "TV series",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Na_Umra_Ki_Seema_Ho"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt21279362/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:8": {
+     "title": "Na Umra Ki Seema Ho",
+     "year": "2022–2023",
+     "format": "TV series",
+     "meta": "TV serial · India · Hindi · StarPlus",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene not confirmed by a second source; the pregnancy episode is not identified.",
+     "character": "Vidhi Sharma (Rupali Ganguly)",
+     "summary": "Vidhi, 21, falls in love with Dev (Dheeraj Dhoopar), a 45-year-old businessman; despite their families' objections over the age gap they marry, and later episodes show Vidhi's pregnancy. Why added: a young adult woman who marries a man 24 years older and later becomes pregnant (themes 5 and 1). Loose fit: sex scene not confirmed by a second source; the pregnancy episode is not identified.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (later in the series) (by Unknown (presumably husband Dev; not stated in sources))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes (later in the series); by whom: Unknown (presumably husband Dev; not stated in sources). Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Not applicable (daily serial)",
+     "episode": "Unknown",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Na_Umra_Ki_Seema_Ho"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt21279362/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5136,
+   "title": "Ab Kar Meri Rafugari (Mujhe Khuda Pay Yaqeen Hai)",
+   "subtitle": "",
+   "year": "2020",
+   "meta": "TV serial · Pakistan · Urdu · Geo TV",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "In the conservative Taj family, Maida's engagement is broken and, in desperation, her mother Ayesha marries Maida to Riaz, a much older widowed father. Why added: an adult woman married to a much older widower (theme 5, older-man marriage). Loose fit: sex scene not confirmed by a second source: the sourced plot covers the arranged marriage only. (The card concerns Maida, not the college-going Taban.)",
+   "character": "Maida",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia; IMDb",
+   "fit_note": "Loose fit: sex scene not confirmed by a second source: the sourced plot covers the arranged marriage only. (The card concerns Maida, not the college-going Taban.)",
+   "format": "TV series",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Ab_Kar_Meri_Rafugari"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt35293101/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:9": {
+     "title": "Ab Kar Meri Rafugari (Mujhe Khuda Pay Yaqeen Hai)",
+     "year": "2020",
+     "format": "TV series",
+     "meta": "TV serial · Pakistan · Urdu · Geo TV",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene not confirmed by a second source: the sourced plot covers the arranged marriage only. (The card concerns Maida, not the college-going Taban.)",
+     "character": "Maida",
+     "summary": "In the conservative Taj family, Maida's engagement is broken and, in desperation, her mother Ayesha marries Maida to Riaz, a much older widowed father. Why added: an adult woman married to a much older widower (theme 5, older-man marriage). Loose fit: sex scene not confirmed by a second source: the sourced plot covers the arranged marriage only. (The card concerns Maida, not the college-going Taban.)",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Not applicable (daily serial)",
+     "episode": "Unknown",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Ab_Kar_Meri_Rafugari"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt35293101/"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5137,
+   "title": "Howa wa heya (حكايات هو وهي)",
+   "subtitle": "",
+   "year": "1985",
+   "meta": "TV anthology series · Egypt · Arabic · Soad Hosny and Ahmed Zaki",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "An Egyptian anthology in which each episode presents the leads as a different couple (dating, married, divorced, former lovers) and examines a different issue in relations between men and women. Why added: added as a loose fit at the user's approval; the older-man theme is not sourced for any episode. Loose fit: sex scene with an older man not confirmed, and no episode identified; episode-level plots are not sourced.",
+   "character": "Soad Hosny (various roles)",
+   "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit",
+    "theme 5"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "Wikipedia (ar); Wikipedia",
+   "fit_note": "Loose fit: sex scene with an older man not confirmed, and no episode identified; episode-level plots are not sourced.",
+   "format": "TV series",
+   "categories": [
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia (ar)",
+     "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%88_%D9%88%D9%87%D9%8A"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Howa_wa_heya"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-loose-dec17"
+   ],
+   "source_records": [
+    "deep-themes-loose-dec17:10"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-loose-dec17:10": {
+     "title": "Howa wa heya (حكايات هو وهي)",
+     "year": "1985",
+     "format": "TV series",
+     "meta": "TV anthology series · Egypt · Arabic · Soad Hosny and Ahmed Zaki",
+     "categories": [
+      "index-63"
+     ],
+     "tags": [
+      "loose fit",
+      "theme 5"
+     ],
+     "fit_note": "Loose fit: sex scene with an older man not confirmed, and no episode identified; episode-level plots are not sourced.",
+     "character": "Soad Hosny (various roles)",
+     "summary": "An Egyptian anthology in which each episode presents the leads as a different couple (dating, married, divorced, former lovers) and examines a different issue in relations between men and women. Why added: added as a loose fit at the user's approval; the older-man theme is not sourced for any episode. Loose fit: sex scene with an older man not confirmed, and no episode identified; episode-level plots are not sourced.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Unknown",
+     "episode": "Unknown",
+     "sources": [
+      {
+       "label": "Wikipedia (ar)",
+       "url": "https://ar.wikipedia.org/wiki/%D9%87%D9%88_%D9%88%D9%87%D9%8A"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Howa_wa_heya"
+      }
+     ],
+     "evidence": "Wikipedia (ar); Wikipedia",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -785244,7 +786224,8 @@
     "female-hypno-nov26",
     "muse-share-nov30",
     "deep-cats-dec08",
-    "deep-themes-dec17"
+    "deep-themes-dec17",
+    "deep-themes-loose-dec17"
    ],
    "declared_count_by_source": {
     "mainstream-erotic": null,
@@ -785261,7 +786242,8 @@
     "female-hypno-nov26": null,
     "muse-share-nov30": null,
     "deep-cats-dec08": null,
-    "deep-themes-dec17": null
+    "deep-themes-dec17": null,
+    "deep-themes-loose-dec17": null
    },
    "groups": [
     {
@@ -785986,6 +786968,25 @@
       }
      ],
      "from_source": "deep-themes-dec17"
+    },
+    {
+     "title": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+     "notes": [],
+     "items": [
+      {
+       "id": 5131,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5132,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5130,
+       "from_source": "deep-themes-loose-dec17"
+      }
+     ],
+     "from_source": "deep-themes-loose-dec17"
     }
    ]
   },
@@ -800510,7 +801511,8 @@
     "pregnant-intimacy-nov11",
     "muse-share-nov30",
     "muse-import-dec06",
-    "deep-themes-dec17"
+    "deep-themes-dec17",
+    "deep-themes-loose-dec17"
    ],
    "groups": [
     {
@@ -801611,6 +802613,21 @@
       }
      ],
      "from_source": "deep-themes-dec17"
+    },
+    {
+     "title": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+     "notes": [],
+     "items": [
+      {
+       "id": 5128,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5129,
+       "from_source": "deep-themes-loose-dec17"
+      }
+     ],
+     "from_source": "deep-themes-loose-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -801625,7 +802642,8 @@
     "pregnant-intimacy-nov11": null,
     "muse-share-nov30": null,
     "muse-import-dec06": null,
-    "deep-themes-dec17": null
+    "deep-themes-dec17": null,
+    "deep-themes-loose-dec17": null
    }
   },
   {
@@ -801837,7 +802855,8 @@
     "pregnant-intimacy-nov11",
     "belly-kiss-nov19",
     "muse-share-nov30",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "deep-themes-loose-dec17"
    ],
    "groups": [
     {
@@ -802285,6 +803304,17 @@
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+     "notes": [],
+     "items": [
+      {
+       "id": 5128,
+       "from_source": "deep-themes-loose-dec17"
+      }
+     ],
+     "from_source": "deep-themes-loose-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -802298,7 +803328,8 @@
     "pregnant-intimacy-nov11": null,
     "belly-kiss-nov19": null,
     "muse-share-nov30": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "deep-themes-loose-dec17": null
    }
   },
   {
@@ -802322,7 +803353,8 @@
     "pregnant-intimate-oct25",
     "pregnant-intimacy-nov11",
     "belly-kiss-nov21",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-themes-loose-dec17"
    ],
    "groups": [
     {
@@ -802460,13 +803492,25 @@
       }
      ],
      "from_source": "muse-share-nov30"
+    },
+    {
+     "title": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+     "notes": [],
+     "items": [
+      {
+       "id": 5129,
+       "from_source": "deep-themes-loose-dec17"
+      }
+     ],
+     "from_source": "deep-themes-loose-dec17"
     }
    ],
    "declared_count_by_source": {
     "pregnant-intimate-oct25": null,
     "pregnant-intimacy-nov11": null,
     "belly-kiss-nov21": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-themes-loose-dec17": null
    }
   },
   {
@@ -808797,7 +809841,8 @@
     "muse-share-nov30",
     "muse-import-dec06",
     "muse-dec11",
-    "deep-themes-dec17"
+    "deep-themes-dec17",
+    "deep-themes-loose-dec17"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
@@ -808805,7 +809850,8 @@
     "muse-share-nov30": null,
     "muse-import-dec06": null,
     "muse-dec11": null,
-    "deep-themes-dec17": null
+    "deep-themes-dec17": null,
+    "deep-themes-loose-dec17": null
    },
    "groups": [
     {
@@ -809049,6 +810095,45 @@
       }
      ],
      "from_source": "deep-themes-dec17"
+    },
+    {
+     "title": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+     "notes": [],
+     "items": [
+      {
+       "id": 5136,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5131,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5132,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5137,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5130,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5134,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5135,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5133,
+       "from_source": "deep-themes-loose-dec17"
+      }
+     ],
+     "from_source": "deep-themes-loose-dec17"
     }
    ]
   },
@@ -829618,7 +830703,8 @@
     "deep-cats-dec08",
     "muse-dec11",
     "deep-cats-dec15",
-    "deep-themes-dec17"
+    "deep-themes-dec17",
+    "deep-themes-loose-dec17"
    ],
    "groups": [
     {
@@ -830170,6 +831256,29 @@
       }
      ],
      "from_source": "deep-themes-dec17"
+    },
+    {
+     "title": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit",
+     "notes": [],
+     "items": [
+      {
+       "id": 5136,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5134,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5135,
+       "from_source": "deep-themes-loose-dec17"
+      },
+      {
+       "id": 5133,
+       "from_source": "deep-themes-loose-dec17"
+      }
+     ],
+     "from_source": "deep-themes-loose-dec17"
     }
    ],
    "declared_count_by_source": {
@@ -830180,7 +831289,8 @@
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec15": null,
-    "deep-themes-dec17": null
+    "deep-themes-dec17": null,
+    "deep-themes-loose-dec17": null
    }
   }
  ],

@@ -62076,12 +62076,13 @@
   "muse-import-dec17": 115,
   "failed-hypnosis-dec17": 2,
   "reconsidered-dec17": 3,
-  "deep-themes-dec17": 22
+  "deep-themes-dec17": 22,
+  "deep-themes-loose-dec17": 10
  },
- "entry_count_after_dedupe": 4620,
+ "entry_count_after_dedupe": 4630,
  "within_source_groups": 4,
  "cross_source_groups": 2113,
  "index_only_records": 2,
- "local_only_records": 2503,
+ "local_only_records": 2513,
  "deleted_count": 365
 }
