@@ -28475,6 +28475,52 @@
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "weekly-dec21",
+   "label": "Weekly sweep (21 Dec 2026)",
+   "kind": "local",
+   "share_url": "sources/weekly-dec21.json",
+   "description": "Weekly routine sweep, 21 Dec 2026 PT. Adult women hypnotised, under vashikaran, black magic, a love spell, potion or charm, or mind-controlled in titles newly aired or newly listed between about 14 and 21 Dec 2026 (plus one 10–12 Dec JAV early-streaming release not yet in the catalog). Adults only; notes are non-explicit. Each record cites the channel or platform with a direct link. Checked against data.json, adult/entries.json and deleted/data.json.",
+   "dropped": [
+    {
+     "title": "Lo Chudail Chali Sasural (16–21 Dec 2026 episodes)",
+     "reason": "16–17 Dec continue Vimla's spell arc already covered on the catalog card (added 14–15 Dec); 18–21 Dec focus on Darshan's confidence (male character, no new woman controlled)."
+    },
+    {
+     "title": "SORA-658 (Dec 2026 JAV)",
+     "reason": "Already in main catalog (via muse-import-dec11)."
+    },
+    {
+     "title": "FJIN-169 洗脳啓発まいんどふぁっかー (17 Dec 2026, Mami Zenba)",
+     "reason": "Already in adult catalog (adult/entries.json, added 17 Dec 2026)."
+    },
+    {
+     "title": "A Mystery Under Hypnosis / 催眠局中局 (2026 Chinese micro-drama)",
+     "reason": "Already in main catalog (card #2734 / #2742)."
+    },
+    {
+     "title": "Vashikaranam – Kis Par Rakhe Vishwas (Sony LIV, 2026)",
+     "reason": "Already in main catalog (card #204); no new qualifying episode aired this week."
+    },
+    {
+     "title": "Apsara (20 Dec 2026)",
+     "reason": "Saira's protective thread and manipulation of Dhara; no new hypnosis/mind-control spell confirmed."
+    },
+    {
+     "title": "Head Witch in Charge (Dailymotion short drama)",
+     "reason": "Already in main catalog (via gap-check-vertical-oct15)."
+    },
+    {
+     "title": "His Hypnosis Never Worked! (ShortMax, 30 eps)",
+     "reason": "Already in main catalog (card #4840)."
+    }
+   ],
+   "check": {
+    "raw_count": 3,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28639,10 +28685,11 @@
   "failed-hypnosis-dec17": 2,
   "reconsidered-dec17": 3,
   "deep-themes-dec17": 22,
-  "deep-themes-loose-dec17": 10
+  "deep-themes-loose-dec17": 10,
+  "weekly-dec21": 3
  },
- "raw_total": 9641,
- "entry_count": 4630,
+ "raw_total": 9644,
+ "entry_count": 4633,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28750,7 +28797,7 @@
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 438
+   "entry_count": 440
   },
   {
    "key": "index-56",
@@ -28762,7 +28809,7 @@
    "key": "hardcore-adult",
    "label": "Hardcore / adult",
    "legend_label": "Hardcore / adult",
-   "entry_count": 42
+   "entry_count": 44
   },
   {
    "key": "index-58",
@@ -28828,13 +28875,13 @@
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 265
+   "entry_count": 266
   },
   {
    "key": "hypno-intimacy",
    "label": "Hypnotized woman intimate with the hypnotist or the man he directs",
    "legend_label": "Hypnotized into intimacy",
-   "entry_count": 119
+   "entry_count": 121
   },
   {
    "key": "indian-female-hypnosis",
@@ -28906,7 +28953,7 @@
    "key": "partner-commissioned",
    "label": "Partner hires a third party to control wife / girlfriend",
    "legend_label": "Partner hires a third-party controller",
-   "entry_count": 24
+   "entry_count": 25
   },
   {
    "key": "index-48",
@@ -29206,7 +29253,7 @@
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 228
+   "entry_count": 229
   },
   {
    "key": "therapist-wife",
@@ -748957,6 +749004,368 @@
      "provenance": "Loose-fit pass on approved deep-themes drops, 17 Dec 2026 PT"
     }
    }
+  },
+  {
+   "id": 5138,
+   "title": "My Fiancé Hypnotized Me to Love His Uncle",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical mini-drama · English · Dailymotion (Laurel Fjord Tales / Copper Creek Tales) · 31 episodes · newly listed 19–21 Dec 2026",
+   "mechanism": "Attempted hypnosis hired by fiancé to make her fall for his uncle",
+   "confidence_flag": "Medium · 2 Dailymotion listings with full synopsis (video not watched)",
+   "summary": "Elodie overhears her fiancé Grant's cruel scheme to hire a hypnotist to make her fall for his cold, unattainable uncle Rhys just to get rid of her. Instead of falling under the spell, Elodie pretends the hypnosis worked and publicly chases Rhys, and the fake act gradually turns into real feelings while Grant grows desperate to rewrite her mind again. Added because an adult woman is targeted with hired hypnosis by her fiancé (attempted hypnosis / pretend compliance, included per the catalog rule to include attempted-but-failed hypnosis titles). Fits 'Partner hires a third party to control wife / girlfriend' and 'Hypnotized to love'.",
+   "character": "Elodie (fiancée of Grant; targeted to fall for his uncle Rhys)",
+   "provenance": "Weekly sweep, 21 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+   "note": "Distinct from card #4840 ('His Hypnosis Never Worked!', 2024, 30 eps, Jace/Ellie).",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Pregnant during the hypnosis attempt: not stated. Pregnant at the end: not stated.",
+   "tags": [
+    "vertical drama",
+    "mini-drama",
+    "attempted hypnosis",
+    "loose fit",
+    "weekly-dec21"
+   ],
+   "hypnotist": "A hypnotist hired by her fiancé Grant",
+   "gain_motive": [
+    "get rid of his fiancée by making her fall for his uncle"
+   ],
+   "method": "Hired hypnosis (attempted; heroine overhears and pretends compliance)",
+   "kids_status": "Has kids from before: not stated.",
+   "kids_note": "Sources do not state whether she has kids before or whether the couple ends up with kids.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Both Dailymotion listings (19 and 21 Dec 2026) carry the full synopsis naming Elodie, fiancé Grant, and uncle Rhys, confirming Grant hires a hypnotist to make her fall for Rhys and later tries to rewrite her mind again. Distinct from 'His Hypnosis Never Worked!' (ShortMax, 2024, 30 eps, Jace/Ellie, card #4840).",
+   "fit_note": "Loose fit: hypnosis is attempted by a hypnotist hired by her fiancé, but Elodie overhears the scheme and only pretends the hypnosis worked (attempted-but-failed hypnosis, included per user rule).",
+   "adult": "no",
+   "format": "vertical series",
+   "categories": [
+    "partner-commissioned",
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "Dailymotion (Laurel Fjord Tales) — Mini Drama: My Fiancé Hypnotized Me to Love His Uncle (31 eps, posted 21 Dec 2026)",
+     "url": "https://www.dailymotion.com/video/xc74olq"
+    },
+    {
+     "label": "Dailymotion (Copper Creek Tales) — My Fiancé Hypnotized Me to Love His Uncle playlist (posted 19 Dec 2026)",
+     "url": "https://www.dailymotion.com/playlist/xen5b6"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "weekly-dec21"
+   ],
+   "source_records": [
+    "weekly-dec21:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "weekly-dec21:1": {
+     "title": "My Fiancé Hypnotized Me to Love His Uncle",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical mini-drama · English · Dailymotion (Laurel Fjord Tales / Copper Creek Tales) · 31 episodes · newly listed 19–21 Dec 2026",
+     "character": "Elodie (fiancée of Grant; targeted to fall for his uncle Rhys)",
+     "summary": "Elodie overhears her fiancé Grant's cruel scheme to hire a hypnotist to make her fall for his cold, unattainable uncle Rhys just to get rid of her. Instead of falling under the spell, Elodie pretends the hypnosis worked and publicly chases Rhys, and the fake act gradually turns into real feelings while Grant grows desperate to rewrite her mind again. Added because an adult woman is targeted with hired hypnosis by her fiancé (attempted hypnosis / pretend compliance, included per the catalog rule to include attempted-but-failed hypnosis titles). Fits 'Partner hires a third party to control wife / girlfriend' and 'Hypnotized to love'.",
+     "hypnotist": "A hypnotist hired by her fiancé Grant",
+     "method": "Hired hypnosis (attempted; heroine overhears and pretends compliance)",
+     "mechanism": "Attempted hypnosis hired by fiancé to make her fall for his uncle",
+     "gain_motive": [
+      "get rid of his fiancée by making her fall for his uncle"
+     ],
+     "categories": [
+      "partner-commissioned",
+      "love"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: hypnosis is attempted by a hypnotist hired by her fiancé, but Elodie overhears the scheme and only pretends the hypnosis worked (attempted-but-failed hypnosis, included per user rule).",
+     "tags": [
+      "vertical drama",
+      "mini-drama",
+      "attempted hypnosis",
+      "loose fit",
+      "weekly-dec21"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Pregnant during the hypnosis attempt: not stated. Pregnant at the end: not stated.",
+     "kids_status": "Has kids from before: not stated.",
+     "kids_together": "not stated",
+     "kids_note": "Sources do not state whether she has kids before or whether the couple ends up with kids.",
+     "sources": [
+      {
+       "label": "Dailymotion (Laurel Fjord Tales) — Mini Drama: My Fiancé Hypnotized Me to Love His Uncle (31 eps, posted 21 Dec 2026)",
+       "url": "https://www.dailymotion.com/video/xc74olq"
+      },
+      {
+       "label": "Dailymotion (Copper Creek Tales) — My Fiancé Hypnotized Me to Love His Uncle playlist (posted 19 Dec 2026)",
+       "url": "https://www.dailymotion.com/playlist/xen5b6"
+      }
+     ],
+     "evidence": "Both Dailymotion listings (19 and 21 Dec 2026) carry the full synopsis naming Elodie, fiancé Grant, and uncle Rhys, confirming Grant hires a hypnotist to make her fall for Rhys and later tries to rewrite her mind again. Distinct from 'His Hypnosis Never Worked!' (ShortMax, 2024, 30 eps, Jace/Ellie, card #4840).",
+     "confidence_flag": "Medium · 2 Dailymotion listings with full synopsis (video not watched)",
+     "provenance": "Weekly sweep, 21 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+     "adult": "no",
+     "note": "Distinct from card #4840 ('His Hypnosis Never Worked!', 2024, 30 eps, Jace/Ellie)."
+    }
+   }
+  },
+  {
+   "id": 5139,
+   "title": "SORA-662 — じんかくそうさ洗脳催●「奥さん、整備不良ですよ」正義マンおじさんのベル洗脳で人間自転車へと改造された高慢な主婦 (依本しおり)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "JAV (18+) · Japan · Japanese · 山と空/妄想族 (Yama to Sora / Mousouzoku) · starring Shiori Yorimoto (依本しおり) · streaming release 15 Dec 2026 (FANZA sora00662a/b), DVD 31 Dec 2026 · 120 min",
+   "mechanism": "Auditory trigger (bicycle bell) inducing trance and personality alteration",
+   "confidence_flag": "High · 3 independent database listings (video not watched)",
+   "summary": "A haughty, wealthy married housewife has her personality altered by a self-righteous older man's special bicycle-bell hypnosis after he points out a maintenance issue on her bicycle. At the sound of the bell she loses her reason and obeys his humiliating commands. Added because an adult married woman is hypnotized and brainwashed against her will into obedience and intimacy. Fits 'Hardcore / adult', 'Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)', 'Forcibly hypnotized to obey' and 'Hypnotized woman intimate with the hypnotist or the man he directs'.",
+   "character": "A haughty, wealthy married housewife (セレブ人妻 / 主婦), played by Shiori Yorimoto (依本しおり)",
+   "provenance": "Weekly sweep, 21 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+   "note": "Adult JAV release (18+); adult married woman only, no minor/school framing.",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Pregnant during hypnosis: not stated. Pregnant at the end: not stated.",
+   "tags": [
+    "JAV",
+    "18+",
+    "Japanese",
+    "housewife",
+    "brainwashing",
+    "weekly-dec21"
+   ],
+   "hypnotist": "A self-righteous older man (正義マンおじさん)",
+   "gain_motive": [
+    "humiliation and sexual control of an arrogant married woman"
+   ],
+   "method": "Special bicycle-bell hypnosis and personality-manipulation brainwashing",
+   "kids_status": "Has kids from before: not stated.",
+   "kids_note": "Sources do not state whether the character has children.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Confirmed across AVWikiDB (streaming date 2026-12-15, synopsis), AVBase (studio 山と空/妄想族, series じんかくそうさ洗脳催●, DVD 2026-12-31), and JAV Database. Same series as SORA-658 (already in main catalog); SORA-662 is new.",
+   "fit_note": "Core fit for JAV adult female hypnosis/brainwashing; married adult woman controlled against her will.",
+   "adult": "yes",
+   "already_married": "yes",
+   "format": "movie",
+   "categories": [
+    "hardcore-adult",
+    "wife-hypnotized",
+    "forced-obedience",
+    "hypno-intimacy"
+   ],
+   "sources": [
+    {
+     "label": "AVWikiDB — SORA-662A (streaming release 15 Dec 2026, Shiori Yorimoto)",
+     "url": "https://avwikidb.com/work/SORA-662A/"
+    },
+    {
+     "label": "AVBase — SORA-662 (山と空/妄想族, DVD 31 Dec 2026)",
+     "url": "https://www.avbase.net/works/mousouzoku:SORA-662"
+    },
+    {
+     "label": "JAV Database — SORA-662 (Shiori Yorimoto)",
+     "url": "https://javdb.steg.gg/movies/sora-662/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "weekly-dec21"
+   ],
+   "source_records": [
+    "weekly-dec21:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "weekly-dec21:2": {
+     "title": "SORA-662 — じんかくそうさ洗脳催●「奥さん、整備不良ですよ」正義マンおじさんのベル洗脳で人間自転車へと改造された高慢な主婦 (依本しおり)",
+     "year": "2026",
+     "format": "movie",
+     "meta": "JAV (18+) · Japan · Japanese · 山と空/妄想族 (Yama to Sora / Mousouzoku) · starring Shiori Yorimoto (依本しおり) · streaming release 15 Dec 2026 (FANZA sora00662a/b), DVD 31 Dec 2026 · 120 min",
+     "character": "A haughty, wealthy married housewife (セレブ人妻 / 主婦), played by Shiori Yorimoto (依本しおり)",
+     "summary": "A haughty, wealthy married housewife has her personality altered by a self-righteous older man's special bicycle-bell hypnosis after he points out a maintenance issue on her bicycle. At the sound of the bell she loses her reason and obeys his humiliating commands. Added because an adult married woman is hypnotized and brainwashed against her will into obedience and intimacy. Fits 'Hardcore / adult', 'Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)', 'Forcibly hypnotized to obey' and 'Hypnotized woman intimate with the hypnotist or the man he directs'.",
+     "hypnotist": "A self-righteous older man (正義マンおじさん)",
+     "method": "Special bicycle-bell hypnosis and personality-manipulation brainwashing",
+     "mechanism": "Auditory trigger (bicycle bell) inducing trance and personality alteration",
+     "gain_motive": [
+      "humiliation and sexual control of an arrogant married woman"
+     ],
+     "categories": [
+      "hardcore-adult",
+      "wife-hypnotized",
+      "forced-obedience",
+      "hypno-intimacy"
+     ],
+     "fit": "core",
+     "fit_note": "Core fit for JAV adult female hypnosis/brainwashing; married adult woman controlled against her will.",
+     "tags": [
+      "JAV",
+      "18+",
+      "Japanese",
+      "housewife",
+      "brainwashing",
+      "weekly-dec21"
+     ],
+     "already_married": "yes",
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Pregnant during hypnosis: not stated. Pregnant at the end: not stated.",
+     "kids_status": "Has kids from before: not stated.",
+     "kids_together": "not stated",
+     "kids_note": "Sources do not state whether the character has children.",
+     "sources": [
+      {
+       "label": "AVWikiDB — SORA-662A (streaming release 15 Dec 2026, Shiori Yorimoto)",
+       "url": "https://avwikidb.com/work/SORA-662A/"
+      },
+      {
+       "label": "AVBase — SORA-662 (山と空/妄想族, DVD 31 Dec 2026)",
+       "url": "https://www.avbase.net/works/mousouzoku:SORA-662"
+      },
+      {
+       "label": "JAV Database — SORA-662 (Shiori Yorimoto)",
+       "url": "https://javdb.steg.gg/movies/sora-662/"
+      }
+     ],
+     "evidence": "Confirmed across AVWikiDB (streaming date 2026-12-15, synopsis), AVBase (studio 山と空/妄想族, series じんかくそうさ洗脳催●, DVD 2026-12-31), and JAV Database. Same series as SORA-658 (already in main catalog); SORA-662 is new.",
+     "confidence_flag": "High · 3 independent database listings (video not watched)",
+     "provenance": "Weekly sweep, 21 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+     "adult": "yes",
+     "note": "Adult JAV release (18+); adult married woman only, no minor/school framing."
+    }
+   }
+  },
+  {
+   "id": 5140,
+   "title": "RCTD-780 — 羞恥洗脳！ハイグレ人間にされちゃったPREMIUM 月野江すい 美女1人をじっくりとことんハイグレ洗脳",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "JAV (18+) · Japan · Japanese · ROCKET (FANZA 1rctd00780) · starring Sui Tsukinoe (月野江すい), dir. Root Yamazaki · early streaming 10 Dec 2026 (listed 12 Dec 2026), DVD 7 Jan 2027 · 110 min",
+   "mechanism": "Mind control / brainwashing into obedient compliance",
+   "confidence_flag": "High · official studio page + 2 database listings (video not watched)",
+   "summary": "In this entry of ROCKET's 'Shūchi Sennō!' (Shameful Brainwashing) series, a single adult woman (Sui Tsukinoe) is thoroughly brainwashed by a male controller (Satoshi Takimoto), losing her resistance and obeying his humiliating commands. Added because an adult woman is brainwashed and controlled against her will. Fits 'Hardcore / adult', 'Forcibly hypnotized to obey' and 'Hypnotized woman intimate with the hypnotist or the man he directs'.",
+   "character": "Adult woman played by Sui Tsukinoe (月野江すい)",
+   "provenance": "Weekly sweep, 21 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+   "note": "Adult JAV release (18+); adult performers only, no minor/school framing.",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Pregnant during brainwashing: not stated. Pregnant at the end: not stated.",
+   "tags": [
+    "JAV",
+    "18+",
+    "Japanese",
+    "brainwashing",
+    "weekly-dec21"
+   ],
+   "hypnotist": "Male controller played by Satoshi Takimoto (滝本サトシ)",
+   "gain_motive": [
+    "humiliation and sexual control"
+   ],
+   "method": "Brainwashing (洗脳)",
+   "kids_status": "Has kids from before: not stated.",
+   "kids_note": "Sources do not state whether the character has children.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Confirmed on ROCKET's official work page (先行配信日 2026年12月10日, DVD発売日 2027年01月07日, 110 min), AVWikiDB, and FANZA Trend Watch (12 Dec 2026).",
+   "fit_note": "Core fit for JAV adult female brainwashing; early streaming released 10 Dec 2026 (FANZA Trend Watch 12 Dec 2026), DVD 7 Jan 2027.",
+   "adult": "yes",
+   "format": "movie",
+   "categories": [
+    "hardcore-adult",
+    "forced-obedience",
+    "hypno-intimacy"
+   ],
+   "sources": [
+    {
+     "label": "ROCKET official studio page — RCTD-780 (early streaming 10 Dec 2026, DVD 7 Jan 2027)",
+     "url": "https://rocket-inc.net/works/rctd-780/"
+    },
+    {
+     "label": "AVWikiDB — RCTD-780 (Sui Tsukinoe / Satoshi Takimoto)",
+     "url": "https://avwikidb.com/work/RCTD-780/"
+    },
+    {
+     "label": "FANZA Trend Watch — 1rctd00780 (12 Dec 2026)",
+     "url": "https://fanza.trendwatch.jp/2026/12/12/1rctd00780/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "weekly-dec21"
+   ],
+   "source_records": [
+    "weekly-dec21:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "weekly-dec21:3": {
+     "title": "RCTD-780 — 羞恥洗脳！ハイグレ人間にされちゃったPREMIUM 月野江すい 美女1人をじっくりとことんハイグレ洗脳",
+     "year": "2026",
+     "format": "movie",
+     "meta": "JAV (18+) · Japan · Japanese · ROCKET (FANZA 1rctd00780) · starring Sui Tsukinoe (月野江すい), dir. Root Yamazaki · early streaming 10 Dec 2026 (listed 12 Dec 2026), DVD 7 Jan 2027 · 110 min",
+     "character": "Adult woman played by Sui Tsukinoe (月野江すい)",
+     "summary": "In this entry of ROCKET's 'Shūchi Sennō!' (Shameful Brainwashing) series, a single adult woman (Sui Tsukinoe) is thoroughly brainwashed by a male controller (Satoshi Takimoto), losing her resistance and obeying his humiliating commands. Added because an adult woman is brainwashed and controlled against her will. Fits 'Hardcore / adult', 'Forcibly hypnotized to obey' and 'Hypnotized woman intimate with the hypnotist or the man he directs'.",
+     "hypnotist": "Male controller played by Satoshi Takimoto (滝本サトシ)",
+     "method": "Brainwashing (洗脳)",
+     "mechanism": "Mind control / brainwashing into obedient compliance",
+     "gain_motive": [
+      "humiliation and sexual control"
+     ],
+     "categories": [
+      "hardcore-adult",
+      "forced-obedience",
+      "hypno-intimacy"
+     ],
+     "fit": "core",
+     "fit_note": "Core fit for JAV adult female brainwashing; early streaming released 10 Dec 2026 (FANZA Trend Watch 12 Dec 2026), DVD 7 Jan 2027.",
+     "tags": [
+      "JAV",
+      "18+",
+      "Japanese",
+      "brainwashing",
+      "weekly-dec21"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not stated",
+     "pregnancy_note": "Pregnant during brainwashing: not stated. Pregnant at the end: not stated.",
+     "kids_status": "Has kids from before: not stated.",
+     "kids_together": "not stated",
+     "kids_note": "Sources do not state whether the character has children.",
+     "sources": [
+      {
+       "label": "ROCKET official studio page — RCTD-780 (early streaming 10 Dec 2026, DVD 7 Jan 2027)",
+       "url": "https://rocket-inc.net/works/rctd-780/"
+      },
+      {
+       "label": "AVWikiDB — RCTD-780 (Sui Tsukinoe / Satoshi Takimoto)",
+       "url": "https://avwikidb.com/work/RCTD-780/"
+      },
+      {
+       "label": "FANZA Trend Watch — 1rctd00780 (12 Dec 2026)",
+       "url": "https://fanza.trendwatch.jp/2026/12/12/1rctd00780/"
+      }
+     ],
+     "evidence": "Confirmed on ROCKET's official work page (先行配信日 2026年12月10日, DVD発売日 2027年01月07日, 110 min), AVWikiDB, and FANZA Trend Watch (12 Dec 2026).",
+     "confidence_flag": "High · official studio page + 2 database listings (video not watched)",
+     "provenance": "Weekly sweep, 21 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+     "adult": "yes",
+     "note": "Adult JAV release (18+); adult performers only, no minor/school framing."
+    }
+   }
   }
  ],
  "sections": [
@@ -768762,7 +769171,8 @@
     "hypnotic-healing-similar-nov25",
     "muse-share-nov30",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "weekly-dec21"
    ],
    "declared_count_by_source": {
     "adult-fanmade-oct15": null,
@@ -768773,7 +769183,8 @@
     "hypnotic-healing-similar-nov25": null,
     "muse-share-nov30": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "weekly-dec21": null
    },
    "groups": [
     {
@@ -768992,6 +769403,21 @@
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Weekly sweep — 21 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5140,
+       "from_source": "weekly-dec21"
+      },
+      {
+       "id": 5139,
+       "from_source": "weekly-dec21"
+      }
+     ],
+     "from_source": "weekly-dec21"
     }
    ]
   },
@@ -774855,7 +775281,8 @@
     "deep-dec01",
     "deep-cats-dec08",
     "husband-hypno-2000s-dec08",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "weekly-dec21"
    ],
    "groups": [
     {
@@ -775216,6 +775643,17 @@
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Weekly sweep — 21 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5138,
+       "from_source": "weekly-dec21"
+      }
+     ],
+     "from_source": "weekly-dec21"
     }
    ],
    "declared_count_by_source": {
@@ -775235,7 +775673,8 @@
     "deep-dec01": null,
     "deep-cats-dec08": null,
     "husband-hypno-2000s-dec08": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "weekly-dec21": null
    }
   },
   {
@@ -780991,7 +781430,8 @@
     "muse-dec11",
     "imdb-ls099930129-dec13",
     "failed-hypnosis-dec17",
-    "reconsidered-dec17"
+    "reconsidered-dec17",
+    "weekly-dec21"
    ],
    "groups": [
     {
@@ -783933,6 +784373,17 @@
       }
      ],
      "from_source": "reconsidered-dec17"
+    },
+    {
+     "title": "Weekly sweep — 21 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5138,
+       "from_source": "weekly-dec21"
+      }
+     ],
+     "from_source": "weekly-dec21"
     }
    ],
    "declared_count_by_source": {
@@ -783986,7 +784437,8 @@
     "muse-dec11": null,
     "imdb-ls099930129-dec13": null,
     "failed-hypnosis-dec17": null,
-    "reconsidered-dec17": null
+    "reconsidered-dec17": null,
+    "weekly-dec21": null
    }
   },
   {
@@ -784019,7 +784471,8 @@
     "muse-share-nov30",
     "muse-dec08",
     "deep-cats-dec08",
-    "husband-hypno-2000s-dec08"
+    "husband-hypno-2000s-dec08",
+    "weekly-dec21"
    ],
    "groups": [
     {
@@ -784896,6 +785349,21 @@
       }
      ],
      "from_source": "husband-hypno-2000s-dec08"
+    },
+    {
+     "title": "Weekly sweep — 21 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5140,
+       "from_source": "weekly-dec21"
+      },
+      {
+       "id": 5139,
+       "from_source": "weekly-dec21"
+      }
+     ],
+     "from_source": "weekly-dec21"
     }
    ],
    "declared_count_by_source": {
@@ -784922,7 +785390,8 @@
     "muse-share-nov30": null,
     "muse-dec08": null,
     "deep-cats-dec08": null,
-    "husband-hypno-2000s-dec08": null
+    "husband-hypno-2000s-dec08": null,
+    "weekly-dec21": null
    }
   },
   {
@@ -823328,7 +823797,8 @@
     "imdb-ls099930129-dec13",
     "deep-cats-dec15",
     "muse-import-dec17",
-    "reconsidered-dec17"
+    "reconsidered-dec17",
+    "weekly-dec21"
    ],
    "groups": [
     {
@@ -826920,6 +827390,21 @@
       }
      ],
      "from_source": "reconsidered-dec17"
+    },
+    {
+     "title": "Weekly sweep — 21 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5140,
+       "from_source": "weekly-dec21"
+      },
+      {
+       "id": 5139,
+       "from_source": "weekly-dec21"
+      }
+     ],
+     "from_source": "weekly-dec21"
     }
    ],
    "declared_count_by_source": {
@@ -826982,7 +827467,8 @@
     "imdb-ls099930129-dec13": null,
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
-    "reconsidered-dec17": null
+    "reconsidered-dec17": null,
+    "weekly-dec21": null
    }
   },
   {
@@ -827040,7 +827526,8 @@
     "husband-hypno-series-dec08",
     "husband-hypno-2000s-dec08",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "weekly-dec21"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -827092,7 +827579,8 @@
     "husband-hypno-series-dec08": null,
     "husband-hypno-2000s-dec08": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "weekly-dec21": null
    },
    "groups": [
     {
@@ -828251,6 +828739,17 @@
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Weekly sweep — 21 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5139,
+       "from_source": "weekly-dec21"
+      }
+     ],
+     "from_source": "weekly-dec21"
     }
    ]
   },
