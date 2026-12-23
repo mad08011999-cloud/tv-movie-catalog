@@ -9,37 +9,37 @@
   {
    "key": "pregnancy-motherhood",
    "label": "Pregnancy / motherhood storyline",
-   "entry_count": 99
+   "entry_count": 100
   },
   {
    "key": "widow-divorcee",
    "label": "Widow / divorcee",
-   "entry_count": 168
+   "entry_count": 169
   },
   {
    "key": "anthology",
    "label": "Anthology / segment films",
-   "entry_count": 68
+   "entry_count": 76
   },
   {
    "key": "period",
    "label": "Period / historical",
-   "entry_count": 137
+   "entry_count": 145
   },
   {
    "key": "erotic-horror",
    "label": "Erotic horror / supernatural",
-   "entry_count": 254
+   "entry_count": 255
   },
   {
    "key": "erotic-thriller",
    "label": "Erotic thriller / crime / femme fatale",
-   "entry_count": 709
+   "entry_count": 710
   },
   {
    "key": "sapphic",
    "label": "Women-loving-women / bisexual stories",
-   "entry_count": 251
+   "entry_count": 253
   },
   {
    "key": "bdsm",
@@ -49,17 +49,17 @@
   {
    "key": "sex-work",
    "label": "Sex work / escort / brothel",
-   "entry_count": 342
+   "entry_count": 345
   },
   {
    "key": "affair",
    "label": "Affair / infidelity (married woman)",
-   "entry_count": 454
+   "entry_count": 468
   },
   {
    "key": "sex-comedy",
    "label": "Sex comedy",
-   "entry_count": 856
+   "entry_count": 863
   },
   {
    "key": "exploitation-pink",
@@ -69,12 +69,12 @@
   {
    "key": "erotic-romance-drama",
    "label": "Erotic romance / drama",
-   "entry_count": 687
+   "entry_count": 697
   }
  ],
  "formats": {
   "Movie": 2621,
-  "movie": 89,
+  "movie": 107,
   "TV series": 79,
   "Short film": 27,
   "Web series": 128,
@@ -13125,6 +13125,40 @@
    "id": 302
   },
   {
+   "title": "Boccaccio (The Nights of Boccaccio)",
+   "year": "1972",
+   "format": "movie",
+   "meta": "Movie (Decamerotico comedy) · Italy / Italian · Theatrical / Archive",
+   "summary": "Bruno Corbucci's 1972 decamerotico, set in Florence in 1348. Two rogues, Buffalmacco and Bruno, trick the naive painter Calandrino and play pranks on married couples, including Fiammetta and her husband; a confessor deceives a credulous young wife. They escape the plague on a princess's cart, and the story ends with Lambertuccio deciding to marry Belcolore. Added for Period / historical, Sex comedy and Affair / infidelity (married woman), like the decamerotici already in the adult catalog (The Ribald Decameron, Novelle licenziose di vergini vogliose). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — medieval Florence comedy loosely based on Boccaccio's Decameron; a chain of tricks, disguises and marital deceptions involving married women (Fiammetta and her husband Pietro, Belcolore). Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "period",
+    "sex-comedy",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "it.wikipedia.org",
+     "url": "https://it.wikipedia.org/wiki/Boccaccio_(film_1972)"
+    },
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Boccaccio_(1972_film)"
+    }
+   ],
+   "evidence": "it.wikipedia.org; en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Distinct from adult:1882 The Decameron (1971) and adult:2026 The Ribald Decameron. Italian Wikipedia plot used (English page has no plot).",
+   "id": 2979
+  },
+  {
    "title": "Bodily Harm",
    "year": "1995",
    "format": "Movie",
@@ -21680,6 +21714,68 @@
    "id": 2426
   },
   {
+   "title": "Decameron nº 2 - Le altre novelle del Boccaccio",
+   "year": "1972",
+   "format": "movie",
+   "meta": "Anthology film (Decamerotico) · Italy / Italian · Theatrical / Archive",
+   "summary": "Mino Guerrini's 1972 episode comedy: guests at a banquet tell bawdy tales of betrayal. A neglected wife takes a young lover; Ferondo's wife is tricked by a scheming abbot and bears a son, Benedetto; Beatrice, wife of Egano, favours the servant Anichino; a priest enjoys the company of Messer Puccio's wife while Puccio keeps vigil; two men trade favours with each other's wives. Added for Anthology / segment films, Period / historical, Sex comedy and Affair / infidelity (married woman). Pregnant during: Yes (one episode: Ferondo's wife bears a son, Benedetto). Pregnant at end: Not stated. Kids before: Not stated. Kids together: Yes (Benedetto, in one episode). Fit: Core — six comic tales told at a banquet, mostly about wives' affairs and tricked husbands; in one tale the wife of Ferondo is deceived by an abbot and later has a child, Benedetto. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Yes (Benedetto, in one episode)",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "anthology",
+    "period",
+    "sex-comedy",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "it.wikipedia.org",
+     "url": "https://it.wikipedia.org/wiki/Decameron_n%C2%BA_2_-_Le_altre_novelle_del_Boccaccio"
+    }
+   ],
+   "evidence": "it.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Single source (Italian Wikipedia); Medium confidence. One episode involves deception and coercion of a wife by an abbot; note kept non-explicit.",
+   "id": 2980
+  },
+  {
+   "title": "Decameroticus",
+   "year": "1972",
+   "format": "movie",
+   "meta": "Anthology film (Decamerotico) · Italy / Italian · Theatrical / Archive",
+   "summary": "Giuliano Biagetti's 1972 episode film (credited as Pier Giorgio Ferretti). Five tales of married women and suspicious husbands: a husband poses as his wife's confessor; a judge asks Leonetto to court his wife for revenge and the plan backfires; a wife outwits a husband who wants to swap partners; a healer takes advantage of a naive man's wife; two merchants share their schemes for keeping their wives faithful. Added for Anthology / segment films, Period / historical, Sex comedy and Affair / infidelity (married woman). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — five episodes built around the theme of the cuckolded husband, inspired by Boccaccio, Aretino and Bandello. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "anthology",
+    "period",
+    "sex-comedy",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "it.wikipedia.org",
+     "url": "https://it.wikipedia.org/wiki/Decameroticus"
+    }
+   ],
+   "evidence": "it.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Single source (Italian Wikipedia); Medium confidence.",
+   "id": 2981
+  },
+  {
    "title": "Deception",
    "year": "2008",
    "format": "Movie",
@@ -27307,6 +27403,44 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 612
+  },
+  {
+   "title": "Erotica 2022",
+   "year": "2020",
+   "format": "movie",
+   "meta": "Anthology film (Netflix) · Poland / Polish · Netflix",
+   "summary": "Netflix's first Polish original, an anthology of five segments directed by Olga Chajdas, Anna Jadowska, Kasia Adamik, Jagoda Szelc and Anna Kazejak, from stories by Polish women writers including Olga Tokarczuk. It shows a near-future world where women are treated as objects and motherhood is a duty. Mrs. B must obey her husband and try to conceive, then quietly rebels after meeting a writer; a couple raising a bionic child try to qualify for a biological one; other segments follow a woman escaping her life and a woman who punishes predatory men. Added for Anthology / segment films, Erotic romance / drama and Pregnancy / motherhood storyline (pressure to conceive). Pregnant during: No (Mrs. B is expected to try to conceive; pregnancy not stated). Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — five short films by women directors about women's desire and oppression; in 'The Disappearance of Mrs. B' a wife in a conservative future is expected to serve her husband and focus on getting pregnant, and is drawn to a writer. Confidence: High. Platform: Netflix.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Netflix"
+   ],
+   "categories": [
+    "anthology",
+    "erotic-romance-drama",
+    "pregnancy-motherhood"
+   ],
+   "sources": [
+    {
+     "label": "dmovies.org",
+     "url": "https://dmovies.org/2021/02/08/erotica-2022/"
+    },
+    {
+     "label": "www.gloskultury.pl",
+     "url": "https://www.gloskultury.pl/erotica-2022-recenzja/"
+    },
+    {
+     "label": "www.nflix.pl",
+     "url": "https://www.nflix.pl/netflix-polska-zapowiada-erotica-2022-pierwszy-polski-film-netflix/amp/"
+    }
+   ],
+   "evidence": "dmovies.org; www.gloskultury.pl; www.nflix.pl",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: High. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. 'Hypnotising' in one review describes the actress's performance, not hypnosis in the plot.",
+   "id": 2982
   },
   {
    "title": "Erotikon",
@@ -46387,6 +46521,36 @@
    "id": 1017
   },
   {
+   "title": "La mandragola (The Mandrake / Mandragola: The Love Root)",
+   "year": "1965",
+   "format": "movie",
+   "meta": "Movie · Italy-France / Italian · Theatrical / Archive",
+   "summary": "Alberto Lattuada's film of Machiavelli's Renaissance comedy. Callimaco falls for Lucrezia, wife of the notary Nicia. With Ligurio he poses as a doctor and persuades Nicia that a mandrake draught will cure the couple's childlessness, with a supposed fatal side effect for the first man with her; Callimaco is disguised as a beggar and brought to Lucrezia, who then wants to continue the affair. Added for Period / historical, Sex comedy and Affair / infidelity (married woman). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: No (childless marriage). Kids together: Not stated. Fit: Core — married Lucrezia, childless after four years, is persuaded by a fake fertility cure (a mandrake infusion) and by her mother and friar to take a lover, Callimaco. Confidence: High. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "No (childless marriage)",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "period",
+    "sex-comedy",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/The_Mandrake_(1965_film)"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: High. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. The mandrake is a fake fertility cure, not hypnosis or mind control. Lucrezia is childless (the plot blames Nicia's sterility).",
+   "id": 2983
+  },
+  {
    "title": "La Mary",
    "year": "1974",
    "format": "Movie",
@@ -47930,6 +48094,41 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 1047
+  },
+  {
+   "title": "Le piacevoli notti (Pleasant Nights)",
+   "year": "1966",
+   "format": "movie",
+   "meta": "Anthology film · Italy / Italian · Theatrical / Archive",
+   "summary": "Armando Crispino and Luciano Lucignani's 1966 film, loosely based on Straparola. Uguccione becomes the lover of a woman shut in by her jealous husband; Domicilla, wife of the astrologer Bernardozzo, tells a false pope (the painter Bastiano) about dreams that led her to three soldiers; the hoax ends with Bastiano caught with a pretend Lucrezia Borgia. Added for Anthology / segment films, Period / historical, Sex comedy and Affair / infidelity (married woman). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — three linked comic tales in 16th-century Tuscany: a nobleman becomes the lover of a wife locked up by her jealous husband; Domicilla, wife of an astrologer, confesses to amorous dreams; a painter is caught with a fake Lucrezia Borgia. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "anthology",
+    "period",
+    "sex-comedy",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "it.wikipedia.org",
+     "url": "https://it.wikipedia.org/wiki/Le_piacevoli_notti_(film)"
+    },
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Pleasant_Nights"
+    }
+   ],
+   "evidence": "it.wikipedia.org; en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Italian Wikipedia plot used (English page has only a premise).",
+   "id": 2984
   },
   {
    "title": "Le Plumard en folie",
@@ -55158,6 +55357,71 @@
    "id": 2925
   },
   {
+   "title": "Lust Stories 2",
+   "year": "2023",
+   "format": "movie",
+   "meta": "Anthology film (Netflix) · India / Hindi · Netflix",
+   "summary": "Four-segment Netflix anthology about desire and relationships (adult cast). In 'The Mirror' a wife secretly watches her husband with the maid; in 'Sex with the Ex' a husband meets his long-missing ex-wife, who mentions the pregnancy test she took before she disappeared; in 'Tilchatta' the prince assaults his maid (non-explicit summary). Added as a loose fit for Anthology / segment films, Affair / infidelity (married woman), and Erotic romance / drama. Pregnant during: Mentioned only (Shanti's pregnancy test before her disappearance). Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Loose — four-segment Netflix anthology about desire and relationships (adult cast). Confidence: High. Platform: Netflix.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Netflix"
+   ],
+   "categories": [
+    "anthology",
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Lust_Stories_2"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4b), 23 Dec 2026 PT. Confidence: High. Non-explicit summary; adult cast only. Released 29 Jun 2023.",
+   "id": 2985
+  },
+  {
+   "title": "Lust Stories 3",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Anthology film (Netflix) · India / Hindi · Netflix",
+   "summary": "Netflix anthology of four short stories about desire. In 'Swinging' two married women plan to swap husbands; in 'Quarrelling ex-lovers' Sailee, about to divorce, keeps meeting her estranged husband; in 'Erotica' a married lecturer in 1987 writes erotic stories. Added for Anthology / segment films, Affair / infidelity (married woman) and Widow / divorcee (divorcing wife). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — four-segment erotic anthology: married Padma and Shonali try swapping husbands; Lisa has a clandestine affair with twin brothers; Sailee, divorcing after five years, keeps meeting her estranged husband; married lecturer Saira writes erotic stories. Confidence: High. Platform: Netflix.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Netflix"
+   ],
+   "categories": [
+    "anthology",
+    "affair",
+    "widow-divorcee",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Lust_Stories_3"
+    },
+    {
+     "label": "about.netflix.com",
+     "url": "https://about.netflix.com/news/four-acclaimed-directors-four-new-stories-emmy-r-nominated-anthology-film-franchise-lust-stories-unveils-third-instalment-premieres-september-18-on-netflix"
+    }
+   ],
+   "evidence": "en.wikipedia.org; about.netflix.com",
+   "note": "Deep category search Round 6 (slice4b), 23 Dec 2026 PT. Confidence: High. Released on Netflix 18 Sep 2026. Non-explicit summary. The 'Erotica' segment features a lecturer and her adult college students discussing literature; no student relationship.",
+   "id": 2986
+  },
+  {
    "title": "Lusty Sisters",
    "year": "1972",
    "format": "Movie",
@@ -55805,6 +56069,36 @@
    "id": 1256
   },
   {
+   "title": "Mae Bia (The Snake Lady)",
+   "year": "2001",
+   "format": "movie",
+   "meta": "Movie · Thailand / Thai · Theatrical / Archive",
+   "summary": "Somching Srisuparp's 2001 film from Wanich Jarungkitanan's novel. Chanachol, back in Thailand after years abroad, falls for his tour guide Mekhala. He is married with a family, and Mekhala has a mysterious bond with a cobra that kills her suitors. After tragedy she dies, then reappears as a guide and meets another man from his family circle. Added for Erotic horror / supernatural, Erotic romance / drama and Affair / infidelity (married woman) (married man's affair). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Chanachol is married 'with family' (children not explicit). Kids together: Not stated. Fit: Core — erotic romance-horror: tour guide Mekhala, bonded to a deadly cobra, and married Chanachol are drawn to each other; her past suitors have died. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Chanachol is married 'with family' (children not explicit)",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "erotic-horror",
+    "erotic-romance-drama",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Mae_Bia"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Single detailed source (Wikipedia); Medium confidence. The snake bond is supernatural, not hypnosis.",
+   "id": 2987
+  },
+  {
    "title": "Magic Mike",
    "year": "2012",
    "format": "Movie",
@@ -56231,6 +56525,36 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 1264
+  },
+  {
+   "title": "Manji (Swastika)",
+   "year": "1964",
+   "format": "movie",
+   "meta": "Movie · Japan / Japanese · Theatrical (Japan)",
+   "summary": "Masumura's adaptation of Tanizaki's Quicksand: bored married woman Sonoko falls in love with Mitsuko, and the relationship affects both women's partners. Added for Women-loving-women / bisexual stories and Affair / infidelity (married woman). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — bored married woman Sonoko falls for fellow art student Mitsuko, and the affair draws in their partners. Confidence: Medium. Platform: Theatrical (Japan).",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical (Japan)"
+   ],
+   "categories": [
+    "sapphic",
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Manji_(film)"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4b), 23 Dec 2026 PT. Confidence: Medium. Single source (Wikipedia). Both leads are adult women.",
+   "id": 2988
   },
   {
    "title": "Manmadha Leelai",
@@ -60915,6 +61239,36 @@
    "id": 1360
   },
   {
+   "title": "My Wife's Lover (太太的情人)",
+   "year": "1992",
+   "format": "movie",
+   "meta": "Movie (Category III) · Hong Kong / Cantonese · Theatrical / Archive",
+   "summary": "Kevin Chu's 1992 Hong Kong romantic drama. Married Joanne and Alan are dissatisfied with their marriage; Alan hires photographer Terry (Maria Tung Ling), and Terry and Joanne become lovers. Added for Affair / infidelity (married woman), Women-loving-women / bisexual stories and Erotic romance / drama. Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — wife Joanne and husband Alan are both unhappy in their marriage; Alan employs photographer Terry, and Terry and Joanne begin an affair. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "affair",
+    "sapphic",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/My_Wife%27s_Lover"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Single source (short Wikipedia plot); Medium confidence. Listed on Wikipedia's List of Hong Kong Category III films.",
+   "id": 2989
+  },
+  {
    "title": "Myra Breckinridge",
    "year": "1970",
    "format": "Movie",
@@ -63451,6 +63805,37 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 1422
+  },
+  {
+   "title": "Novelle galeotte d'amore",
+   "year": "1972",
+   "format": "movie",
+   "meta": "Anthology film (Decamerotico) · Italy / Italian · Theatrical / Archive",
+   "summary": "Antonio Margheriti's 1972 episode film in four parts (Il prestito, La ruggine, Lo spago, Il ritorno del crociato). A man borrows money from a moneylender to pay the moneylender's wife Ambrogia; a crusader learns of a son born to the painter Tiziano's wife; Roberto and Sismonda signal their meetings with a string; Baroness Elisa gets around chastity belts while Baron Enrico is on crusade. Added for Anthology / segment films, Period / historical, Sex comedy and Affair / infidelity (married woman). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Yes (in one episode a son was born to the painter's wife). Kids together: Not stated. Fit: Core — four medieval tales: Gulfardo borrows from a moneylender to win the moneylender's wife Ambrogia; a knight returns from the crusades to find he has a son; lovers use a string to arrange meetings; a baroness outwits chastity belts while her husband is away. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Yes (in one episode a son was born to the painter's wife)",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "anthology",
+    "period",
+    "sex-comedy",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "it.wikipedia.org",
+     "url": "https://it.wikipedia.org/wiki/Novelle_galeotte_d%27amore"
+    }
+   ],
+   "evidence": "it.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Single source (Italian Wikipedia); Medium confidence.",
+   "id": 2990
   },
   {
    "title": "Novelle licenziose di vergini vogliose",
@@ -68924,6 +69309,43 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 1534
+  },
+  {
+   "title": "Queen of Temple Street",
+   "year": "1990",
+   "format": "movie",
+   "meta": "Movie (Category III) · Hong Kong / Cantonese · Theatrical / Archive",
+   "summary": "Lawrence Ah Mon's 1990 Category III drama about the prostitution networks of Temple Street before the one-woman-brothel law. Sylvia Chang plays Wah, a madam juggling family, work and underworld ties; her daughter Yan (Rain Lau, 23 at release) runs away and becomes an escort, and the two eventually collide. Added for Sex work / escort / brothel and Erotic romance / drama. Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — brothel madam Big Sis Wah runs her business on Temple Street while her adult daughter Yan drifts into escort work; mother and daughter clash. Confidence: High. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "sex-work",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Queen_of_Temple_Street"
+    },
+    {
+     "label": "www.filmarchive.gov.hk",
+     "url": "https://www.filmarchive.gov.hk/en/web/hkfa/pe-event-2015-11-1-26.html"
+    },
+    {
+     "label": "zh.wikipedia.org",
+     "url": "https://zh.wikipedia.org/wiki/%E5%8A%89%E7%8E%89%E7%BF%A0"
+    }
+   ],
+   "evidence": "en.wikipedia.org; www.filmarchive.gov.hk; zh.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: High. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Daughter's actress born 1966, adult at filming.",
+   "id": 2991
   },
   {
    "title": "Quel movimento che mi piace tanto",
@@ -79695,6 +80117,37 @@
    "id": 2717
   },
   {
+   "title": "Storie scellerate (Bawdy Tales)",
+   "year": "1973",
+   "format": "movie",
+   "meta": "Anthology film · Italy / Italian · Theatrical / Archive",
+   "summary": "Sergio Citti's 1973 film: awaiting execution, Bernardino and Mammone tell bawdy stories of adultery. Nicolino and the Duke of Ronciglione are both betrayed by their wives; a shepherd discovers a friend with his wife; a dissolute priest is murdered by his servant; a broke husband and his young wife take up with an elderly admirer. The frame ends on Judgment Day. Added for Anthology / segment films, Period / historical and Affair / infidelity (married woman). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — two condemned men tell four ribald tales of adultery set in papal Rome; wives betray husbands, and a young wife suggests selling herself to an old admirer. Confidence: High. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "anthology",
+    "period",
+    "affair",
+    "sex-comedy"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Bawdy_Tales"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: High. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Dark, violent tales (murders, a castration); plot note kept non-graphic. Loose for Sex comedy (black comedy).",
+   "id": 2992
+  },
+  {
    "title": "Stormy Monday",
    "year": "1988",
    "format": "Movie",
@@ -89293,6 +89746,39 @@
    "id": 1959
   },
   {
+   "title": "The Lady Improper (非分熟女)",
+   "year": "2019",
+   "format": "movie",
+   "meta": "Movie (Category III) · Hong Kong / Cantonese · Theatrical / Archive",
+   "summary": "Jessey Tsang's 2019 film. Ann (Charlene Choi), a reserved nurse whose marriage has broken down, goes home to help run her sick father's cha chaan teng. The new chef Chia-hao flirts with her; she tries pole-dancing classes and dating, and eventually begins a relationship with the chef. Added for Erotic romance / drama (and Affair, as a married woman exploring outside her marriage). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — Ann, a gynaecology nurse in a sexless marriage, returns to her father's diner and has a sexual awakening through a new chef. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "erotic-romance-drama",
+    "affair"
+   ],
+   "sources": [
+    {
+     "label": "easternkicks.com",
+     "url": "https://easternkicks.com/reviews/the-lady-improper/"
+    },
+    {
+     "label": "hkmdb.com",
+     "url": "https://hkmdb.com/movies/20525/"
+    }
+   ],
+   "evidence": "easternkicks.com; hkmdb.com",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Listed on Wikipedia's List of Hong Kong Category III films per search results.",
+   "id": 2993
+  },
+  {
    "title": "The Lady Medic",
    "year": "1970",
    "format": "Movie",
@@ -94660,6 +95146,43 @@
    "id": 2077
   },
   {
+   "title": "The Treacherous (Gansin)",
+   "year": "2015",
+   "format": "movie",
+   "meta": "Movie · South Korea / Korean · Theatrical / Archive",
+   "summary": "Min Kyu-dong's period drama about the reign of King Yeonsan. The courtier Im Sung-jae is appointed to recruit beauties from across Joseon for the king and schemes for power with his father. Dan-hee is chosen and trained, while the royal favourite Jang Nok-su brings in the famed courtesan Seol Jung-mae to counter her. Dan-hee is secretly the daughter of the executed scholar Kim Il-son and seeks revenge. Added for Period / historical and Sex work / escort / brothel (courtesan/entertainer training). Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Loose — Joseon period drama: courtiers forcibly recruit women as royal entertainers (unpyeong); Dan-hee, a butcher's daughter, chooses to become one to avenge her executed father, and rivals the courtesan Seol Jung-mae. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "period",
+    "sex-work"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/The_Treacherous"
+    },
+    {
+     "label": "www.kmdb.or.kr",
+     "url": "https://www.kmdb.or.kr/db/kor/detail/movie/K/14670"
+    },
+    {
+     "label": "namu.wiki",
+     "url": "https://namu.wiki/w/%EA%B0%84%EC%8B%A0%28%EC%98%81%ED%99%94%29"
+    }
+   ],
+   "evidence": "en.wikipedia.org; www.kmdb.or.kr; namu.wiki",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Rated 19+ in Korea; reviews describe graphic violence and nudity, note kept non-explicit. Dan-hee has a childhood flashback played by a child actor (father's execution), not a sexual storyline. Parent audit advised: forced recruitment of women.",
+   "id": 2994
+  },
+  {
    "title": "The Tribe",
    "year": "1998",
    "format": "TV movie",
@@ -96576,6 +97099,35 @@
    "id": 2120
   },
   {
+   "title": "Three Husbands (三夫)",
+   "year": "2018",
+   "format": "movie",
+   "meta": "Movie · Hong Kong / Cantonese · Theatrical / Archive",
+   "summary": "Fruit Chan's 2018 film, the last of his trilogy after Durian Durian and Hollywood Hong Kong. Ah Mui (Zeng Meihuizi) lives on the water with three husbands and devotes herself to sex work; Chan uses the setting to satirise contemporary Hong Kong. Added for Sex work / escort / brothel and Erotic romance / drama. Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — Ah Mui lives on the sea with three husbands and works as a prostitute; last part of Fruit Chan's 'Prostitute trilogy'. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "sex-work",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Three_Husbands_(2018_film)"
+    }
+   ],
+   "evidence": "en.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. Single source (short Wikipedia plot); Medium confidence. Not the same as Lifetime's 'The Woman with Three Husbands' (earlier dropped).",
+   "id": 2995
+  },
+  {
    "title": "Three Lederhosen in St. Tropez",
    "year": "1980",
    "format": "Movie",
@@ -97901,6 +98453,44 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 2148
+  },
+  {
+   "title": "Trilogy of Lust (血戀)",
+   "year": "1995",
+   "format": "movie",
+   "meta": "Movie (Category III) · Hong Kong / Cantonese · Theatrical / Archive",
+   "summary": "Mou Tun-fei and Julie Lee's 1995 Category III film. Ah Ji (Julie Lee, born 1956) is brought from mainland China to Tai O and sold to the fish dealer Ka, who mistreats her. She falls for Zai, the young man who delivers vegetables, and they meet in secret. After the dealer's aunt and the dealer are killed, the lovers flee and die together. Added for Erotic romance / drama, Affair / infidelity and Erotic thriller / crime / femme fatale. Pregnant during: Not stated. Pregnant at end: Not stated. Kids before: Not stated. Kids together: Not stated. Fit: Core — Ah Ji, bought by a fish dealer, is mistreated by him and begins an affair with the young delivery man Zai; the affair ends in killings and the lovers' deaths. Confidence: Medium. Platform: Theatrical / Archive.",
+   "pregnant_end": "Not stated",
+   "kids_together": "Not stated",
+   "kids_before": "Not stated",
+   "tags": [
+    "adult",
+    "Added 23 Dec 2026",
+    "Round 6",
+    "Theatrical / Archive"
+   ],
+   "categories": [
+    "erotic-romance-drama",
+    "affair",
+    "erotic-thriller"
+   ],
+   "sources": [
+    {
+     "label": "enjoymovie.net",
+     "url": "https://enjoymovie.net/zh-tw/movies/Oewko1-NVm/trilogy-of-lust"
+    },
+    {
+     "label": "www.themoviedb.org",
+     "url": "https://www.themoviedb.org/movie/139318"
+    },
+    {
+     "label": "zh.wikipedia.org",
+     "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E8%8F%AF%E6%9C%88"
+    }
+   ],
+   "evidence": "enjoymovie.net; www.themoviedb.org; zh.wikipedia.org",
+   "note": "Deep category search Round 6 (slice4c), 23 Dec 2026 PT. Confidence: Medium. Not in main, adult or deleted data (HEAD ab00299), not in slice4/slice4b candidates, and not in the earlier-round dropped index. English synopses call the leads 'girl' and 'boy'; the lead actress was about 39, and the Chinese synopsis calls the lover a young man (青年). Contains coercion/abuse by the dealer; note kept non-explicit. Parent audit advised.",
+   "id": 2996
   },
   {
    "title": "Trisha Illana Nayanthara",
