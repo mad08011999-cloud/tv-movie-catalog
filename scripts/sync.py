@@ -317,6 +317,7 @@ SOURCES = [
     {"id": "weekly-dec21", "label": "Weekly sweep (21 Dec 2026)", "local": "sources/weekly-dec21.json", "required": True},
     {"id": "deep-cats-dec22", "label": "Deep category search (22 Dec 2026): all dropdown categories, worldwide + YouTube/TikTok/IG/AI", "local": "sources/deep-cats-dec22.json", "required": True},
     {"id": "deep-cats-dec23", "label": "Deep category search (23 Dec 2026): parallel sweep across all dropdown categories, worldwide + YouTube/TikTok/IG/AI", "local": "sources/deep-cats-dec23.json", "required": True},
+    {"id": "muse-import-dec23", "label": "Muse.ai ig6qlxqxoxvcxla share import (23 Dec 2026): titles on the live share not yet in the catalog", "local": "sources/muse-import-dec23.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

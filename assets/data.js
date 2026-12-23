@@ -28547,6 +28547,125 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "muse-import-dec23",
+   "label": "Muse.ai ig6qlxqxoxvcxla share import (23 Dec 2026): titles on the live share not yet in the catalog",
+   "kind": "local",
+   "share_url": "sources/muse-import-dec23.json",
+   "description": "Titles from the live Muse.ai research-catalog share (1,551 unique named titles) not yet in data.json, adult/entries.json or deleted/data.json.",
+   "dropped": [
+    {
+     "muse_index": 374,
+     "title": "Na Umra Ki Seema Ho",
+     "reason": "Already in catalog: main #5135."
+    },
+    {
+     "muse_index": 402,
+     "title": "FJIN-169",
+     "reason": "Already in catalog: adult page (FJIN-169)."
+    },
+    {
+     "muse_index": 417,
+     "title": "RCTD-780",
+     "reason": "Already in catalog: main #5140."
+    },
+    {
+     "muse_index": 420,
+     "title": "SORA-662A/B",
+     "reason": "Already in catalog: main #5139."
+    },
+    {
+     "muse_index": 379,
+     "title": "When A Gen Z Is Pregnant",
+     "reason": "Nigerian (Nollywood) title — excluded."
+    },
+    {
+     "muse_index": 380,
+     "title": "Men of Vengeance",
+     "reason": "Nigerian (Nollywood) title — excluded."
+    },
+    {
+     "muse_index": 424,
+     "title": "Behind Every Successful Man",
+     "reason": "Nigerian title — excluded."
+    },
+    {
+     "muse_index": 426,
+     "title": "Other Half of My Heart",
+     "reason": "Nigerian title — excluded."
+    },
+    {
+     "muse_index": 375,
+     "title": "Pregnant by My Tough Daddy",
+     "reason": "Student exclusion: Muse card says Aurora is a college junior."
+    },
+    {
+     "muse_index": 376,
+     "title": "Pregnant by the Older CEO / 年上大叔狠狠愛",
+     "reason": "Student exclusion: heroine is a college student."
+    },
+    {
+     "muse_index": 378,
+     "title": "Spoiled by My Billionaire Baby Daddy",
+     "reason": "Student exclusion: heroine Yuna is a college student."
+    },
+    {
+     "muse_index": 410,
+     "title": "Sugar Babies",
+     "reason": "Student exclusion: college junior leads."
+    },
+    {
+     "muse_index": 412,
+     "title": "How to Tame a Silver Fox",
+     "reason": "Student exclusion: Harper is a Yale senior."
+    },
+    {
+     "muse_index": 413,
+     "title": "Submitting to My Best Friend's Dad",
+     "reason": "Student exclusion: Becca is a Yale student."
+    },
+    {
+     "muse_index": 415,
+     "title": "Claimed by My Boyfriend's Mafia Dad",
+     "reason": "Student exclusion: heroine is a medical student."
+    },
+    {
+     "muse_index": 392,
+     "title": "大叔宠妻要趁早 (Uncle Spoils Wife Early)",
+     "reason": "Age 19 (Muse card), no older age sourced — matches Dec 17 age-19 exclusion."
+    },
+    {
+     "muse_index": 393,
+     "title": "Masumiyet (Innocence)",
+     "reason": "Age 19 (Wikipedia: Ela is 19) — teen exclusion."
+    },
+    {
+     "muse_index": 394,
+     "title": "Il segreto dell'uomo solitario",
+     "reason": "Unclear age: sources call Ghiana a married peasant woman but give no age; 'young' in sources refers to Sara. Sexual/pregnancy plot with unsourced age."
+    },
+    {
+     "muse_index": 418,
+     "title": "SDDE-775 — Remote Control Brainwashing",
+     "reason": "Device/radio-wave remote-control brainwashing (リモコン, 電波暗示), not hypnosis — tech mind control exclusion."
+    },
+    {
+     "muse_index": 419,
+     "title": "SDDE-777 — Model Brainwashing",
+     "reason": "Special phone (特殊なフォン) brainwashing, not hypnosis — tech mind control exclusion."
+    },
+    {
+     "muse_index": 427,
+     "title": "O Saathi Re",
+     "reason": "No source found calling Pradyuman (Arjun Rampal) older; reviews (The Hindu, Indian Express) describe the affair without an age gap. No hypnosis or pregnancy; does not fit a category accurately."
+    }
+   ],
+   "check": {
+    "raw_count": 28,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28714,10 +28833,11 @@ window.CATALOG = {
   "deep-themes-loose-dec17": 10,
   "weekly-dec21": 3,
   "deep-cats-dec22": 12,
-  "deep-cats-dec23": 34
+  "deep-cats-dec23": 34,
+  "muse-import-dec23": 28
  },
- "raw_total": 9690,
- "entry_count": 4677,
+ "raw_total": 9718,
+ "entry_count": 4705,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28759,7 +28879,7 @@ window.CATALOG = {
    "key": "index-61",
    "label": "Crime / fraud — fake pregnancy exposed",
    "legend_label": "Crime / fraud — fake pregnancy exposed",
-   "entry_count": 92
+   "entry_count": 93
   },
   {
    "key": "cult",
@@ -28927,7 +29047,7 @@ window.CATALOG = {
    "key": "erotic-mainstream",
    "label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
    "legend_label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
-   "entry_count": 154
+   "entry_count": 160
   },
   {
    "key": "medical",
@@ -28951,7 +29071,7 @@ window.CATALOG = {
    "key": "mom-pregnancy",
    "label": "Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)",
    "legend_label": "Mother pregnant again",
-   "entry_count": 258
+   "entry_count": 259
   },
   {
    "key": "hypnotised-mother-marriage",
@@ -28993,7 +29113,7 @@ window.CATALOG = {
    "key": "index-57",
    "label": "Paternity / infidelity mystery",
    "legend_label": "Paternity / infidelity mystery",
-   "entry_count": 42
+   "entry_count": 46
   },
   {
    "key": "polygamy",
@@ -29011,7 +29131,7 @@ window.CATALOG = {
    "key": "polygamy-pregnancy",
    "label": "Polygamy + pregnancy + intimate / sex scenes",
    "legend_label": "Polygamy + pregnancy + intimacy / sex",
-   "entry_count": 82
+   "entry_count": 83
   },
   {
    "key": "pregnant-variants",
@@ -29035,7 +29155,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 147
+   "entry_count": 168
   },
   {
    "key": "belly-kissed",
@@ -29053,7 +29173,7 @@ window.CATALOG = {
    "key": "pregnant-sex",
    "label": "Pregnant characters having sex",
    "legend_label": "Pregnant characters having sex",
-   "entry_count": 92
+   "entry_count": 95
   },
   {
    "key": "pregnant-female",
@@ -29071,7 +29191,7 @@ window.CATALOG = {
    "key": "pregnant-lesbian-intimate",
    "label": "Pregnant lesbian couple — intimate/sex scene",
    "legend_label": "Pregnant lesbian couple — intimate/sex scene",
-   "entry_count": 15
+   "entry_count": 16
   },
   {
    "key": "pregnant-walkin",
@@ -29179,7 +29299,7 @@ window.CATALOG = {
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 59
+   "entry_count": 84
   },
   {
    "key": "scifi",
@@ -29305,7 +29425,7 @@ window.CATALOG = {
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 66
+   "entry_count": 78
   }
  ],
  "formats": [
@@ -754609,6 +754729,2742 @@ window.CATALOG = {
      "note": ""
     }
    }
+  },
+  {
+   "id": 5185,
+   "title": "Maria Marten, or The Murder in the Red Barn",
+   "subtitle": "",
+   "year": "1935",
+   "meta": "Film · United Kingdom · English · dir. Milton Rosmer · Tod Slaughter",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Squire William Corder gets the village maiden Maria 'into trouble'; she becomes pregnant by him and demands he do the right thing, and fearing exposure he murders her in the Red Barn and buries her. Pregnant during hypnosis/event: No hypnosis (pregnant by the older squire). Ends up pregnant: Yes; by whom: Squire William Corder (older man). Kids together: No (she is murdered while pregnant). Kids from before: Unknown. Why added: a young village woman is seduced and made pregnant by the older Squire Corder, who then murders her (young woman pregnant by an older man). Fits the category tag(s) “pregnant”, “Romantic drama / family drama”.",
+   "character": "Maria Marten (village maiden)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Squire William Corder (older man))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older squire). Ends pregnant: Yes; by whom: Squire William Corder (older man). Kids together: No (she is murdered while pregnant). Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No (she is murdered while pregnant)",
+   "pregnant_end": "Yes",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "movie",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Maria_Marten,_or_The_Murder_in_the_Red_Barn"
+    },
+    {
+     "label": "IMDb (synopsis)",
+     "url": "https://www.imdb.com/title/tt0026743/"
+    },
+    {
+     "label": "BFI (archived)",
+     "url": "https://web.archive.org/web/20190407142056/https:/www.bfi.org.uk/films-tv-people/4ce2b740a5885"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:1": {
+     "title": "Maria Marten, or The Murder in the Red Barn",
+     "year": "1935",
+     "format": "movie",
+     "meta": "Film · United Kingdom · English · dir. Milton Rosmer · Tod Slaughter",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Maria Marten (village maiden)",
+     "summary": "Squire William Corder gets the village maiden Maria 'into trouble'; she becomes pregnant by him and demands he do the right thing, and fearing exposure he murders her in the Red Barn and buries her. Pregnant during hypnosis/event: No hypnosis (pregnant by the older squire). Ends up pregnant: Yes; by whom: Squire William Corder (older man). Kids together: No (she is murdered while pregnant). Kids from before: Unknown. Why added: a young village woman is seduced and made pregnant by the older Squire Corder, who then murders her (young woman pregnant by an older man). Fits the category tag(s) “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older squire)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Squire William Corder (older man))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older squire). Ends pregnant: Yes; by whom: Squire William Corder (older man). Kids together: No (she is murdered while pregnant). Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "No (she is murdered while pregnant)",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Maria_Marten,_or_The_Murder_in_the_Red_Barn"
+      },
+      {
+       "label": "IMDb (synopsis)",
+       "url": "https://www.imdb.com/title/tt0026743/"
+      },
+      {
+       "label": "BFI (archived)",
+       "url": "https://web.archive.org/web/20190407142056/https:/www.bfi.org.uk/films-tv-people/4ce2b740a5885"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 371
+    }
+   }
+  },
+  {
+   "id": 5186,
+   "title": "Love Is My Profession (En cas de malheur)",
+   "subtitle": "",
+   "year": "1958",
+   "meta": "Film · France · French · dir. Claude Autant-Lara · Jean Gabin, Brigitte Bardot",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Young Yvette becomes the mistress of Gobillot, a much older married lawyer; she becomes pregnant with his child and is later killed by her jealous young lover. Pregnant during hypnosis/event: No hypnosis (pregnant by the older lover). Ends up pregnant: Yes; by whom: Gobillot (much older married lawyer). Kids together: No. Kids from before: Unknown. Why added: a young woman becomes the mistress of a much older married lawyer and is pregnant with his child. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”. Loose fit: only one outside plot source (TV Tropes) was recorded on the Muse card; second source not verified in this pass.",
+   "character": "Yvette Maudet (young mistress)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Gobillot (much older married lawyer))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older lover). Ends pregnant: Yes; by whom: Gobillot (much older married lawyer). Kids together: No. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside plot source (TV Tropes) was recorded on the Muse card; second source not verified in this pass.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "TV Tropes",
+     "url": "http://tvtropes.org/pmwiki/pmwiki.php/Film/LoveIsMyProfession"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:2": {
+     "title": "Love Is My Profession (En cas de malheur)",
+     "year": "1958",
+     "format": "movie",
+     "meta": "Film · France · French · dir. Claude Autant-Lara · Jean Gabin, Brigitte Bardot",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Yvette Maudet (young mistress)",
+     "summary": "Young Yvette becomes the mistress of Gobillot, a much older married lawyer; she becomes pregnant with his child and is later killed by her jealous young lover. Pregnant during hypnosis/event: No hypnosis (pregnant by the older lover). Ends up pregnant: Yes; by whom: Gobillot (much older married lawyer). Kids together: No. Kids from before: Unknown. Why added: a young woman becomes the mistress of a much older married lawyer and is pregnant with his child. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”. Loose fit: only one outside plot source (TV Tropes) was recorded on the Muse card; second source not verified in this pass.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older lover)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Gobillot (much older married lawyer))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older lover). Ends pregnant: Yes; by whom: Gobillot (much older married lawyer). Kids together: No. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "No",
+     "sources": [
+      {
+       "label": "TV Tropes",
+       "url": "http://tvtropes.org/pmwiki/pmwiki.php/Film/LoveIsMyProfession"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside plot source (TV Tropes) was recorded on the Muse card; second source not verified in this pass.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 372
+    }
+   }
+  },
+  {
+   "id": 5187,
+   "title": "Thy Womb (Sinapupunan)",
+   "subtitle": "",
+   "year": "2012",
+   "meta": "Film · Philippines · Filipino/Tausug · dir. Brillante Mendoza · Nora Aunor",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Bangas-An, an elderly fisherman, and his wife Shaleha, who cannot bear children, arrange for him to take a young second wife, Mersila, to bear a child; Mersila bears his son. Not surrogacy: the child is the second wife's own by her husband. Pregnant during hypnosis/event: No hypnosis (pregnant by the elderly husband). Ends up pregnant: Yes; by whom: Bangas-An (elderly husband). Kids together: Yes, a son. Kids from before: Unknown (Mersila); Shaleha has none. Why added: an elderly husband takes a young second wife so she can bear him a child, and she bears his son (polygamy + pregnancy; surrogacy categories do not fit because she carries her own husband's child). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Polygamy + pregnancy + intimate / sex scenes”, “Romantic drama / family drama”.",
+   "character": "Shaleha (first wife) and young second wife Mersila",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Bangas-An (elderly husband))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the elderly husband). Ends pregnant: Yes; by whom: Bangas-An (elderly husband). Kids together: Yes, a son. Kids from before: Unknown (Mersila); Shaleha has none.",
+   "kids_status": "Has kids from before: Unknown (Mersila); Shaleha has none",
+   "kids_together": "Yes, a son",
+   "pregnant_end": "Yes",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "polygamy-pregnancy",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Thy_Womb"
+    },
+    {
+     "label": "Showbiz Portal review",
+     "url": "https://www.showbizportal.net/2012/12/the-womb-movie-review-nora-aunor.html?m=1"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:3": {
+     "title": "Thy Womb (Sinapupunan)",
+     "year": "2012",
+     "format": "movie",
+     "meta": "Film · Philippines · Filipino/Tausug · dir. Brillante Mendoza · Nora Aunor",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "polygamy-pregnancy",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Shaleha (first wife) and young second wife Mersila",
+     "summary": "Bangas-An, an elderly fisherman, and his wife Shaleha, who cannot bear children, arrange for him to take a young second wife, Mersila, to bear a child; Mersila bears his son. Not surrogacy: the child is the second wife's own by her husband. Pregnant during hypnosis/event: No hypnosis (pregnant by the elderly husband). Ends up pregnant: Yes; by whom: Bangas-An (elderly husband). Kids together: Yes, a son. Kids from before: Unknown (Mersila); Shaleha has none. Why added: an elderly husband takes a young second wife so she can bear him a child, and she bears his son (polygamy + pregnancy; surrogacy categories do not fit because she carries her own husband's child). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Polygamy + pregnancy + intimate / sex scenes”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the elderly husband)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Bangas-An (elderly husband))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the elderly husband). Ends pregnant: Yes; by whom: Bangas-An (elderly husband). Kids together: Yes, a son. Kids from before: Unknown (Mersila); Shaleha has none.",
+     "kids_status": "Has kids from before: Unknown (Mersila); Shaleha has none",
+     "kids_together": "Yes, a son",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Thy_Womb"
+      },
+      {
+       "label": "Showbiz Portal review",
+       "url": "https://www.showbizportal.net/2012/12/the-womb-movie-review-nora-aunor.html?m=1"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 373
+    }
+   }
+  },
+  {
+   "id": 5188,
+   "title": "Accidentally Pregnant by My Loving CEO",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Vertical short drama · English · NetShort · 79 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Mary Smith's mother is hospitalized and her father sells Mary out for his own gain; at just 20, Mary crosses paths with Matthew Harris, CEO of Harris Group, and ends up pregnant with his child. Later her father sells the pregnant Mary to a local businessman who demands an abortion. Pregnant during hypnosis/event: No hypnosis (pregnant by the older CEO). Ends up pregnant: Yes; by whom: Matthew Harris (CEO). Kids together: Unknown. Kids from before: Unknown. Why added: 20-year-old Mary becomes pregnant by the CEO Matthew despite the age gap. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+   "character": "Mary Smith (20)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Matthew Harris (CEO))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older CEO). Ends pregnant: Yes; by whom: Matthew Harris (CEO). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "NetShort",
+     "url": "https://netshort.com/full-episodes/accidentally-pregnant-by-my-loving-ceo"
+    },
+    {
+     "label": "NetShort episode 6 synopsis",
+     "url": "https://netshort.com/episode/accidentally-pregnant-by-my-loving-ceo-1863551289673564162-ep-6"
+    },
+    {
+     "label": "HaveDrama",
+     "url": "https://havedrama.com/drama/accidentally-pregnant-by-my-loving-ceo-esbyi3tz"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:4": {
+     "title": "Accidentally Pregnant by My Loving CEO",
+     "year": "2024",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · NetShort · 79 episodes",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Mary Smith (20)",
+     "summary": "Mary Smith's mother is hospitalized and her father sells Mary out for his own gain; at just 20, Mary crosses paths with Matthew Harris, CEO of Harris Group, and ends up pregnant with his child. Later her father sells the pregnant Mary to a local businessman who demands an abortion. Pregnant during hypnosis/event: No hypnosis (pregnant by the older CEO). Ends up pregnant: Yes; by whom: Matthew Harris (CEO). Kids together: Unknown. Kids from before: Unknown. Why added: 20-year-old Mary becomes pregnant by the CEO Matthew despite the age gap. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older CEO)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Matthew Harris (CEO))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older CEO). Ends pregnant: Yes; by whom: Matthew Harris (CEO). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "NetShort",
+       "url": "https://netshort.com/full-episodes/accidentally-pregnant-by-my-loving-ceo"
+      },
+      {
+       "label": "NetShort episode 6 synopsis",
+       "url": "https://netshort.com/episode/accidentally-pregnant-by-my-loving-ceo-1863551289673564162-ep-6"
+      },
+      {
+       "label": "HaveDrama",
+       "url": "https://havedrama.com/drama/accidentally-pregnant-by-my-loving-ceo-esbyi3tz"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 377,
+     "season": "N/A (vertical drama)",
+     "episode": "79 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5189,
+   "title": "My Sugar Daddy Is Now My Delivery Boy",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English · ShortMax · 29 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "After three years as a contract girlfriend, Ella is handed five million dollars and told by her sugar daddy Zander that he is getting married; she walks away, then discovers she is pregnant, and later finds the former CEO working as a delivery man. Pregnant during hypnosis/event: No hypnosis (pregnant by her sugar daddy). Ends up pregnant: Yes; by whom: Zander (her sugar daddy). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman in a sugar-daddy arrangement becomes pregnant by her sugar daddy (older-man framing; ages not stated). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: ages of Ella and Zander are not stated; the older-man framing rests on the 'sugar daddy' premise only.",
+   "character": "Ella (contract girlfriend)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Zander (her sugar daddy))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by her sugar daddy). Ends pregnant: Yes; by whom: Zander (her sugar daddy). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: ages of Ella and Zander are not stated; the older-man framing rests on the 'sugar daddy' premise only.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaFren (ShortMax listing)",
+     "url": "http://dramafren.live/drama/shortmax/864610-my-sugar-daddy-is-now-my-delivery-boy?lang=en"
+    },
+    {
+     "label": "Facebook reel",
+     "url": "https://www.facebook.com/reel/1068751905869439/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:5": {
+     "title": "My Sugar Daddy Is Now My Delivery Boy",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · ShortMax · 29 episodes",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Ella (contract girlfriend)",
+     "summary": "After three years as a contract girlfriend, Ella is handed five million dollars and told by her sugar daddy Zander that he is getting married; she walks away, then discovers she is pregnant, and later finds the former CEO working as a delivery man. Pregnant during hypnosis/event: No hypnosis (pregnant by her sugar daddy). Ends up pregnant: Yes; by whom: Zander (her sugar daddy). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman in a sugar-daddy arrangement becomes pregnant by her sugar daddy (older-man framing; ages not stated). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: ages of Ella and Zander are not stated; the older-man framing rests on the 'sugar daddy' premise only.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by her sugar daddy)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Zander (her sugar daddy))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by her sugar daddy). Ends pregnant: Yes; by whom: Zander (her sugar daddy). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "DramaFren (ShortMax listing)",
+       "url": "http://dramafren.live/drama/shortmax/864610-my-sugar-daddy-is-now-my-delivery-boy?lang=en"
+      },
+      {
+       "label": "Facebook reel",
+       "url": "https://www.facebook.com/reel/1068751905869439/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: ages of Ella and Zander are not stated; the older-man framing rests on the 'sugar daddy' premise only.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 381,
+     "season": "N/A (vertical drama)",
+     "episode": "29 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5190,
+   "title": "My Rival's Dad Loves Me",
+   "subtitle": "",
+   "year": "Unknown",
+   "meta": "Vertical short drama · English · FreeReels / DramaWave / GoodShort · 74 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "After being humiliated by her crush and rival, a drunk Emily sleeps with an older man, David, mistaking him for a host; pregnant, she flees his marriage proposal. David is her rival's father. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: David (older man, her rival's father). Kids together: Unknown. Kids from before: Unknown. Why added: a drunk young woman sleeps with an older man, her rival's billionaire father, and becomes pregnant. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+   "character": "Emily (also named Eliana in one listing)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by David (older man, her rival's father))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: David (older man, her rival's father). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaWave on YouTube (synopsis)",
+     "url": "https://www.youtube.com/watch?v=2nsHPQdrnGM"
+    },
+    {
+     "label": "GoodShort (alt. title In His Glow, She Bloomed)",
+     "url": "https://www.goodshort.com/episode/in-his-glow-she-bloomed-31001018864/003-12597590"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [
+    "2nsHPQdrnGM"
+   ],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/2nsHPQdrnGM.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:6": {
+     "title": "My Rival's Dad Loves Me",
+     "year": "Unknown",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · FreeReels / DramaWave / GoodShort · 74 episodes",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Emily (also named Eliana in one listing)",
+     "summary": "After being humiliated by her crush and rival, a drunk Emily sleeps with an older man, David, mistaking him for a host; pregnant, she flees his marriage proposal. David is her rival's father. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: David (older man, her rival's father). Kids together: Unknown. Kids from before: Unknown. Why added: a drunk young woman sleeps with an older man, her rival's billionaire father, and becomes pregnant. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by David (older man, her rival's father))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: David (older man, her rival's father). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "DramaWave on YouTube (synopsis)",
+       "url": "https://www.youtube.com/watch?v=2nsHPQdrnGM"
+      },
+      {
+       "label": "GoodShort (alt. title In His Glow, She Bloomed)",
+       "url": "https://www.goodshort.com/episode/in-his-glow-she-bloomed-31001018864/003-12597590"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 382,
+     "season": "N/A (vertical drama)",
+     "episode": "74 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5191,
+   "title": "Married My Dad's Billionaire Friend",
+   "subtitle": "",
+   "year": "Unknown",
+   "meta": "Vertical short drama · English · DramaBox · 56 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Young designer Daphne marries Richard, her late father's billionaire best friend; love deepens and Daphne gets pregnant. Pregnant during hypnosis/event: No hypnosis (pregnant by her older husband). Ends up pregnant: Yes; by whom: Richard (husband, her late father's billionaire friend). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman marries her late father's billionaire best friend (father's generation) and becomes pregnant. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source (Dramellow) recorded; second source not verified in this pass.",
+   "character": "Daphne (young designer)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Richard (husband, her late father's billionaire friend))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by her older husband). Ends pregnant: Yes; by whom: Richard (husband, her late father's billionaire friend). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside plot source (Dramellow) recorded; second source not verified in this pass.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Dramellow (DramaBox listing)",
+     "url": "https://dramellow.com/en/drama/married-my-dad-s-billionaire-friend-dramabox-42000014372"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:7": {
+     "title": "Married My Dad's Billionaire Friend",
+     "year": "Unknown",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · DramaBox · 56 episodes",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Daphne (young designer)",
+     "summary": "Young designer Daphne marries Richard, her late father's billionaire best friend; love deepens and Daphne gets pregnant. Pregnant during hypnosis/event: No hypnosis (pregnant by her older husband). Ends up pregnant: Yes; by whom: Richard (husband, her late father's billionaire friend). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman marries her late father's billionaire best friend (father's generation) and becomes pregnant. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source (Dramellow) recorded; second source not verified in this pass.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by her older husband)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Richard (husband, her late father's billionaire friend))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by her older husband). Ends pregnant: Yes; by whom: Richard (husband, her late father's billionaire friend). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Dramellow (DramaBox listing)",
+       "url": "https://dramellow.com/en/drama/married-my-dad-s-billionaire-friend-dramabox-42000014372"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside plot source (Dramellow) recorded; second source not verified in this pass.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 383,
+     "season": "N/A (vertical drama)",
+     "episode": "56 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5192,
+   "title": "The Snapper",
+   "subtitle": "",
+   "year": "1993",
+   "meta": "Film (BBC Screen Two / cinema) · Ireland · English · dir. Stephen Frears",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Soon after a wild night at the pub, twenty-year-old Sharon Curley finds herself pregnant by a man she loathes and refuses to name the father; her family eventually supports her decision to keep the baby. The father is revealed to be George Burgess, the father of her friend Yvonne, who had sex with an inebriated Sharon. Content note: non-consensual conception (assault while drunk); no hypnosis. Pregnant during hypnosis/event: No hypnosis (pregnant after the assault). Ends up pregnant: Yes; by whom: George Burgess (older neighbour, father of her friend). Kids together: Unknown (baby kept; not a couple). Kids from before: No. Why added: a 20-year-old woman becomes pregnant by a much older neighbour, the father of her friend (young adult woman pregnant by an older man). Content note: the conception was non-consensual — the older man had sex with her while she was drunk. Fits the category tag(s) “pregnant”, “Romantic drama / family drama”, “Paternity / infidelity mystery”.",
+   "character": "Sharon Curley (20)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by George Burgess (older neighbour, father of her friend))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant after the assault). Ends pregnant: Yes; by whom: George Burgess (older neighbour, father of her friend). Kids together: Unknown (baby kept; not a couple). Kids from before: No.",
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown (baby kept; not a couple)",
+   "pregnant_end": "Yes",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "movie",
+   "categories": [
+    "pregnant",
+    "index-63",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Snapper_(film)"
+    },
+    {
+     "label": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/m/snapper"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/the-snapper/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:8": {
+     "title": "The Snapper",
+     "year": "1993",
+     "format": "movie",
+     "meta": "Film (BBC Screen Two / cinema) · Ireland · English · dir. Stephen Frears",
+     "categories": [
+      "pregnant",
+      "index-63",
+      "index-57"
+     ],
+     "tags": [],
+     "character": "Sharon Curley (20)",
+     "summary": "Soon after a wild night at the pub, twenty-year-old Sharon Curley finds herself pregnant by a man she loathes and refuses to name the father; her family eventually supports her decision to keep the baby. The father is revealed to be George Burgess, the father of her friend Yvonne, who had sex with an inebriated Sharon. Content note: non-consensual conception (assault while drunk); no hypnosis. Pregnant during hypnosis/event: No hypnosis (pregnant after the assault). Ends up pregnant: Yes; by whom: George Burgess (older neighbour, father of her friend). Kids together: Unknown (baby kept; not a couple). Kids from before: No. Why added: a 20-year-old woman becomes pregnant by a much older neighbour, the father of her friend (young adult woman pregnant by an older man). Content note: the conception was non-consensual — the older man had sex with her while she was drunk. Fits the category tag(s) “pregnant”, “Romantic drama / family drama”, “Paternity / infidelity mystery”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant after the assault)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by George Burgess (older neighbour, father of her friend))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant after the assault). Ends pregnant: Yes; by whom: George Burgess (older neighbour, father of her friend). Kids together: Unknown (baby kept; not a couple). Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown (baby kept; not a couple)",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Snapper_(film)"
+      },
+      {
+       "label": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/snapper"
+      },
+      {
+       "label": "Letterboxd",
+       "url": "https://letterboxd.com/film/the-snapper/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 384
+    }
+   }
+  },
+  {
+   "id": 5193,
+   "title": "Living in Seduced Circumstances",
+   "subtitle": "",
+   "year": "2011",
+   "meta": "Film · Filipino-American · Vietnamese dialogue · dir. Ian Gamazon",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Heavily pregnant young Vietnamese woman Minh drives the drugged, captive middle-aged Mr Thanh to an isolated chalet and torments him, explaining they met eight months ago ('You had a good time'); the truth about their shared past emerges later. Pregnant during hypnosis/event: No hypnosis (already pregnant). Ends up pregnant: Yes (already pregnant); by whom: Unknown (possibly Mr Thanh; paternity not confirmed by sources). Kids together: Unknown. Kids from before: Unknown. Why added: a young pregnant woman takes revenge on a middle-aged man she had met months earlier ('you had a good time'). Fits the category tag(s) “pregnant”, “Romantic drama / family drama”. Loose fit: paternity by the older man is implied by the affair framing but not confirmed; Minh's exact age is not stated (described as a young woman).",
+   "character": "Minh (heavily pregnant young Vietnamese woman)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant) (by Unknown (possibly Mr Thanh; paternity not confirmed by sources))",
+   "pregnancy_note": "Pregnant during: No hypnosis (already pregnant). Ends pregnant: Yes (already pregnant); by whom: Unknown (possibly Mr Thanh; paternity not confirmed by sources). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes (already pregnant)",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: paternity by the older man is implied by the affair framing but not confirmed; Minh's exact age is not stated (described as a young woman).",
+   "format": "movie",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Variety review",
+     "url": "https://variety.com/2011/film/reviews/living-in-seduced-circumstances-1117944906/"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1515859/"
+    },
+    {
+     "label": "Cinequest",
+     "url": "https://www.cinequest.org/films/157994/living-seduced-circumstances"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:9": {
+     "title": "Living in Seduced Circumstances",
+     "year": "2011",
+     "format": "movie",
+     "meta": "Film · Filipino-American · Vietnamese dialogue · dir. Ian Gamazon",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Minh (heavily pregnant young Vietnamese woman)",
+     "summary": "Heavily pregnant young Vietnamese woman Minh drives the drugged, captive middle-aged Mr Thanh to an isolated chalet and torments him, explaining they met eight months ago ('You had a good time'); the truth about their shared past emerges later. Pregnant during hypnosis/event: No hypnosis (already pregnant). Ends up pregnant: Yes (already pregnant); by whom: Unknown (possibly Mr Thanh; paternity not confirmed by sources). Kids together: Unknown. Kids from before: Unknown. Why added: a young pregnant woman takes revenge on a middle-aged man she had met months earlier ('you had a good time'). Fits the category tag(s) “pregnant”, “Romantic drama / family drama”. Loose fit: paternity by the older man is implied by the affair framing but not confirmed; Minh's exact age is not stated (described as a young woman).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (already pregnant)",
+     "pregnant_end": "Yes (already pregnant)",
+     "pregnancy_outcome": "Yes (already pregnant) (by Unknown (possibly Mr Thanh; paternity not confirmed by sources))",
+     "pregnancy_note": "Pregnant during: No hypnosis (already pregnant). Ends pregnant: Yes (already pregnant); by whom: Unknown (possibly Mr Thanh; paternity not confirmed by sources). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Variety review",
+       "url": "https://variety.com/2011/film/reviews/living-in-seduced-circumstances-1117944906/"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt1515859/"
+      },
+      {
+       "label": "Cinequest",
+       "url": "https://www.cinequest.org/films/157994/living-seduced-circumstances"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: paternity by the older man is implied by the affair framing but not confirmed; Minh's exact age is not stated (described as a young woman).",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 385
+    }
+   }
+  },
+  {
+   "id": 5194,
+   "title": "Pregnant by My Ex's Father",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English · DramaBox / ReelShort",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Delivery girl Elara stumbles into mafia don Silas Thorne's room and ends up carrying his child; she discovers her boyfriend Jackson is Silas's son, and Silas proposes. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Silas Thorne (mafia don, her ex's father). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman becomes pregnant by a mafia don who turns out to be her boyfriend's father. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+   "character": "Elara (delivery girl)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Silas Thorne (mafia don, her ex's father))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Silas Thorne (mafia don, her ex's father). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ShortDramaBuzz",
+     "url": "https://shortdramabuzz.com/drama/dramabox-pregnant-by-my-ex-s-father/"
+    },
+    {
+     "label": "Dramellow",
+     "url": "https://dramellow.com/en/drama/pregnant-by-my-ex-s-father-reelshort-6aa8dad9632d51a1f901d837"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:10"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:10": {
+     "title": "Pregnant by My Ex's Father",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · DramaBox / ReelShort",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Elara (delivery girl)",
+     "summary": "Delivery girl Elara stumbles into mafia don Silas Thorne's room and ends up carrying his child; she discovers her boyfriend Jackson is Silas's son, and Silas proposes. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Silas Thorne (mafia don, her ex's father). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman becomes pregnant by a mafia don who turns out to be her boyfriend's father. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Silas Thorne (mafia don, her ex's father))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Silas Thorne (mafia don, her ex's father). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "ShortDramaBuzz",
+       "url": "https://shortdramabuzz.com/drama/dramabox-pregnant-by-my-ex-s-father/"
+      },
+      {
+       "label": "Dramellow",
+       "url": "https://dramellow.com/en/drama/pregnant-by-my-ex-s-father-reelshort-6aa8dad9632d51a1f901d837"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 386,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5195,
+   "title": "Only Her: Pregnant with My Ex's Mafia Father",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Young orphan nurse Elena becomes pregnant by mafia godfather Dante, the father of her ex Julian, after a one-night encounter; listings tag it age-gap/pregnancy. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Dante (mafia godfather, her ex's father). Kids together: Unknown. Kids from before: Unknown. Why added: a young nurse becomes pregnant by a mafia godfather, her ex's father (age-gap tagged). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+   "character": "Elena (young orphan nurse)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Dante (mafia godfather, her ex's father))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Dante (mafia godfather, her ex's father). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "CineNotes",
+     "url": "https://cinenotes.com/only-her-pregnant-with-my-exs-mafia-father-how-to-watch-for-free-ohpm/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:11"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:11": {
+     "title": "Only Her: Pregnant with My Ex's Mafia Father",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Elena (young orphan nurse)",
+     "summary": "Young orphan nurse Elena becomes pregnant by mafia godfather Dante, the father of her ex Julian, after a one-night encounter; listings tag it age-gap/pregnancy. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Dante (mafia godfather, her ex's father). Kids together: Unknown. Kids from before: Unknown. Why added: a young nurse becomes pregnant by a mafia godfather, her ex's father (age-gap tagged). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Dante (mafia godfather, her ex's father))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Dante (mafia godfather, her ex's father). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "CineNotes",
+       "url": "https://cinenotes.com/only-her-pregnant-with-my-exs-mafia-father-how-to-watch-for-free-ohpm/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 387,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5196,
+   "title": "I Ditched My Ex and Had Five Babies with His Alpha Dad",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "AI vertical short drama · English",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Reborn Vivienne turns to her ex Ethan's Alpha father Richard; a fated-mate bond forms and she becomes pregnant with his five babies. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Richard (her ex's Alpha father). Kids together: Yes, five babies (expected). Kids from before: Unknown. Why added: a young woman turns to her ex's Alpha father and becomes pregnant with his five babies. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+   "character": "Vivienne (reborn heroine)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Richard (her ex's Alpha father))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Richard (her ex's Alpha father). Kids together: Yes, five babies (expected). Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Yes, five babies (expected)",
+   "pregnant_end": "Yes",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ShortDramaUSA",
+     "url": "https://shortdramausa.com/series/i-ditched-my-ex-and-had-five-babies-with-his-alpha-dad/"
+    },
+    {
+     "label": "ReelShorts.app",
+     "url": "https://reelshorts.app/es/title/5520"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:12"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:12": {
+     "title": "I Ditched My Ex and Had Five Babies with His Alpha Dad",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "AI vertical short drama · English",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Vivienne (reborn heroine)",
+     "summary": "Reborn Vivienne turns to her ex Ethan's Alpha father Richard; a fated-mate bond forms and she becomes pregnant with his five babies. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Richard (her ex's Alpha father). Kids together: Yes, five babies (expected). Kids from before: Unknown. Why added: a young woman turns to her ex's Alpha father and becomes pregnant with his five babies. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Richard (her ex's Alpha father))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Richard (her ex's Alpha father). Kids together: Yes, five babies (expected). Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Yes, five babies (expected)",
+     "sources": [
+      {
+       "label": "ShortDramaUSA",
+       "url": "https://shortdramausa.com/series/i-ditched-my-ex-and-had-five-babies-with-his-alpha-dad/"
+      },
+      {
+       "label": "ReelShorts.app",
+       "url": "https://reelshorts.app/es/title/5520"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 388,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5197,
+   "title": "Uncle Richard is My Baby Daddy",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Reborn Jocelyn is carrying the baby of Richard Asher, the powerful uncle of her husband Colton; listings tag it age-gap/pregnancy. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Richard Asher (her husband's uncle). Kids together: Unknown. Kids from before: Unknown. Why added: a woman is pregnant by her husband's powerful uncle (older, age-gap tagged). Fits the category tag(s) “pregnant”, “Paternity / infidelity mystery”, “Romantic drama / family drama”. Loose fit: only one outside plot source recorded; second source not verified in this pass. In-law (husband's uncle), not blood relation.",
+   "character": "Jocelyn (reborn heroine)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Richard Asher (her husband's uncle))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Richard Asher (her husband's uncle). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside plot source recorded; second source not verified in this pass. In-law (husband's uncle), not blood relation.",
+   "format": "vertical series",
+   "categories": [
+    "pregnant",
+    "index-57",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Dramalu",
+     "url": "https://dramalu.com/series/uncle-richard-is-my-baby-daddy"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:13"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:13": {
+     "title": "Uncle Richard is My Baby Daddy",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English",
+     "categories": [
+      "pregnant",
+      "index-57",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Jocelyn (reborn heroine)",
+     "summary": "Reborn Jocelyn is carrying the baby of Richard Asher, the powerful uncle of her husband Colton; listings tag it age-gap/pregnancy. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Richard Asher (her husband's uncle). Kids together: Unknown. Kids from before: Unknown. Why added: a woman is pregnant by her husband's powerful uncle (older, age-gap tagged). Fits the category tag(s) “pregnant”, “Paternity / infidelity mystery”, “Romantic drama / family drama”. Loose fit: only one outside plot source recorded; second source not verified in this pass. In-law (husband's uncle), not blood relation.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Richard Asher (her husband's uncle))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Richard Asher (her husband's uncle). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Dramalu",
+       "url": "https://dramalu.com/series/uncle-richard-is-my-baby-daddy"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside plot source recorded; second source not verified in this pass. In-law (husband's uncle), not blood relation.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 389,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5198,
+   "title": "Falling for My Ex's Mafia Dad",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Fay Alden dumps her cheating boyfriend Daniel and has a steamy affair with his father, Mafia King Kent, who is old enough to be her dad; she becomes pregnant with Kent's baby. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Kent (Mafia King, her ex's father). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman has an affair with her ex's father, a mafia king 'old enough to be her dad', and becomes pregnant by him. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+   "character": "Fay Alden",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Kent (Mafia King, her ex's father))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Kent (Mafia King, her ex's father). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Enpulse Drama blog",
+     "url": "https://www.enpulsedrama.com/blog/falling-for-my-exs-mafia-dad-what-in-the-mob-soap-madness"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:14"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:14": {
+     "title": "Falling for My Ex's Mafia Dad",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Fay Alden",
+     "summary": "Fay Alden dumps her cheating boyfriend Daniel and has a steamy affair with his father, Mafia King Kent, who is old enough to be her dad; she becomes pregnant with Kent's baby. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: Kent (Mafia King, her ex's father). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman has an affair with her ex's father, a mafia king 'old enough to be her dad', and becomes pregnant by him. Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Kent (Mafia King, her ex's father))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: Kent (Mafia King, her ex's father). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Enpulse Drama blog",
+       "url": "https://www.enpulsedrama.com/blog/falling-for-my-exs-mafia-dad-what-in-the-mob-soap-madness"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside plot source recorded; second source not verified in this pass.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 390,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5199,
+   "title": "Pregnant by the Man My Dad Secretly Loved",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English · ReelShorts · 50 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Lily is secretly pregnant by her father's former partner, a silver-haired man who once ruled the underworld beside Arthur. When Arthur catches them together the ultrasound comes out; he later drags Lily to a warehouse and calls in a masked man with a syringe to 'fix this little mistake', while Lily screams that it is his own grandchild. Content note: threatened forced termination. The father's former partner is a man, not a blood relative of Lily. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: her father's former partner (silver-haired older man). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman is secretly pregnant by a silver-haired former underworld ruler, her father's former partner; her father threatens a forced termination. Fits the category tag(s) “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source (ReelShorts synopsis); Lily's exact age is not stated (adult daughter).",
+   "character": "Lily (adult daughter)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by her father's former partner (silver-haired older man))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: her father's former partner (silver-haired older man). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside plot source (ReelShorts synopsis); Lily's exact age is not stated (adult daughter).",
+   "format": "vertical series",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ReelShorts",
+     "url": "https://www.reelshorts.org/series/pregnant-by-the-man-my-dad-secretly-loved/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:15"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:15": {
+     "title": "Pregnant by the Man My Dad Secretly Loved",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · ReelShorts · 50 episodes",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Lily (adult daughter)",
+     "summary": "Lily is secretly pregnant by her father's former partner, a silver-haired man who once ruled the underworld beside Arthur. When Arthur catches them together the ultrasound comes out; he later drags Lily to a warehouse and calls in a masked man with a syringe to 'fix this little mistake', while Lily screams that it is his own grandchild. Content note: threatened forced termination. The father's former partner is a man, not a blood relative of Lily. Pregnant during hypnosis/event: No hypnosis (pregnant by the older man). Ends up pregnant: Yes; by whom: her father's former partner (silver-haired older man). Kids together: Unknown. Kids from before: Unknown. Why added: a young woman is secretly pregnant by a silver-haired former underworld ruler, her father's former partner; her father threatens a forced termination. Fits the category tag(s) “pregnant”, “Romantic drama / family drama”. Loose fit: only one outside plot source (ReelShorts synopsis); Lily's exact age is not stated (adult daughter).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older man)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by her father's former partner (silver-haired older man))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older man). Ends pregnant: Yes; by whom: her father's former partner (silver-haired older man). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "ReelShorts",
+       "url": "https://www.reelshorts.org/series/pregnant-by-the-man-my-dad-secretly-loved/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside plot source (ReelShorts synopsis); Lily's exact age is not stated (adult daughter).",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 391,
+     "season": "N/A (vertical drama)",
+     "episode": "50 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5200,
+   "title": "Kiskisan",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Feature film · Philippines · Vivamax (adult-rated streaming)",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Pregnant Adele repeatedly has sex with her fiancé Rener, and in a later scene with Bea, Cheska and Rener. Pregnant during hypnosis/event: Yes (pregnant during the sex scenes; no hypnosis). Ends up pregnant: Yes (already pregnant); by whom: Unknown (fiancé Rener is her partner). Kids together: Unknown. Kids from before: Unknown. Why added: a pregnant woman has sex with her fiancé during the pregnancy. Fits the category tag(s) “Pregnant characters having sex”, “Pregnant lesbian couple — intimate/sex scene”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”.",
+   "character": "Adele (pregnant fiancée)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant) (by Unknown (fiancé Rener is her partner))",
+   "pregnancy_note": "Pregnant during: Yes (pregnant during the sex scenes; no hypnosis). Ends pregnant: Yes (already pregnant); by whom: Unknown (fiancé Rener is her partner). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes (already pregnant)",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "pregnant-lesbian-intimate",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "Letterboxd review",
+     "url": "https://letterboxd.com/jrtawasil/film/kiskisan-2024/"
+    },
+    {
+     "label": "KhabriBhai storyline",
+     "url": "https://www.khabribhai.com/vivamax-kiskisan-2024-storyline-explained-star-cast-release-date-pics-and-how-to-watch/"
+    },
+    {
+     "label": "Pikapika",
+     "url": "https://pikapika.ph/pikachur/now-streaming-the-robb-guinto-and-apple-dy-starrer-kiskisan"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:16"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:16": {
+     "title": "Kiskisan",
+     "year": "2024",
+     "format": "movie",
+     "meta": "Feature film · Philippines · Vivamax (adult-rated streaming)",
+     "categories": [
+      "pregnant-sex",
+      "pregnant-lesbian-intimate",
+      "erotic-mainstream"
+     ],
+     "tags": [],
+     "character": "Adele (pregnant fiancée)",
+     "summary": "Pregnant Adele repeatedly has sex with her fiancé Rener, and in a later scene with Bea, Cheska and Rener. Pregnant during hypnosis/event: Yes (pregnant during the sex scenes; no hypnosis). Ends up pregnant: Yes (already pregnant); by whom: Unknown (fiancé Rener is her partner). Kids together: Unknown. Kids from before: Unknown. Why added: a pregnant woman has sex with her fiancé during the pregnancy. Fits the category tag(s) “Pregnant characters having sex”, “Pregnant lesbian couple — intimate/sex scene”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes (pregnant during the sex scenes; no hypnosis)",
+     "pregnant_end": "Yes (already pregnant)",
+     "pregnancy_outcome": "Yes (already pregnant) (by Unknown (fiancé Rener is her partner))",
+     "pregnancy_note": "Pregnant during: Yes (pregnant during the sex scenes; no hypnosis). Ends pregnant: Yes (already pregnant); by whom: Unknown (fiancé Rener is her partner). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Letterboxd review",
+       "url": "https://letterboxd.com/jrtawasil/film/kiskisan-2024/"
+      },
+      {
+       "label": "KhabriBhai storyline",
+       "url": "https://www.khabribhai.com/vivamax-kiskisan-2024-storyline-explained-star-cast-release-date-pics-and-how-to-watch/"
+      },
+      {
+       "label": "Pikapika",
+       "url": "https://pikapika.ph/pikachur/now-streaming-the-robb-guinto-and-apple-dy-starrer-kiskisan"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 395
+    }
+   }
+  },
+  {
+   "id": 5201,
+   "title": "Ninjababy",
+   "subtitle": "",
+   "year": "2021",
+   "meta": "Feature film · Norway · Norwegian · dir. Yngvild Sve Flikke",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Rakel (23) finds out, way too late, that she is six months pregnant after a not-so-romantic one-night stand; she considers adoption. The Muse card records a third-trimester sex scene shown in a mixed-media sequence. Pregnant during hypnosis/event: Yes (sex after the pregnancy is known; no hypnosis). Ends up pregnant: Yes (already pregnant); by whom: the one-night stand partner. Kids together: No. Kids from before: No. Why added: a 23-year-old woman discovers she is six months pregnant; a third-trimester sex scene is shown. Fits the category tag(s) “Pregnant characters having sex”, “pregnant”, “Romantic drama / family drama”. Loose fit: the sex-while-pregnant scene is recorded on the Muse card from its cited reviews but was not re-confirmed by a second source in this pass.",
+   "character": "Rakel (23)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant) (by the one-night stand partner)",
+   "pregnancy_note": "Pregnant during: Yes (sex after the pregnancy is known; no hypnosis). Ends pregnant: Yes (already pregnant); by whom: the one-night stand partner. Kids together: No. Kids from before: No.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "Yes (already pregnant)",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: the sex-while-pregnant scene is recorded on the Muse card from its cited reviews but was not re-confirmed by a second source in this pass.",
+   "format": "movie",
+   "categories": [
+    "pregnant-sex",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/m/ninjababy"
+    },
+    {
+     "label": "European Film Academy",
+     "url": "https://www.europeanfilmawards.eu/efa-movie/ninjababy/"
+    },
+    {
+     "label": "IMDb plot",
+     "url": "https://www.imdb.com/title/tt13821562/plotsummary/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:17"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:17": {
+     "title": "Ninjababy",
+     "year": "2021",
+     "format": "movie",
+     "meta": "Feature film · Norway · Norwegian · dir. Yngvild Sve Flikke",
+     "categories": [
+      "pregnant-sex",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Rakel (23)",
+     "summary": "Rakel (23) finds out, way too late, that she is six months pregnant after a not-so-romantic one-night stand; she considers adoption. The Muse card records a third-trimester sex scene shown in a mixed-media sequence. Pregnant during hypnosis/event: Yes (sex after the pregnancy is known; no hypnosis). Ends up pregnant: Yes (already pregnant); by whom: the one-night stand partner. Kids together: No. Kids from before: No. Why added: a 23-year-old woman discovers she is six months pregnant; a third-trimester sex scene is shown. Fits the category tag(s) “Pregnant characters having sex”, “pregnant”, “Romantic drama / family drama”. Loose fit: the sex-while-pregnant scene is recorded on the Muse card from its cited reviews but was not re-confirmed by a second source in this pass.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes (sex after the pregnancy is known; no hypnosis)",
+     "pregnant_end": "Yes (already pregnant)",
+     "pregnancy_outcome": "Yes (already pregnant) (by the one-night stand partner)",
+     "pregnancy_note": "Pregnant during: Yes (sex after the pregnancy is known; no hypnosis). Ends pregnant: Yes (already pregnant); by whom: the one-night stand partner. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "sources": [
+      {
+       "label": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/ninjababy"
+      },
+      {
+       "label": "European Film Academy",
+       "url": "https://www.europeanfilmawards.eu/efa-movie/ninjababy/"
+      },
+      {
+       "label": "IMDb plot",
+       "url": "https://www.imdb.com/title/tt13821562/plotsummary/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: the sex-while-pregnant scene is recorded on the Muse card from its cited reviews but was not re-confirmed by a second source in this pass.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 396
+    }
+   }
+  },
+  {
+   "id": 5202,
+   "title": "Stormy Nights",
+   "subtitle": "",
+   "year": "1996",
+   "meta": "Erotic thriller · United States · English · dir. Alberto Vidaurri · Shannon Tweed",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "John and Jennifer McCormick are dealing with four recent miscarriages; now pregnant for a fifth time, Jennifer is on bedrest. John hires Nicole, secretly the widow of a pedestrian he killed, as housekeeper; she sets out to seduce John, leading to lust, betrayal and murder. Content note: the Muse card records that Jennifer is raped near the end and loses the child. Pregnant during hypnosis/event: Yes (pregnant during the events; no hypnosis). Ends up pregnant: Yes, then loses the child (per Muse card); by whom: her husband John. Kids together: No (four miscarriages). Kids from before: No. Why added: a married woman pregnant for the fifth time is drawn into an erotic-thriller plot of seduction and betrayal. Content note: the Muse card records that Jennifer is raped near the end and loses the child (assault, not consensual sex). Fits the category tag(s) “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “pregnant”, “Romantic drama / family drama”. Loose fit: the assault on the pregnant Jennifer is recorded on the Muse card (Letterboxd reviews) but was not confirmed in the reviews fetched here; adult cast (Shannon Tweed).",
+   "character": "Jennifer McCormick (pregnant wife, played by Shannon Tweed)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes, then loses the child (per Muse card) (by her husband John)",
+   "pregnancy_note": "Pregnant during: Yes (pregnant during the events; no hypnosis). Ends pregnant: Yes, then loses the child (per Muse card); by whom: her husband John. Kids together: No (four miscarriages). Kids from before: No.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No (four miscarriages)",
+   "pregnant_end": "Yes, then loses the child (per Muse card)",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: the assault on the pregnant Jennifer is recorded on the Muse card (Letterboxd reviews) but was not confirmed in the reviews fetched here; adult cast (Shannon Tweed).",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "The Schlock Pit review",
+     "url": "https://theschlockpit.com/2021/12/10/stormy-nights-1996/"
+    },
+    {
+     "label": "Plot Explained",
+     "url": "https://www.plotexplained.com/movie/stormynights-1996"
+    },
+    {
+     "label": "Encyclopedia.com",
+     "url": "https://www.encyclopedia.com/arts/culture-magazines/stormy-nights"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:18"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:18": {
+     "title": "Stormy Nights",
+     "year": "1996",
+     "format": "movie",
+     "meta": "Erotic thriller · United States · English · dir. Alberto Vidaurri · Shannon Tweed",
+     "categories": [
+      "erotic-mainstream",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Jennifer McCormick (pregnant wife, played by Shannon Tweed)",
+     "summary": "John and Jennifer McCormick are dealing with four recent miscarriages; now pregnant for a fifth time, Jennifer is on bedrest. John hires Nicole, secretly the widow of a pedestrian he killed, as housekeeper; she sets out to seduce John, leading to lust, betrayal and murder. Content note: the Muse card records that Jennifer is raped near the end and loses the child. Pregnant during hypnosis/event: Yes (pregnant during the events; no hypnosis). Ends up pregnant: Yes, then loses the child (per Muse card); by whom: her husband John. Kids together: No (four miscarriages). Kids from before: No. Why added: a married woman pregnant for the fifth time is drawn into an erotic-thriller plot of seduction and betrayal. Content note: the Muse card records that Jennifer is raped near the end and loses the child (assault, not consensual sex). Fits the category tag(s) “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “pregnant”, “Romantic drama / family drama”. Loose fit: the assault on the pregnant Jennifer is recorded on the Muse card (Letterboxd reviews) but was not confirmed in the reviews fetched here; adult cast (Shannon Tweed).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes (pregnant during the events; no hypnosis)",
+     "pregnant_end": "Yes, then loses the child (per Muse card)",
+     "pregnancy_outcome": "Yes, then loses the child (per Muse card) (by her husband John)",
+     "pregnancy_note": "Pregnant during: Yes (pregnant during the events; no hypnosis). Ends pregnant: Yes, then loses the child (per Muse card); by whom: her husband John. Kids together: No (four miscarriages). Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No (four miscarriages)",
+     "sources": [
+      {
+       "label": "The Schlock Pit review",
+       "url": "https://theschlockpit.com/2021/12/10/stormy-nights-1996/"
+      },
+      {
+       "label": "Plot Explained",
+       "url": "https://www.plotexplained.com/movie/stormynights-1996"
+      },
+      {
+       "label": "Encyclopedia.com",
+       "url": "https://www.encyclopedia.com/arts/culture-magazines/stormy-nights"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: the assault on the pregnant Jennifer is recorded on the Muse card (Letterboxd reviews) but was not confirmed in the reviews fetched here; adult cast (Shannon Tweed).",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 397
+    }
+   }
+  },
+  {
+   "id": 5203,
+   "title": "以婚之名 (In the Name of Marriage)",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical short drama · China · Chinese · 61 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Chu Yue, while pregnant, has sex with her lover Song Fei, suffers severe bleeding and is rushed to hospital, where the surgeon is her husband Su Ran. Pregnant during hypnosis/event: Yes (sex while pregnant; no hypnosis). Ends up pregnant: Yes (already pregnant); by whom: Unknown (husband Su Ran or lover Song Fei). Kids together: Unknown. Kids from before: Unknown. Why added: a married woman has sex with her lover while pregnant. Fits the category tag(s) “Pregnant characters having sex”, “pregnant”, “Paternity / infidelity mystery”.",
+   "character": "Chu Yue (married, pregnant)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant) (by Unknown (husband Su Ran or lover Song Fei))",
+   "pregnancy_note": "Pregnant during: Yes (sex while pregnant; no hypnosis). Ends pregnant: Yes (already pregnant); by whom: Unknown (husband Su Ran or lover Song Fei). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes (already pregnant)",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "pregnant-sex",
+    "pregnant",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "Zongyimi",
+     "url": "https://www.zongyimi.com/drama/subject/94938872764/"
+    },
+    {
+     "label": "AllShorts",
+     "url": "https://allshorts.net/drama/%E4%BB%A5%E5%A9%9A%E4%B9%8B%E5%90%8D"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:19"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:19": {
+     "title": "以婚之名 (In the Name of Marriage)",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Vertical short drama · China · Chinese · 61 episodes",
+     "categories": [
+      "pregnant-sex",
+      "pregnant",
+      "index-57"
+     ],
+     "tags": [],
+     "character": "Chu Yue (married, pregnant)",
+     "summary": "Chu Yue, while pregnant, has sex with her lover Song Fei, suffers severe bleeding and is rushed to hospital, where the surgeon is her husband Su Ran. Pregnant during hypnosis/event: Yes (sex while pregnant; no hypnosis). Ends up pregnant: Yes (already pregnant); by whom: Unknown (husband Su Ran or lover Song Fei). Kids together: Unknown. Kids from before: Unknown. Why added: a married woman has sex with her lover while pregnant. Fits the category tag(s) “Pregnant characters having sex”, “pregnant”, “Paternity / infidelity mystery”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes (sex while pregnant; no hypnosis)",
+     "pregnant_end": "Yes (already pregnant)",
+     "pregnancy_outcome": "Yes (already pregnant) (by Unknown (husband Su Ran or lover Song Fei))",
+     "pregnancy_note": "Pregnant during: Yes (sex while pregnant; no hypnosis). Ends pregnant: Yes (already pregnant); by whom: Unknown (husband Su Ran or lover Song Fei). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Zongyimi",
+       "url": "https://www.zongyimi.com/drama/subject/94938872764/"
+      },
+      {
+       "label": "AllShorts",
+       "url": "https://allshorts.net/drama/%E4%BB%A5%E5%A9%9A%E4%B9%8B%E5%90%8D"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 399,
+     "season": "N/A (vertical drama)",
+     "episode": "61 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5204,
+   "title": "Rhythm City (Sunay/Miles arc)",
+   "subtitle": "",
+   "year": "2008",
+   "meta": "TV soap opera · South Africa · e.tv",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Sunay is secretly sleeping with Miles (48, married), her boyfriend S'bu's father; in 2008 episodes Miles refuses to put the purchase of her flat in her name and she refuses to sign a contract until he gives her the title deed — a transactional relationship with the older man. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman has a transactional sexual relationship with an older married man, her boyfriend's father (48), in exchange for money and a flat. Fits the category tag(s) “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”. Loose fit: Sunay's exact age is not stated (young adult per the storyline); season/episode numbers only partly sourced (around episodes 212–215, 2008).",
+   "character": "Sunay (young girlfriend of S'bu)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: Sunay's exact age is not stated (young adult per the storyline); season/episode numbers only partly sourced (around episodes 212–215, 2008).",
+   "format": "TV series",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "TVSA Rhythm City teasers May 2008",
+     "url": "https://www.tvsa.co.za/user/blogs/viewblogpost.aspx?blogpostid=14474"
+    },
+    {
+     "label": "TVSA Rhythm City teasers March 2008",
+     "url": "http://www.tvsa.co.za/user/blogs/viewblogpost.aspx?blogpostid=14028"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:20"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:20": {
+     "title": "Rhythm City (Sunay/Miles arc)",
+     "year": "2008",
+     "format": "TV series",
+     "meta": "TV soap opera · South Africa · e.tv",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Sunay (young girlfriend of S'bu)",
+     "summary": "Sunay is secretly sleeping with Miles (48, married), her boyfriend S'bu's father; in 2008 episodes Miles refuses to put the purchase of her flat in her name and she refuses to sign a contract until he gives her the title deed — a transactional relationship with the older man. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman has a transactional sexual relationship with an older married man, her boyfriend's father (48), in exchange for money and a flat. Fits the category tag(s) “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”. Loose fit: Sunay's exact age is not stated (young adult per the storyline); season/episode numbers only partly sourced (around episodes 212–215, 2008).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "TVSA Rhythm City teasers May 2008",
+       "url": "https://www.tvsa.co.za/user/blogs/viewblogpost.aspx?blogpostid=14474"
+      },
+      {
+       "label": "TVSA Rhythm City teasers March 2008",
+       "url": "http://www.tvsa.co.za/user/blogs/viewblogpost.aspx?blogpostid=14028"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: Sunay's exact age is not stated (young adult per the storyline); season/episode numbers only partly sourced (around episodes 212–215, 2008).",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 408,
+     "season": "1 (2008)",
+     "episode": "approx. E212–E215 (May 2008 teasers)"
+    }
+   }
+  },
+  {
+   "id": 5205,
+   "title": "Our Body (아워 바디)",
+   "subtitle": "",
+   "year": "2018",
+   "meta": "Feature film · South Korea · Korean · dir. Han Ka-ram",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Ja-young, a young woman worn out after eight years preparing for the civil-service exam, sets out on her own and becomes fascinated by a runner; the Muse card records that she sleeps with an older man, Department Head Jung, at her office. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman sleeps with an older man, a department head at her office. Fits the category tag(s) “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”. Loose fit: the encounter with the older department head is recorded on the Muse card but was not confirmed in the Wikipedia summaries fetched here.",
+   "character": "Ja-young (young woman, former civil-service exam candidate)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: the encounter with the older department head is recorded on the Muse card but was not confirmed in the Wikipedia summaries fetched here.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Our_Body_(2018_film)"
+    },
+    {
+     "label": "Korean Wikipedia",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9B%8C_%EB%B0%94%EB%94%94"
+    },
+    {
+     "label": "AsianWiki",
+     "url": "https://asianwiki.com/Our_Body"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:21"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:21": {
+     "title": "Our Body (아워 바디)",
+     "year": "2018",
+     "format": "movie",
+     "meta": "Feature film · South Korea · Korean · dir. Han Ka-ram",
+     "categories": [
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Ja-young (young woman, former civil-service exam candidate)",
+     "summary": "Ja-young, a young woman worn out after eight years preparing for the civil-service exam, sets out on her own and becomes fascinated by a runner; the Muse card records that she sleeps with an older man, Department Head Jung, at her office. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman sleeps with an older man, a department head at her office. Fits the category tag(s) “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”. Loose fit: the encounter with the older department head is recorded on the Muse card but was not confirmed in the Wikipedia summaries fetched here.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Our_Body_(2018_film)"
+      },
+      {
+       "label": "Korean Wikipedia",
+       "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9B%8C_%EB%B0%94%EB%94%94"
+      },
+      {
+       "label": "AsianWiki",
+       "url": "https://asianwiki.com/Our_Body"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: the encounter with the older department head is recorded on the Muse card but was not confirmed in the Wikipedia summaries fetched here.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 409
+    }
+   }
+  },
+  {
+   "id": 5206,
+   "title": "Sleeping with My Bestie's Dad",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · English",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "The heroine, drugged by the best friend who stole her fiancé, spends the night with a mysterious man who turns out to be her best friend's father, an underground tycoon. Content note: drugging element. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman spends the night with an older man who turns out to be her best friend's father (age-gap tagged). Content note: she was drugged by her best friend beforehand. Fits the category tag(s) “Romantic drama / family drama”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”. Loose fit: only one outside source recorded (TinyShort, which returned 503 when re-fetched); heroine's age not stated.",
+   "character": "heroine (adult; name not sourced)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside source recorded (TinyShort, which returned 503 when re-fetched); heroine's age not stated.",
+   "format": "vertical series",
+   "categories": [
+    "index-63",
+    "erotic-mainstream"
+   ],
+   "sources": [
+    {
+     "label": "TinyShort",
+     "url": "https://tinyshort.fun/en/film/sleeping-with-my-besties-dad-dw"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:22"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:22": {
+     "title": "Sleeping with My Bestie's Dad",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English",
+     "categories": [
+      "index-63",
+      "erotic-mainstream"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "heroine (adult; name not sourced)",
+     "summary": "The heroine, drugged by the best friend who stole her fiancé, spends the night with a mysterious man who turns out to be her best friend's father, an underground tycoon. Content note: drugging element. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman spends the night with an older man who turns out to be her best friend's father (age-gap tagged). Content note: she was drugged by her best friend beforehand. Fits the category tag(s) “Romantic drama / family drama”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”. Loose fit: only one outside source recorded (TinyShort, which returned 503 when re-fetched); heroine's age not stated.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "TinyShort",
+       "url": "https://tinyshort.fun/en/film/sleeping-with-my-besties-dad-dw"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside source recorded (TinyShort, which returned 503 when re-fetched); heroine's age not stated.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 414,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5207,
+   "title": "Married to a Man Twelve Years Older",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical short drama · FreeReels",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Beatriz marries Guilherme, twelve years older, to save her father's business; living together reveals marital intimacy. Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: Unknown. Kids from before: Unknown. Why added: a woman marries a man twelve years older and the marriage reveals marital intimacy. Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: only one outside source recorded; sex scene only implied by marital intimacy.",
+   "character": "Beatriz",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No (by N/A)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "No",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside source recorded; sex scene only implied by marital intimacy.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaDunyam",
+     "url": "https://dramadunyam.com/en/series/married-to-a-man-twelve-years-older-freereels"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:23"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:23": {
+     "title": "Married to a Man Twelve Years Older",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical short drama · FreeReels",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Beatriz",
+     "summary": "Beatriz marries Guilherme, twelve years older, to save her father's business; living together reveals marital intimacy. Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: Unknown. Kids from before: Unknown. Why added: a woman marries a man twelve years older and the marriage reveals marital intimacy. Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: only one outside source recorded; sex scene only implied by marital intimacy.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "No",
+     "pregnancy_outcome": "No (by N/A)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "DramaDunyam",
+       "url": "https://dramadunyam.com/en/series/married-to-a-man-twelve-years-older-freereels"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside source recorded; sex scene only implied by marital intimacy.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 416,
+     "season": "N/A (vertical drama)",
+     "episode": "Unknown (episode count not sourced)"
+    }
+   }
+  },
+  {
+   "id": 5208,
+   "title": "Anne Yarısı [Mother Half] — Ep. 11",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "TV series episode · Türkiye · Turkish · NOW · aired 8 Dec 2026",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "In episode 11 (8 December 2026), Bahar comes to the mansion and announces that she is pregnant by Ali; sources describe it as a claim, made with a fake ultrasound document in a scheme to break up Ali and Zeynep. Pregnant during hypnosis/event: No (fake claim). Ends up pregnant: No (fake claim); by whom: N/A (claimed: Ali). Kids together: Unknown. Kids from before: Unknown. Why added: a woman falsely claims to be pregnant, with a fake ultrasound document (fake pregnancy exposed). Fits the category tag(s) “Crime / fraud — fake pregnancy exposed”, “Romantic drama / family drama”.",
+   "character": "Bahar (adult)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No (fake claim) (by N/A (claimed: Ali))",
+   "pregnancy_note": "Pregnant during: No (fake claim). Ends pregnant: No (fake claim); by whom: N/A (claimed: Ali). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "No (fake claim)",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "TV series",
+   "categories": [
+    "index-61",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Dizi Seti",
+     "url": "https://diziseti.tv/anne-yarisi-bahar-hamile-mi-ali-zeyneple-bosanacak-mi/"
+    },
+    {
+     "label": "Diziler.com",
+     "url": "https://www.diziler.com/anne-yarisi-11-bolumde-bahar-herkese-aliden-hamile-oldugunu-soyledi-ali-zeynepin-ask-itirafini-duydu"
+    },
+    {
+     "label": "NOW clip on YouTube",
+     "url": "https://www.youtube.com/watch?v=FJCzcVBaaaE"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [
+    "FJCzcVBaaaE"
+   ],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:24"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/FJCzcVBaaaE.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:24": {
+     "title": "Anne Yarısı [Mother Half] — Ep. 11",
+     "year": "2026",
+     "format": "TV series",
+     "meta": "TV series episode · Türkiye · Turkish · NOW · aired 8 Dec 2026",
+     "categories": [
+      "index-61",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Bahar (adult)",
+     "summary": "In episode 11 (8 December 2026), Bahar comes to the mansion and announces that she is pregnant by Ali; sources describe it as a claim, made with a fake ultrasound document in a scheme to break up Ali and Zeynep. Pregnant during hypnosis/event: No (fake claim). Ends up pregnant: No (fake claim); by whom: N/A (claimed: Ali). Kids together: Unknown. Kids from before: Unknown. Why added: a woman falsely claims to be pregnant, with a fake ultrasound document (fake pregnancy exposed). Fits the category tag(s) “Crime / fraud — fake pregnancy exposed”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No (fake claim)",
+     "pregnant_end": "No (fake claim)",
+     "pregnancy_outcome": "No (fake claim) (by N/A (claimed: Ali))",
+     "pregnancy_note": "Pregnant during: No (fake claim). Ends pregnant: No (fake claim); by whom: N/A (claimed: Ali). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Dizi Seti",
+       "url": "https://diziseti.tv/anne-yarisi-bahar-hamile-mi-ali-zeyneple-bosanacak-mi/"
+      },
+      {
+       "label": "Diziler.com",
+       "url": "https://www.diziler.com/anne-yarisi-11-bolumde-bahar-herkese-aliden-hamile-oldugunu-soyledi-ali-zeynepin-ask-itirafini-duydu"
+      },
+      {
+       "label": "NOW clip on YouTube",
+       "url": "https://www.youtube.com/watch?v=FJCzcVBaaaE"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 421,
+     "season": "1",
+     "episode": "E11"
+    }
+   }
+  },
+  {
+   "id": 5209,
+   "title": "Tuiskoms — Season 2",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "TV series season · South Africa · Afrikaans · Netflix · 6 episodes · Dec 2026",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "Wedding bells are ringing for Fleur and Werner, but an unexpected pregnancy throws their plans into question; Fleur discovers she is pregnant at forty-two, and Werner, who thought he was sterile, learns she is expecting twins. Pregnant during hypnosis/event: No hypnosis (pregnant). Ends up pregnant: Yes; by whom: Werner (partner). Kids together: Yes, twins (expected). Kids from before: Yes (already a mother, per Muse card). Why added: a 42-year-old woman who is already a mother becomes pregnant with twins by her partner Werner. Fits the category tag(s) “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “pregnant”, “Romantic drama / family drama”.",
+   "character": "Fleur (42)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Werner (partner))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant). Ends pregnant: Yes; by whom: Werner (partner). Kids together: Yes, twins (expected). Kids from before: Yes (already a mother, per Muse card).",
+   "kids_status": "Has kids from before: Yes (already a mother, per Muse card)",
+   "kids_together": "Yes, twins (expected)",
+   "pregnant_end": "Yes",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "TV series",
+   "categories": [
+    "mom-pregnancy",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Netflix Tudum / About Netflix",
+     "url": "https://about.netflix.com/news/tuiskoms-returns-season-2-trailer"
+    },
+    {
+     "label": "Film Fugitives recap",
+     "url": "https://fugitives.com/tuiskoms-season-2-full-recap-episodes-1-6-2026/"
+    },
+    {
+     "label": "Film Fugitives cast guide",
+     "url": "https://fugitives.com/tuiskoms-season-2-cast-and-character-guide-2026/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:25"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:25": {
+     "title": "Tuiskoms — Season 2",
+     "year": "2026",
+     "format": "TV series",
+     "meta": "TV series season · South Africa · Afrikaans · Netflix · 6 episodes · Dec 2026",
+     "categories": [
+      "mom-pregnancy",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Fleur (42)",
+     "summary": "Wedding bells are ringing for Fleur and Werner, but an unexpected pregnancy throws their plans into question; Fleur discovers she is pregnant at forty-two, and Werner, who thought he was sterile, learns she is expecting twins. Pregnant during hypnosis/event: No hypnosis (pregnant). Ends up pregnant: Yes; by whom: Werner (partner). Kids together: Yes, twins (expected). Kids from before: Yes (already a mother, per Muse card). Why added: a 42-year-old woman who is already a mother becomes pregnant with twins by her partner Werner. Fits the category tag(s) “Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)”, “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Werner (partner))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant). Ends pregnant: Yes; by whom: Werner (partner). Kids together: Yes, twins (expected). Kids from before: Yes (already a mother, per Muse card).",
+     "kids_status": "Has kids from before: Yes (already a mother, per Muse card)",
+     "kids_together": "Yes, twins (expected)",
+     "sources": [
+      {
+       "label": "Netflix Tudum / About Netflix",
+       "url": "https://about.netflix.com/news/tuiskoms-returns-season-2-trailer"
+      },
+      {
+       "label": "Film Fugitives recap",
+       "url": "https://fugitives.com/tuiskoms-season-2-full-recap-episodes-1-6-2026/"
+      },
+      {
+       "label": "Film Fugitives cast guide",
+       "url": "https://fugitives.com/tuiskoms-season-2-cast-and-character-guide-2026/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 422,
+     "season": "2",
+     "episode": "E1–E6 (season; pregnancy revealed early in the season)"
+    }
+   }
+  },
+  {
+   "id": 5210,
+   "title": "Another Disaster Holiday",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Comedy film · South Africa · English · Netflix · 16 Dec 2026 · TV-PG",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover; his wife Nandi is heavily pregnant. Pregnant during hypnosis/event: No hypnosis (pregnant). Ends up pregnant: Yes (already pregnant); by whom: Joseph (husband, about 50). Kids together: Unknown (Joseph already has kids from before). Kids from before: Unknown. Why added: a heavily pregnant wife is taken on a babymoon by her husband, who is about 50 (pregnancy storyline comedy). Fits the category tag(s) “pregnant”, “Romantic drama / family drama”. Loose fit: Nandi's age is unsourced, so the older-man/young-woman framing is not claimed; filed as a pregnancy storyline only.",
+   "character": "Nandi (heavily pregnant wife)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant) (by Joseph (husband, about 50))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant). Ends pregnant: Yes (already pregnant); by whom: Joseph (husband, about 50). Kids together: Unknown (Joseph already has kids from before). Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown (Joseph already has kids from before)",
+   "pregnant_end": "Yes (already pregnant)",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: Nandi's age is unsourced, so the older-man/young-woman framing is not claimed; filed as a pregnancy storyline only.",
+   "format": "movie",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Netflix",
+     "url": "https://www.netflix.com/title/82068175"
+    },
+    {
+     "label": "Flixboss",
+     "url": "https://flixboss.com/movie/another-disaster-holiday-82068175"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:26"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:26": {
+     "title": "Another Disaster Holiday",
+     "year": "2026",
+     "format": "movie",
+     "meta": "Comedy film · South Africa · English · Netflix · 16 Dec 2026 · TV-PG",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Nandi (heavily pregnant wife)",
+     "summary": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover; his wife Nandi is heavily pregnant. Pregnant during hypnosis/event: No hypnosis (pregnant). Ends up pregnant: Yes (already pregnant); by whom: Joseph (husband, about 50). Kids together: Unknown (Joseph already has kids from before). Kids from before: Unknown. Why added: a heavily pregnant wife is taken on a babymoon by her husband, who is about 50 (pregnancy storyline comedy). Fits the category tag(s) “pregnant”, “Romantic drama / family drama”. Loose fit: Nandi's age is unsourced, so the older-man/young-woman framing is not claimed; filed as a pregnancy storyline only.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant)",
+     "pregnant_end": "Yes (already pregnant)",
+     "pregnancy_outcome": "Yes (already pregnant) (by Joseph (husband, about 50))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant). Ends pregnant: Yes (already pregnant); by whom: Joseph (husband, about 50). Kids together: Unknown (Joseph already has kids from before). Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown (Joseph already has kids from before)",
+     "sources": [
+      {
+       "label": "Netflix",
+       "url": "https://www.netflix.com/title/82068175"
+      },
+      {
+       "label": "Flixboss",
+       "url": "https://flixboss.com/movie/another-disaster-holiday-82068175"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: Nandi's age is unsourced, so the older-man/young-woman framing is not claimed; filed as a pregnancy storyline only.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 423
+    }
+   }
+  },
+  {
+   "id": 5211,
+   "title": "He Erased My Memory—Now I'm Pregnant by His Rival",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical microdrama · English · DramaBox · 64 episodes · 2 Dec 2026",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "Emma's husband gave his mistress credit for six years of her research; when she tried to expose them, a fire destroyed her work and killed her father, and he had her locked up for three years to make her forget. When he came to take her home, the only man she trusted was Lucas Morgan; now she is carrying Lucas's child. No hypnosis: confinement and memory loss (the Muse card also notes drugs and electric shocks). Pregnant during hypnosis/event: No hypnosis (an earlier pregnancy was terminated, per Muse card). Ends up pregnant: Yes; by whom: Lucas Morgan (her husband's rival). Kids together: No. Kids from before: No (earlier pregnancy terminated, per Muse card). Why added: a wife returns pregnant by her husband's rival after being confined for three years (pregnancy storyline; no hypnosis). Fits the category tag(s) “pregnant”, “Paternity / infidelity mystery”, “Romantic drama / family drama”. Loose fit: only one outside source (DramaBox synopsis); filed under pregnancy categories, not hypnosis.",
+   "character": "Emma (wife)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Lucas Morgan (her husband's rival))",
+   "pregnancy_note": "Pregnant during: No hypnosis (an earlier pregnancy was terminated, per Muse card). Ends pregnant: Yes; by whom: Lucas Morgan (her husband's rival). Kids together: No. Kids from before: No (earlier pregnancy terminated, per Muse card).",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No (earlier pregnancy terminated, per Muse card)",
+   "kids_together": "No",
+   "pregnant_end": "Yes",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one outside source (DramaBox synopsis); filed under pregnancy categories, not hypnosis.",
+   "format": "vertical series",
+   "categories": [
+    "pregnant",
+    "index-57",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaBox",
+     "url": "https://www.dramaboxapp.com/film/42000037433"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:27"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:27": {
+     "title": "He Erased My Memory—Now I'm Pregnant by His Rival",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical microdrama · English · DramaBox · 64 episodes · 2 Dec 2026",
+     "categories": [
+      "pregnant",
+      "index-57",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Emma (wife)",
+     "summary": "Emma's husband gave his mistress credit for six years of her research; when she tried to expose them, a fire destroyed her work and killed her father, and he had her locked up for three years to make her forget. When he came to take her home, the only man she trusted was Lucas Morgan; now she is carrying Lucas's child. No hypnosis: confinement and memory loss (the Muse card also notes drugs and electric shocks). Pregnant during hypnosis/event: No hypnosis (an earlier pregnancy was terminated, per Muse card). Ends up pregnant: Yes; by whom: Lucas Morgan (her husband's rival). Kids together: No. Kids from before: No (earlier pregnancy terminated, per Muse card). Why added: a wife returns pregnant by her husband's rival after being confined for three years (pregnancy storyline; no hypnosis). Fits the category tag(s) “pregnant”, “Paternity / infidelity mystery”, “Romantic drama / family drama”. Loose fit: only one outside source (DramaBox synopsis); filed under pregnancy categories, not hypnosis.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (an earlier pregnancy was terminated, per Muse card)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Lucas Morgan (her husband's rival))",
+     "pregnancy_note": "Pregnant during: No hypnosis (an earlier pregnancy was terminated, per Muse card). Ends pregnant: Yes; by whom: Lucas Morgan (her husband's rival). Kids together: No. Kids from before: No (earlier pregnancy terminated, per Muse card).",
+     "kids_status": "Has kids from before: No (earlier pregnancy terminated, per Muse card)",
+     "kids_together": "No",
+     "sources": [
+      {
+       "label": "DramaBox",
+       "url": "https://www.dramaboxapp.com/film/42000037433"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one outside source (DramaBox synopsis); filed under pregnancy categories, not hypnosis.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 425,
+     "season": "N/A (vertical drama)",
+     "episode": "64 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5212,
+   "title": "The Scandal of Our Love",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical microdrama · English · ReelShort · 70 episodes · 14 Dec 2026",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Strong-willed Emilia de la Vega is forced to work for Dante González, her father's ruthless rival; their hatred soon turns into forbidden desire. ReelShort bills it as an age-gap romance. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman falls into a forbidden, explicitly billed age-gap romance with her father's ruthless older rival. Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: explicit sex scene not confirmed in the synopsis; age gap billed but not quantified.",
+   "character": "Emilia de la Vega",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: explicit sex scene not confirmed in the synopsis; age gap billed but not quantified.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ReelShort",
+     "url": "https://www.reelshort.com/full-episodes/the-scandal-of-our-love-6b19262b859803410c080808"
+    },
+    {
+     "label": "ReelShort (Italian edition)",
+     "url": "https://www.reelshort.com/it/full-episodes/lo-scandalo-del-nostro-amore-6b1918e350b6bff14706b730/3"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:28"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:28": {
+     "title": "The Scandal of Our Love",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical microdrama · English · ReelShort · 70 episodes · 14 Dec 2026",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Emilia de la Vega",
+     "summary": "Strong-willed Emilia de la Vega is forced to work for Dante González, her father's ruthless rival; their hatred soon turns into forbidden desire. ReelShort bills it as an age-gap romance. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a young woman falls into a forbidden, explicitly billed age-gap romance with her father's ruthless older rival. Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: explicit sex scene not confirmed in the synopsis; age gap billed but not quantified.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "ReelShort",
+       "url": "https://www.reelshort.com/full-episodes/the-scandal-of-our-love-6b19262b859803410c080808"
+      },
+      {
+       "label": "ReelShort (Italian edition)",
+       "url": "https://www.reelshort.com/it/full-episodes/lo-scandalo-del-nostro-amore-6b1918e350b6bff14706b730/3"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: explicit sex scene not confirmed in the synopsis; age gap billed but not quantified.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT",
+     "muse_index": 428,
+     "season": "N/A (vertical drama)",
+     "episode": "70 episodes (whole series)"
+    }
+   }
   }
  ],
  "sections": [
@@ -762358,7 +765214,8 @@ window.CATALOG = {
     "deep-cats-dec15",
     "muse-import-dec17",
     "deep-themes-dec17",
-    "deep-cats-dec23"
+    "deep-cats-dec23",
+    "muse-import-dec23"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 12,
@@ -762370,7 +765227,8 @@ window.CATALOG = {
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
     "deep-themes-dec17": null,
-    "deep-cats-dec23": null
+    "deep-cats-dec23": null,
+    "muse-import-dec23": null
    },
    "groups": [
     {
@@ -762810,6 +765668,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5208,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ]
   },
@@ -792464,7 +795333,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "deep-cats-dec08",
     "deep-themes-dec17",
-    "deep-themes-loose-dec17"
+    "deep-themes-loose-dec17",
+    "muse-import-dec23"
    ],
    "declared_count_by_source": {
     "mainstream-erotic": null,
@@ -792482,7 +795352,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "deep-cats-dec08": null,
     "deep-themes-dec17": null,
-    "deep-themes-loose-dec17": null
+    "deep-themes-loose-dec17": null,
+    "muse-import-dec23": null
    },
    "groups": [
     {
@@ -793226,6 +796097,37 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-loose-dec17"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5200,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5186,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5205,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5204,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5206,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5202,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ]
   },
@@ -797847,7 +800749,8 @@ window.CATALOG = {
     "mothers-dec11",
     "muse-dec13",
     "muse-import-dec17",
-    "reconsidered-dec17"
+    "reconsidered-dec17",
+    "muse-import-dec23"
    ],
    "groups": [
     {
@@ -799964,6 +802867,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "reconsidered-dec17"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5209,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -799985,7 +802899,8 @@ window.CATALOG = {
     "mothers-dec11": null,
     "muse-dec13": null,
     "muse-import-dec17": null,
-    "reconsidered-dec17": null
+    "reconsidered-dec17": null,
+    "muse-import-dec23": null
    }
   },
   {
@@ -804263,7 +807178,8 @@ window.CATALOG = {
     "deep-cats-dec15",
     "muse-import-dec17",
     "failed-hypnosis-dec17",
-    "deep-themes-dec17"
+    "deep-themes-dec17",
+    "muse-import-dec23"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 3,
@@ -804276,7 +807192,8 @@ window.CATALOG = {
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
     "failed-hypnosis-dec17": null,
-    "deep-themes-dec17": null
+    "deep-themes-dec17": null,
+    "muse-import-dec23": null
    },
    "groups": [
     {
@@ -804523,6 +807440,29 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec17"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5211,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5192,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5197,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5203,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ]
   },
@@ -805170,7 +808110,8 @@ window.CATALOG = {
    "from_sources": [
     "xla62ucxbx02u5",
     "muse-share-nov30",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "muse-import-dec23"
    ],
    "groups": [
     {
@@ -806167,11 +809108,23 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5187,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ],
    "declared_count_by_source": {
     "muse-share-nov30": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "muse-import-dec23": null
    }
   },
   {
@@ -806679,7 +809632,8 @@ window.CATALOG = {
     "muse-import-dec17",
     "deep-themes-dec17",
     "deep-cats-dec22",
-    "deep-cats-dec23"
+    "deep-cats-dec23",
+    "muse-import-dec23"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -806704,7 +809658,8 @@ window.CATALOG = {
     "muse-import-dec17": null,
     "deep-themes-dec17": null,
     "deep-cats-dec22": null,
-    "deep-cats-dec23": null
+    "deep-cats-dec23": null,
+    "muse-import-dec23": null
    },
    "groups": [
     {
@@ -807441,6 +810396,97 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5188,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5210,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5198,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5211,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5196,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5193,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5186,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5185,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5191,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5190,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5189,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5201,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5195,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5194,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5199,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5192,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5202,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5187,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5209,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5197,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5203,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ]
   },
@@ -807863,7 +810909,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-import-dec06",
     "deep-themes-dec17",
-    "deep-themes-loose-dec17"
+    "deep-themes-loose-dec17",
+    "muse-import-dec23"
    ],
    "groups": [
     {
@@ -808979,6 +812026,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-loose-dec17"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5200,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5201,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5203,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -808994,7 +812060,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-import-dec06": null,
     "deep-themes-dec17": null,
-    "deep-themes-loose-dec17": null
+    "deep-themes-loose-dec17": null,
+    "muse-import-dec23": null
    }
   },
   {
@@ -809718,7 +812785,8 @@ window.CATALOG = {
     "pregnant-intimacy-nov11",
     "belly-kiss-nov21",
     "muse-share-nov30",
-    "deep-themes-loose-dec17"
+    "deep-themes-loose-dec17",
+    "muse-import-dec23"
    ],
    "groups": [
     {
@@ -809867,6 +812935,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-loose-dec17"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5200,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -809874,7 +812953,8 @@ window.CATALOG = {
     "pregnant-intimacy-nov11": null,
     "belly-kiss-nov21": null,
     "muse-share-nov30": null,
-    "deep-themes-loose-dec17": null
+    "deep-themes-loose-dec17": null,
+    "muse-import-dec23": null
    }
   },
   {
@@ -816207,7 +819287,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-themes-dec17",
     "deep-themes-loose-dec17",
-    "deep-cats-dec23"
+    "deep-cats-dec23",
+    "muse-import-dec23"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
@@ -816217,7 +819298,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-themes-dec17": null,
     "deep-themes-loose-dec17": null,
-    "deep-cats-dec23": null
+    "deep-cats-dec23": null,
+    "muse-import-dec23": null
    },
    "groups": [
     {
@@ -816511,6 +819593,113 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5188,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5208,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5210,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5198,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5211,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5196,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5193,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5185,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5191,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5207,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5190,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5189,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5201,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5195,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5205,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5194,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5199,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5204,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5212,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5206,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5192,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5202,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5187,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5209,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5197,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ]
   },
@@ -837395,7 +840584,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec15",
     "deep-themes-dec17",
-    "deep-themes-loose-dec17"
+    "deep-themes-loose-dec17",
+    "muse-import-dec23"
    ],
    "groups": [
     {
@@ -837970,6 +841160,61 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-loose-dec17"
+    },
+    {
+     "title": "Muse share import 23 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5188,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5198,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5196,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5186,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5191,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5207,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5190,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5189,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5195,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5194,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5212,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5187,
+       "from_source": "muse-import-dec23"
+      }
+     ],
+     "from_source": "muse-import-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -837981,7 +841226,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec15": null,
     "deep-themes-dec17": null,
-    "deep-themes-loose-dec17": null
+    "deep-themes-loose-dec17": null,
+    "muse-import-dec23": null
    }
   }
  ],
