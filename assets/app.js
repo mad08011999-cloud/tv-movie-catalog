@@ -483,7 +483,7 @@
   function render(){
     const grid = $('#grid');
     const smart = smartOn();
-    const hits = D.entries.filter(matches).sort(smart && state.view === 'grid' ? (x, y) => (x._tier - y._tier) || (y._score - x._score) || (state.cat !== 'all' ? byNewest(x, y) : byEntry(x, y)) : (state.cat !== 'all' ? byNewest : byEntry));
+    const hits = D.entries.filter(matches).sort(smart && state.view === 'grid' ? (x, y) => (x._tier - y._tier) || (y._score - x._score) || byNewest(x, y) : byNewest);
     periodCounts(); renderChips();
     $('#count').textContent = `${hits.length} record${hits.length === 1 ? '' : 's'}` + (hits.length !== D.entries.length ? ` of ${D.entries.length}` : '');
     if (!hits.length){ grid.innerHTML = '<div class="empty">No records match these filters.</div>'; return; }
@@ -511,7 +511,7 @@
           (g.notes || []).forEach(n => gnotes.push({n, g: g.title}));
         }
         if (!items.length) continue;
-        items.sort((a, b) => state.cat !== 'all' ? byNewest(a.e, b.e) : byEntry(a.e, b.e));
+        items.sort((a, b) => byNewest(a.e, b.e));
         const body = gnotes.map(({n, g}) => `<aside class="category-note"><strong>${esc(srcShort[n.source] || '')} note${g ? ' (' + esc(g) + ')' : ''}:</strong> ${esc(n.text)}</aside>`).join('') +
           items.map(({it, e, group}) => { shown.add(it.id); return card(e, Object.assign({}, it, {_group: group})); }).join('');
         html += `<header class="category-heading"><h2>${esc(sec.title)} <span class="seccount">${items.length} record${items.length === 1 ? "" : "s"}</span></h2>${sec.description ? `<p>${esc(sec.description)}</p>` : ''}</header>` +
@@ -519,7 +519,7 @@
             `<aside class="category-note"><strong>${esc(srcShort[n.source] || '')} note${n.group ? ' (' + esc(n.group) + ')' : ''}:</strong> ${esc(n.text)}</aside>`).join('') + body;
       }
       const rest = hits.filter(e => !shown.has(e.id));
-      if (rest.length) html += `<header class="category-heading"><h2>${state.cat === 'all' ? 'Other records' : esc(catLabel[state.cat])}</h2><p>${state.cat === 'all' ? 'Records present in the source data that the source page does not place under a section heading.' : 'Records tagged with this category in the source data.'}</p></header>` + rest.sort(state.cat !== 'all' ? byNewest : byEntry).map(e => card(e)).join('');
+      if (rest.length) html += `<header class="category-heading"><h2>${state.cat === 'all' ? 'Other records' : esc(catLabel[state.cat])}</h2><p>${state.cat === 'all' ? 'Records present in the source data that the source page does not place under a section heading.' : 'Records tagged with this category in the source data.'}</p></header>` + rest.sort(byNewest).map(e => card(e)).join('');
     }
     grid.innerHTML = html;
   }
