@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-23",
  "categories": [
   {
    "key": "hypnosis-mind-control",
@@ -14,7 +14,7 @@
   {
    "key": "widow-divorcee",
    "label": "Widow / divorcee",
-   "entry_count": 164
+   "entry_count": 165
   },
   {
    "key": "anthology",
@@ -39,7 +39,7 @@
   {
    "key": "sapphic",
    "label": "Women-loving-women / bisexual stories",
-   "entry_count": 246
+   "entry_count": 248
   },
   {
    "key": "bdsm",
@@ -49,12 +49,12 @@
   {
    "key": "sex-work",
    "label": "Sex work / escort / brothel",
-   "entry_count": 339
+   "entry_count": 340
   },
   {
    "key": "affair",
    "label": "Affair / infidelity (married woman)",
-   "entry_count": 417
+   "entry_count": 418
   },
   {
    "key": "sex-comedy",
@@ -64,19 +64,19 @@
   {
    "key": "exploitation-pink",
    "label": "Sexploitation / pink film / softcore",
-   "entry_count": 484
+   "entry_count": 486
   },
   {
    "key": "erotic-romance-drama",
    "label": "Erotic romance / drama",
-   "entry_count": 659
+   "entry_count": 660
   }
  ],
  "formats": {
   "Movie": 2621,
   "TV series": 79,
   "Short film": 27,
-  "movie": 30,
+  "movie": 32,
   "Web series": 128,
   "TV movie": 31,
   "Animated short": 1
@@ -13358,6 +13358,39 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 313
+  },
+  {
+   "title": "Booking",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Philippines · Tagalog · VMX · 77 min · dir. Pongs Leonardo · released Jul 24, 2026 · Denise Esteban, Margaret Diaz, Nico Locco",
+   "summary": "Ride-hailing driver Donna struggles to pay her debts to vehicle operator Ruben and offers sexual services to passengers to make ends meet, eventually forming a romantic relationship with regular female customer Jane. Pregnant during: Not stated. Ends pregnant: Not stated. Kids together: Not stated. Kids from before: Not stated. Why added: adult erotic drama fitting Sex work / escort / brothel, Women-loving-women / bisexual stories, Erotic romance / drama, and Sexploitation / pink film / softcore.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "adult",
+    "VMX",
+    "Philippines",
+    "sex work",
+    "sapphic",
+    "Added 22 Dec 2026"
+   ],
+   "categories": [
+    "sex-work",
+    "sapphic",
+    "erotic-romance-drama",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Asian Movie Pulse",
+     "url": "https://asianmoviepulse.com/2026/12/booking-2026/"
+    }
+   ],
+   "evidence": "Plot, cast, director, runtime and VMX release date verified via Asian Movie Pulse review 22 Dec 2026.",
+   "note": "Deep category search 22 Dec 2026 PT",
+   "id": 2918
   },
   {
    "title": "Boomerang",
@@ -83404,6 +83437,48 @@
     }
    ],
    "id": 2753
+  },
+  {
+   "title": "The Cheating Wife",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Philippines · Tagalog · Vivamax / VMX · 76 min · dir. Mikko Baldoza · released Jun 26, 2026 · Cess Garcia, Allison Ross, Vince Rillon",
+   "summary": "Two widows (Sarah and Elena) find solace in each other and fall in love, but when Elena's supposedly dead husband returns home blind, the two women are forced to hide their forbidden affair. Pregnant during: Not stated. Ends pregnant: Not stated. Kids together: Not stated. Kids from before: Not stated. Why added: adult erotic drama fitting Widow / divorcee, Women-loving-women / bisexual stories, Affair / infidelity (married woman), and Sexploitation / pink film / softcore.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "adult",
+    "Vivamax",
+    "Philippines",
+    "sapphic",
+    "widow",
+    "affair",
+    "Added 22 Dec 2026"
+   ],
+   "categories": [
+    "widow-divorcee",
+    "sapphic",
+    "affair",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "TasteRay (TMDB 1719326)",
+     "url": "https://www.tasteray.com/movie/the-cheating-wife-tmdb-1719326"
+    },
+    {
+     "label": "MyDramaList",
+     "url": "https://mydramalist.com/811110-the-cheating-wife"
+    },
+    {
+     "label": "Vivamax",
+     "url": "https://vivamaxstream.com/vivamax/vivamax-the-cheating-wife/"
+    }
+   ],
+   "evidence": "Plot, cast, runtime and release date verified across TasteRay/TMDB, MyDramaList and Vivamax 22 Dec 2026.",
+   "note": "Deep category search 22 Dec 2026 PT",
+   "id": 2919
   },
   {
    "title": "The Christ of Nanjing",

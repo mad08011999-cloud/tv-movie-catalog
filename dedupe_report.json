@@ -46921,6 +46921,13 @@
      "subtitle": "S2E4 · “'Til Death”",
      "year": "1990",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "deep-cats-dec22:10",
+     "title": "Tales from the Crypt — S3E1 \"Loved to Death\"",
+     "subtitle": "",
+     "year": "1991",
+     "matched_by": "alias"
     }
    ]
   },
@@ -62078,12 +62085,13 @@
   "reconsidered-dec17": 3,
   "deep-themes-dec17": 22,
   "deep-themes-loose-dec17": 10,
-  "weekly-dec21": 3
+  "weekly-dec21": 3,
+  "deep-cats-dec22": 12
  },
- "entry_count_after_dedupe": 4633,
+ "entry_count_after_dedupe": 4644,
  "within_source_groups": 4,
  "cross_source_groups": 2113,
  "index_only_records": 2,
- "local_only_records": 2516,
+ "local_only_records": 2527,
  "deleted_count": 365
 }

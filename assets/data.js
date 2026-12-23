@@ -28521,6 +28521,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-cats-dec22",
+   "label": "Deep category search (22 Dec 2026): all dropdown categories, worldwide + YouTube/TikTok/IG/AI",
+   "kind": "local",
+   "share_url": "sources/deep-cats-dec22.json",
+   "description": "Worldwide deep search across all 98 main categories and 14 adult categories on 22 Dec 2026 PT, including YouTube, TikTok, Instagram, AI-generated short films/series, vertical mini-dramas, TV episodes, and JAV. Deduped against data.json, adult/data.json, and deleted/data.json; adults only, non-explicit notes.",
+   "dropped": [],
+   "check": {
+    "raw_count": 12,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28686,10 +28699,11 @@ window.CATALOG = {
   "reconsidered-dec17": 3,
   "deep-themes-dec17": 22,
   "deep-themes-loose-dec17": 10,
-  "weekly-dec21": 3
+  "weekly-dec21": 3,
+  "deep-cats-dec22": 12
  },
- "raw_total": 9644,
- "entry_count": 4633,
+ "raw_total": 9656,
+ "entry_count": 4644,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28725,7 +28739,7 @@ window.CATALOG = {
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 81
+   "entry_count": 82
   },
   {
    "key": "index-61",
@@ -28761,13 +28775,13 @@ window.CATALOG = {
    "key": "tech",
    "label": "Drugs / science / technology control",
    "legend_label": "Drugs / science / technology control",
-   "entry_count": 114
+   "entry_count": 116
   },
   {
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 338
+   "entry_count": 341
   },
   {
    "key": "child-controller",
@@ -28779,13 +28793,13 @@ window.CATALOG = {
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 116
+   "entry_count": 118
   },
   {
    "key": "india-control",
    "label": "Female hypnosis / mind control — India",
    "legend_label": "Female hypnosis / mind control — India",
-   "entry_count": 222
+   "entry_count": 223
   },
   {
    "key": "hypnotized-to-marry",
@@ -28797,7 +28811,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 440
+   "entry_count": 444
   },
   {
    "key": "index-56",
@@ -28809,7 +28823,7 @@ window.CATALOG = {
    "key": "hardcore-adult",
    "label": "Hardcore / adult",
    "legend_label": "Hardcore / adult",
-   "entry_count": 44
+   "entry_count": 45
   },
   {
    "key": "index-58",
@@ -28821,13 +28835,13 @@ window.CATALOG = {
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 742
+   "entry_count": 743
   },
   {
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 177
+   "entry_count": 178
   },
   {
    "key": "index-54",
@@ -28845,7 +28859,7 @@ window.CATALOG = {
    "key": "hypnotized-marriage",
    "label": "Hypnotised / spell-bound into marriage (or married while under control)",
    "legend_label": "Hypnotised / spell-bound into marriage (or married while under control)",
-   "entry_count": 59
+   "entry_count": 60
   },
   {
    "key": "cheat-control",
@@ -28857,7 +28871,7 @@ window.CATALOG = {
    "key": "hypnotized-in-bed",
    "label": "Hypnotized in bed",
    "legend_label": "Hypnotized in bed",
-   "entry_count": 31
+   "entry_count": 32
   },
   {
    "key": "crime",
@@ -28875,7 +28889,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 266
+   "entry_count": 269
   },
   {
    "key": "hypno-intimacy",
@@ -28935,7 +28949,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 505
+   "entry_count": 510
   },
   {
    "key": "parents-sleeping",
@@ -29007,7 +29021,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 143
+   "entry_count": 144
   },
   {
    "key": "belly-kissed",
@@ -29199,13 +29213,13 @@ window.CATALOG = {
    "key": "index-59",
    "label": "Surrogacy / IVF / fertility drama",
    "legend_label": "Surrogacy / IVF / fertility drama",
-   "entry_count": 127
+   "entry_count": 129
   },
   {
    "key": "surrogacy-ivf-adopt",
    "label": "surrogacy-ivf-adopt",
    "legend_label": "surrogacy-ivf-adopt",
-   "entry_count": 36
+   "entry_count": 38
   },
   {
    "key": "index-55",
@@ -29217,7 +29231,7 @@ window.CATALOG = {
    "key": "tantrik",
    "label": "Tantrik / black-magic control",
    "legend_label": "Tantrik / black-magic control",
-   "entry_count": 95
+   "entry_count": 96
   },
   {
    "key": "vampire",
@@ -29253,7 +29267,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 229
+   "entry_count": 230
   },
   {
    "key": "therapist-wife",
@@ -432323,7 +432337,11 @@ window.CATALOG = {
     }
    ],
    "tags": [
-    "loose fit"
+    "loose fit",
+    "TV episode",
+    "HBO",
+    "love potion",
+    "Added 22 Dec 2026"
    ],
    "hypnotist": "land owner Logan Andrews (potion from his ex, Psyche)",
    "gain_motive": [
@@ -432332,6 +432350,7 @@ window.CATALOG = {
    ],
    "method": "love potion",
    "kids_status": "no",
+   "kids_note": "Kids from before: Not stated. Kids together: No.",
    "kids_together": "no",
    "married": "no",
    "pregnant_end": "no",
@@ -432363,6 +432382,10 @@ window.CATALOG = {
     {
      "label": "Wikipedia (series)",
      "url": "https://en.wikipedia.org/wiki/Tales_from_the_Crypt_(TV_series)"
+    },
+    {
+     "label": "Creepy Catalog",
+     "url": "https://creepycatalog.com/before-obsession-a-1991-tales-from-the-crypt-episode-gave-a-screenwriter-a-love-potion-that-worked-too-well/"
     }
    ],
    "youtube_ids": [],
@@ -432370,14 +432393,16 @@ window.CATALOG = {
     "xla62ucxbx02u5",
     "worldwide-hypnosis",
     "rich-wife-hypnosis",
-    "hypnosis-assault-loose"
+    "hypnosis-assault-loose",
+    "deep-cats-dec22"
    ],
    "source_records": [
     "xla62ucxbx02u5:1857",
     "worldwide-hypnosis:844",
     "rich-wife-hypnosis:41",
     "hypnosis-assault-loose:27",
-    "hypnosis-assault-loose:28"
+    "hypnosis-assault-loose:28",
+    "deep-cats-dec22:10"
    ],
    "index_only": false,
    "local_only": false,
@@ -432616,6 +432641,56 @@ window.CATALOG = {
      "fit_note": "Loose fit: a love potion produces infatuation for money, and no sexual assault is described.",
      "distinct_story": true,
      "matched_by": "match_title"
+    },
+    {
+     "rid": "deep-cats-dec22:10",
+     "source": "deep-cats-dec22",
+     "label": "Tales from the Crypt — S3E1 \"Loved to Death\" (1991)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Tales from the Crypt — S3E1 \"Loved to Death\"",
+     "subtitle": "",
+     "year": "1991",
+     "meta": "TV anthology episode · USA · English · HBO · Season 3, Episode 1 (aired June 15, 1991) · dir. Tom Mankiewicz",
+     "summary": "Lovesick screenwriter Edward Foster (Andrew McCarthy) obtains a love potion from his creepy landlord and secretly uses it on his neighbor Miranda Singer (Mariel Hemingway), who has repeatedly rejected him. The potion works all too well, turning her into a suffocatingly, dangerously obsessed lover who ruins his life. Added because an adult woman is controlled into obsessive love by a secret love potion. Fits 'Hypnotized to love', 'Fantasy enchantment', and 'Human-villain control'.",
+     "character": "Miranda Singer (Mariel Hemingway)",
+     "note": "HBO anthology S3E1; distinct from S2 episode already in catalog.",
+     "mechanism": "Magical love potion inducing obsessive infatuation",
+     "confidence_flag": "High",
+     "categories": [
+      "love",
+      "fantasy",
+      "human"
+     ],
+     "sources": [
+      {
+       "label": "Creepy Catalog",
+       "url": "https://creepycatalog.com/before-obsession-a-1991-tales-from-the-crypt-episode-gave-a-screenwriter-a-love-potion-that-worked-too-well/"
+      }
+     ],
+     "pregnancy_outcome": "Not pregnant",
+     "pregnancy_note": "Pregnant during control: No. Pregnant at end: Not pregnant.",
+     "tags": [
+      "TV episode",
+      "HBO",
+      "love potion",
+      "Added 22 Dec 2026"
+     ],
+     "hypnotist": "Edward Foster (Andrew McCarthy, using landlord's love potion)",
+     "gain_motive": [
+      "force his uninterested neighbor to fall in love with him"
+     ],
+     "method": "Secret love potion",
+     "kids_status": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: No.",
+     "kids_together": "no",
+     "pregnant_end": "not pregnant",
+     "evidence": "Episode synopsis, air date (June 15, 1991), director (Tom Mankiewicz) and cast verified 22 Dec 2026.",
+     "fit_note": "Separate episode from existing catalog entry for Season 2's 'Til Death'; classic love-potion control episode.",
+     "distinct_story": true,
+     "matched_by": "alias"
     }
    ],
    "raw": {
@@ -432824,6 +432899,51 @@ window.CATALOG = {
      "catalog_ids": [
       1668
      ]
+    },
+    "deep-cats-dec22:10": {
+     "title": "Tales from the Crypt — S3E1 \"Loved to Death\"",
+     "year": "1991",
+     "format": "TV episode",
+     "meta": "TV anthology episode · USA · English · HBO · Season 3, Episode 1 (aired June 15, 1991) · dir. Tom Mankiewicz",
+     "character": "Miranda Singer (Mariel Hemingway)",
+     "summary": "Lovesick screenwriter Edward Foster (Andrew McCarthy) obtains a love potion from his creepy landlord and secretly uses it on his neighbor Miranda Singer (Mariel Hemingway), who has repeatedly rejected him. The potion works all too well, turning her into a suffocatingly, dangerously obsessed lover who ruins his life. Added because an adult woman is controlled into obsessive love by a secret love potion. Fits 'Hypnotized to love', 'Fantasy enchantment', and 'Human-villain control'.",
+     "hypnotist": "Edward Foster (Andrew McCarthy, using landlord's love potion)",
+     "method": "Secret love potion",
+     "mechanism": "Magical love potion inducing obsessive infatuation",
+     "gain_motive": [
+      "force his uninterested neighbor to fall in love with him"
+     ],
+     "categories": [
+      "love",
+      "fantasy",
+      "human"
+     ],
+     "fit": "exact",
+     "fit_note": "Separate episode from existing catalog entry for Season 2's 'Til Death'; classic love-potion control episode.",
+     "tags": [
+      "TV episode",
+      "HBO",
+      "love potion",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "no",
+     "pregnant_end": "not pregnant",
+     "pregnancy_outcome": "Not pregnant",
+     "pregnancy_note": "Pregnant during control: No. Pregnant at end: Not pregnant.",
+     "kids_status": "not stated",
+     "kids_together": "no",
+     "kids_note": "Kids from before: Not stated. Kids together: No.",
+     "sources": [
+      {
+       "label": "Creepy Catalog",
+       "url": "https://creepycatalog.com/before-obsession-a-1991-tales-from-the-crypt-episode-gave-a-screenwriter-a-love-potion-that-worked-too-well/"
+      }
+     ],
+     "evidence": "Episode synopsis, air date (June 15, 1991), director (Tom Mankiewicz) and cast verified 22 Dec 2026.",
+     "confidence_flag": "High",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "HBO anthology S3E1; distinct from S2 episode already in catalog."
     }
    },
    "watch_links": [
@@ -749366,6 +749486,1198 @@ window.CATALOG = {
      "note": "Adult JAV release (18+); adult performers only, no minor/school framing."
     }
    }
+  },
+  {
+   "id": 5141,
+   "title": "The Last Thirty Days of Being No One",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical mini-drama · English · Dailymotion (Marchetti Reels / ShortMax) · 25 episodes (28 min) · Dec 2026",
+   "mechanism": "Attempted hypnosis hired by parents to erase her memory of being their daughter",
+   "confidence_flag": "Medium",
+   "summary": "Her sister wants a month as an only child and her boyfriend all to herself, so her parents hire a hypnotist to make the adult daughter forget she is their daughter. She pretends the hypnosis worked while hiding that she has terminal cancer and only thirty days left to live. Added because an adult woman is targeted with hired hypnosis (attempted/pretended hypnosis, included per the catalog rule to keep attempted-but-failed hypnosis titles). Fits 'Other female hypnosis / mind control' and 'Human-villain control'.",
+   "character": "Adult daughter (targeted by parents' hired hypnotist)",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Attempted/pretended hypnosis; adult female protagonist.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "vertical drama",
+    "mini-drama",
+    "attempted hypnosis",
+    "loose fit",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Hired hypnotist (commissioned by her parents)",
+   "gain_motive": [
+    "make her forget her family for a month so her sister can take her place and her boyfriend"
+   ],
+   "method": "Hired hypnosis (attempted; heroine pretends it worked)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Dailymotion full 25-episode drama synopsis verified 22 Dec 2026.",
+   "fit_note": "Loose fit: hypnosis is attempted by a hypnotist hired by her parents, but the heroine pretends it worked rather than being genuinely entranced (attempted-but-failed hypnosis, included per user rule).",
+   "format": "vertical series",
+   "categories": [
+    "other-control",
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "Dailymotion (Marchetti Reels)",
+     "url": "https://www.dailymotion.com/video/xc7mmba"
+    },
+    {
+     "label": "StardustTV",
+     "url": "http://www.stardusttv.net/full-episodes/the-last-thirty-days-15756"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:1": {
+     "title": "The Last Thirty Days of Being No One",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "Vertical mini-drama · English · Dailymotion (Marchetti Reels / ShortMax) · 25 episodes (28 min) · Dec 2026",
+     "character": "Adult daughter (targeted by parents' hired hypnotist)",
+     "summary": "Her sister wants a month as an only child and her boyfriend all to herself, so her parents hire a hypnotist to make the adult daughter forget she is their daughter. She pretends the hypnosis worked while hiding that she has terminal cancer and only thirty days left to live. Added because an adult woman is targeted with hired hypnosis (attempted/pretended hypnosis, included per the catalog rule to keep attempted-but-failed hypnosis titles). Fits 'Other female hypnosis / mind control' and 'Human-villain control'.",
+     "hypnotist": "Hired hypnotist (commissioned by her parents)",
+     "method": "Hired hypnosis (attempted; heroine pretends it worked)",
+     "mechanism": "Attempted hypnosis hired by parents to erase her memory of being their daughter",
+     "gain_motive": [
+      "make her forget her family for a month so her sister can take her place and her boyfriend"
+     ],
+     "categories": [
+      "other-control",
+      "human"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: hypnosis is attempted by a hypnotist hired by her parents, but the heroine pretends it worked rather than being genuinely entranced (attempted-but-failed hypnosis, included per user rule).",
+     "tags": [
+      "vertical drama",
+      "mini-drama",
+      "attempted hypnosis",
+      "loose fit",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "Dailymotion (Marchetti Reels)",
+       "url": "https://www.dailymotion.com/video/xc7mmba"
+      },
+      {
+       "label": "StardustTV",
+       "url": "http://www.stardusttv.net/full-episodes/the-last-thirty-days-15756"
+      }
+     ],
+     "evidence": "Dailymotion full 25-episode drama synopsis verified 22 Dec 2026.",
+     "confidence_flag": "Medium",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Attempted/pretended hypnosis; adult female protagonist."
+    }
+   }
+  },
+  {
+   "id": 5142,
+   "title": "Love Potion | Short Horror Film",
+   "subtitle": "",
+   "year": "2023",
+   "meta": "Short film · USA · English · YouTube (ACMofficial, dir. Alex Magaña) · 3 min 54 sec",
+   "mechanism": "Love potion inducing obsessive love and urgent desire to marry",
+   "confidence_flag": "High",
+   "summary": "After Kylie tells her ex-boyfriend Chris (Julian Vega) that she does not want to get back together and only wants to be friends, Chris secretly slips a love potion into her drink while she steps away from the car. After drinking it, Kylie instantly falls obsessively in love with him, insists on getting back together, declares they will have twelve kids, and drives recklessly toward a chapel to marry him. Added because an adult woman is magically controlled into obsessive love and marriage by her ex-boyfriend's love potion. Fits 'Hypnotized to love', 'Female controlled by husband / boyfriend / ex-partner', 'Hypnotised / spell-bound into marriage (or married while under control)', and 'Fantasy enchantment'.",
+   "character": "Kylie (Olivia Kyla)",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "YouTube-only scripted horror-comedy short film.",
+   "pregnancy_outcome": "Not pregnant (she talks about wanting twelve kids under the potion, but is not pregnant).",
+   "pregnancy_note": "Pregnant during control: No. Pregnant at end: Not pregnant.",
+   "tags": [
+    "YouTube short film",
+    "love potion",
+    "horror comedy",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Chris (ex-boyfriend, played by Julian Vega)",
+   "gain_motive": [
+    "win back his ex-girlfriend against her will"
+   ],
+   "method": "Love potion secretly slipped into her drink",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: No.",
+   "kids_together": "no",
+   "pregnant_end": "not pregnant",
+   "evidence": "Full YouTube short film description and transcript verified 22 Dec 2026 (1.4M views).",
+   "fit_note": "Love potion rather than clinical hypnosis; explicitly included under catalog love-potion/spell rules.",
+   "format": "short film",
+   "categories": [
+    "love",
+    "partner-control",
+    "hypnotized-marriage",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "YouTube (ACMofficial)",
+     "url": "https://www.youtube.com/watch?v=B-lW-IILa0M"
+    }
+   ],
+   "youtube_ids": [
+    "B-lW-IILa0M"
+   ],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/B-lW-IILa0M.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:2": {
+     "title": "Love Potion | Short Horror Film",
+     "year": "2023",
+     "format": "short film",
+     "meta": "Short film · USA · English · YouTube (ACMofficial, dir. Alex Magaña) · 3 min 54 sec",
+     "character": "Kylie (Olivia Kyla)",
+     "summary": "After Kylie tells her ex-boyfriend Chris (Julian Vega) that she does not want to get back together and only wants to be friends, Chris secretly slips a love potion into her drink while she steps away from the car. After drinking it, Kylie instantly falls obsessively in love with him, insists on getting back together, declares they will have twelve kids, and drives recklessly toward a chapel to marry him. Added because an adult woman is magically controlled into obsessive love and marriage by her ex-boyfriend's love potion. Fits 'Hypnotized to love', 'Female controlled by husband / boyfriend / ex-partner', 'Hypnotised / spell-bound into marriage (or married while under control)', and 'Fantasy enchantment'.",
+     "hypnotist": "Chris (ex-boyfriend, played by Julian Vega)",
+     "method": "Love potion secretly slipped into her drink",
+     "mechanism": "Love potion inducing obsessive love and urgent desire to marry",
+     "gain_motive": [
+      "win back his ex-girlfriend against her will"
+     ],
+     "categories": [
+      "love",
+      "partner-control",
+      "hypnotized-marriage",
+      "fantasy"
+     ],
+     "fit": "exact",
+     "fit_note": "Love potion rather than clinical hypnosis; explicitly included under catalog love-potion/spell rules.",
+     "tags": [
+      "YouTube short film",
+      "love potion",
+      "horror comedy",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "no",
+     "pregnant_end": "not pregnant",
+     "pregnancy_outcome": "Not pregnant (she talks about wanting twelve kids under the potion, but is not pregnant).",
+     "pregnancy_note": "Pregnant during control: No. Pregnant at end: Not pregnant.",
+     "kids_status": "not stated",
+     "kids_together": "no",
+     "kids_note": "Kids from before: Not stated. Kids together: No.",
+     "sources": [
+      {
+       "label": "YouTube (ACMofficial)",
+       "url": "https://www.youtube.com/watch?v=B-lW-IILa0M"
+      }
+     ],
+     "evidence": "Full YouTube short film description and transcript verified 22 Dec 2026 (1.4M views).",
+     "confidence_flag": "High",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "YouTube-only scripted horror-comedy short film."
+    }
+   }
+  },
+  {
+   "id": 5143,
+   "title": "The woman was hypnotized by her husband",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Short drama · English · YouTube (Midnight Girl Short film) & TikTok · 2 min 18 sec",
+   "mechanism": "Hypnotic control using a necklace, broken by a doctor's pendant",
+   "confidence_flag": "Medium",
+   "summary": "A husband uses a necklace to hypnotize his wife so that she can only be controlled by him, forcing her to dance on broken glass for himself and his new girlfriend before ordering her to leave the house. A passing doctor notices her dazed state and breaks the hypnosis with his pendant, after which she wakes with no memory of the previous night and learns her husband hypnotized her. Added because an adult wife is forcibly hypnotized and controlled by her husband with a necklace. Fits 'Husband hypnotizes / mind-controls wife', 'Female controlled by husband / boyfriend / ex-partner', 'Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)', and 'Forcibly hypnotized to obey'.",
+   "character": "Wife (controlled by her husband)",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "YouTube/TikTok-only short drama.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "YouTube short film",
+    "TikTok",
+    "husband hypnotizes wife",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Her husband",
+   "gain_motive": [
+    "humiliate and expel his wife for his new girlfriend"
+   ],
+   "method": "Necklace hypnosis",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "YouTube full transcript and TikTok upload verified 22 Dec 2026.",
+   "fit_note": "Direct husband-hypnotizes-wife short drama verified on YouTube and TikTok.",
+   "format": "short film",
+   "categories": [
+    "wife",
+    "partner-control",
+    "wife-hypnotized",
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "YouTube (Midnight Girl Short film)",
+     "url": "https://www.youtube.com/watch?v=pNAhfrjaKM0"
+    },
+    {
+     "label": "TikTok mirror (@eo5mf7mzz8)",
+     "url": "https://www.tiktok.com/@eo5mf7mzz8/video/7566114022861524238"
+    }
+   ],
+   "youtube_ids": [
+    "pNAhfrjaKM0"
+   ],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/pNAhfrjaKM0.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:3": {
+     "title": "The woman was hypnotized by her husband",
+     "year": "2025",
+     "format": "short film",
+     "meta": "Short drama · English · YouTube (Midnight Girl Short film) & TikTok · 2 min 18 sec",
+     "character": "Wife (controlled by her husband)",
+     "summary": "A husband uses a necklace to hypnotize his wife so that she can only be controlled by him, forcing her to dance on broken glass for himself and his new girlfriend before ordering her to leave the house. A passing doctor notices her dazed state and breaks the hypnosis with his pendant, after which she wakes with no memory of the previous night and learns her husband hypnotized her. Added because an adult wife is forcibly hypnotized and controlled by her husband with a necklace. Fits 'Husband hypnotizes / mind-controls wife', 'Female controlled by husband / boyfriend / ex-partner', 'Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)', and 'Forcibly hypnotized to obey'.",
+     "hypnotist": "Her husband",
+     "method": "Necklace hypnosis",
+     "mechanism": "Hypnotic control using a necklace, broken by a doctor's pendant",
+     "gain_motive": [
+      "humiliate and expel his wife for his new girlfriend"
+     ],
+     "categories": [
+      "wife",
+      "partner-control",
+      "wife-hypnotized",
+      "forced-obedience"
+     ],
+     "fit": "exact",
+     "fit_note": "Direct husband-hypnotizes-wife short drama verified on YouTube and TikTok.",
+     "tags": [
+      "YouTube short film",
+      "TikTok",
+      "husband hypnotizes wife",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "YouTube (Midnight Girl Short film)",
+       "url": "https://www.youtube.com/watch?v=pNAhfrjaKM0"
+      },
+      {
+       "label": "TikTok mirror (@eo5mf7mzz8)",
+       "url": "https://www.tiktok.com/@eo5mf7mzz8/video/7566114022861524238"
+      }
+     ],
+     "evidence": "YouTube full transcript and TikTok upload verified 22 Dec 2026.",
+     "confidence_flag": "Medium",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "YouTube/TikTok-only short drama."
+    }
+   }
+  },
+  {
+   "id": 5144,
+   "title": "Berry Violet - Hypnotized by the Screen (Short Film)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Short film · USA · English · YouTube (Berry Violet Couture) · 3 min 39 sec · Mar 2026",
+   "mechanism": "Screen-induced hypnotic trance beginning in bed",
+   "confidence_flag": "Low",
+   "summary": "Sitting up in bed, adult woman Berry Violet stares blankly with spiral eyes after falling under the influence of a hypnotic swirl displayed on a wall-mounted plasma TV. Unknowingly drawn into the screen's signal, she rises slowly like a sleepwalker with arms extended and wanders out of the bedroom into the hallway fully hypnotized. Added because an adult woman is hypnotized in bed by a screen signal. Fits 'Hypnotized in bed', 'Drugs / science / technology control', and 'Other female hypnosis / mind control'.",
+   "character": "Berry Violet",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "YouTube-only single-source short film.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "YouTube short film",
+    "screen hypnosis",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Hypnotic plasma TV screen signal",
+   "gain_motive": [
+    "unknown / mysterious hypnotic signal"
+   ],
+   "method": "Visual hypnotic spiral on wall-mounted plasma TV",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "YouTube creator synopsis verified 22 Dec 2026 (single source).",
+   "fit_note": "YouTube-only scripted short film; adult woman hypnotized in bed by a TV spiral.",
+   "format": "short film",
+   "categories": [
+    "hypnotized-in-bed",
+    "tech",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "YouTube (Berry Violet Couture)",
+     "url": "https://www.youtube.com/watch?v=fliysBVsF9E"
+    }
+   ],
+   "youtube_ids": [
+    "fliysBVsF9E"
+   ],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/fliysBVsF9E.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:4": {
+     "title": "Berry Violet - Hypnotized by the Screen (Short Film)",
+     "year": "2026",
+     "format": "short film",
+     "meta": "Short film · USA · English · YouTube (Berry Violet Couture) · 3 min 39 sec · Mar 2026",
+     "character": "Berry Violet",
+     "summary": "Sitting up in bed, adult woman Berry Violet stares blankly with spiral eyes after falling under the influence of a hypnotic swirl displayed on a wall-mounted plasma TV. Unknowingly drawn into the screen's signal, she rises slowly like a sleepwalker with arms extended and wanders out of the bedroom into the hallway fully hypnotized. Added because an adult woman is hypnotized in bed by a screen signal. Fits 'Hypnotized in bed', 'Drugs / science / technology control', and 'Other female hypnosis / mind control'.",
+     "hypnotist": "Hypnotic plasma TV screen signal",
+     "method": "Visual hypnotic spiral on wall-mounted plasma TV",
+     "mechanism": "Screen-induced hypnotic trance beginning in bed",
+     "gain_motive": [
+      "unknown / mysterious hypnotic signal"
+     ],
+     "categories": [
+      "hypnotized-in-bed",
+      "tech",
+      "other-control"
+     ],
+     "fit": "exact",
+     "fit_note": "YouTube-only scripted short film; adult woman hypnotized in bed by a TV spiral.",
+     "tags": [
+      "YouTube short film",
+      "screen hypnosis",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "YouTube (Berry Violet Couture)",
+       "url": "https://www.youtube.com/watch?v=fliysBVsF9E"
+      }
+     ],
+     "evidence": "YouTube creator synopsis verified 22 Dec 2026 (single source).",
+     "confidence_flag": "Low",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "YouTube-only single-source short film."
+    }
+   }
+  },
+  {
+   "id": 5145,
+   "title": "The Dark Queen's Apostle — Episodes 1–2 (闇の女王の使徒)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "AI-generated short series · Japan · Japanese / English · YouTube (悪堕ち研究員) · Ep 1 (2m09s) & Ep 2 · Mar 2026",
+   "mechanism": "Fantasy mind control converting a heroine into a loyal apostle",
+   "confidence_flag": "Low",
+   "summary": "Non-explicit AI-generated dark-fantasy short series on YouTube in which a kind-hearted adult woman is hypnotized and brainwashed into becoming an obedient apostle for the resurrection of the Queen of Darkness (Episode 1), followed by enchanting-breath brainwashing in Episode 2. Added because an adult woman is brainwashed/hypnotized into serving a dark fantasy villain. Fits 'Fantasy enchantment', 'Forcibly hypnotized to obey', and 'Other female hypnosis / mind control'.",
+   "character": "Kind-hearted adult heroine turned into the Dark Queen's apostle",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-explicit AI-generated YouTube series; single-platform source.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "AI-generated",
+    "YouTube short film",
+    "Japanese",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Queen of Darkness",
+   "gain_motive": [
+    "recruit an obedient apostle to resurrect the Queen of Darkness"
+   ],
+   "method": "Dark-fantasy hypnosis / brainwashing (AI-generated video)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "YouTube creator descriptions for Ep 1 (47.5K views) and Ep 2 verified 22 Dec 2026.",
+   "fit_note": "Non-explicit AI-generated YouTube short series (explicitly labeled AI-generated by creator).",
+   "format": "AI-generated web series",
+   "categories": [
+    "fantasy",
+    "forced-obedience",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "YouTube Ep 1 (悪堕ち研究員)",
+     "url": "https://www.youtube.com/watch?v=TH1L7K5k6aY"
+    },
+    {
+     "label": "YouTube Ep 2 (悪堕ち研究員)",
+     "url": "https://www.youtube.com/watch?v=qfzTut95JfM"
+    }
+   ],
+   "youtube_ids": [
+    "TH1L7K5k6aY",
+    "qfzTut95JfM"
+   ],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/TH1L7K5k6aY.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:5": {
+     "title": "The Dark Queen's Apostle — Episodes 1–2 (闇の女王の使徒)",
+     "year": "2026",
+     "format": "AI-generated web series",
+     "meta": "AI-generated short series · Japan · Japanese / English · YouTube (悪堕ち研究員) · Ep 1 (2m09s) & Ep 2 · Mar 2026",
+     "character": "Kind-hearted adult heroine turned into the Dark Queen's apostle",
+     "summary": "Non-explicit AI-generated dark-fantasy short series on YouTube in which a kind-hearted adult woman is hypnotized and brainwashed into becoming an obedient apostle for the resurrection of the Queen of Darkness (Episode 1), followed by enchanting-breath brainwashing in Episode 2. Added because an adult woman is brainwashed/hypnotized into serving a dark fantasy villain. Fits 'Fantasy enchantment', 'Forcibly hypnotized to obey', and 'Other female hypnosis / mind control'.",
+     "hypnotist": "Queen of Darkness",
+     "method": "Dark-fantasy hypnosis / brainwashing (AI-generated video)",
+     "mechanism": "Fantasy mind control converting a heroine into a loyal apostle",
+     "gain_motive": [
+      "recruit an obedient apostle to resurrect the Queen of Darkness"
+     ],
+     "categories": [
+      "fantasy",
+      "forced-obedience",
+      "other-control"
+     ],
+     "fit": "exact",
+     "fit_note": "Non-explicit AI-generated YouTube short series (explicitly labeled AI-generated by creator).",
+     "tags": [
+      "AI-generated",
+      "YouTube short film",
+      "Japanese",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "YouTube Ep 1 (悪堕ち研究員)",
+       "url": "https://www.youtube.com/watch?v=TH1L7K5k6aY"
+      },
+      {
+       "label": "YouTube Ep 2 (悪堕ち研究員)",
+       "url": "https://www.youtube.com/watch?v=qfzTut95JfM"
+      }
+     ],
+     "evidence": "YouTube creator descriptions for Ep 1 (47.5K views) and Ep 2 verified 22 Dec 2026.",
+     "confidence_flag": "Low",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Non-explicit AI-generated YouTube series; single-platform source."
+    }
+   }
+  },
+  {
+   "id": 5146,
+   "title": "Heroine's Chain Fall (2人のヒロインが悪の女ボスへ挑むが連鎖洗脳されてしまう…)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "AI-generated short film · Japan · Japanese / English · YouTube (悪堕ち研究員) · 1 min 06 sec · May 2026",
+   "mechanism": "Fantasy brainwashing turning both heroines into obedient servants",
+   "confidence_flag": "Low",
+   "summary": "Non-explicit AI-generated fantasy short on YouTube in which two adult heroines think they have cornered an evil queen, only for both women to be rapidly chain-brainwashed into obeying her. Added because two adult female heroines are forcibly brainwashed by an evil queen. Fits 'Fantasy enchantment', 'Forcibly hypnotized to obey', and 'Other female hypnosis / mind control'.",
+   "character": "Two adult heroines",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-explicit AI-generated YouTube short; single-platform source.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "AI-generated",
+    "YouTube short film",
+    "Japanese",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Evil Queen",
+   "gain_motive": [
+    "subjugate the two heroines confronting her"
+   ],
+   "method": "Chain brainwashing / hypnosis (AI-generated video)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "YouTube creator description (31.1K views) verified 22 Dec 2026.",
+   "fit_note": "Non-explicit AI-generated YouTube short film (explicitly labeled AI-generated by creator).",
+   "format": "AI-generated short film",
+   "categories": [
+    "fantasy",
+    "forced-obedience",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "YouTube (悪堕ち研究員)",
+     "url": "https://www.youtube.com/watch?v=62zUY-gyp6w"
+    }
+   ],
+   "youtube_ids": [
+    "62zUY-gyp6w"
+   ],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/62zUY-gyp6w.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:6": {
+     "title": "Heroine's Chain Fall (2人のヒロインが悪の女ボスへ挑むが連鎖洗脳されてしまう…)",
+     "year": "2026",
+     "format": "AI-generated short film",
+     "meta": "AI-generated short film · Japan · Japanese / English · YouTube (悪堕ち研究員) · 1 min 06 sec · May 2026",
+     "character": "Two adult heroines",
+     "summary": "Non-explicit AI-generated fantasy short on YouTube in which two adult heroines think they have cornered an evil queen, only for both women to be rapidly chain-brainwashed into obeying her. Added because two adult female heroines are forcibly brainwashed by an evil queen. Fits 'Fantasy enchantment', 'Forcibly hypnotized to obey', and 'Other female hypnosis / mind control'.",
+     "hypnotist": "Evil Queen",
+     "method": "Chain brainwashing / hypnosis (AI-generated video)",
+     "mechanism": "Fantasy brainwashing turning both heroines into obedient servants",
+     "gain_motive": [
+      "subjugate the two heroines confronting her"
+     ],
+     "categories": [
+      "fantasy",
+      "forced-obedience",
+      "other-control"
+     ],
+     "fit": "exact",
+     "fit_note": "Non-explicit AI-generated YouTube short film (explicitly labeled AI-generated by creator).",
+     "tags": [
+      "AI-generated",
+      "YouTube short film",
+      "Japanese",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "YouTube (悪堕ち研究員)",
+       "url": "https://www.youtube.com/watch?v=62zUY-gyp6w"
+      }
+     ],
+     "evidence": "YouTube creator description (31.1K views) verified 22 Dec 2026.",
+     "confidence_flag": "Low",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Non-explicit AI-generated YouTube short; single-platform source."
+    }
+   }
+  },
+  {
+   "id": 5147,
+   "title": "AI Woman Hypnotized to Think the Hypnotist is Her Boyfriend and Her BFF Is Trying to Steal Him Away",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "AI-generated comedy short (2 parts) · English · YouTube (AI Hypno-Generation) · 1 min 56 sec (Part 1) · Sep 2026",
+   "mechanism": "Post-hypnotic suggestion inducing romantic attachment and jealousy",
+   "confidence_flag": "Low",
+   "summary": "Non-explicit AI-generated comedy narrative in which two adult women meet a strolling hypnotist named Francois at a restaurant. He puts one woman deeply under hypnosis and gives her a post-hypnotic suggestion making her believe he is her boyfriend and that her best friend is trying to steal him away. Added because an adult woman is hypnotized into believing the hypnotist is her romantic partner. Fits 'Hypnotized to love', 'Comedy', and 'Other female hypnosis / mind control'.",
+   "character": "Adult female restaurant diner",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-explicit AI-generated YouTube comedy short; single-platform source.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "AI-generated",
+    "YouTube short film",
+    "comedy",
+    "loose fit",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Francois (strolling hypnotist)",
+   "gain_motive": [
+    "comedic post-hypnotic prank"
+   ],
+   "method": "Verbal hypnosis and post-hypnotic suggestion (AI-generated comedy)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "YouTube description and transcript verified 22 Dec 2026.",
+   "fit_note": "Loose fit: comedic AI-generated short narrative rather than dramatic control.",
+   "format": "AI-generated short film",
+   "categories": [
+    "love",
+    "index-62",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "YouTube Part 1 (AI Hypno-Generation)",
+     "url": "https://www.youtube.com/watch?v=fAX1hW_6zcM"
+    },
+    {
+     "label": "YouTube Part 2 (AI Hypno-Generation)",
+     "url": "https://youtu.be/fC3RkiQqpKM"
+    }
+   ],
+   "youtube_ids": [
+    "fAX1hW_6zcM",
+    "fC3RkiQqpKM"
+   ],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/fAX1hW_6zcM.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:7": {
+     "title": "AI Woman Hypnotized to Think the Hypnotist is Her Boyfriend and Her BFF Is Trying to Steal Him Away",
+     "year": "2026",
+     "format": "AI-generated short film",
+     "meta": "AI-generated comedy short (2 parts) · English · YouTube (AI Hypno-Generation) · 1 min 56 sec (Part 1) · Sep 2026",
+     "character": "Adult female restaurant diner",
+     "summary": "Non-explicit AI-generated comedy narrative in which two adult women meet a strolling hypnotist named Francois at a restaurant. He puts one woman deeply under hypnosis and gives her a post-hypnotic suggestion making her believe he is her boyfriend and that her best friend is trying to steal him away. Added because an adult woman is hypnotized into believing the hypnotist is her romantic partner. Fits 'Hypnotized to love', 'Comedy', and 'Other female hypnosis / mind control'.",
+     "hypnotist": "Francois (strolling hypnotist)",
+     "method": "Verbal hypnosis and post-hypnotic suggestion (AI-generated comedy)",
+     "mechanism": "Post-hypnotic suggestion inducing romantic attachment and jealousy",
+     "gain_motive": [
+      "comedic post-hypnotic prank"
+     ],
+     "categories": [
+      "love",
+      "index-62",
+      "other-control"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: comedic AI-generated short narrative rather than dramatic control.",
+     "tags": [
+      "AI-generated",
+      "YouTube short film",
+      "comedy",
+      "loose fit",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during hypnosis: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "YouTube Part 1 (AI Hypno-Generation)",
+       "url": "https://www.youtube.com/watch?v=fAX1hW_6zcM"
+      },
+      {
+       "label": "YouTube Part 2 (AI Hypno-Generation)",
+       "url": "https://youtu.be/fC3RkiQqpKM"
+      }
+     ],
+     "evidence": "YouTube description and transcript verified 22 Dec 2026.",
+     "confidence_flag": "Low",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Non-explicit AI-generated YouTube comedy short; single-platform source."
+    }
+   }
+  },
+  {
+   "id": 5148,
+   "title": "BHAKTA: Black Magic Love Trap (भक्त: काले जादू का प्रेम जाल)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "AI-generated dark fantasy short · India · Hindi / English · Instagram Reels · Jun 2026",
+   "mechanism": "Occult love spell trapping the heroine",
+   "confidence_flag": "Low",
+   "summary": "Non-explicit AI-generated Hindi dark-fantasy love story on Instagram Reels in which an evil black-magic villain traps a young woman in his dangerous love spell, while true love and devotion fight back to break his hold. Added because a female character is controlled by an Indian black-magic love spell. Fits 'Female hypnosis / mind control — India', 'Tantrik / black-magic control', and 'Hypnotized to love'.",
+   "character": "Adult female heroine trapped in villain's love spell",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-explicit AI-generated Instagram Reel; single-platform source.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during control: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "AI-generated",
+    "Instagram Reel",
+    "India",
+    "black magic",
+    "love spell",
+    "loose fit",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Evil black-magic villain",
+   "gain_motive": [
+    "ensnare the heroine in a black-magic love trap"
+   ],
+   "method": "Black-magic love spell (AI-generated dark fantasy)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Instagram Reel caption verified via search index 22 Dec 2026 (direct Instagram fetch is login-walled).",
+   "fit_note": "Loose fit: Instagram Reel AI-generated short using a black-magic love spell rather than clinical hypnosis; single-platform caption source.",
+   "format": "AI-generated Instagram Reel",
+   "categories": [
+    "india-control",
+    "tantrik",
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "Instagram Reel",
+     "url": "https://www.instagram.com/reel/DZFtdZ3uUM2/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:8": {
+     "title": "BHAKTA: Black Magic Love Trap (भक्त: काले जादू का प्रेम जाल)",
+     "year": "2026",
+     "format": "AI-generated Instagram Reel",
+     "meta": "AI-generated dark fantasy short · India · Hindi / English · Instagram Reels · Jun 2026",
+     "character": "Adult female heroine trapped in villain's love spell",
+     "summary": "Non-explicit AI-generated Hindi dark-fantasy love story on Instagram Reels in which an evil black-magic villain traps a young woman in his dangerous love spell, while true love and devotion fight back to break his hold. Added because a female character is controlled by an Indian black-magic love spell. Fits 'Female hypnosis / mind control — India', 'Tantrik / black-magic control', and 'Hypnotized to love'.",
+     "hypnotist": "Evil black-magic villain",
+     "method": "Black-magic love spell (AI-generated dark fantasy)",
+     "mechanism": "Occult love spell trapping the heroine",
+     "gain_motive": [
+      "ensnare the heroine in a black-magic love trap"
+     ],
+     "categories": [
+      "india-control",
+      "tantrik",
+      "love"
+     ],
+     "fit": "loose",
+     "fit_note": "Loose fit: Instagram Reel AI-generated short using a black-magic love spell rather than clinical hypnosis; single-platform caption source.",
+     "tags": [
+      "AI-generated",
+      "Instagram Reel",
+      "India",
+      "black magic",
+      "love spell",
+      "loose fit",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during control: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "Instagram Reel",
+       "url": "https://www.instagram.com/reel/DZFtdZ3uUM2/"
+      }
+     ],
+     "evidence": "Instagram Reel caption verified via search index 22 Dec 2026 (direct Instagram fetch is login-walled).",
+     "confidence_flag": "Low",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Non-explicit AI-generated Instagram Reel; single-platform source."
+    }
+   }
+  },
+  {
+   "id": 5149,
+   "title": "RCTD-774 — 妄想アイテム究極進化シリーズ 淫魔痴女化サキュバス光線銃 (Ultimate Evolution Series of Fantasy Items: Succubus Ray Gun)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "JAV (18+) · Japan · Japanese · ROCKET · 1rctd00774 · 130 min · streaming Nov 5, 2026 / DVD Dec 3, 2026 · Nozomi Arimura, Yumi Nijimura",
+   "mechanism": "Sci-fi/fantasy brainwashing device rewriting women's personalities and obedience",
+   "confidence_flag": "High",
+   "summary": "A protagonist frustrated by a sexless relationship uses a fantasy 'dream brainwashing ray gun' (洗脳光線銃) that rewrites adult women's personalities and transforms them into obedient succubi following his custom settings. Non-explicit summary. Added because adult women are brainwashed and controlled into obedience via a sci-fi/fantasy brainwashing ray gun in a Japanese adult film. Fits 'Hardcore / adult', 'Drugs / science / technology control', and 'Forcibly hypnotized to obey'.",
+   "character": "Adult female characters (Nozomi Arimura, Yumi Nijimura)",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-explicit summary of 18+ Japanese adult release.",
+   "pregnancy_outcome": "Not stated",
+   "pregnancy_note": "Pregnant during brainwashing: Not stated. Pregnant at end: Not stated.",
+   "tags": [
+    "JAV",
+    "Japanese",
+    "brainwashing",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "Male protagonist",
+   "gain_motive": [
+    "sexual compliance"
+   ],
+   "method": "Brainwashing ray gun (洗脳光線銃)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "ROCKET official product listing and JAV Database verified 22 Dec 2026.",
+   "fit_note": "Japanese adult film kept in main catalog under 'Hardcore / adult' per user preference; adult cast only.",
+   "adult": true,
+   "format": "movie",
+   "categories": [
+    "hardcore-adult",
+    "tech",
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "ROCKET Official",
+     "url": "https://rocket-inc.net/works/rctd-774/"
+    },
+    {
+     "label": "JAV Database",
+     "url": "https://www.javdatabase.com/movies/rctd-774/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:9": {
+     "title": "RCTD-774 — 妄想アイテム究極進化シリーズ 淫魔痴女化サキュバス光線銃 (Ultimate Evolution Series of Fantasy Items: Succubus Ray Gun)",
+     "year": "2026",
+     "format": "movie",
+     "meta": "JAV (18+) · Japan · Japanese · ROCKET · 1rctd00774 · 130 min · streaming Nov 5, 2026 / DVD Dec 3, 2026 · Nozomi Arimura, Yumi Nijimura",
+     "character": "Adult female characters (Nozomi Arimura, Yumi Nijimura)",
+     "summary": "A protagonist frustrated by a sexless relationship uses a fantasy 'dream brainwashing ray gun' (洗脳光線銃) that rewrites adult women's personalities and transforms them into obedient succubi following his custom settings. Non-explicit summary. Added because adult women are brainwashed and controlled into obedience via a sci-fi/fantasy brainwashing ray gun in a Japanese adult film. Fits 'Hardcore / adult', 'Drugs / science / technology control', and 'Forcibly hypnotized to obey'.",
+     "hypnotist": "Male protagonist",
+     "method": "Brainwashing ray gun (洗脳光線銃)",
+     "mechanism": "Sci-fi/fantasy brainwashing device rewriting women's personalities and obedience",
+     "gain_motive": [
+      "sexual compliance"
+     ],
+     "categories": [
+      "hardcore-adult",
+      "tech",
+      "forced-obedience"
+     ],
+     "fit": "exact",
+     "fit_note": "Japanese adult film kept in main catalog under 'Hardcore / adult' per user preference; adult cast only.",
+     "tags": [
+      "JAV",
+      "Japanese",
+      "brainwashing",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Not stated",
+     "pregnancy_note": "Pregnant during brainwashing: Not stated. Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "ROCKET Official",
+       "url": "https://rocket-inc.net/works/rctd-774/"
+      },
+      {
+       "label": "JAV Database",
+       "url": "https://www.javdatabase.com/movies/rctd-774/"
+      }
+     ],
+     "evidence": "ROCKET official product listing and JAV Database verified 22 Dec 2026.",
+     "confidence_flag": "High",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": true,
+     "note": "Non-explicit summary of 18+ Japanese adult release."
+    }
+   }
+  },
+  {
+   "id": 5150,
+   "title": "Mistaken Surrogacy Christmas Destiny",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical mini-series · English · IMDb (tt39088911) / ShortDrama · Dec 2025",
+   "mechanism": "Mistaken surrogacy pregnancy",
+   "confidence_flag": "High",
+   "summary": "Four months pregnant after a mistaken surrogacy mix-up, Rose is cast out by her cheating husband and his mistress, only to discover that the baby she is carrying belongs to ruthless billionaire Brad. They marry for revenge, and fighting together turns into genuine love. Added to the non-hypnosis pregnancy and surrogacy categories because the plot centers on a mistaken surrogacy pregnancy. Fits 'Surrogacy / IVF / fertility drama', 'surrogacy-ivf-adopt', and 'pregnant'.",
+   "character": "Rose (pregnant woman / mistaken surrogate)",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-hypnosis surrogacy/pregnancy vertical mini-series.",
+   "pregnancy_outcome": "Pregnant by billionaire Brad via mistaken surrogacy; delivery status at finale not stated in synopsis.",
+   "pregnancy_note": "Pregnant during story: Yes (4 months pregnant by billionaire Brad). Pregnant at end: Not stated.",
+   "tags": [
+    "vertical drama",
+    "surrogacy",
+    "pregnancy",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "None (non-hypnosis pregnancy/surrogacy category)",
+   "method": "None (non-hypnosis category)",
+   "kids_status": "no",
+   "kids_note": "Kids from before: No. Kids together: Expecting baby together.",
+   "kids_together": "yes (expecting baby together)",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb plot summary and ShortDrama listing verified 22 Dec 2026.",
+   "fit_note": "Non-hypnosis pregnancy/surrogacy vertical mini-series matching the catalog's Surrogacy / IVF / fertility drama and pregnant categories.",
+   "format": "vertical series",
+   "categories": [
+    "index-59",
+    "surrogacy-ivf-adopt",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt39088911/"
+    },
+    {
+     "label": "ShortDrama",
+     "url": "https://www.shortdrama.net/shows/details/mistaken-surrogacy-christmas-destiny/1004"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:11"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:11": {
+     "title": "Mistaken Surrogacy Christmas Destiny",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Vertical mini-series · English · IMDb (tt39088911) / ShortDrama · Dec 2025",
+     "character": "Rose (pregnant woman / mistaken surrogate)",
+     "summary": "Four months pregnant after a mistaken surrogacy mix-up, Rose is cast out by her cheating husband and his mistress, only to discover that the baby she is carrying belongs to ruthless billionaire Brad. They marry for revenge, and fighting together turns into genuine love. Added to the non-hypnosis pregnancy and surrogacy categories because the plot centers on a mistaken surrogacy pregnancy. Fits 'Surrogacy / IVF / fertility drama', 'surrogacy-ivf-adopt', and 'pregnant'.",
+     "hypnotist": "None (non-hypnosis pregnancy/surrogacy category)",
+     "method": "None (non-hypnosis category)",
+     "mechanism": "Mistaken surrogacy pregnancy",
+     "gain_motive": [],
+     "categories": [
+      "index-59",
+      "surrogacy-ivf-adopt",
+      "pregnant"
+     ],
+     "fit": "exact",
+     "fit_note": "Non-hypnosis pregnancy/surrogacy vertical mini-series matching the catalog's Surrogacy / IVF / fertility drama and pregnant categories.",
+     "tags": [
+      "vertical drama",
+      "surrogacy",
+      "pregnancy",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "yes (4 months pregnant by billionaire Brad)",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Pregnant by billionaire Brad via mistaken surrogacy; delivery status at finale not stated in synopsis.",
+     "pregnancy_note": "Pregnant during story: Yes (4 months pregnant by billionaire Brad). Pregnant at end: Not stated.",
+     "kids_status": "no",
+     "kids_together": "yes (expecting baby together)",
+     "kids_note": "Kids from before: No. Kids together: Expecting baby together.",
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt39088911/"
+      },
+      {
+       "label": "ShortDrama",
+       "url": "https://www.shortdrama.net/shows/details/mistaken-surrogacy-christmas-destiny/1004"
+      }
+     ],
+     "evidence": "IMDb plot summary and ShortDrama listing verified 22 Dec 2026.",
+     "confidence_flag": "High",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Non-hypnosis surrogacy/pregnancy vertical mini-series."
+    }
+   }
+  },
+  {
+   "id": 5151,
+   "title": "Surrogate for the Broken Billionaire",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical mini-series · English · IMDb (tt39249589) · Dec 2025",
+   "mechanism": "Surrogacy agreement",
+   "confidence_flag": "Medium",
+   "summary": "To save her ailing mother, an adult woman agrees to serve as a surrogate for a broken billionaire, setting off a dramatic surrogacy romance. Added to the non-hypnosis surrogacy/IVF categories because the central premise revolves around becoming a surrogate. Fits 'Surrogacy / IVF / fertility drama' and 'surrogacy-ivf-adopt'.",
+   "character": "Adult female surrogate",
+   "provenance": "Deep category search 22 Dec 2026",
+   "note": "Non-hypnosis surrogacy vertical mini-series.",
+   "pregnancy_outcome": "Surrogate pregnancy; ending status not stated in IMDb synopsis.",
+   "pregnancy_note": "Pregnant during story: Yes (surrogate). Pregnant at end: Not stated.",
+   "tags": [
+    "vertical drama",
+    "surrogacy",
+    "Added 22 Dec 2026"
+   ],
+   "hypnotist": "None (non-hypnosis surrogacy category)",
+   "method": "None (non-hypnosis category)",
+   "kids_status": "not stated",
+   "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb listing and plot summary verified 22 Dec 2026.",
+   "fit_note": "Non-hypnosis surrogacy vertical mini-series matching the catalog's Surrogacy / IVF / fertility drama category.",
+   "format": "vertical series",
+   "categories": [
+    "index-59",
+    "surrogacy-ivf-adopt"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt39249589/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-cats-dec22"
+   ],
+   "source_records": [
+    "deep-cats-dec22:12"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-cats-dec22:12": {
+     "title": "Surrogate for the Broken Billionaire",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Vertical mini-series · English · IMDb (tt39249589) · Dec 2025",
+     "character": "Adult female surrogate",
+     "summary": "To save her ailing mother, an adult woman agrees to serve as a surrogate for a broken billionaire, setting off a dramatic surrogacy romance. Added to the non-hypnosis surrogacy/IVF categories because the central premise revolves around becoming a surrogate. Fits 'Surrogacy / IVF / fertility drama' and 'surrogacy-ivf-adopt'.",
+     "hypnotist": "None (non-hypnosis surrogacy category)",
+     "method": "None (non-hypnosis category)",
+     "mechanism": "Surrogacy agreement",
+     "gain_motive": [],
+     "categories": [
+      "index-59",
+      "surrogacy-ivf-adopt"
+     ],
+     "fit": "exact",
+     "fit_note": "Non-hypnosis surrogacy vertical mini-series matching the catalog's Surrogacy / IVF / fertility drama category.",
+     "tags": [
+      "vertical drama",
+      "surrogacy",
+      "Added 22 Dec 2026"
+     ],
+     "pregnant_during": "yes (surrogate)",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Surrogate pregnancy; ending status not stated in IMDb synopsis.",
+     "pregnancy_note": "Pregnant during story: Yes (surrogate). Pregnant at end: Not stated.",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "kids_note": "Kids from before: Not stated. Kids together: Not stated.",
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt39249589/"
+      }
+     ],
+     "evidence": "IMDb listing and plot summary verified 22 Dec 2026.",
+     "confidence_flag": "Medium",
+     "provenance": "Deep category search 22 Dec 2026",
+     "adult": false,
+     "note": "Non-hypnosis surrogacy vertical mini-series."
+    }
+   }
   }
  ],
  "sections": [
@@ -756587,7 +757899,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-import-dec06",
     "deep-cats-dec08",
-    "muse-dec11"
+    "muse-dec11",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 8,
@@ -756606,7 +757919,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-import-dec06": null,
     "deep-cats-dec08": null,
-    "muse-dec11": null
+    "muse-dec11": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -757051,6 +758365,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-dec11"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5147,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -760346,7 +761671,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "deep-dec01",
     "muse-dec08",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -761031,6 +762357,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5144,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5149,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -761073,7 +762414,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "deep-dec01": null,
     "muse-dec08": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -761141,7 +762483,8 @@ window.CATALOG = {
     "indian-dec15",
     "deep-cats-dec15",
     "muse-import-dec17",
-    "reconsidered-dec17"
+    "reconsidered-dec17",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -763837,6 +765180,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "reconsidered-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5145,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5146,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5142,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -763898,7 +765260,8 @@ window.CATALOG = {
     "indian-dec15": null,
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
-    "reconsidered-dec17": null
+    "reconsidered-dec17": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -765466,7 +766829,8 @@ window.CATALOG = {
     "weekly-dec14",
     "indian-dec15",
     "muse-import-dec17",
-    "failed-hypnosis-dec17"
+    "failed-hypnosis-dec17",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 57,
@@ -765512,7 +766876,8 @@ window.CATALOG = {
     "weekly-dec14": null,
     "indian-dec15": null,
     "muse-import-dec17": null,
-    "failed-hypnosis-dec17": null
+    "failed-hypnosis-dec17": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -766949,6 +768314,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "failed-hypnosis-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5148,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -767011,7 +768387,8 @@ window.CATALOG = {
     "muse-dec11",
     "imdb-ls099930129-dec13",
     "deep-cats-dec15",
-    "failed-hypnosis-dec17"
+    "failed-hypnosis-dec17",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -768439,6 +769816,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "failed-hypnosis-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5142,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5143,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -768483,7 +769875,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "imdb-ls099930129-dec13": null,
     "deep-cats-dec15": null,
-    "failed-hypnosis-dec17": null
+    "failed-hypnosis-dec17": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -769172,7 +770565,8 @@ window.CATALOG = {
     "muse-share-nov30",
     "muse-dec08",
     "deep-cats-dec08",
-    "weekly-dec21"
+    "weekly-dec21",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "adult-fanmade-oct15": null,
@@ -769184,7 +770578,8 @@ window.CATALOG = {
     "muse-share-nov30": null,
     "muse-dec08": null,
     "deep-cats-dec08": null,
-    "weekly-dec21": null
+    "weekly-dec21": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -769418,6 +770813,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "weekly-dec21"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5149,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -769730,7 +771136,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "muse-dec13",
-    "deep-cats-dec15"
+    "deep-cats-dec15",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -775183,6 +776590,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec15"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5141,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -775244,7 +776662,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "muse-dec13": null,
-    "deep-cats-dec15": null
+    "deep-cats-dec15": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -775734,7 +777153,8 @@ window.CATALOG = {
     "husband-hypno-dec08",
     "husband-hypno-series-dec08",
     "husband-hypno-2000s-dec08",
-    "muse-dec11"
+    "muse-dec11",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -777978,6 +779398,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-dec11"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5143,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -778031,7 +779462,8 @@ window.CATALOG = {
     "husband-hypno-dec08": null,
     "husband-hypno-series-dec08": null,
     "husband-hypno-2000s-dec08": null,
-    "muse-dec11": null
+    "muse-dec11": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -778118,7 +779550,8 @@ window.CATALOG = {
     "muse-dec08",
     "deep-cats-dec08",
     "husband-hypno-dec08",
-    "reconsidered-dec17"
+    "reconsidered-dec17",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "hypnotized-marriage": null,
@@ -778138,7 +779571,8 @@ window.CATALOG = {
     "muse-dec08": null,
     "deep-cats-dec08": null,
     "husband-hypno-dec08": null,
-    "reconsidered-dec17": null
+    "reconsidered-dec17": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -778474,6 +779908,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "reconsidered-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5142,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -779298,12 +780743,14 @@ window.CATALOG = {
    "from_sources": [
     "bed-hypnosis-nov26",
     "muse-share-nov30",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "bed-hypnosis-nov26": null,
     "muse-share-nov30": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -779443,6 +780890,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5144,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -781431,7 +782889,8 @@ window.CATALOG = {
     "imdb-ls099930129-dec13",
     "failed-hypnosis-dec17",
     "reconsidered-dec17",
-    "weekly-dec21"
+    "weekly-dec21",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -784384,6 +785843,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "weekly-dec21"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5147,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5148,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5142,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -784438,7 +785916,8 @@ window.CATALOG = {
     "imdb-ls099930129-dec13": null,
     "failed-hypnosis-dec17": null,
     "reconsidered-dec17": null,
-    "weekly-dec21": null
+    "weekly-dec21": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -794336,7 +795815,8 @@ window.CATALOG = {
     "imdb-ls099930129-dec13",
     "deep-cats-dec15",
     "muse-import-dec17",
-    "failed-hypnosis-dec17"
+    "failed-hypnosis-dec17",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -797856,6 +799336,33 @@ window.CATALOG = {
       }
      ],
      "from_source": "failed-hypnosis-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5147,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5144,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5145,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5146,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5141,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -797911,7 +799418,8 @@ window.CATALOG = {
     "imdb-ls099930129-dec13": null,
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
-    "failed-hypnosis-dec17": null
+    "failed-hypnosis-dec17": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -800829,7 +802337,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec15",
     "muse-import-dec17",
-    "deep-themes-dec17"
+    "deep-themes-dec17",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -800852,7 +802361,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
-    "deep-themes-dec17": null
+    "deep-themes-dec17": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -801559,6 +803069,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5150,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -817574,7 +819095,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 4,
@@ -817588,7 +819110,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -818168,6 +819691,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5150,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5151,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -818181,14 +819719,16 @@ window.CATALOG = {
     "deep-refresh-nov25",
     "deep-cats-dec08",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "deep-refresh-nov17": null,
     "deep-refresh-nov25": null,
     "deep-cats-dec08": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -818369,6 +819909,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5150,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5151,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
@@ -818488,7 +820043,8 @@ window.CATALOG = {
     "muse-dec13",
     "imdb-ls099930129-dec13",
     "deep-cats-dec15",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -819322,6 +820878,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5148,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -819351,7 +820918,8 @@ window.CATALOG = {
     "muse-dec13": null,
     "imdb-ls099930129-dec13": null,
     "deep-cats-dec15": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -823798,7 +825366,8 @@ window.CATALOG = {
     "deep-cats-dec15",
     "muse-import-dec17",
     "reconsidered-dec17",
-    "weekly-dec21"
+    "weekly-dec21",
+    "deep-cats-dec22"
    ],
    "groups": [
     {
@@ -827405,6 +828974,29 @@ window.CATALOG = {
       }
      ],
      "from_source": "weekly-dec21"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5145,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5146,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5149,
+       "from_source": "deep-cats-dec22"
+      },
+      {
+       "id": 5143,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ],
    "declared_count_by_source": {
@@ -827468,7 +829060,8 @@ window.CATALOG = {
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
     "reconsidered-dec17": null,
-    "weekly-dec21": null
+    "weekly-dec21": null,
+    "deep-cats-dec22": null
    }
   },
   {
@@ -827527,7 +829120,8 @@ window.CATALOG = {
     "husband-hypno-2000s-dec08",
     "deep-cats-dec15",
     "muse-import-dec17",
-    "weekly-dec21"
+    "weekly-dec21",
+    "deep-cats-dec22"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -827580,7 +829174,8 @@ window.CATALOG = {
     "husband-hypno-2000s-dec08": null,
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
-    "weekly-dec21": null
+    "weekly-dec21": null,
+    "deep-cats-dec22": null
    },
    "groups": [
     {
@@ -828750,6 +830345,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "weekly-dec21"
+    },
+    {
+     "title": "Deep category search — 22 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5143,
+       "from_source": "deep-cats-dec22"
+      }
+     ],
+     "from_source": "deep-cats-dec22"
     }
    ]
   },
