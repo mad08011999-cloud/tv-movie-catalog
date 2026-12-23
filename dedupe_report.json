@@ -62095,12 +62095,12 @@
   "weekly-dec21": 3,
   "deep-cats-dec22": 12,
   "deep-cats-dec23": 34,
-  "muse-import-dec23": 28
+  "muse-import-dec23": 35
  },
- "entry_count_after_dedupe": 4705,
+ "entry_count_after_dedupe": 4712,
  "within_source_groups": 4,
  "cross_source_groups": 2113,
  "index_only_records": 2,
- "local_only_records": 2588,
+ "local_only_records": 2595,
  "deleted_count": 365
 }

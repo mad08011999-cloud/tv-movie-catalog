@@ -28598,37 +28598,44 @@
     {
      "muse_index": 375,
      "title": "Pregnant by My Tough Daddy",
-     "reason": "Student exclusion: Muse card says Aurora is a college junior."
+     "reason": "Student exclusion: Muse card says Aurora is a college junior. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 376,
      "title": "Pregnant by the Older CEO / 年上大叔狠狠愛",
-     "reason": "Student exclusion: heroine is a college student."
+     "reason": "Student exclusion: heroine is a college student. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 378,
      "title": "Spoiled by My Billionaire Baby Daddy",
-     "reason": "Student exclusion: heroine Yuna is a college student."
+     "reason": "Student exclusion: heroine Yuna is a college student. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 410,
      "title": "Sugar Babies",
-     "reason": "Student exclusion: college junior leads."
+     "reason": "Student exclusion: college junior leads. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 412,
      "title": "How to Tame a Silver Fox",
-     "reason": "Student exclusion: Harper is a Yale senior."
+     "reason": "Student exclusion: Harper is a Yale senior. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 413,
      "title": "Submitting to My Best Friend's Dad",
-     "reason": "Student exclusion: Becca is a Yale student."
+     "reason": "Student exclusion: Becca is a Yale student. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 415,
      "title": "Claimed by My Boyfriend's Mafia Dad",
-     "reason": "Student exclusion: heroine is a medical student."
+     "reason": "Student exclusion: heroine is a medical student. -> Moved to records: user asked on 23 Dec 2026 to add this title.",
+     "status": "added at user's request (23 Dec 2026)"
     },
     {
      "muse_index": 392,
@@ -28662,7 +28669,7 @@
     }
    ],
    "check": {
-    "raw_count": 28,
+    "raw_count": 35,
     "ok": true
    },
    "status": "local"
@@ -28834,10 +28841,10 @@
   "weekly-dec21": 3,
   "deep-cats-dec22": 12,
   "deep-cats-dec23": 34,
-  "muse-import-dec23": 28
+  "muse-import-dec23": 35
  },
- "raw_total": 9718,
- "entry_count": 4705,
+ "raw_total": 9725,
+ "entry_count": 4712,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29047,7 +29054,7 @@
    "key": "erotic-mainstream",
    "label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
    "legend_label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
-   "entry_count": 160
+   "entry_count": 162
   },
   {
    "key": "medical",
@@ -29155,7 +29162,7 @@
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 168
+   "entry_count": 171
   },
   {
    "key": "belly-kissed",
@@ -29299,7 +29306,7 @@
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 84
+   "entry_count": 91
   },
   {
    "key": "scifi",
@@ -29425,7 +29432,7 @@
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 78
+   "entry_count": 85
   }
  ],
  "formats": [
@@ -757465,6 +757472,737 @@
      "episode": "70 episodes (whole series)"
     }
    }
+  },
+  {
+   "id": 5213,
+   "title": "Pregnant by My Tough Daddy (Pregnant by My Tough Daddy CEO)",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical short drama · United States · English · ReelShort · 79 episodes · Feb 2025",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Broke literature college freshman Aurora Sinclair loses the money for her sick mother's treatment to her brother and works part-time at a bar; after a one-night stand with CEO Caleb Hunter she is pregnant with twins, nearly miscarries when her brother finds out, moves into Caleb's home and marries him. 'Daddy' is the CEO nickname, not her father. Pregnant during hypnosis/event: No hypnosis (pregnant by the CEO Caleb). Ends up pregnant: Yes; by whom: Caleb Hunter (CEO). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown. Why added: a college student becomes pregnant with twins by the CEO Caleb after a one-night stand and marries him (young woman pregnant by an older, rich man). Aurora is an adult college student (literature college freshman per ReelShort Fandom; a search excerpt of another ReelShort Fandom page says she was 21). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: Caleb's age (40 on the Muse card) was not confirmed by the sources checked; the older-man framing rests on the CEO / 'daddy CEO' premise.",
+   "character": "Aurora Sinclair (literature college freshman)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Caleb Hunter (CEO))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the CEO Caleb). Ends pregnant: Yes; by whom: Caleb Hunter (CEO). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown (pregnant with his twins; birth not stated in sources)",
+   "pregnant_end": "Yes",
+   "evidence": "5 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: Caleb's age (40 on the Muse card) was not confirmed by the sources checked; the older-man framing rests on the CEO / 'daddy CEO' premise.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt35729354/"
+    },
+    {
+     "label": "IMDb plot summary",
+     "url": "https://www.imdb.com/title/tt35729354/plotsummary/"
+    },
+    {
+     "label": "ReelShort",
+     "url": "https://www.reelshort.com/movie/pregnant-by-my-tough-daddy-ceo-6794217458c8dfcacc00b8be"
+    },
+    {
+     "label": "ReelShort Fandom cast & story (archived Feb 2025)",
+     "url": "http://web.archive.org/web/20250207171507/https://www.reelshort.com/fandom/pregnant-by-my-tough-daddy-ceo-cast-01-2/"
+    },
+    {
+     "label": "ReelShort on YouTube (EP1-12)",
+     "url": "https://www.youtube.com/watch?v=GIRkOjYh5gI"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [
+    "GIRkOjYh5gI"
+   ],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:29"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/GIRkOjYh5gI.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:29": {
+     "title": "Pregnant by My Tough Daddy (Pregnant by My Tough Daddy CEO)",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Vertical short drama · United States · English · ReelShort · 79 episodes · Feb 2025",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Aurora Sinclair (literature college freshman)",
+     "summary": "Broke literature college freshman Aurora Sinclair loses the money for her sick mother's treatment to her brother and works part-time at a bar; after a one-night stand with CEO Caleb Hunter she is pregnant with twins, nearly miscarries when her brother finds out, moves into Caleb's home and marries him. 'Daddy' is the CEO nickname, not her father. Pregnant during hypnosis/event: No hypnosis (pregnant by the CEO Caleb). Ends up pregnant: Yes; by whom: Caleb Hunter (CEO). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown. Why added: a college student becomes pregnant with twins by the CEO Caleb after a one-night stand and marries him (young woman pregnant by an older, rich man). Aurora is an adult college student (literature college freshman per ReelShort Fandom; a search excerpt of another ReelShort Fandom page says she was 21). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: Caleb's age (40 on the Muse card) was not confirmed by the sources checked; the older-man framing rests on the CEO / 'daddy CEO' premise.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the CEO Caleb)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Caleb Hunter (CEO))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the CEO Caleb). Ends pregnant: Yes; by whom: Caleb Hunter (CEO). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown (pregnant with his twins; birth not stated in sources)",
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt35729354/"
+      },
+      {
+       "label": "IMDb plot summary",
+       "url": "https://www.imdb.com/title/tt35729354/plotsummary/"
+      },
+      {
+       "label": "ReelShort",
+       "url": "https://www.reelshort.com/movie/pregnant-by-my-tough-daddy-ceo-6794217458c8dfcacc00b8be"
+      },
+      {
+       "label": "ReelShort Fandom cast & story (archived Feb 2025)",
+       "url": "http://web.archive.org/web/20250207171507/https://www.reelshort.com/fandom/pregnant-by-my-tough-daddy-ceo-cast-01-2/"
+      },
+      {
+       "label": "ReelShort on YouTube (EP1-12)",
+       "url": "https://www.youtube.com/watch?v=GIRkOjYh5gI"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "5 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: Caleb's age (40 on the Muse card) was not confirmed by the sources checked; the older-man framing rests on the CEO / 'daddy CEO' premise.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 375,
+     "season": "N/A (vertical drama)",
+     "episode": "79 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5214,
+   "title": "Pregnant by the Older CEO / 年上大叔狠狠愛",
+   "subtitle": "",
+   "year": "2025 (Chinese edition) / 2026 (English edition)",
+   "meta": "Vertical short drama · Chinese edition (ReelShort, 60 episodes, May 2025) / English edition (FlickReels, 70 episodes, Mar 2026)",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "College student Madison Harper (Chinese edition: university student Xia Qiqi) crosses paths with the older CEO Alex Griffin (Chi Ruoyu); after a one-night accident their lives become intertwined, and although an unexpected pregnancy and family debts test them, Alex supports and protects her and the story ends in a wedding. Pregnant during hypnosis/event: No hypnosis (pregnant by the older CEO). Ends up pregnant: Yes; by whom: Alex Griffin / Chi Ruoyu (older CEO). Kids together: Unknown. Kids from before: Unknown. Why added: a college / university student becomes pregnant by an older CEO after a one-night accident and they marry. She is described as a college student (女大學生, university student, in the Chinese edition); no source gives a numeric age. Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+   "character": "Madison Harper / Xia Qiqi (夏柒柒) (college student)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Alex Griffin / Chi Ruoyu (older CEO))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older CEO). Ends pregnant: Yes; by whom: Alex Griffin / Chi Ruoyu (older CEO). Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Yes",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Plotmoon",
+     "url": "http://plotmoon.com/drama/pregnant-by-the-older-ceo-9yk9lh"
+    },
+    {
+     "label": "ShortsBinge (Chinese edition 年上大叔狠狠愛)",
+     "url": "https://shortsbinge.com/zh-TW/drama/%E5%B9%B4%E4%B8%8A%E5%A4%A7%E5%8F%94%E7%8B%A0%E7%8B%A0%E6%84%9B-q3tmddi54len/"
+    },
+    {
+     "label": "DramaDog",
+     "url": "https://dramadog.app/drama/pregnant-by-the-older-ceo"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:30"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:30": {
+     "title": "Pregnant by the Older CEO / 年上大叔狠狠愛",
+     "year": "2025 (Chinese edition) / 2026 (English edition)",
+     "format": "vertical series",
+     "meta": "Vertical short drama · Chinese edition (ReelShort, 60 episodes, May 2025) / English edition (FlickReels, 70 episodes, Mar 2026)",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Madison Harper / Xia Qiqi (夏柒柒) (college student)",
+     "summary": "College student Madison Harper (Chinese edition: university student Xia Qiqi) crosses paths with the older CEO Alex Griffin (Chi Ruoyu); after a one-night accident their lives become intertwined, and although an unexpected pregnancy and family debts test them, Alex supports and protects her and the story ends in a wedding. Pregnant during hypnosis/event: No hypnosis (pregnant by the older CEO). Ends up pregnant: Yes; by whom: Alex Griffin / Chi Ruoyu (older CEO). Kids together: Unknown. Kids from before: Unknown. Why added: a college / university student becomes pregnant by an older CEO after a one-night accident and they marry. She is described as a college student (女大學生, university student, in the Chinese edition); no source gives a numeric age. Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the older CEO)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Alex Griffin / Chi Ruoyu (older CEO))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the older CEO). Ends pregnant: Yes; by whom: Alex Griffin / Chi Ruoyu (older CEO). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "Plotmoon",
+       "url": "http://plotmoon.com/drama/pregnant-by-the-older-ceo-9yk9lh"
+      },
+      {
+       "label": "ShortsBinge (Chinese edition 年上大叔狠狠愛)",
+       "url": "https://shortsbinge.com/zh-TW/drama/%E5%B9%B4%E4%B8%8A%E5%A4%A7%E5%8F%94%E7%8B%A0%E7%8B%A0%E6%84%9B-q3tmddi54len/"
+      },
+      {
+       "label": "DramaDog",
+       "url": "https://dramadog.app/drama/pregnant-by-the-older-ceo"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 376,
+     "season": "N/A (vertical drama)",
+     "episode": "70 episodes (English edition) / 60 episodes (Chinese edition)"
+    }
+   }
+  },
+  {
+   "id": 5215,
+   "title": "Spoiled by My Billionaire Baby Daddy",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical short drama · South Korea · DramaBox / GoodShort · 57 episodes · 28 Aug 2025 · Korean title 불임 재벌의 아이를 가졌다",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Broke and desperate college student Yuna Lee agrees to a one-night deal with Sejun Han, the cold and powerful heir of a wealthy chaebol family plagued by generations of infertility; when she unexpectedly ends up pregnant with twins, Sejun brings her into his world, offering protection and luxury. Pregnant during hypnosis/event: No hypnosis (pregnant by the chaebol heir). Ends up pregnant: Yes; by whom: Sejun Han (chaebol heir). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown. Why added: a college student becomes pregnant with twins by a rich chaebol heir after a one-night deal; the listings tag it 'Age Gap'. Yuna is described as a college student; neither character's numeric age is stated. Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: neither character's age is stated; the older-man framing rests on the listings' 'Age Gap' tag.",
+   "character": "Yuna Lee / Lee Yu Na (college student)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Sejun Han (chaebol heir))",
+   "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the chaebol heir). Ends pregnant: Yes; by whom: Sejun Han (chaebol heir). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown (pregnant with his twins; birth not stated in sources)",
+   "pregnant_end": "Yes",
+   "evidence": "3 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: neither character's age is stated; the older-man framing rests on the listings' 'Age Gap' tag.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "MyDramaList",
+     "url": "https://mydramalist.com/810566-spoiled-by-my-billionaire-baby-daddy"
+    },
+    {
+     "label": "HotMV",
+     "url": "https://hotmv.ai/drama/gs-31001867570"
+    },
+    {
+     "label": "ShortDiziLab",
+     "url": "https://www.shortdizilab.com/en/series/spoiled-by-my-billionaire-baby-daddy-31001867570"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:31"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:31": {
+     "title": "Spoiled by My Billionaire Baby Daddy",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Vertical short drama · South Korea · DramaBox / GoodShort · 57 episodes · 28 Aug 2025 · Korean title 불임 재벌의 아이를 가졌다",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Yuna Lee / Lee Yu Na (college student)",
+     "summary": "Broke and desperate college student Yuna Lee agrees to a one-night deal with Sejun Han, the cold and powerful heir of a wealthy chaebol family plagued by generations of infertility; when she unexpectedly ends up pregnant with twins, Sejun brings her into his world, offering protection and luxury. Pregnant during hypnosis/event: No hypnosis (pregnant by the chaebol heir). Ends up pregnant: Yes; by whom: Sejun Han (chaebol heir). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown. Why added: a college student becomes pregnant with twins by a rich chaebol heir after a one-night deal; the listings tag it 'Age Gap'. Yuna is described as a college student; neither character's numeric age is stated. Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “pregnant”, “Romantic drama / family drama”. Loose fit: neither character's age is stated; the older-man framing rests on the listings' 'Age Gap' tag.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No hypnosis (pregnant by the chaebol heir)",
+     "pregnant_end": "Yes",
+     "pregnancy_outcome": "Yes (by Sejun Han (chaebol heir))",
+     "pregnancy_note": "Pregnant during: No hypnosis (pregnant by the chaebol heir). Ends pregnant: Yes; by whom: Sejun Han (chaebol heir). Kids together: Unknown (pregnant with his twins; birth not stated in sources). Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown (pregnant with his twins; birth not stated in sources)",
+     "sources": [
+      {
+       "label": "MyDramaList",
+       "url": "https://mydramalist.com/810566-spoiled-by-my-billionaire-baby-daddy"
+      },
+      {
+       "label": "HotMV",
+       "url": "https://hotmv.ai/drama/gs-31001867570"
+      },
+      {
+       "label": "ShortDiziLab",
+       "url": "https://www.shortdizilab.com/en/series/spoiled-by-my-billionaire-baby-daddy-31001867570"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "3 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: neither character's age is stated; the older-man framing rests on the listings' 'Age Gap' tag.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 378,
+     "season": "N/A (vertical drama)",
+     "episode": "57 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5216,
+   "title": "Sugar Babies",
+   "subtitle": "",
+   "year": "2015",
+   "meta": "TV movie · United States/Canada · English · Lifetime · dir. Monika Mitchell · TV-PG · IMDb tt4289576",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Persuaded by her roommate Tessa, college student Katie Woods makes an arrangement with an older man, James, who pays for her companionship (paying off her books, then her internship costs); Tessa's sugar daddy is the older Leo Granger. The women eventually give up being sugar babies, and Katie graduates. Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: No. Kids from before: Unknown. Why added: college students enter paid sugar-baby arrangements with older, wealthy men (young woman with an older man). The leads are adult college students (Katie moves into her college dorm; she graduates at the end). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: rated TV-PG; the recap describes making out and paid companionship rather than explicit sex.",
+   "character": "Katie Woods (college student), with roommate Tessa",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "No (by N/A)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: No. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "pregnant_end": "No",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: rated TV-PG; the recap describes making out and paid companionship rather than explicit sex.",
+   "format": "movie",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt4289576/"
+    },
+    {
+     "label": "Lifetime Uncorked (recap)",
+     "url": "https://lifetimeuncorked.com/2015/10/18/sugar-babies-2015-lifetime/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:32"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:32": {
+     "title": "Sugar Babies",
+     "year": "2015",
+     "format": "movie",
+     "meta": "TV movie · United States/Canada · English · Lifetime · dir. Monika Mitchell · TV-PG · IMDb tt4289576",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Katie Woods (college student), with roommate Tessa",
+     "summary": "Persuaded by her roommate Tessa, college student Katie Woods makes an arrangement with an older man, James, who pays for her companionship (paying off her books, then her internship costs); Tessa's sugar daddy is the older Leo Granger. The women eventually give up being sugar babies, and Katie graduates. Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: No. Kids from before: Unknown. Why added: college students enter paid sugar-baby arrangements with older, wealthy men (young woman with an older man). The leads are adult college students (Katie moves into her college dorm; she graduates at the end). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: rated TV-PG; the recap describes making out and paid companionship rather than explicit sex.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "No",
+     "pregnancy_outcome": "No (by N/A)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: No. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "No",
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt4289576/"
+      },
+      {
+       "label": "Lifetime Uncorked (recap)",
+       "url": "https://lifetimeuncorked.com/2015/10/18/sugar-babies-2015-lifetime/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: rated TV-PG; the recap describes making out and paid companionship rather than explicit sex.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 410
+    }
+   }
+  },
+  {
+   "id": 5217,
+   "title": "How to Tame a Silver Fox",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical short drama · United States · English · ReelShort · 71 episodes · adults-only age-gap romance",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Yale senior Harper Reeves wants to finish her senior year without a chaperone, but her party is crashed by Chris Collins, her dad's best friend and mysterious business partner, who appoints himself her protector. With her best friend Maria she launches 'Operation Seduction' to make the older Chris fall for her so her dad will kick him out, but each time he rescues her she grows closer to having feelings for him. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a Yale senior sets out to seduce an older man, her father's best friend, in a romance billed as an adults-only age-gap story. Harper is a Yale senior (adult). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: the seduction plot is sourced, but an explicit sex scene is not confirmed in the synopses; Chris's age is not stated.",
+   "character": "Harper Reeves (Yale senior)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: the seduction plot is sourced, but an explicit sex scene is not confirmed in the synopses; Chris's age is not stated.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ReelShort",
+     "url": "https://www.reelshort.com/movie/how-to-tame-a-silver-fox-67e1dd63c794efd25f08931a"
+    },
+    {
+     "label": "ShortDramaUSA",
+     "url": "https://shortdramausa.com/series/how-to-tame-a-silver-fox/"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:33"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:33": {
+     "title": "How to Tame a Silver Fox",
+     "year": "2025",
+     "format": "vertical series",
+     "meta": "Vertical short drama · United States · English · ReelShort · 71 episodes · adults-only age-gap romance",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Harper Reeves (Yale senior)",
+     "summary": "Yale senior Harper Reeves wants to finish her senior year without a chaperone, but her party is crashed by Chris Collins, her dad's best friend and mysterious business partner, who appoints himself her protector. With her best friend Maria she launches 'Operation Seduction' to make the older Chris fall for her so her dad will kick him out, but each time he rescues her she grows closer to having feelings for him. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a Yale senior sets out to seduce an older man, her father's best friend, in a romance billed as an adults-only age-gap story. Harper is a Yale senior (adult). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Romantic drama / family drama”. Loose fit: the seduction plot is sourced, but an explicit sex scene is not confirmed in the synopses; Chris's age is not stated.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "ReelShort",
+       "url": "https://www.reelshort.com/movie/how-to-tame-a-silver-fox-67e1dd63c794efd25f08931a"
+      },
+      {
+       "label": "ShortDramaUSA",
+       "url": "https://shortdramausa.com/series/how-to-tame-a-silver-fox/"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: the seduction plot is sourced, but an explicit sex scene is not confirmed in the synopses; Chris's age is not stated.",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 412,
+     "season": "N/A (vertical drama)",
+     "episode": "71 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5218,
+   "title": "Submitting to My Best Friend's Dad",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Vertical short drama · English · ReelShort · 65 episodes · 21 May 2024",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "2+ outside sources + Muse",
+   "summary": "After a rough year attending Yale and a break-up, Becca spends her summer sleeping with James, her best friend Tally's father; knowing it is wrong, she is pulled into a vortex of pleasure and tries to keep the affair secret from Tally. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a Yale student has a secret sexual affair with an older man, her best friend's father. Becca is a Yale student (adult); James's age is not stated. Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”.",
+   "character": "Becca Woods (Yale student)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ReelShort",
+     "url": "https://www.reelshort.com/movie/submitting-to-my-best-friend-s-dad-67579a7115ee2c04c30da549"
+    },
+    {
+     "label": "VerticalVault",
+     "url": "https://verticalvault.app/dramas/submitting-to-my-best-friend-s-dad-vv-1275"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:34"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:34": {
+     "title": "Submitting to My Best Friend's Dad",
+     "year": "2024",
+     "format": "vertical series",
+     "meta": "Vertical short drama · English · ReelShort · 65 episodes · 21 May 2024",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [],
+     "character": "Becca Woods (Yale student)",
+     "summary": "After a rough year attending Yale and a break-up, Becca spends her summer sleeping with James, her best friend Tally's father; knowing it is wrong, she is pulled into a vortex of pleasure and tries to keep the affair secret from Tally. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a Yale student has a secret sexual affair with an older man, her best friend's father. Becca is a Yale student (adult); James's age is not stated. Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "ReelShort",
+       "url": "https://www.reelshort.com/movie/submitting-to-my-best-friend-s-dad-67579a7115ee2c04c30da549"
+      },
+      {
+       "label": "VerticalVault",
+       "url": "https://verticalvault.app/dramas/submitting-to-my-best-friend-s-dad-vv-1275"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "2+ outside sources + Muse",
+     "fit_note": "",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 413,
+     "season": "N/A (vertical drama)",
+     "episode": "65 episodes (whole series)"
+    }
+   }
+  },
+  {
+   "id": 5219,
+   "title": "Claimed by My Boyfriend's Mafia Dad",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "AI-generated vertical short drama · English · DramaBox · 60 episodes · 16 Sep 2026",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "After accidentally sleeping with her boyfriend's dangerous mafia father, a medical student (Grace) finds herself relentlessly pursued by the obsessed older man, who refuses to let her go. One account of the opening says she was drugged at her boyfriend's birthday party and woke beside the stranger who turns out to be his father. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a medical / college student sleeps with an older man, her boyfriend's mafia father, who then pursues her (age-gap tagged). She is described as a medical student / college student on campus (adult). Content note: the opening encounter may be non-consensual (drugging reported by one listing). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”. Loose fit: the DramaBox listing (HaveDrama) calls her a medical student, while a SagaBox listing (WebDramas) calls her a college student and says she was drugged; episode counts differ (60 vs 61).",
+   "character": "Grace (medical / college student)",
+   "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+   "note": "",
+   "pregnancy_outcome": "Unknown (by Unknown)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "Unknown",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: the DramaBox listing (HaveDrama) calls her a medical student, while a SagaBox listing (WebDramas) calls her a college student and says she was drugged; episode counts differ (60 vs 61).",
+   "format": "vertical series",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "HaveDrama (DramaBox listing)",
+     "url": "https://havedrama.com/drama/claimed-by-my-boyfriend-s-mafia-dad-bf6exylc"
+    },
+    {
+     "label": "WebDramas (SagaBox listing)",
+     "url": "https://webdramas.xyz/watch/claimed-by-my-boyfriend-s-mafia-dad"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "muse-import-dec23"
+   ],
+   "source_records": [
+    "muse-import-dec23:35"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec23:35": {
+     "title": "Claimed by My Boyfriend's Mafia Dad",
+     "year": "2026",
+     "format": "vertical series",
+     "meta": "AI-generated vertical short drama · English · DramaBox · 60 episodes · 16 Sep 2026",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Grace (medical / college student)",
+     "summary": "After accidentally sleeping with her boyfriend's dangerous mafia father, a medical student (Grace) finds herself relentlessly pursued by the obsessed older man, who refuses to let her go. One account of the opening says she was drugged at her boyfriend's birthday party and woke beside the stranger who turns out to be his father. Pregnant during hypnosis/event: No. Ends up pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown. Why added: a medical / college student sleeps with an older man, her boyfriend's mafia father, who then pursues her (age-gap tagged). She is described as a medical student / college student on campus (adult). Content note: the opening encounter may be non-consensual (drugging reported by one listing). Added at the user's request on 23 Dec 2026 (the user asked for this previously student-framed title to be added). Fits the category tag(s) “Young wife, older / rich husband”, “Mainstream erotic / erotic-thriller / erotic-drama (rated releases)”, “Romantic drama / family drama”. Loose fit: the DramaBox listing (HaveDrama) calls her a medical student, while a SagaBox listing (WebDramas) calls her a college student and says she was drugged; episode counts differ (60 vs 61).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "Unknown",
+     "pregnancy_outcome": "Unknown (by Unknown)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "sources": [
+      {
+       "label": "HaveDrama (DramaBox listing)",
+       "url": "https://havedrama.com/drama/claimed-by-my-boyfriend-s-mafia-dad-bf6exylc"
+      },
+      {
+       "label": "WebDramas (SagaBox listing)",
+       "url": "https://webdramas.xyz/watch/claimed-by-my-boyfriend-s-mafia-dad"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), extracted 23 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: the DramaBox listing (HaveDrama) calls her a medical student, while a SagaBox listing (WebDramas) calls her a college student and says she was drugged; episode counts differ (60 vs 61).",
+     "provenance": "Muse.ai share import, 23 Dec 2026 PT (student-framed titles added at the user's request, 23 Dec 2026)",
+     "muse_index": 415,
+     "season": "N/A (vertical drama)",
+     "episode": "60 episodes (DramaBox listing; SagaBox listing says 61)"
+    }
+   }
   }
  ],
  "sections": [
@@ -796103,6 +796841,10 @@
      "notes": [],
      "items": [
       {
+       "id": 5219,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5200,
        "from_source": "muse-import-dec23"
       },
@@ -796124,6 +796866,10 @@
       },
       {
        "id": 5202,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5218,
        "from_source": "muse-import-dec23"
       }
      ],
@@ -810458,11 +811204,23 @@
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5213,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5199,
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5214,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5192,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5215,
        "from_source": "muse-import-dec23"
       },
       {
@@ -819611,11 +820369,19 @@
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5219,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5198,
        "from_source": "muse-import-dec23"
       },
       {
        "id": 5211,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5217,
        "from_source": "muse-import-dec23"
       },
       {
@@ -819663,7 +820429,15 @@
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5213,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5199,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5214,
        "from_source": "muse-import-dec23"
       },
       {
@@ -819683,7 +820457,19 @@
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5215,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5202,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5218,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5216,
        "from_source": "muse-import-dec23"
       },
       {
@@ -841170,7 +841956,15 @@
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5219,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5198,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5217,
        "from_source": "muse-import-dec23"
       },
       {
@@ -841206,7 +842000,27 @@
        "from_source": "muse-import-dec23"
       },
       {
+       "id": 5213,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5214,
+       "from_source": "muse-import-dec23"
+      },
+      {
        "id": 5212,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5215,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5218,
+       "from_source": "muse-import-dec23"
+      },
+      {
+       "id": 5216,
        "from_source": "muse-import-dec23"
       },
       {
