@@ -28699,6 +28699,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-themes-dec23b",
+   "label": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+   "kind": "local",
+   "share_url": "sources/deep-themes-dec23b.json",
+   "description": "Round 2 deep worldwide search across 11 user-requested themes, 23 Dec 2026 PT.",
+   "dropped": [],
+   "check": {
+    "raw_count": 6,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28869,10 +28882,11 @@ window.CATALOG = {
   "deep-cats-dec23": 34,
   "muse-import-dec23": 35,
   "deep-cats-dec23b": 44,
-  "deep-themes-dec23": 12
+  "deep-themes-dec23": 12,
+  "deep-themes-dec23b": 6
  },
- "raw_total": 9781,
- "entry_count": 4765,
+ "raw_total": 9787,
+ "entry_count": 4770,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28950,7 +28964,7 @@ window.CATALOG = {
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 348
+   "entry_count": 349
   },
   {
    "key": "child-controller",
@@ -29028,7 +29042,7 @@ window.CATALOG = {
    "key": "hypnotized-marriage",
    "label": "Hypnotised / spell-bound into marriage (or married while under control)",
    "legend_label": "Hypnotised / spell-bound into marriage (or married while under control)",
-   "entry_count": 63
+   "entry_count": 64
   },
   {
    "key": "cheat-control",
@@ -29082,7 +29096,7 @@ window.CATALOG = {
    "key": "erotic-mainstream",
    "label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
    "legend_label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
-   "entry_count": 166
+   "entry_count": 168
   },
   {
    "key": "medical",
@@ -29106,7 +29120,7 @@ window.CATALOG = {
    "key": "mom-pregnancy",
    "label": "Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)",
    "legend_label": "Mother pregnant again",
-   "entry_count": 260
+   "entry_count": 261
   },
   {
    "key": "hypnotised-mother-marriage",
@@ -29148,7 +29162,7 @@ window.CATALOG = {
    "key": "index-57",
    "label": "Paternity / infidelity mystery",
    "legend_label": "Paternity / infidelity mystery",
-   "entry_count": 50
+   "entry_count": 52
   },
   {
    "key": "polygamy",
@@ -29190,7 +29204,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 184
+   "entry_count": 185
   },
   {
    "key": "belly-kissed",
@@ -29334,7 +29348,7 @@ window.CATALOG = {
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 102
+   "entry_count": 107
   },
   {
    "key": "scifi",
@@ -29460,7 +29474,7 @@ window.CATALOG = {
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 90
+   "entry_count": 93
   }
  ],
  "formats": [
@@ -474831,21 +474845,50 @@ window.CATALOG = {
    "character": "",
    "provenance": "Worldwide female-hypnosis pregnancy/kids sweep, 15–16 Oct 2026 · vector B",
    "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "Theme: Hypnotized or controlled to marry someone",
+    "Theme: Bride is hypnotized",
+    "Added 23 Dec 2026 (Round 2)"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "IMDb (tt0539336); Charmed Wiki; TV Tropes Recap",
+   "fit_note": "Placed in existing categories for: Hypnotized or controlled to marry someone, Bride is hypnotized.",
    "format": "tv",
    "categories": [
     "hypnotized-to-marry",
     "love",
     "occult",
-    "spirit"
+    "spirit",
+    "hypnotized-marriage",
+    "fantasy"
    ],
-   "sources": [],
+   "sources": [
+    {
+     "label": "IMDb (tt0539336)",
+     "url": "https://pro.imdb.com/title/tt0539336/"
+    },
+    {
+     "label": "Charmed Wiki",
+     "url": "https://charmed.fandom.com/wiki/Bride_and_Gloom"
+    },
+    {
+     "label": "TV Tropes Recap",
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/CharmedS3E13BrideAndGloom"
+    }
+   ],
    "youtube_ids": [],
    "from_sources": [
-    "xla62ucxbx02u5"
+    "xla62ucxbx02u5",
+    "deep-themes-dec23b"
    ],
    "source_records": [
     "xla62ucxbx02u5:2175",
-    "xla62ucxbx02u5:2216"
+    "xla62ucxbx02u5:2216",
+    "deep-themes-dec23b:1"
    ],
    "index_only": false,
    "local_only": false,
@@ -474899,6 +474942,58 @@ window.CATALOG = {
      ],
      "sources": [],
      "distinct_story": true
+    },
+    {
+     "rid": "deep-themes-dec23b:1",
+     "source": "deep-themes-dec23b",
+     "label": "Charmed — S3E13 \"Bride and Gloom\" (2001)",
+     "identifiers": [
+      "year/date",
+      "own title/qualifier"
+     ],
+     "title": "Charmed — S3E13 \"Bride and Gloom\"",
+     "subtitle": "",
+     "year": "2001",
+     "meta": "TV series · USA · English · The WB · S3E13 · Shannen Doherty, Holly Marie Combs, Alyssa Milano",
+     "summary": "Shapeshifting warlock Zile and Dark Priestess Dantalian trick adult witch Prue Halliwell onto an altar and perform the Dark Binding ritual, casting a spell that renders Prue in a hypnotic trance as Zile's dark bride and turning her evil until Piper destroys Zile and breaks the enchantment. Why added: An adult woman is magically placed in a hypnotic trance and bound into marriage as an entranced bride (fits Hypnotised / spell-bound into marriage, Female hypnotized into marriage, Fantasy enchantment, Demonic / occult control).",
+     "character": "Prue Halliwell (Shannen Doherty)",
+     "note": "",
+     "mechanism": "Dark Binding ritual / magical trance marriage spell",
+     "confidence_flag": "Medium · multi-source verified",
+     "categories": [
+      "hypnotized-marriage",
+      "hypnotized-to-marry",
+      "fantasy",
+      "occult"
+     ],
+     "sources": [
+      {
+       "label": "IMDb (tt0539336)",
+       "url": "https://pro.imdb.com/title/tt0539336/"
+      },
+      {
+       "label": "Charmed Wiki",
+       "url": "https://charmed.fandom.com/wiki/Bride_and_Gloom"
+      },
+      {
+       "label": "TV Tropes Recap",
+       "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/CharmedS3E13BrideAndGloom"
+      }
+     ],
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "tags": [
+      "Theme: Hypnotized or controlled to marry someone",
+      "Theme: Bride is hypnotized",
+      "Added 23 Dec 2026 (Round 2)"
+     ],
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "pregnant_end": "no",
+     "evidence": "IMDb (tt0539336); Charmed Wiki; TV Tropes Recap",
+     "fit_note": "Placed in existing categories for: Hypnotized or controlled to marry someone, Bride is hypnotized.",
+     "distinct_story": true,
+     "matched_by": "alias"
     }
    ],
    "raw": {
@@ -474947,6 +475042,52 @@ window.CATALOG = {
      "ka": "no",
      "kb": "no",
      "prov": "Worldwide female-hypnosis pregnancy/kids sweep, 15–16 Oct 2026 · vector B"
+    },
+    "deep-themes-dec23b:1": {
+     "title": "Charmed — S3E13 \"Bride and Gloom\"",
+     "year": "2001",
+     "format": "TV series (episode)",
+     "meta": "TV series · USA · English · The WB · S3E13 · Shannen Doherty, Holly Marie Combs, Alyssa Milano",
+     "categories": [
+      "hypnotized-marriage",
+      "hypnotized-to-marry",
+      "fantasy",
+      "occult"
+     ],
+     "tags": [
+      "Theme: Hypnotized or controlled to marry someone",
+      "Theme: Bride is hypnotized",
+      "Added 23 Dec 2026 (Round 2)"
+     ],
+     "fit_note": "Placed in existing categories for: Hypnotized or controlled to marry someone, Bride is hypnotized.",
+     "character": "Prue Halliwell (Shannen Doherty)",
+     "summary": "Shapeshifting warlock Zile and Dark Priestess Dantalian trick adult witch Prue Halliwell onto an altar and perform the Dark Binding ritual, casting a spell that renders Prue in a hypnotic trance as Zile's dark bride and turning her evil until Piper destroys Zile and breaks the enchantment. Why added: An adult woman is magically placed in a hypnotic trance and bound into marriage as an entranced bride (fits Hypnotised / spell-bound into marriage, Female hypnotized into marriage, Fantasy enchantment, Demonic / occult control).",
+     "mechanism": "Dark Binding ritual / magical trance marriage spell",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Season 3",
+     "episode": "Episode 13 (\"Bride and Gloom\")",
+     "sources": [
+      {
+       "label": "IMDb (tt0539336)",
+       "url": "https://pro.imdb.com/title/tt0539336/"
+      },
+      {
+       "label": "Charmed Wiki",
+       "url": "https://charmed.fandom.com/wiki/Bride_and_Gloom"
+      },
+      {
+       "label": "TV Tropes Recap",
+       "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/CharmedS3E13BrideAndGloom"
+      }
+     ],
+     "evidence": "IMDb (tt0539336); Charmed Wiki; TV Tropes Recap",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT"
     }
    }
   },
@@ -764880,6 +765021,500 @@ window.CATALOG = {
      "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
     }
    }
+  },
+  {
+   "id": 5273,
+   "title": "My Stepson, My Lover",
+   "subtitle": "",
+   "year": "1997",
+   "meta": "TV movie · USA · English · TV-PG · dir. Mary Lambert · Rachel Ward, Joshua Morrow, Terry O'Quinn · 93m",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · multi-source verified",
+   "summary": "Adult nurse Caitlin marries a wealthy, ruthless older man and becomes drawn into a passionate, dangerous affair with his adult, non-biological stepson. Why added: An adult stepmother engages in a passionate forbidden affair with her adult, non-biological stepson (fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery).",
+   "character": "Caitlin Cory (Rachel Ward)",
+   "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: Unknown.",
+   "tags": [
+    "Theme: Passionate affair with stepson",
+    "Added 23 Dec 2026 (Round 2)"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "IMDb (tt0119796); Rotten Tomatoes; Letterboxd",
+   "fit_note": "Placed in existing categories for: Passionate affair with stepson.",
+   "format": "TV movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt0119796)",
+     "url": "https://www.imdb.com/title/tt0119796/"
+    },
+    {
+     "label": "Rotten Tomatoes",
+     "url": "https://www.rottentomatoes.com/m/my_stepson_my_lover"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/my-stepson-my-lover/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23b"
+   ],
+   "source_records": [
+    "deep-themes-dec23b:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23b:2": {
+     "title": "My Stepson, My Lover",
+     "year": "1997",
+     "format": "TV movie",
+     "meta": "TV movie · USA · English · TV-PG · dir. Mary Lambert · Rachel Ward, Joshua Morrow, Terry O'Quinn · 93m",
+     "categories": [
+      "erotic-mainstream",
+      "index-63",
+      "index-57"
+     ],
+     "tags": [
+      "Theme: Passionate affair with stepson",
+      "Added 23 Dec 2026 (Round 2)"
+     ],
+     "fit_note": "Placed in existing categories for: Passionate affair with stepson.",
+     "character": "Caitlin Cory (Rachel Ward)",
+     "summary": "Adult nurse Caitlin marries a wealthy, ruthless older man and becomes drawn into a passionate, dangerous affair with his adult, non-biological stepson. Why added: An adult stepmother engages in a passionate forbidden affair with her adult, non-biological stepson (fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "IMDb (tt0119796)",
+       "url": "https://www.imdb.com/title/tt0119796/"
+      },
+      {
+       "label": "Rotten Tomatoes",
+       "url": "https://www.rottentomatoes.com/m/my_stepson_my_lover"
+      },
+      {
+       "label": "Letterboxd",
+       "url": "https://letterboxd.com/film/my-stepson-my-lover/"
+      }
+     ],
+     "evidence": "IMDb (tt0119796); Rotten Tomatoes; Letterboxd",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5274,
+   "title": "My Father's Wife (La moglie di mio padre)",
+   "subtitle": "",
+   "year": "1976",
+   "meta": "Movie · Italy · Italian · dir. Andrea Bianchi · Carroll Baker, Adolfo Celi, Cesare Barro · 93m · aka Confessions of a Frustrated Housewife",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · multi-source verified",
+   "summary": "When adult housewife Laura discovers that her wealthy older husband Antonio has been cheating on her to cure his impotence, she takes passionate revenge by starting a steamy sexual affair with her adult, non-biological stepson. Why added: Italian erotic drama in which an adult stepmother embarks on a passionate sexual affair with her adult, non-biological stepson (fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery).",
+   "character": "Laura (Carroll Baker)",
+   "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+   "tags": [
+    "Theme: Passionate affair with stepson",
+    "Added 23 Dec 2026 (Round 2)"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb (tt0074909); MUBI; Letterboxd",
+   "fit_note": "Placed in existing categories for: Passionate affair with stepson.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt0074909)",
+     "url": "https://www.imdb.com/it/title/tt0074909/"
+    },
+    {
+     "label": "MUBI",
+     "url": "https://mubi.com/en/us/films/my-fathers-wife"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/film/confessions-of-a-frustrated-housewife"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23b"
+   ],
+   "source_records": [
+    "deep-themes-dec23b:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23b:3": {
+     "title": "My Father's Wife (La moglie di mio padre)",
+     "year": "1976",
+     "format": "movie",
+     "meta": "Movie · Italy · Italian · dir. Andrea Bianchi · Carroll Baker, Adolfo Celi, Cesare Barro · 93m · aka Confessions of a Frustrated Housewife",
+     "categories": [
+      "erotic-mainstream",
+      "index-63",
+      "index-57"
+     ],
+     "tags": [
+      "Theme: Passionate affair with stepson",
+      "Added 23 Dec 2026 (Round 2)"
+     ],
+     "fit_note": "Placed in existing categories for: Passionate affair with stepson.",
+     "character": "Laura (Carroll Baker)",
+     "summary": "When adult housewife Laura discovers that her wealthy older husband Antonio has been cheating on her to cure his impotence, she takes passionate revenge by starting a steamy sexual affair with her adult, non-biological stepson. Why added: Italian erotic drama in which an adult stepmother embarks on a passionate sexual affair with her adult, non-biological stepson (fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "IMDb (tt0074909)",
+       "url": "https://www.imdb.com/it/title/tt0074909/"
+      },
+      {
+       "label": "MUBI",
+       "url": "https://mubi.com/en/us/films/my-fathers-wife"
+      },
+      {
+       "label": "Letterboxd",
+       "url": "https://letterboxd.com/film/confessions-of-a-frustrated-housewife"
+      }
+     ],
+     "evidence": "IMDb (tt0074909); MUBI; Letterboxd",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5275,
+   "title": "From Gold Digger to His Lucky Charm",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical microdrama · USA · English · 67 episodes · Danny Farber",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Adult woman Tessa enters a contract marriage with wealthy billionaire Beckett Gray, who keeps his distance believing she married him solely as a gold digger for his money, before their transactional marriage deepens into genuine romance. Why added: Vertical drama centered on a gold-digger / transactional wealth marriage with a rich billionaire (fits Young wife, older / rich husband, Romantic drama / family drama). Loose fit: Exact age gap and whether pregnancy occurs in later episodes are not detailed in the IMDb synopsis; fits via billionaire gold-digger marriage premise.",
+   "character": "Tessa",
+   "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Theme: Sex / lovemaking with an older guy",
+    "Added 23 Dec 2026 (Round 2)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb (tt38073961); IMDbPro (tt38073961)",
+   "fit_note": "Loose fit: Exact age gap and whether pregnancy occurs in later episodes are not detailed in the IMDb synopsis; fits via billionaire gold-digger marriage premise.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt38073961)",
+     "url": "https://www.imdb.com/title/tt38073961/"
+    },
+    {
+     "label": "IMDbPro (tt38073961)",
+     "url": "https://pro.imdb.com/title/tt38073961/public/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23b"
+   ],
+   "source_records": [
+    "deep-themes-dec23b:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23b:4": {
+     "title": "From Gold Digger to His Lucky Charm",
+     "year": "2025",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · 67 episodes · Danny Farber",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Theme: Sex / lovemaking with an older guy",
+      "Added 23 Dec 2026 (Round 2)",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Exact age gap and whether pregnancy occurs in later episodes are not detailed in the IMDb synopsis; fits via billionaire gold-digger marriage premise.",
+     "character": "Tessa",
+     "summary": "Adult woman Tessa enters a contract marriage with wealthy billionaire Beckett Gray, who keeps his distance believing she married him solely as a gold digger for his money, before their transactional marriage deepens into genuine romance. Why added: Vertical drama centered on a gold-digger / transactional wealth marriage with a rich billionaire (fits Young wife, older / rich husband, Romantic drama / family drama). Loose fit: Exact age gap and whether pregnancy occurs in later episodes are not detailed in the IMDb synopsis; fits via billionaire gold-digger marriage premise.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "67 episodes",
+     "sources": [
+      {
+       "label": "IMDb (tt38073961)",
+       "url": "https://www.imdb.com/title/tt38073961/"
+      },
+      {
+       "label": "IMDbPro (tt38073961)",
+       "url": "https://pro.imdb.com/title/tt38073961/public/"
+      }
+     ],
+     "evidence": "IMDb (tt38073961); IMDbPro (tt38073961)",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5276,
+   "title": "Billionaire Daddy, You Have Sextuplets!",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical microdrama · USA · English · Jordan Frank",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Six years after a brief encounter with wealthy billionaire Lucas Blackwood leaves Charlotte pregnant with sextuplets, the single mother crosses paths with Lucas again; he initially mistakes her for a gold digger chasing his fortune until buried secrets reveal the truth. Why added: A woman becomes pregnant with sextuplets by a wealthy billionaire who mistakes her for a gold digger after his money (fits Young wife, older / rich husband, pregnant, Mother with children gets pregnant in a passionate relationship, Romantic drama / family drama). Loose fit: Exact age gap is not numerically stated and the gold-digger motive is a misunderstanding by the billionaire.",
+   "character": "Charlotte Smith",
+   "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No (six children born earlier from the encounter) (by Lucas Blackwood (billionaire))",
+   "pregnancy_note": "Pregnant during: No (sextuplets already born 6 years earlier). Ends pregnant: No (six children born earlier from the encounter); by whom: Lucas Blackwood (billionaire). Kids together: Yes (sextuplets). Kids from before: No (first children together).",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Added 23 Dec 2026 (Round 2)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No (first children together)",
+   "kids_together": "Yes (sextuplets)",
+   "pregnant_end": "no",
+   "evidence": "IMDb (tt40572811); IMDb Plot Summary",
+   "fit_note": "Loose fit: Exact age gap is not numerically stated and the gold-digger motive is a misunderstanding by the billionaire.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "mom-pregnancy",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt40572811)",
+     "url": "https://www.imdb.com/title/tt40572811/"
+    },
+    {
+     "label": "IMDb Plot Summary",
+     "url": "https://www.imdb.com/title/tt40572811/plotsummary/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23b"
+   ],
+   "source_records": [
+    "deep-themes-dec23b:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23b:5": {
+     "title": "Billionaire Daddy, You Have Sextuplets!",
+     "year": "2026",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · Jordan Frank",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "mom-pregnancy",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Added 23 Dec 2026 (Round 2)",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Exact age gap is not numerically stated and the gold-digger motive is a misunderstanding by the billionaire.",
+     "character": "Charlotte Smith",
+     "summary": "Six years after a brief encounter with wealthy billionaire Lucas Blackwood leaves Charlotte pregnant with sextuplets, the single mother crosses paths with Lucas again; he initially mistakes her for a gold digger chasing his fortune until buried secrets reveal the truth. Why added: A woman becomes pregnant with sextuplets by a wealthy billionaire who mistakes her for a gold digger after his money (fits Young wife, older / rich husband, pregnant, Mother with children gets pregnant in a passionate relationship, Romantic drama / family drama). Loose fit: Exact age gap is not numerically stated and the gold-digger motive is a misunderstanding by the billionaire.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No (sextuplets already born 6 years earlier)",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No (six children born earlier from the encounter) (by Lucas Blackwood (billionaire))",
+     "pregnancy_note": "Pregnant during: No (sextuplets already born 6 years earlier). Ends pregnant: No (six children born earlier from the encounter); by whom: Lucas Blackwood (billionaire). Kids together: Yes (sextuplets). Kids from before: No (first children together).",
+     "kids_status": "Has kids from before: No (first children together)",
+     "kids_together": "Yes (sextuplets)",
+     "season": "Season 1",
+     "episode": "Full vertical series",
+     "sources": [
+      {
+       "label": "IMDb (tt40572811)",
+       "url": "https://www.imdb.com/title/tt40572811/"
+      },
+      {
+       "label": "IMDb Plot Summary",
+       "url": "https://www.imdb.com/title/tt40572811/plotsummary/"
+      }
+     ],
+     "evidence": "IMDb (tt40572811); IMDb Plot Summary",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5277,
+   "title": "Billionaire Daddy: The Hunt Is On!",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Vertical microdrama · USA · English · 56–59 episodes · Felix Merback, Makenna Ginn",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Vertical romance drama following Miranda Brown and wealthy billionaire Raymond King across a 56-to-59-episode billionaire-daddy romance. Why added: Vertical billionaire-daddy romance series involving a wealthy older-status billionaire partner (fits Young wife, older / rich husband, Romantic drama / family drama). Loose fit: IMDb listings confirm episode count and cast, but detailed plot beats, pregnancy confirmation, and exact age gap are sparse.",
+   "character": "Miranda Brown (Makenna Ginn)",
+   "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Theme: Sex / lovemaking with an older guy",
+    "Added 23 Dec 2026 (Round 2)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb (tt32730489); IMDb Full Credits",
+   "fit_note": "Loose fit: IMDb listings confirm episode count and cast, but detailed plot beats, pregnancy confirmation, and exact age gap are sparse.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt32730489)",
+     "url": "https://www.imdb.com/title/tt32730489/"
+    },
+    {
+     "label": "IMDb Full Credits",
+     "url": "https://www.imdb.com/title/tt32730489/fullcredits/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23b"
+   ],
+   "source_records": [
+    "deep-themes-dec23b:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23b:6": {
+     "title": "Billionaire Daddy: The Hunt Is On!",
+     "year": "2024",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · 56–59 episodes · Felix Merback, Makenna Ginn",
+     "categories": [
+      "agegap-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Theme: Sex / lovemaking with an older guy",
+      "Added 23 Dec 2026 (Round 2)",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: IMDb listings confirm episode count and cast, but detailed plot beats, pregnancy confirmation, and exact age gap are sparse.",
+     "character": "Miranda Brown (Makenna Ginn)",
+     "summary": "Vertical romance drama following Miranda Brown and wealthy billionaire Raymond King across a 56-to-59-episode billionaire-daddy romance. Why added: Vertical billionaire-daddy romance series involving a wealthy older-status billionaire partner (fits Young wife, older / rich husband, Romantic drama / family drama). Loose fit: IMDb listings confirm episode count and cast, but detailed plot beats, pregnancy confirmation, and exact age gap are sparse.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Unknown",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: Unknown. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "56–59 episodes",
+     "sources": [
+      {
+       "label": "IMDb (tt32730489)",
+       "url": "https://www.imdb.com/title/tt32730489/"
+      },
+      {
+       "label": "IMDb Full Credits",
+       "url": "https://www.imdb.com/title/tt32730489/fullcredits/"
+      }
+     ],
+     "evidence": "IMDb (tt32730489); IMDb Full Credits",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search (Round 2), 23 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -773975,7 +774610,8 @@ window.CATALOG = {
     "indian-dec08",
     "muse-dec11",
     "deep-cats-dec15",
-    "deep-cats-dec23"
+    "deep-cats-dec23",
+    "deep-themes-dec23b"
    ],
    "groups": [
     {
@@ -775132,6 +775768,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 2155,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ],
    "declared_count_by_source": {
@@ -775168,7 +775815,8 @@ window.CATALOG = {
     "indian-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec15": null,
-    "deep-cats-dec23": null
+    "deep-cats-dec23": null,
+    "deep-themes-dec23b": null
    }
   },
   {
@@ -776936,7 +777584,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "groups": [
     {
@@ -779700,6 +780349,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 2155,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ],
    "declared_count_by_source": {
@@ -779765,7 +780425,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    }
   },
   {
@@ -784493,7 +785154,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "reconsidered-dec17",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "groups": [
     {
@@ -784772,6 +785434,7 @@ window.CATALOG = {
         "Paralysis potion + occult dark-binding ritual",
         "HIGH"
        ],
+       "sources": [],
        "provenance": "Source basis: Worldwide eight-vector hypnotized-to-marry sweep, 3 Oct 2026 · IMDb · Charmed Wiki · TV Tropes episode recap",
        "from_source": "xla62ucxbx02u5"
       },
@@ -784961,7 +785624,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "reconsidered-dec17": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    }
   },
   {
@@ -794453,7 +795117,8 @@ window.CATALOG = {
     "reconsidered-dec17",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "declared_count_by_source": {
     "hypnotized-marriage": null,
@@ -794476,7 +795141,8 @@ window.CATALOG = {
     "reconsidered-dec17": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    },
    "groups": [
     {
@@ -794849,6 +795515,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 2155,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ]
   },
@@ -803217,7 +803894,8 @@ window.CATALOG = {
     "deep-themes-dec17",
     "deep-themes-loose-dec17",
     "muse-import-dec23",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "declared_count_by_source": {
     "mainstream-erotic": null,
@@ -803237,7 +803915,8 @@ window.CATALOG = {
     "deep-themes-dec17": null,
     "deep-themes-loose-dec17": null,
     "muse-import-dec23": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    },
    "groups": [
     {
@@ -804043,6 +804722,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 5274,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5273,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ]
   },
@@ -808692,7 +809386,8 @@ window.CATALOG = {
     "muse-import-dec17",
     "reconsidered-dec17",
     "muse-import-dec23",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "groups": [
     {
@@ -810831,6 +811526,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 5276,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ],
    "declared_count_by_source": {
@@ -810854,7 +811560,8 @@ window.CATALOG = {
     "muse-import-dec17": null,
     "reconsidered-dec17": null,
     "muse-import-dec23": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    }
   },
   {
@@ -815191,7 +815898,8 @@ window.CATALOG = {
     "failed-hypnosis-dec17",
     "deep-themes-dec17",
     "muse-import-dec23",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 3,
@@ -815206,7 +815914,8 @@ window.CATALOG = {
     "failed-hypnosis-dec17": null,
     "deep-themes-dec17": null,
     "muse-import-dec23": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    },
    "groups": [
     {
@@ -815499,6 +816208,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 5274,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5273,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ]
   },
@@ -817671,7 +818395,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "muse-import-dec23",
     "deep-cats-dec23b",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -817699,7 +818424,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "muse-import-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    },
    "groups": [
     {
@@ -818605,6 +819331,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 5276,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ]
   },
@@ -827421,7 +828158,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "muse-import-dec23",
     "deep-cats-dec23b",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
@@ -827434,7 +828172,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "muse-import-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    },
    "groups": [
     {
@@ -827921,6 +828660,33 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 5276,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5277,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5275,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5274,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5273,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ]
   },
@@ -833158,6 +833924,7 @@ window.CATALOG = {
         "Spirit possession: Kierkan's powers let the dead Terra's life essence flow into Piper, who then acts as Terra (table-dancing, tough-talking, trying to kill).",
         "HIGH"
        ],
+       "sources": [],
        "provenance": "Source basis: Worldwide female-hypnosis pregnancy/kids sweep, 15–16 Oct 2026 · vector B",
        "character": "Character: Piper Halliwell (Holly Marie Combs)",
        "from_source": "xla62ucxbx02u5"
@@ -849050,7 +849817,8 @@ window.CATALOG = {
     "deep-themes-dec17",
     "deep-themes-loose-dec17",
     "muse-import-dec23",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-themes-dec23b"
    ],
    "groups": [
     {
@@ -849735,6 +850503,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep 11-theme search Round 2 (23 Dec 2026): untapped markets, classic/Euro cinema, TV episodes, verticals & adult studios",
+     "notes": [],
+     "items": [
+      {
+       "id": 5276,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5277,
+       "from_source": "deep-themes-dec23b"
+      },
+      {
+       "id": 5275,
+       "from_source": "deep-themes-dec23b"
+      }
+     ],
+     "from_source": "deep-themes-dec23b"
     }
    ],
    "declared_count_by_source": {
@@ -849748,7 +850535,8 @@ window.CATALOG = {
     "deep-themes-dec17": null,
     "deep-themes-loose-dec17": null,
     "muse-import-dec23": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-themes-dec23b": null
    }
   }
  ],

@@ -50433,7 +50433,7 @@
   {
    "kept_id": 2155,
    "kept": "Charmed (2001)",
-   "scope": "within-source",
+   "scope": "cross-source",
    "members": [
     {
      "rid": "xla62ucxbx02u5:2175",
@@ -50446,6 +50446,13 @@
      "title": "Charmed",
      "subtitle": "'Coyote Piper' (S3E9)",
      "year": "2001"
+    },
+    {
+     "rid": "deep-themes-dec23b:1",
+     "title": "Charmed — S3E13 \"Bride and Gloom\"",
+     "subtitle": "",
+     "year": "2001",
+     "matched_by": "alias"
     }
    ]
   },
@@ -62131,12 +62138,13 @@
   "deep-cats-dec23": 34,
   "muse-import-dec23": 35,
   "deep-cats-dec23b": 44,
-  "deep-themes-dec23": 12
+  "deep-themes-dec23": 12,
+  "deep-themes-dec23b": 6
  },
- "entry_count_after_dedupe": 4765,
- "within_source_groups": 4,
- "cross_source_groups": 2114,
+ "entry_count_after_dedupe": 4770,
+ "within_source_groups": 3,
+ "cross_source_groups": 2115,
  "index_only_records": 2,
- "local_only_records": 2648,
+ "local_only_records": 2653,
  "deleted_count": 365
 }
