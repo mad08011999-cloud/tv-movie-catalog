@@ -58451,6 +58451,13 @@
      "subtitle": "",
      "year": "2026",
      "matched_by": "match_title"
+    },
+    {
+     "rid": "deep-cats-dec23:8",
+     "title": "Lo Chudail Chali Sasural",
+     "subtitle": "",
+     "year": "2026",
+     "matched_by": "match_title"
     }
    ]
   }
@@ -62086,12 +62093,13 @@
   "deep-themes-dec17": 22,
   "deep-themes-loose-dec17": 10,
   "weekly-dec21": 3,
-  "deep-cats-dec22": 12
+  "deep-cats-dec22": 12,
+  "deep-cats-dec23": 34
  },
- "entry_count_after_dedupe": 4644,
+ "entry_count_after_dedupe": 4677,
  "within_source_groups": 4,
  "cross_source_groups": 2113,
  "index_only_records": 2,
- "local_only_records": 2527,
+ "local_only_records": 2560,
  "deleted_count": 365
 }

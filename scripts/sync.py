@@ -316,6 +316,7 @@ SOURCES = [
     {"id": "deep-themes-loose-dec17", "label": "Deep themes loose fits (17 Dec 2026): approved drops added as loose fit", "local": "sources/deep-themes-loose-dec17.json", "required": True},
     {"id": "weekly-dec21", "label": "Weekly sweep (21 Dec 2026)", "local": "sources/weekly-dec21.json", "required": True},
     {"id": "deep-cats-dec22", "label": "Deep category search (22 Dec 2026): all dropdown categories, worldwide + YouTube/TikTok/IG/AI", "local": "sources/deep-cats-dec22.json", "required": True},
+    {"id": "deep-cats-dec23", "label": "Deep category search (23 Dec 2026): parallel sweep across all dropdown categories, worldwide + YouTube/TikTok/IG/AI", "local": "sources/deep-cats-dec23.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
