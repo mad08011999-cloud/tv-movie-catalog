@@ -28679,10 +28679,23 @@ window.CATALOG = {
    "label": "Deep category search (23 Dec 2026, Round 5): parallel sweep across all dropdown categories, worldwide + YouTube/TikTok/IG/AI",
    "kind": "local",
    "share_url": "sources/deep-cats-dec23b.json",
-   "description": "Round 5 parallel 4-slice deep search across all dropdown categories. See commit message for counts.",
+   "description": "Round 5 parallel 4-slice deep search across all dropdown categories, worldwide + YouTube/AI media. Published 41 new main cards (#5220-#5260) + 3 merged episodes (Evil Deeds #1210 S1E9 Hugo; I'm Sorry Kang Nam-gu #4206 Episode 19; Ultraman Cosmos #1890 Episode 19) + 10 new adult cards (adult #2939-#2948). Two candidates dropped in audit (Sugar Mommy: ages unverified; Housewife manipulated and hypnotised: unverified).",
    "dropped": [],
    "check": {
     "raw_count": 44,
+    "ok": true
+   },
+   "status": "local"
+  },
+  {
+   "id": "deep-themes-dec23",
+   "label": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+   "kind": "local",
+   "share_url": "sources/deep-themes-dec23.json",
+   "description": "Deep worldwide search across 11 user-requested themes, 23 Dec 2026 PT.",
+   "dropped": [],
+   "check": {
+    "raw_count": 12,
     "ok": true
    },
    "status": "local"
@@ -28855,10 +28868,11 @@ window.CATALOG = {
   "deep-cats-dec22": 12,
   "deep-cats-dec23": 34,
   "muse-import-dec23": 35,
-  "deep-cats-dec23b": 44
+  "deep-cats-dec23b": 44,
+  "deep-themes-dec23": 12
  },
- "raw_total": 9769,
- "entry_count": 4753,
+ "raw_total": 9781,
+ "entry_count": 4765,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -28894,7 +28908,7 @@ window.CATALOG = {
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 88
+   "entry_count": 89
   },
   {
    "key": "index-61",
@@ -28936,7 +28950,7 @@ window.CATALOG = {
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 346
+   "entry_count": 348
   },
   {
    "key": "child-controller",
@@ -28948,7 +28962,7 @@ window.CATALOG = {
    "key": "partner-control",
    "label": "Female controlled by husband / boyfriend / ex-partner",
    "legend_label": "Female controlled by husband / boyfriend / ex-partner",
-   "entry_count": 125
+   "entry_count": 126
   },
   {
    "key": "india-control",
@@ -28960,7 +28974,7 @@ window.CATALOG = {
    "key": "hypnotized-to-marry",
    "label": "Female hypnotized into marriage",
    "legend_label": "Female hypnotized into marriage",
-   "entry_count": 39
+   "entry_count": 40
   },
   {
    "key": "forced-obedience",
@@ -28996,7 +29010,7 @@ window.CATALOG = {
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 180
+   "entry_count": 181
   },
   {
    "key": "index-54",
@@ -29014,7 +29028,7 @@ window.CATALOG = {
    "key": "hypnotized-marriage",
    "label": "Hypnotised / spell-bound into marriage (or married while under control)",
    "legend_label": "Hypnotised / spell-bound into marriage (or married while under control)",
-   "entry_count": 61
+   "entry_count": 63
   },
   {
    "key": "cheat-control",
@@ -29044,7 +29058,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 273
+   "entry_count": 275
   },
   {
    "key": "hypno-intimacy",
@@ -29068,7 +29082,7 @@ window.CATALOG = {
    "key": "erotic-mainstream",
    "label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
    "legend_label": "Mainstream erotic / erotic-thriller / erotic-drama (rated releases)",
-   "entry_count": 162
+   "entry_count": 166
   },
   {
    "key": "medical",
@@ -29092,7 +29106,7 @@ window.CATALOG = {
    "key": "mom-pregnancy",
    "label": "Mother with children gets pregnant in a passionate relationship (husband, new partner or lover)",
    "legend_label": "Mother pregnant again",
-   "entry_count": 259
+   "entry_count": 260
   },
   {
    "key": "hypnotised-mother-marriage",
@@ -29134,7 +29148,7 @@ window.CATALOG = {
    "key": "index-57",
    "label": "Paternity / infidelity mystery",
    "legend_label": "Paternity / infidelity mystery",
-   "entry_count": 46
+   "entry_count": 50
   },
   {
    "key": "polygamy",
@@ -29176,7 +29190,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 179
+   "entry_count": 184
   },
   {
    "key": "belly-kissed",
@@ -29320,7 +29334,7 @@ window.CATALOG = {
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 92
+   "entry_count": 102
   },
   {
    "key": "scifi",
@@ -29422,7 +29436,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 240
+   "entry_count": 241
   },
   {
    "key": "therapist-wife",
@@ -29446,7 +29460,7 @@ window.CATALOG = {
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 85
+   "entry_count": 90
   }
  ],
  "formats": [
@@ -763690,6 +763704,1182 @@ window.CATALOG = {
      "adult": false
     }
    }
+  },
+  {
+   "id": 5261,
+   "title": "The Billionaire and the Baby Trap",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical microdrama · USA · English · ReelShort · Rebecca Schmautz, Christopher Vieira",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Elara is trapped in a loveless marriage to Josh, who needs her to produce an heir so he can inherit his grandfather's estate yet refuses to sleep with her. Desperate to secure the inheritance pregnancy, Elara spends one night with Cole—unknowingly a secret billionaire CEO—and becomes pregnant by him. Why added: An adult woman seeks pregnancy tied directly to a wealthy estate inheritance and becomes pregnant by a secret billionaire CEO (fits Young wife, older / rich husband, pregnant, Paternity / infidelity mystery, Romantic drama / family drama). Loose fit: Cole's exact age is not numerically stated in listings; fits via billionaire wealth and inheritance baby-trap premise.",
+   "character": "Elara (Rebecca Schmautz)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Cole (secret billionaire CEO))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes; by whom: Cole (secret billionaire CEO). Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "IMDb (tt40548556); ReelShort Episode 23",
+   "fit_note": "Loose fit: Cole's exact age is not numerically stated in listings; fits via billionaire wealth and inheritance baby-trap premise.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt40548556)",
+     "url": "https://www.imdb.com/title/tt40548556/"
+    },
+    {
+     "label": "ReelShort Episode 23",
+     "url": "https://www.reelshort.com/episodes/episode-23-the-billionaire-and-the-baby-trap-6994c7def370c522ef066652-xuxzoaldka"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:1": {
+     "title": "The Billionaire and the Baby Trap",
+     "year": "2026",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · ReelShort · Rebecca Schmautz, Christopher Vieira",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63",
+      "index-57"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Cole's exact age is not numerically stated in listings; fits via billionaire wealth and inheritance baby-trap premise.",
+     "character": "Elara (Rebecca Schmautz)",
+     "summary": "Elara is trapped in a loveless marriage to Josh, who needs her to produce an heir so he can inherit his grandfather's estate yet refuses to sleep with her. Desperate to secure the inheritance pregnancy, Elara spends one night with Cole—unknowingly a secret billionaire CEO—and becomes pregnant by him. Why added: An adult woman seeks pregnancy tied directly to a wealthy estate inheritance and becomes pregnant by a secret billionaire CEO (fits Young wife, older / rich husband, pregnant, Paternity / infidelity mystery, Romantic drama / family drama). Loose fit: Cole's exact age is not numerically stated in listings; fits via billionaire wealth and inheritance baby-trap premise.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Cole (secret billionaire CEO))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes; by whom: Cole (secret billionaire CEO). Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "Multiple episodes (at least 23+)",
+     "sources": [
+      {
+       "label": "IMDb (tt40548556)",
+       "url": "https://www.imdb.com/title/tt40548556/"
+      },
+      {
+       "label": "ReelShort Episode 23",
+       "url": "https://www.reelshort.com/episodes/episode-23-the-billionaire-and-the-baby-trap-6994c7def370c522ef066652-xuxzoaldka"
+      }
+     ],
+     "evidence": "IMDb (tt40548556); ReelShort Episode 23",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5262,
+   "title": "In Love With A Silver Fox: Pregnant By The Golden Billionaire Bachelor",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical microdrama · USA · English · ReelShort · Kazandra Santana",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Financially struggling 45-year-old maid Harper Hollinger, whose spoiled adult son Brandon drains her wages, has a passionate one-night stand with older infertile billionaire silver fox George Sullivan and discovers she is pregnant with his twins while he seeks an heir to secure his company's legacy. Why added: An adult working mother in financial need becomes pregnant with twins by an older billionaire silver fox who needs an heir for his empire (fits Young wife, older / rich husband, pregnant, Mother with children gets pregnant in a passionate relationship, Romantic drama / family drama). Loose fit: Protagonist Harper is 45 (adult mother) rather than a twenty-something, though paired with a wealthy older silver-fox billionaire.",
+   "character": "Harper Hollinger (Kazandra Santana)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (twins) (by George Sullivan (older billionaire silver fox))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes (twins); by whom: George Sullivan (older billionaire silver fox). Kids together: Yes (expected twins). Kids from before: Yes (one adult son, Brandon).",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Theme: Pregnant woman has sex / lovemaking with older guy",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes (one adult son, Brandon)",
+   "kids_together": "Yes (expected twins)",
+   "pregnant_end": "yes",
+   "evidence": "ReelShort Fandom; ReelShort Official; ReelShort Wiki",
+   "fit_note": "Loose fit: Protagonist Harper is 45 (adult mother) rather than a twenty-something, though paired with a wealthy older silver-fox billionaire.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "mom-pregnancy",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "ReelShort Fandom",
+     "url": "https://www.reelshort.com/fandom/pregnant-by-the-golden-billionaire-bachelor-cast-01-2/"
+    },
+    {
+     "label": "ReelShort Official",
+     "url": "https://www.reelshort.com/movie/pregnant-by-the-golden-billionaire-bachelor-689bfaee016e1832030ff98b"
+    },
+    {
+     "label": "ReelShort Wiki",
+     "url": "https://reelshort.fandom.com/wiki/Pregnant_by_the_Golden_Billionaire_Bachelor"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:2": {
+     "title": "In Love With A Silver Fox: Pregnant By The Golden Billionaire Bachelor",
+     "year": "2025",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · ReelShort · Kazandra Santana",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "mom-pregnancy",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Theme: Pregnant woman has sex / lovemaking with older guy",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Protagonist Harper is 45 (adult mother) rather than a twenty-something, though paired with a wealthy older silver-fox billionaire.",
+     "character": "Harper Hollinger (Kazandra Santana)",
+     "summary": "Financially struggling 45-year-old maid Harper Hollinger, whose spoiled adult son Brandon drains her wages, has a passionate one-night stand with older infertile billionaire silver fox George Sullivan and discovers she is pregnant with his twins while he seeks an heir to secure his company's legacy. Why added: An adult working mother in financial need becomes pregnant with twins by an older billionaire silver fox who needs an heir for his empire (fits Young wife, older / rich husband, pregnant, Mother with children gets pregnant in a passionate relationship, Romantic drama / family drama). Loose fit: Protagonist Harper is 45 (adult mother) rather than a twenty-something, though paired with a wealthy older silver-fox billionaire.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (twins) (by George Sullivan (older billionaire silver fox))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes (twins); by whom: George Sullivan (older billionaire silver fox). Kids together: Yes (expected twins). Kids from before: Yes (one adult son, Brandon).",
+     "kids_status": "Has kids from before: Yes (one adult son, Brandon)",
+     "kids_together": "Yes (expected twins)",
+     "season": "Season 1",
+     "episode": "Full vertical series (EP1-7+ previewed)",
+     "sources": [
+      {
+       "label": "ReelShort Fandom",
+       "url": "https://www.reelshort.com/fandom/pregnant-by-the-golden-billionaire-bachelor-cast-01-2/"
+      },
+      {
+       "label": "ReelShort Official",
+       "url": "https://www.reelshort.com/movie/pregnant-by-the-golden-billionaire-bachelor-689bfaee016e1832030ff98b"
+      },
+      {
+       "label": "ReelShort Wiki",
+       "url": "https://reelshort.fandom.com/wiki/Pregnant_by_the_Golden_Billionaire_Bachelor"
+      }
+     ],
+     "evidence": "ReelShort Fandom; ReelShort Official; ReelShort Wiki",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5263,
+   "title": "Got Pregnant with Ex-Boss's Baby",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Vertical microdrama · USA · English · ReelShort",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Amala (Alma), the longtime executive assistant to wealthy billionaire CEO Louis, maintains a secret contractual sexual relationship with him until he abruptly ends it to marry his grandmother's chosen fiancée—just before Amala can tell him she is pregnant with his baby. Why added: An adult assistant in a transactional/contractual sexual arrangement with her wealthy senior billionaire boss becomes pregnant by him (fits Young wife, older / rich husband, pregnant, Romantic drama / family drama). Loose fit: Exact age gap between Amala and Louis is not numerically stated; rests on billionaire CEO seniority and transactional contract framing.",
+   "character": "Amala / Alma",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Louis (wealthy billionaire ex-boss))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes; by whom: Louis (wealthy billionaire ex-boss). Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Theme: Sex / lovemaking with an older guy",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "IMDb (tt32204045); ReelShort Fandom",
+   "fit_note": "Loose fit: Exact age gap between Amala and Louis is not numerically stated; rests on billionaire CEO seniority and transactional contract framing.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt32204045)",
+     "url": "https://www.imdb.com/title/tt32204045/"
+    },
+    {
+     "label": "ReelShort Fandom",
+     "url": "https://www.reelshort.com/fandom/got-pregnant-with-my-ex-boss-s-baby-cast-08-2/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:3": {
+     "title": "Got Pregnant with Ex-Boss's Baby",
+     "year": "2024",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · ReelShort",
+     "categories": [
+      "agegap-marriage",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Theme: Sex / lovemaking with an older guy",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Exact age gap between Amala and Louis is not numerically stated; rests on billionaire CEO seniority and transactional contract framing.",
+     "character": "Amala / Alma",
+     "summary": "Amala (Alma), the longtime executive assistant to wealthy billionaire CEO Louis, maintains a secret contractual sexual relationship with him until he abruptly ends it to marry his grandmother's chosen fiancée—just before Amala can tell him she is pregnant with his baby. Why added: An adult assistant in a transactional/contractual sexual arrangement with her wealthy senior billionaire boss becomes pregnant by him (fits Young wife, older / rich husband, pregnant, Romantic drama / family drama). Loose fit: Exact age gap between Amala and Louis is not numerically stated; rests on billionaire CEO seniority and transactional contract framing.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Louis (wealthy billionaire ex-boss))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes; by whom: Louis (wealthy billionaire ex-boss). Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "Full vertical series",
+     "sources": [
+      {
+       "label": "IMDb (tt32204045)",
+       "url": "https://www.imdb.com/title/tt32204045/"
+      },
+      {
+       "label": "ReelShort Fandom",
+       "url": "https://www.reelshort.com/fandom/got-pregnant-with-my-ex-boss-s-baby-cast-08-2/"
+      }
+     ],
+     "evidence": "IMDb (tt32204045); ReelShort Fandom",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5264,
+   "title": "I Let My Husband's Pregnant Mistress Take What's Mine",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical microdrama · English · DramaBox · 30 episodes",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Clara enters a contract marriage with billionaire Damian to pay medical bills for her comatose lover, while Damian's pregnant mistress Ashley leverages carrying the billionaire's baby to seize wealth, household status, and the master bedroom. Why added: A billionaire's pregnant mistress uses her pregnancy to claim wealth, status, and his estate (fits pregnant, Paternity / infidelity mystery, Romantic drama / family drama). Loose fit: Single-platform DramaBox listings; Damian's exact age is not stated.",
+   "character": "Ashley (pregnant mistress) & Clara (contract wife)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (already pregnant) (by Damian (billionaire))",
+   "pregnancy_note": "Pregnant during: Not applicable. Ends pregnant: Yes (already pregnant); by whom: Damian (billionaire). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "DramaBoxDB; DramaBox App",
+   "fit_note": "Loose fit: Single-platform DramaBox listings; Damian's exact age is not stated.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "pregnant",
+    "index-57",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaBoxDB",
+     "url": "https://www.dramaboxdb.com/movie/42000032675/i-let-my-husbands-pregnant-mistress-take-whats-mine"
+    },
+    {
+     "label": "DramaBox App",
+     "url": "https://www.dramaboxapp.com/film/42000032675"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:4": {
+     "title": "I Let My Husband's Pregnant Mistress Take What's Mine",
+     "year": "2025",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · English · DramaBox · 30 episodes",
+     "categories": [
+      "pregnant",
+      "index-57",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Single-platform DramaBox listings; Damian's exact age is not stated.",
+     "character": "Ashley (pregnant mistress) & Clara (contract wife)",
+     "summary": "Clara enters a contract marriage with billionaire Damian to pay medical bills for her comatose lover, while Damian's pregnant mistress Ashley leverages carrying the billionaire's baby to seize wealth, household status, and the master bedroom. Why added: A billionaire's pregnant mistress uses her pregnancy to claim wealth, status, and his estate (fits pregnant, Paternity / infidelity mystery, Romantic drama / family drama). Loose fit: Single-platform DramaBox listings; Damian's exact age is not stated.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Not applicable",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (already pregnant) (by Damian (billionaire))",
+     "pregnancy_note": "Pregnant during: Not applicable. Ends pregnant: Yes (already pregnant); by whom: Damian (billionaire). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "30 episodes",
+     "sources": [
+      {
+       "label": "DramaBoxDB",
+       "url": "https://www.dramaboxdb.com/movie/42000032675/i-let-my-husbands-pregnant-mistress-take-whats-mine"
+      },
+      {
+       "label": "DramaBox App",
+       "url": "https://www.dramaboxapp.com/film/42000032675"
+      }
+     ],
+     "evidence": "DramaBoxDB; DramaBox App",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5265,
+   "title": "Oops Pregnant at 50",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Vertical microdrama · China · Mandarin · Dai Dai, Sa Gang Yun",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "After divorcing her husband, 50-year-old Ji Ruo Lan encounters wealthy middle-aged CEO Gu Cheng Feng; following a passionate night together she becomes pregnant and prepares to raise the child alone, only for the wealthy CEO to pursue her and bring her into his affluent household. Why added: An adult woman becomes pregnant after a passionate night with a wealthy middle-aged CEO who brings her into his wealthy family (fits pregnant, Romantic drama / family drama). Loose fit: Single MyDramaList source; protagonist is 50 (not a young woman) and her pregnancy is unplanned rather than a deliberate gold-digging scheme.",
+   "character": "Ji Ruo Lan (Dai Dai)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes (by Gu Cheng Feng (wealthy middle-aged CEO))",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes; by whom: Gu Cheng Feng (wealthy middle-aged CEO). Kids together: Unknown. Kids from before: Unknown.",
+   "tags": [
+    "Theme: Pregnant by an older guy for his money",
+    "Theme: Sex / lovemaking with an older guy",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "Unknown",
+   "pregnant_end": "yes",
+   "evidence": "MyDramaList",
+   "fit_note": "Loose fit: Single MyDramaList source; protagonist is 50 (not a young woman) and her pregnancy is unplanned rather than a deliberate gold-digging scheme.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "MyDramaList",
+     "url": "https://mydramalist.com/793420-li-hun-ni-ti-de-wo-jia-hao-men-ni-ji-sha"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:5": {
+     "title": "Oops Pregnant at 50",
+     "year": "2024",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · China · Mandarin · Dai Dai, Sa Gang Yun",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Pregnant by an older guy for his money",
+      "Theme: Sex / lovemaking with an older guy",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Single MyDramaList source; protagonist is 50 (not a young woman) and her pregnancy is unplanned rather than a deliberate gold-digging scheme.",
+     "character": "Ji Ruo Lan (Dai Dai)",
+     "summary": "After divorcing her husband, 50-year-old Ji Ruo Lan encounters wealthy middle-aged CEO Gu Cheng Feng; following a passionate night together she becomes pregnant and prepares to raise the child alone, only for the wealthy CEO to pursue her and bring her into his affluent household. Why added: An adult woman becomes pregnant after a passionate night with a wealthy middle-aged CEO who brings her into his wealthy family (fits pregnant, Romantic drama / family drama). Loose fit: Single MyDramaList source; protagonist is 50 (not a young woman) and her pregnancy is unplanned rather than a deliberate gold-digging scheme.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "yes",
+     "pregnancy_outcome": "Yes (by Gu Cheng Feng (wealthy middle-aged CEO))",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Yes; by whom: Gu Cheng Feng (wealthy middle-aged CEO). Kids together: Unknown. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "Not stated",
+     "sources": [
+      {
+       "label": "MyDramaList",
+       "url": "https://mydramalist.com/793420-li-hun-ni-ti-de-wo-jia-hao-men-ni-ji-sha"
+      }
+     ],
+     "evidence": "MyDramaList",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5266,
+   "title": "In Love with My Ex's Father",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical microdrama · USA · English · ReelShort · 60 episodes · Alex Pychtin, Tess Clarke, Benedict Hoesl",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · multi-source verified",
+   "summary": "After catching her boyfriend Andre cheating, adult young woman Clarissa picks up older man Gabriel at a bar and sleeps with him—only to discover the next day that Gabriel is both her new boss and her cheating ex-boyfriend's father, sparking a forbidden age-gap romance. Why added: An adult young woman has a passionate sexual encounter and ongoing romance with a notably older man who is her boss and ex-boyfriend's father (fits Young wife, older / rich husband, Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama).",
+   "character": "Clarissa (Tess Clarke)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "Theme: Sex / lovemaking with an older guy",
+    "Added 23 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb (tt37896972); ReelShort Official",
+   "fit_note": "Placed in existing categories for: Sex / lovemaking with an older guy.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt37896972)",
+     "url": "https://www.imdb.com/title/tt37896972/"
+    },
+    {
+     "label": "ReelShort Official",
+     "url": "https://www.reelshort.com/full-episodes/i-slept-with-my-ex-s-father-6ac73c314b4fca595707ba13"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:6": {
+     "title": "In Love with My Ex's Father",
+     "year": "2025",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · ReelShort · 60 episodes · Alex Pychtin, Tess Clarke, Benedict Hoesl",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Sex / lovemaking with an older guy",
+      "Added 23 Dec 2026"
+     ],
+     "fit_note": "Placed in existing categories for: Sex / lovemaking with an older guy.",
+     "character": "Clarissa (Tess Clarke)",
+     "summary": "After catching her boyfriend Andre cheating, adult young woman Clarissa picks up older man Gabriel at a bar and sleeps with him—only to discover the next day that Gabriel is both her new boss and her cheating ex-boyfriend's father, sparking a forbidden age-gap romance. Why added: An adult young woman has a passionate sexual encounter and ongoing romance with a notably older man who is her boss and ex-boyfriend's father (fits Young wife, older / rich husband, Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "60 episodes",
+     "sources": [
+      {
+       "label": "IMDb (tt37896972)",
+       "url": "https://www.imdb.com/title/tt37896972/"
+      },
+      {
+       "label": "ReelShort Official",
+       "url": "https://www.reelshort.com/full-episodes/i-slept-with-my-ex-s-father-6ac73c314b4fca595707ba13"
+      }
+     ],
+     "evidence": "IMDb (tt37896972); ReelShort Official",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5267,
+   "title": "Falling for My Dad's Best Friend",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical microdrama · USA · English · Arielle Cartwright, Sam Irwin-Hill",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Bold adult young woman Kylie, long infatuated with her father's older best friend Jaxon, deliberately tempts him and tests his boundaries, drawing him into a forbidden age-gap romance. Why added: An adult young woman pursues a passionate, forbidden age-gap relationship with her father's older best friend (fits Young wife, older / rich husband, Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama). Loose fit: Exact character ages and explicitness of love scenes are not detailed in IMDb/Plex summaries.",
+   "character": "Kylie (Arielle Cartwright)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+   "tags": [
+    "Theme: Sex / lovemaking with an older guy",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "Unknown",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb (tt36256200); Plex",
+   "fit_note": "Loose fit: Exact character ages and explicitness of love scenes are not detailed in IMDb/Plex summaries.",
+   "format": "TV series (vertical microdrama)",
+   "categories": [
+    "agegap-marriage",
+    "erotic-mainstream",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt36256200)",
+     "url": "https://www.imdb.com/title/tt36256200/"
+    },
+    {
+     "label": "Plex",
+     "url": "https://watch.plex.tv/show/falling-for-my-dads-best-friend/credits"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:7": {
+     "title": "Falling for My Dad's Best Friend",
+     "year": "2025",
+     "format": "TV series (vertical microdrama)",
+     "meta": "Vertical microdrama · USA · English · Arielle Cartwright, Sam Irwin-Hill",
+     "categories": [
+      "agegap-marriage",
+      "erotic-mainstream",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Sex / lovemaking with an older guy",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Exact character ages and explicitness of love scenes are not detailed in IMDb/Plex summaries.",
+     "character": "Kylie (Arielle Cartwright)",
+     "summary": "Bold adult young woman Kylie, long infatuated with her father's older best friend Jaxon, deliberately tempts him and tests his boundaries, drawing him into a forbidden age-gap romance. Why added: An adult young woman pursues a passionate, forbidden age-gap relationship with her father's older best friend (fits Young wife, older / rich husband, Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama). Loose fit: Exact character ages and explicitness of love scenes are not detailed in IMDb/Plex summaries.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: Unknown. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "Unknown",
+     "season": "Season 1",
+     "episode": "Not stated",
+     "sources": [
+      {
+       "label": "IMDb (tt36256200)",
+       "url": "https://www.imdb.com/title/tt36256200/"
+      },
+      {
+       "label": "Plex",
+       "url": "https://watch.plex.tv/show/falling-for-my-dads-best-friend/credits"
+      }
+     ],
+     "evidence": "IMDb (tt36256200); Plex",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5268,
+   "title": "Tabitha — S1E12 \"Tabitha's Party\"",
+   "subtitle": "",
+   "year": "1978",
+   "meta": "TV series · USA · English · ABC · S1E12 aired 14 Jan 1978 · Lisa Hartman",
+   "mechanism": "Magical love potion (failed / reversed by antidote)",
+   "confidence_flag": "Medium · multi-source verified",
+   "summary": "When the Witches Council decrees there must be another mixed marriage and wants adult witch Tabitha to marry Paul, witches Cassandra and Minerva slip a love potion at Tabitha's party to compel the match; the potion causes chaotic infatuation among the guests until Dr. Bombay arrives with an antidote, foiling the forced-marriage plot. Why added: Witches attempt to use a magical love potion to compel an adult woman into marrying a chosen partner; included as a failed/foiled magical marriage-control attempt (fits Hypnotised / spell-bound into marriage, Female hypnotized into marriage, Hypnotized to love, Fantasy enchantment).",
+   "character": "Tabitha Stephens (Lisa Hartman)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "Theme: Hypnotized or controlled to marry someone",
+    "Added 23 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "IMDb (tt1053137); Bewitched Official YouTube clip description",
+   "fit_note": "Placed in existing categories for: Hypnotized or controlled to marry someone.",
+   "format": "TV series (episode)",
+   "categories": [
+    "hypnotized-marriage",
+    "hypnotized-to-marry",
+    "love",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt1053137)",
+     "url": "https://www.imdb.com/title/tt1053137/"
+    },
+    {
+     "label": "Bewitched Official YouTube clip description",
+     "url": "https://www.youtube.com/watch?v=bewitched"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:8": {
+     "title": "Tabitha — S1E12 \"Tabitha's Party\"",
+     "year": "1978",
+     "format": "TV series (episode)",
+     "meta": "TV series · USA · English · ABC · S1E12 aired 14 Jan 1978 · Lisa Hartman",
+     "categories": [
+      "hypnotized-marriage",
+      "hypnotized-to-marry",
+      "love",
+      "fantasy"
+     ],
+     "tags": [
+      "Theme: Hypnotized or controlled to marry someone",
+      "Added 23 Dec 2026"
+     ],
+     "fit_note": "Placed in existing categories for: Hypnotized or controlled to marry someone.",
+     "character": "Tabitha Stephens (Lisa Hartman)",
+     "summary": "When the Witches Council decrees there must be another mixed marriage and wants adult witch Tabitha to marry Paul, witches Cassandra and Minerva slip a love potion at Tabitha's party to compel the match; the potion causes chaotic infatuation among the guests until Dr. Bombay arrives with an antidote, foiling the forced-marriage plot. Why added: Witches attempt to use a magical love potion to compel an adult woman into marrying a chosen partner; included as a failed/foiled magical marriage-control attempt (fits Hypnotised / spell-bound into marriage, Female hypnotized into marriage, Hypnotized to love, Fantasy enchantment).",
+     "mechanism": "Magical love potion (failed / reversed by antidote)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Season 1",
+     "episode": "Episode 12 (\"Tabitha's Party\")",
+     "sources": [
+      {
+       "label": "IMDb (tt1053137)",
+       "url": "https://www.imdb.com/title/tt1053137/"
+      },
+      {
+       "label": "Bewitched Official YouTube clip description",
+       "url": "https://www.youtube.com/watch?v=bewitched"
+      }
+     ],
+     "evidence": "IMDb (tt1053137); Bewitched Official YouTube clip description",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5269,
+   "title": "The Many Saints of Newark",
+   "subtitle": "",
+   "year": "2021",
+   "meta": "Movie · USA · English · R · dir. Alan Taylor · Michela De Rossi, Alessandro Nivola, Ray Liotta",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · multi-source verified",
+   "summary": "In late-1960s Newark, young Italian bride Giuseppina—brought to America as the second wife of mobster Aldo 'Hollywood Dick' Moltisanti—is abused by her husband and begins a passionate sexual affair with her adult, non-biological stepson Dickie Moltisanti, who sets her up in a house of her own after killing his father. Why added: An adult stepmother has a central, passionate sexual affair with her adult, non-biological stepson (both adults, verified non-biological; fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery).",
+   "character": "Giuseppina Moltisanti (Michela De Rossi)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "Theme: Passionate affair with stepson",
+    "Added 23 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "Wikipedia; IMDb (tt8110232); The Sopranos Wiki",
+   "fit_note": "Placed in existing categories for: Passionate affair with stepson.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Many_Saints_of_Newark"
+    },
+    {
+     "label": "IMDb (tt8110232)",
+     "url": "https://www.imdb.com/title/tt8110232/plotsummary/"
+    },
+    {
+     "label": "The Sopranos Wiki",
+     "url": "https://sopranos.fandom.com/wiki/Giuseppina_Moltisanti"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:9": {
+     "title": "The Many Saints of Newark",
+     "year": "2021",
+     "format": "movie",
+     "meta": "Movie · USA · English · R · dir. Alan Taylor · Michela De Rossi, Alessandro Nivola, Ray Liotta",
+     "categories": [
+      "erotic-mainstream",
+      "index-63",
+      "index-57"
+     ],
+     "tags": [
+      "Theme: Passionate affair with stepson",
+      "Added 23 Dec 2026"
+     ],
+     "fit_note": "Placed in existing categories for: Passionate affair with stepson.",
+     "character": "Giuseppina Moltisanti (Michela De Rossi)",
+     "summary": "In late-1960s Newark, young Italian bride Giuseppina—brought to America as the second wife of mobster Aldo 'Hollywood Dick' Moltisanti—is abused by her husband and begins a passionate sexual affair with her adult, non-biological stepson Dickie Moltisanti, who sets her up in a house of her own after killing his father. Why added: An adult stepmother has a central, passionate sexual affair with her adult, non-biological stepson (both adults, verified non-biological; fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery).",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/The_Many_Saints_of_Newark"
+      },
+      {
+       "label": "IMDb (tt8110232)",
+       "url": "https://www.imdb.com/title/tt8110232/plotsummary/"
+      },
+      {
+       "label": "The Sopranos Wiki",
+       "url": "https://sopranos.fandom.com/wiki/Giuseppina_Moltisanti"
+      }
+     ],
+     "evidence": "Wikipedia; IMDb (tt8110232); The Sopranos Wiki",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5270,
+   "title": "Taboo: Family Secrets",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Movie · USA · English · Thriller / Drama · Deborah Twiss",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "When patriarch Lukas's infidelities fracture his household, his adult son Tyler returns home for a visit and sparks a passionate taboo affair with his non-biological stepmother Amanda, upending family loyalties. Why added: An adult stepmother engages in a passionate forbidden affair with her visiting adult, non-biological stepson (fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery). Loose fit: Tyler's exact numerical age is not stated in IMDb/Letterboxd synopses, though he is framed as an adult visiting son and non-biological stepson.",
+   "character": "Amanda (Deborah Twiss)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Unknown",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: Unknown.",
+   "tags": [
+    "Theme: Passionate affair with stepson",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Unknown",
+   "kids_together": "No",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb (tt32881248); Letterboxd",
+   "fit_note": "Loose fit: Tyler's exact numerical age is not stated in IMDb/Letterboxd synopses, though he is framed as an adult visiting son and non-biological stepson.",
+   "format": "movie",
+   "categories": [
+    "erotic-mainstream",
+    "index-63",
+    "index-57"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt32881248)",
+     "url": "https://www.imdb.com/title/tt32881248/plotsummary/"
+    },
+    {
+     "label": "Letterboxd",
+     "url": "https://letterboxd.com/lunaticfish/film/taboo-family-secrets"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:10"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:10": {
+     "title": "Taboo: Family Secrets",
+     "year": "2024",
+     "format": "movie",
+     "meta": "Movie · USA · English · Thriller / Drama · Deborah Twiss",
+     "categories": [
+      "erotic-mainstream",
+      "index-63",
+      "index-57"
+     ],
+     "tags": [
+      "Theme: Passionate affair with stepson",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Tyler's exact numerical age is not stated in IMDb/Letterboxd synopses, though he is framed as an adult visiting son and non-biological stepson.",
+     "character": "Amanda (Deborah Twiss)",
+     "summary": "When patriarch Lukas's infidelities fracture his household, his adult son Tyler returns home for a visit and sparks a passionate taboo affair with his non-biological stepmother Amanda, upending family loyalties. Why added: An adult stepmother engages in a passionate forbidden affair with her visiting adult, non-biological stepson (fits Mainstream erotic / erotic-thriller / erotic-drama, Romantic drama / family drama, Paternity / infidelity mystery). Loose fit: Tyler's exact numerical age is not stated in IMDb/Letterboxd synopses, though he is framed as an adult visiting son and non-biological stepson.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "No",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "Unknown",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: Unknown; by whom: Unknown. Kids together: No. Kids from before: Unknown.",
+     "kids_status": "Has kids from before: Unknown",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "IMDb (tt32881248)",
+       "url": "https://www.imdb.com/title/tt32881248/plotsummary/"
+      },
+      {
+       "label": "Letterboxd",
+       "url": "https://letterboxd.com/lunaticfish/film/taboo-family-secrets"
+      }
+     ],
+     "evidence": "IMDb (tt32881248); Letterboxd",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5271,
+   "title": "Poker at Eight",
+   "subtitle": "",
+   "year": "1935",
+   "meta": "Short film · USA · English · Hal Roach Studios · dir. Charley Chase · Charley Chase, Constance Bergen · 19m",
+   "mechanism": "Attempted hypnosis by husband (comedic failed attempt)",
+   "confidence_flag": "Medium · multi-source verified",
+   "summary": "Henpecked husband Charley mistakenly believes he has acquired hypnotic powers after a golf ball knocks out his friend, and attempts to hypnotize his wife at home so he can slip out to play poker with his friends. Why added: A current husband actively attempts to hypnotize his wife for his own ends; included as an attempted/failed spousal hypnosis plot (fits Husband hypnotizes / mind-controls wife, Female controlled by husband / boyfriend / ex-partner, Wife hypnotized, Comedy).",
+   "character": "Mrs. Chase (Constance Bergen)",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+   "tags": [
+    "Theme: Hypnotized by ex-partner, ex-husband, or current husband",
+    "Added 23 Dec 2026"
+   ],
+   "kids_status": "Has kids from before: No",
+   "kids_together": "No",
+   "pregnant_end": "no",
+   "evidence": "IMDb (tt0026875); AllMovie; LordHeath Hal Roach Guide",
+   "fit_note": "Placed in existing categories for: Hypnotized by ex-partner, ex-husband, or current husband.",
+   "format": "short",
+   "categories": [
+    "wife",
+    "partner-control",
+    "wife-hypnotized",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt0026875)",
+     "url": "https://www.imdb.com/title/tt0026875/"
+    },
+    {
+     "label": "AllMovie",
+     "url": "https://www.allmovie.com/movie/poker-at-eight-am122767"
+    },
+    {
+     "label": "LordHeath Hal Roach Guide",
+     "url": "https://www.lordheath.com/menu1_1442.html"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:11"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:11": {
+     "title": "Poker at Eight",
+     "year": "1935",
+     "format": "short",
+     "meta": "Short film · USA · English · Hal Roach Studios · dir. Charley Chase · Charley Chase, Constance Bergen · 19m",
+     "categories": [
+      "wife",
+      "partner-control",
+      "wife-hypnotized",
+      "index-62"
+     ],
+     "tags": [
+      "Theme: Hypnotized by ex-partner, ex-husband, or current husband",
+      "Added 23 Dec 2026"
+     ],
+     "fit_note": "Placed in existing categories for: Hypnotized by ex-partner, ex-husband, or current husband.",
+     "character": "Mrs. Chase (Constance Bergen)",
+     "summary": "Henpecked husband Charley mistakenly believes he has acquired hypnotic powers after a golf ball knocks out his friend, and attempts to hypnotize his wife at home so he can slip out to play poker with his friends. Why added: A current husband actively attempts to hypnotize his wife for his own ends; included as an attempted/failed spousal hypnosis plot (fits Husband hypnotizes / mind-controls wife, Female controlled by husband / boyfriend / ex-partner, Wife hypnotized, Comedy).",
+     "mechanism": "Attempted hypnosis by husband (comedic failed attempt)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No. Kids from before: No.",
+     "kids_status": "Has kids from before: No",
+     "kids_together": "No",
+     "season": "Not applicable",
+     "episode": "Not applicable",
+     "sources": [
+      {
+       "label": "IMDb (tt0026875)",
+       "url": "https://www.imdb.com/title/tt0026875/"
+      },
+      {
+       "label": "AllMovie",
+       "url": "https://www.allmovie.com/movie/poker-at-eight-am122767"
+      },
+      {
+       "label": "LordHeath Hal Roach Guide",
+       "url": "https://www.lordheath.com/menu1_1442.html"
+      }
+     ],
+     "evidence": "IMDb (tt0026875); AllMovie; LordHeath Hal Roach Guide",
+     "confidence_flag": "Medium · multi-source verified",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
+  },
+  {
+   "id": 5272,
+   "title": "Love Spells (Amarres)",
+   "subtitle": "",
+   "year": "2021",
+   "meta": "TV series · Mexico · Spanish · HBO Max · TV-MA · 10 episodes · Gabriela de la Garza",
+   "mechanism": "Traditional Mexican love spells (amarres)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Desperate to keep her family afloat after divorce and custody troubles, unconventional Mexican mother Ana revives her grandmother's secret family business of casting traditional love spells ('amarres') to bind lovers, spouses, and ex-partners into romantic devotion and marriage—leading to chaotic, dark-comic consequences across 10 episodes. Why added: Supernatural Mexican series centered directly on magical love spells ('amarres') used to control partners, ex-partners, and romantic targets into devotion and marriage (fits Hypnotized to love, Fantasy enchantment, Hypnotised / spell-bound into marriage, Romantic drama / family drama). Loose fit: Ensemble episodic love-spell cases across both male and female targets rather than a single hypnosis-by-ex storyline.",
+   "character": "Ana (Gabriela de la Garza) and love-spell clients",
+   "provenance": "Deep 11-theme search, 23 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "No",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No (Ana has 3 kids from prior relationships). Kids from before: Yes (three children).",
+   "tags": [
+    "Theme: Hypnotized or controlled to marry someone",
+    "Theme: Hypnotized by ex-partner, ex-husband, or current husband",
+    "Added 23 Dec 2026",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes (three children)",
+   "kids_together": "No (Ana has 3 kids from prior relationships)",
+   "pregnant_end": "no",
+   "evidence": "IMDb (tt10665206); TVmaze Episode Guide",
+   "fit_note": "Loose fit: Ensemble episodic love-spell cases across both male and female targets rather than a single hypnosis-by-ex storyline.",
+   "format": "TV series",
+   "categories": [
+    "love",
+    "fantasy",
+    "hypnotized-marriage",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb (tt10665206)",
+     "url": "https://www.imdb.com/title/tt10665206/"
+    },
+    {
+     "label": "TVmaze Episode Guide",
+     "url": "https://www.tvmaze.com/shows/68646/amarres/episodeguide"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-themes-dec23"
+   ],
+   "source_records": [
+    "deep-themes-dec23:12"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-themes-dec23:12": {
+     "title": "Love Spells (Amarres)",
+     "year": "2021",
+     "format": "TV series",
+     "meta": "TV series · Mexico · Spanish · HBO Max · TV-MA · 10 episodes · Gabriela de la Garza",
+     "categories": [
+      "love",
+      "fantasy",
+      "hypnotized-marriage",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Hypnotized or controlled to marry someone",
+      "Theme: Hypnotized by ex-partner, ex-husband, or current husband",
+      "Added 23 Dec 2026",
+      "loose fit"
+     ],
+     "fit_note": "Loose fit: Ensemble episodic love-spell cases across both male and female targets rather than a single hypnosis-by-ex storyline.",
+     "character": "Ana (Gabriela de la Garza) and love-spell clients",
+     "summary": "Desperate to keep her family afloat after divorce and custody troubles, unconventional Mexican mother Ana revives her grandmother's secret family business of casting traditional love spells ('amarres') to bind lovers, spouses, and ex-partners into romantic devotion and marriage—leading to chaotic, dark-comic consequences across 10 episodes. Why added: Supernatural Mexican series centered directly on magical love spells ('amarres') used to control partners, ex-partners, and romantic targets into devotion and marriage (fits Hypnotized to love, Fantasy enchantment, Hypnotised / spell-bound into marriage, Romantic drama / family drama). Loose fit: Ensemble episodic love-spell cases across both male and female targets rather than a single hypnosis-by-ex storyline.",
+     "mechanism": "Traditional Mexican love spells (amarres)",
+     "pregnant_during": "No",
+     "pregnant_end": "no",
+     "pregnancy_outcome": "No",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: n/a. Kids together: No (Ana has 3 kids from prior relationships). Kids from before: Yes (three children).",
+     "kids_status": "Has kids from before: Yes (three children)",
+     "kids_together": "No (Ana has 3 kids from prior relationships)",
+     "season": "Season 1",
+     "episode": "Episodes 1–10",
+     "sources": [
+      {
+       "label": "IMDb (tt10665206)",
+       "url": "https://www.imdb.com/title/tt10665206/"
+      },
+      {
+       "label": "TVmaze Episode Guide",
+       "url": "https://www.tvmaze.com/shows/68646/amarres/episodeguide"
+      }
+     ],
+     "evidence": "IMDb (tt10665206); TVmaze Episode Guide",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep 11-theme search, 23 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -770923,7 +772113,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "deep-cats-dec22",
-    "deep-cats-dec23"
+    "deep-cats-dec23",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 8,
@@ -770944,7 +772135,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "deep-cats-dec22": null,
-    "deep-cats-dec23": null
+    "deep-cats-dec23": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -771431,6 +772623,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5271,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -775732,7 +776935,8 @@ window.CATALOG = {
     "reconsidered-dec17",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -778481,6 +779685,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5272,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5268,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -778545,7 +779764,8 @@ window.CATALOG = {
     "reconsidered-dec17": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    }
   },
   {
@@ -781700,7 +782920,8 @@ window.CATALOG = {
     "failed-hypnosis-dec17",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -783185,6 +784406,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5271,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -783232,7 +784464,8 @@ window.CATALOG = {
     "failed-hypnosis-dec17": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    }
   },
   {
@@ -783259,7 +784492,8 @@ window.CATALOG = {
     "muse-dec08",
     "deep-cats-dec08",
     "muse-dec11",
-    "reconsidered-dec17"
+    "reconsidered-dec17",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -783701,6 +784935,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "reconsidered-dec17"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5268,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -783715,7 +784960,8 @@ window.CATALOG = {
     "muse-dec08": null,
     "deep-cats-dec08": null,
     "muse-dec11": null,
-    "reconsidered-dec17": null
+    "reconsidered-dec17": null,
+    "deep-themes-dec23": null
    }
   },
   {
@@ -790771,7 +792017,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -793048,6 +794295,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5271,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -793104,7 +794362,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    }
   },
   {
@@ -793193,7 +794452,8 @@ window.CATALOG = {
     "husband-hypno-dec08",
     "reconsidered-dec17",
     "deep-cats-dec22",
-    "deep-cats-dec23"
+    "deep-cats-dec23",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "hypnotized-marriage": null,
@@ -793215,7 +794475,8 @@ window.CATALOG = {
     "husband-hypno-dec08": null,
     "reconsidered-dec17": null,
     "deep-cats-dec22": null,
-    "deep-cats-dec23": null
+    "deep-cats-dec23": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -793573,6 +794834,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5272,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5268,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -796584,7 +797860,8 @@ window.CATALOG = {
     "weekly-dec21",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -799586,6 +800863,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5272,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5268,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -799643,7 +800935,8 @@ window.CATALOG = {
     "weekly-dec21": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    }
   },
   {
@@ -801923,7 +803216,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "deep-themes-dec17",
     "deep-themes-loose-dec17",
-    "muse-import-dec23"
+    "muse-import-dec23",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "mainstream-erotic": null,
@@ -801942,7 +803236,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "deep-themes-dec17": null,
     "deep-themes-loose-dec17": null,
-    "muse-import-dec23": null
+    "muse-import-dec23": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -802725,6 +804020,29 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec23"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5267,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5266,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5269,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5270,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -807373,7 +808691,8 @@ window.CATALOG = {
     "muse-dec13",
     "muse-import-dec17",
     "reconsidered-dec17",
-    "muse-import-dec23"
+    "muse-import-dec23",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -809501,6 +810820,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec23"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5262,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -809523,7 +810853,8 @@ window.CATALOG = {
     "muse-dec13": null,
     "muse-import-dec17": null,
     "reconsidered-dec17": null,
-    "muse-import-dec23": null
+    "muse-import-dec23": null,
+    "deep-themes-dec23": null
    }
   },
   {
@@ -813859,7 +815190,8 @@ window.CATALOG = {
     "muse-import-dec17",
     "failed-hypnosis-dec17",
     "deep-themes-dec17",
-    "muse-import-dec23"
+    "muse-import-dec23",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 3,
@@ -813873,7 +815205,8 @@ window.CATALOG = {
     "muse-import-dec17": null,
     "failed-hypnosis-dec17": null,
     "deep-themes-dec17": null,
-    "muse-import-dec23": null
+    "muse-import-dec23": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -814143,6 +815476,29 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec23"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5261,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5264,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5269,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5270,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -816314,7 +817670,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "muse-import-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -816341,7 +817698,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "muse-import-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -817220,6 +818578,33 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5261,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5263,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5264,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5262,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5265,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -826035,7 +827420,8 @@ window.CATALOG = {
     "deep-themes-loose-dec17",
     "deep-cats-dec23",
     "muse-import-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
@@ -826047,7 +827433,8 @@ window.CATALOG = {
     "deep-themes-loose-dec17": null,
     "deep-cats-dec23": null,
     "muse-import-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -826487,6 +827874,53 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5261,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5267,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5263,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5264,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5262,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5266,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5272,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5269,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5265,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5270,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -843844,7 +845278,8 @@ window.CATALOG = {
     "weekly-dec21",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-themes-dec23"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -843900,7 +845335,8 @@ window.CATALOG = {
     "weekly-dec21": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-themes-dec23": null
    },
    "groups": [
     {
@@ -845135,6 +846571,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5271,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ]
   },
@@ -847602,7 +849049,8 @@ window.CATALOG = {
     "deep-cats-dec15",
     "deep-themes-dec17",
     "deep-themes-loose-dec17",
-    "muse-import-dec23"
+    "muse-import-dec23",
+    "deep-themes-dec23"
    ],
    "groups": [
     {
@@ -848260,6 +849708,33 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec23"
+    },
+    {
+     "title": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson",
+     "notes": [],
+     "items": [
+      {
+       "id": 5261,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5267,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5263,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5262,
+       "from_source": "deep-themes-dec23"
+      },
+      {
+       "id": 5266,
+       "from_source": "deep-themes-dec23"
+      }
+     ],
+     "from_source": "deep-themes-dec23"
     }
    ],
    "declared_count_by_source": {
@@ -848272,7 +849747,8 @@ window.CATALOG = {
     "deep-cats-dec15": null,
     "deep-themes-dec17": null,
     "deep-themes-loose-dec17": null,
-    "muse-import-dec23": null
+    "muse-import-dec23": null,
+    "deep-themes-dec23": null
    }
   }
  ],

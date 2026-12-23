@@ -319,6 +319,7 @@ SOURCES = [
     {"id": "deep-cats-dec23", "label": "Deep category search (23 Dec 2026): parallel sweep across all dropdown categories, worldwide + YouTube/TikTok/IG/AI", "local": "sources/deep-cats-dec23.json", "required": True},
     {"id": "muse-import-dec23", "label": "Muse.ai ig6qlxqxoxvcxla share import (23 Dec 2026): titles on the live share not yet in the catalog", "local": "sources/muse-import-dec23.json", "required": True},
     {"id": "deep-cats-dec23b", "label": "Deep category search (23 Dec 2026, Round 5): parallel sweep across all dropdown categories, worldwide + YouTube/TikTok/IG/AI", "local": "sources/deep-cats-dec23b.json", "required": True},
+    {"id": "deep-themes-dec23", "label": "Deep 11-theme search (23 Dec 2026): money pregnancy, hypnotized marriage/bride/ex, pregnant sex, older-man intimacy, adult stepmother/stepson", "local": "sources/deep-themes-dec23.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
