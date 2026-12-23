@@ -14,7 +14,7 @@
   {
    "key": "widow-divorcee",
    "label": "Widow / divorcee",
-   "entry_count": 166
+   "entry_count": 168
   },
   {
    "key": "anthology",
@@ -34,12 +34,12 @@
   {
    "key": "erotic-thriller",
    "label": "Erotic thriller / crime / femme fatale",
-   "entry_count": 708
+   "entry_count": 709
   },
   {
    "key": "sapphic",
    "label": "Women-loving-women / bisexual stories",
-   "entry_count": 250
+   "entry_count": 251
   },
   {
    "key": "bdsm",
@@ -49,32 +49,32 @@
   {
    "key": "sex-work",
    "label": "Sex work / escort / brothel",
-   "entry_count": 341
+   "entry_count": 342
   },
   {
    "key": "affair",
    "label": "Affair / infidelity (married woman)",
-   "entry_count": 428
+   "entry_count": 432
   },
   {
    "key": "sex-comedy",
    "label": "Sex comedy",
-   "entry_count": 855
+   "entry_count": 856
   },
   {
    "key": "exploitation-pink",
    "label": "Sexploitation / pink film / softcore",
-   "entry_count": 495
+   "entry_count": 501
   },
   {
    "key": "erotic-romance-drama",
    "label": "Erotic romance / drama",
-   "entry_count": 668
+   "entry_count": 678
   }
  ],
  "formats": {
   "Movie": 2621,
-  "movie": 49,
+  "movie": 59,
   "TV series": 79,
   "Short film": 27,
   "Web series": 128,
@@ -23256,6 +23256,36 @@
    "id": 530
   },
   {
+   "title": "Dirty Confexxxions",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic dramedy · Philippines · Tagalog · VMX · dir. Roman Perez Jr. · Angel Castro, Cheena Dizon, Nico Locco, Astrid Lee · premiered 11 Dec 2026",
+   "summary": "Violet carries the hurt of a past relationship with a cheating lover. A podcast talk show host exploits the women's personal struggles for viewers and clicks, drawing Violet into a setup where her weaknesses are used against her for a financial reward. Added as a VMX erotic comedy-drama. Fits 'Sex comedy' and 'Erotic romance / drama' (loose). Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult VMX title fitting Sex comedy, Erotic romance / drama. Loose fit: Comedy-drama; plot details are thin.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "VMX",
+    "comedy",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "sex-comedy",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "The Manila Times",
+     "url": "https://www.manilatimes.net/2026/12/22/entertainment-lifestyle/show-times/vmx-caps-2026-with-two-contrasting-film-releases/2495166"
+    }
+   ],
+   "evidence": "Manila Times article; single source, plot outline only.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2939
+  },
+  {
    "title": "Dirty Diaries",
    "year": "2009",
    "format": "Short film",
@@ -44024,6 +44054,40 @@
    "id": 980
   },
   {
+   "title": "Kikirot-Kirot",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Philippines · Tagalog · VMX · dir. Rodante (Roe) Pajemna Jr. · Skye Gonzaga, Rinoa Halili, Mark Dionisio · streaming 12 Jun 2026",
+   "summary": "Married couple Ace and Roda seem devoted, but Ace hides his womanizing. After a stag party he has an affair with Janice, who turns out to be Roda's visiting cousin. Janice uses manipulation and blackmail, and the affair spirals into jealousy, paranoia and violence. Added as a VMX erotic drama built around marital infidelity. Fits 'Affair / infidelity (married woman)' (the married partner is the husband) and 'Erotic romance / drama'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: No (couple is childless). Why added: adult VMX title fitting Affair / infidelity (married woman), Erotic romance / drama. Core fit: Husband's affair with the wife's cousin, ending in jealousy and violence.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "No (couple is childless)",
+   "tags": [
+    "VMX",
+    "affair",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "affair",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Journal News Online",
+     "url": "https://journalnews.com.ph/vmx-hot-crushes-skye-gonzaga-and-rinoa-halili-court-danger-in-kikirot-kirot/"
+    },
+    {
+     "label": "PEP.ph June 2026 VMX lineup",
+     "url": "https://www.pep.ph/news/local/192813/vmx-pinoy-erotica-june-2026-lineup-a4113-20260703-lfrm2"
+    }
+   ],
+   "evidence": "Journal News synopsis and PEP.ph plot notes (Ace's affair with Roda's cousin Janice) agree.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2940
+  },
+  {
    "title": "Kill Me Again",
    "year": "1989",
    "format": "Movie",
@@ -46869,6 +46933,40 @@
    "id": 1039
   },
   {
+   "title": "Laplap",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic romantic drama · Philippines · Tagalog · VMX · dir. Dado Lumibao · Apphle Celso, Rinoa Halili, Aerol Carmelo, Marco Mara · streaming Nov 2026",
+   "summary": "Best friends Rosie and Magnolia hide complicated feelings: Rosie, a closeted lesbian, secretly loves Magnolia, while Magnolia is drawn to Rosie's boyfriend Joel. Their feelings lead to an intimate encounter, and when Magnolia's boyfriend Michael gets involved, betrayals surface and the friends must decide whether their bond survives. Added as a VMX erotic drama with a sapphic storyline. Fits 'Women-loving-women / bisexual stories'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult VMX title fitting Women-loving-women / bisexual stories, Erotic romance / drama. Core fit: Sapphic attraction between the two best friends drives the plot.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "VMX",
+    "sapphic",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "sapphic",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "LionhearTV",
+     "url": "https://www.lionheartv.net/2026/11/secret-desires-and-betrayal-take-center-stage-in-vmxs-laplap-now-streaming/"
+    },
+    {
+     "label": "ModeZone",
+     "url": "https://www.modezone.com/vmx-drama-laplap-puts-friendship-and-forbidden-attraction-to-the-test"
+    }
+   ],
+   "evidence": "LionhearTV and ModeZone synopses agree on the plot and cast.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2941
+  },
+  {
    "title": "Last Breath",
    "year": "2000",
    "format": "Movie",
@@ -48293,6 +48391,37 @@
    ],
    "evidence": "Wikipedia category listing plus plot summary; pregnancy and kids fields are keyword-read from that plot summary (not from viewing), so check the quoted text",
    "id": 1068
+  },
+  {
+   "title": "Ligaw",
+   "year": "2025",
+   "format": "movie",
+   "meta": "Erotic thriller · Philippines · Tagalog · VMX · dir. Omar Deroca · Robb Guinto, Ali Asistio, JC Tan, Rash Flores · premiered 9 May 2025",
+   "summary": "Dolores, a wife in a remote province, cares for her paraplegic husband Rodel and washes clothes for a living. She begins an affair with Jayron, a trekker and physiotherapist. Local man Olan films them and blackmails her. Added as a VMX erotic thriller about a married woman's affair. Fits 'Affair / infidelity (married woman)' and 'Erotic thriller / crime / femme fatale'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult VMX title fitting Affair / infidelity (married woman), Erotic thriller / crime / femme fatale, Erotic romance / drama. Core fit: Married woman's affair and blackmail.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "VMX",
+    "affair",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "affair",
+    "erotic-thriller",
+    "erotic-romance-drama"
+   ],
+   "sources": [
+    {
+     "label": "Khabri Bhai storyline",
+     "url": "https://www.khabribhai.com/vmx-ligaw-2025-storyline-explained-star-cast-release-date-pics-and-how-to-watch/"
+    }
+   ],
+   "evidence": "Single storyline source; a second source is still needed.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2942
   },
   {
    "title": "Light Sleeper",
@@ -104930,6 +105059,113 @@
    "id": 2328
   },
   {
+   "title": "その妻、裸婦となる 〜画家が覗いた女の奥底〜 (Sono Tsuma, Rafu to Naru)",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Japan · Japanese · OP Pictures pink film · dir. Ryo Miyamoto · Kana Mito · 70 min · released 2 Oct 2026",
+   "summary": "Married Ayako, whose marriage has gone stale, returns home after her mother's death and finds a nude painting of her mother. To restore it she poses as a nude model for the painter, learns about her mother's hidden past, and in the end stays loyal to her husband. A restrained pink-film human drama. Fits 'Erotic romance / drama'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult Japanese pink-film title fitting Erotic romance / drama, Sexploitation / pink film / softcore. Core fit: Erotic romance / drama.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "pink film",
+    "married",
+    "Japan",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "erotic-romance-drama",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Japanese Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%9D%E3%81%AE%E5%A6%BB%E3%80%81%E8%A3%B8%E5%A9%A6%E3%81%A8%E3%81%AA%E3%82%8B_%E3%80%9C%E7%94%BB%E5%AE%B6%E3%81%8C%E8%A6%97%E3%81%84%E3%81%9F%E5%A5%B3%E3%81%AE%E5%A5%A5%E5%BA%95%E3%80%9C"
+    },
+    {
+     "label": "PG pink film list 2026",
+     "url": "https://pg-pinkfilm.com/data/2026/newmovie2026.html"
+    }
+   ],
+   "evidence": "Wikipedia plot summary.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2943
+  },
+  {
+   "title": "バツイチ熟女の履歴書 マダムムラムラ (Batsuichi Jukujo no Rirekisho: Madame Muramura)",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Japan · Japanese · OP Pictures pink film · dir. Yumi Yoshiyuki · Kaoru Yasui · released 18 Sep 2026",
+   "summary": "After her divorce, Naeko feels empty until she is visited by her best friend Mika, who died twenty years earlier. Reunited with Haruki, a man she once loved, and supported by her son, she decides to open herself to a new romance. Added as a Japanese pink-film drama centred on a divorced woman. Fits 'Widow / divorcee'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult Japanese pink-film title fitting Widow / divorcee, Erotic romance / drama, Sexploitation / pink film / softcore. Core fit: Widow / divorcee.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "pink film",
+    "divorced",
+    "Japan",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "widow-divorcee",
+    "erotic-romance-drama",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Cineamo (TMDB data)",
+     "url": "https://www.cineamo.com/en-GB/movies/1772256m"
+    },
+    {
+     "label": "PG pink film list 2026",
+     "url": "https://pg-pinkfilm.com/data/2026/newmovie2026.html"
+    }
+   ],
+   "evidence": "Cineamo synopsis; PG list confirms 2026-09-18 release.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2944
+  },
+  {
+   "title": "人妻フォーカス そのヌード、密通あり。 (Hitozuma Focus: Sono Nude, Mittsū Ari)",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Japan · Japanese · OP Pictures pink film · dir. Kenichi Aikawa · Kanna Misaki · 70 min · released 4 Sep 2026",
+   "summary": "Struggling photographer Noboru is married to Kimi, who wants a normal life. A mysterious woman, Tomomi, comes to his empty gallery and becomes his model and lover. The title frames the affair around the married woman. Fits 'Affair / infidelity (married woman)'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult Japanese pink-film title fitting Affair / infidelity (married woman), Erotic romance / drama, Sexploitation / pink film / softcore. Core fit: Affair / infidelity (married woman).",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "pink film",
+    "affair",
+    "Japan",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "affair",
+    "erotic-romance-drama",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Japanese Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%A6%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AB%E3%82%B9_%E3%81%9D%E3%81%AE%E3%83%8C%E3%83%BC%E3%83%89%E3%80%81%E5%AF%86%E9%80%9A%E3%81%82%E3%82%8A%E3%80%82"
+    },
+    {
+     "label": "PG pink film list 2026",
+     "url": "https://pg-pinkfilm.com/data/2026/newmovie2026.html"
+    }
+   ],
+   "evidence": "Japanese Wikipedia plot: Tomomi returns home to her bedridden, unresponsive husband (夫) and is described as a mysterious married woman (人妻・智巳). TMDB-derived synopsis on Tasteray also describes the affair.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2945
+  },
+  {
    "title": "催○アプリ2 見下すマンション妻たちをまとめてわからせ肉便器堕ち (d_826774)",
    "year": "2026",
    "format": "Animated short",
@@ -105028,6 +105264,114 @@
    "evidence": "1 outside source link(s) + Muse.ai share.",
    "note": "Muse.ai share import, 23 Dec 2026 PT",
    "id": 2938
+  },
+  {
+   "title": "女たちの金曜日 肌に残る秘密 (Onnatachi no Kinyōbi: Hada ni Nokoru Himitsu)",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Japan · Japanese · OP Pictures pink film · dir. Yumi Yoshiyuki · Mai Kagari · 70 min · released 20 Nov 2026",
+   "summary": "Former best friends Miki and Kanako fell out ten years earlier, when Miki secretly dated Kanako's boyfriend. They meet again at a college reunion, miss the last train and end up in a bar run by their old dorm supervisor. The three women face their pasts and rethink what love means to them. Miki is also having an affair with a married colleague. Fits 'Erotic romance / drama'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult Japanese pink-film title fitting Erotic romance / drama, Affair / infidelity (married woman), Sexploitation / pink film / softcore. Core fit: Erotic romance / drama.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "pink film",
+    "female friendship",
+    "Japan",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "erotic-romance-drama",
+    "affair",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Weblio (Japanese Wikipedia mirror)",
+     "url": "https://www.weblio.jp/content/%E5%A5%B3%E3%81%9F%E3%81%A1%E3%81%AE%E9%87%91%E6%9B%9C%E6%97%A5+%E8%82%8C%E3%81%AB%E6%AE%8B%E3%82%8B%E7%A7%98%E5%AF%86"
+    },
+    {
+     "label": "PG pink film list 2026",
+     "url": "https://pg-pinkfilm.com/data/2026/newmovie2026.html"
+    }
+   ],
+   "evidence": "Wikipedia plot summary via Weblio.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2946
+  },
+  {
+   "title": "痴情逃亡 〜この快楽が終わるまで〜 (Chijō Tōbō)",
+   "year": "2026",
+   "format": "movie",
+   "meta": "Erotic drama · Japan · Japanese · OP Pictures pink film · dir. Kon Ishikawa · Yui Tatsumi · released 23 Oct 2026",
+   "summary": "Eiko lives with a violent man who controls her and forces her into prostitution. She meets junk collector Eiro, and the two promise to meet again in six months and marry. An accident and another woman's obsession separate them, and Eiko is dragged back into forced prostitution, until the two finally find love and freedom. Fits 'Sex work / escort / brothel' and 'Erotic romance / drama'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult Japanese pink-film title fitting Sex work / escort / brothel, Erotic romance / drama, Sexploitation / pink film / softcore. Core fit: Sex work / escort / brothel and Erotic romance / drama.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "pink film",
+    "sex work",
+    "Japan",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "sex-work",
+    "erotic-romance-drama",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Weblio (Japanese Wikipedia mirror)",
+     "url": "https://www.weblio.jp/content/%E7%97%B4%E6%83%85%E9%80%83%E4%BA%A1_%E3%80%9C%E3%81%93%E3%81%AE%E5%BF%AB%E6%A5%BD%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%8B%E3%81%BE%E3%81%A7%E3%80%9C"
+    },
+    {
+     "label": "PG pink film list 2026",
+     "url": "https://pg-pinkfilm.com/data/2026/newmovie2026.html"
+    }
+   ],
+   "evidence": "Wikipedia plot summary via Weblio; includes sexual violence in the backstory (kept non-explicit here).",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2947
+  },
+  {
+   "title": "艶罪の家 じゅるりと誘う (Enzai no Ie)",
+   "year": "2025",
+   "format": "movie",
+   "meta": "Erotic drama/thriller · Japan · Japanese · OP Pictures (festival release 26 Nov 2025; adult-theatre release 5 Jun 2026) · dir. Daisuke Yamauchi · Asami Mizuhata · R15+/R18",
+   "summary": "After her divorce, Reimi returns to her hometown and lives with her aunt. She is still haunted by the tragedy five years earlier, when her sister disappeared and her father broke down, and by her ex-lover Tatsuo's persistent demands to get back together. Family secrets come to the surface. Fits 'Widow / divorcee'. Pregnant during: not stated. Ends pregnant: not stated. Kids together: not stated. Kids from before: not stated. Why added: adult Japanese pink-film title fitting Widow / divorcee, Erotic romance / drama, Sexploitation / pink film / softcore. Core fit: Widow / divorcee.",
+   "pregnant_end": "not stated",
+   "kids_together": "not stated",
+   "kids_before": "not stated",
+   "tags": [
+    "pink film",
+    "divorced",
+    "Japan",
+    "Added 23 Dec 2026",
+    "adult",
+    "Added 23 Dec 2026 (Round 5)"
+   ],
+   "categories": [
+    "widow-divorcee",
+    "erotic-romance-drama",
+    "exploitation-pink"
+   ],
+   "sources": [
+    {
+     "label": "Japanese Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E8%89%B6%E7%BD%AA%E3%81%AE%E5%AE%B6"
+    },
+    {
+     "label": "PG pink film list 2026",
+     "url": "https://pg-pinkfilm.com/data/2026/newmovie2026.html"
+    }
+   ],
+   "evidence": "Wikipedia synopsis. One X post says her husband killed his mistress, which is why she divorced; the Wikipedia text only says she divorced.",
+   "note": "Deep category search 23 Dec 2026 Round 5 PT",
+   "id": 2948
   }
  ],
  "dropped": []
