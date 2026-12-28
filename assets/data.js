@@ -28796,6 +28796,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-pregnant-hypnotized-dec28",
+   "label": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+   "kind": "local",
+   "share_url": "sources/deep-pregnant-hypnotized-dec28.json",
+   "description": "Deep worldwide search for scenes where a visibly pregnant adult character is hypnotized (including attempted/failed hypnosis), 28 Dec 2026 PT. Adults only.",
+   "dropped": [],
+   "check": {
+    "raw_count": 3,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28970,10 +28983,11 @@ window.CATALOG = {
   "deep-themes-dec23b": 6,
   "deep-cats-dec23c": 15,
   "weekly-dec28": 1,
-  "deep-pregnant-romance-dec28": 2
+  "deep-pregnant-romance-dec28": 2,
+  "deep-pregnant-hypnotized-dec28": 3
  },
- "raw_total": 9805,
- "entry_count": 4786,
+ "raw_total": 9808,
+ "entry_count": 4789,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29111,7 +29125,7 @@ window.CATALOG = {
    "key": "wife",
    "label": "Husband hypnotizes / mind-controls wife",
    "legend_label": "Husband hypnotizes / mind-controls wife",
-   "entry_count": 181
+   "entry_count": 182
   },
   {
    "key": "index-54",
@@ -29147,7 +29161,7 @@ window.CATALOG = {
    "key": "crime",
    "label": "Hypnotized into crime",
    "legend_label": "Hypnotized into crime",
-   "entry_count": 221
+   "entry_count": 222
   },
   {
    "key": "royal-hypnosis",
@@ -29189,7 +29203,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 376
+   "entry_count": 377
   },
   {
    "key": "mom-partner-control",
@@ -29273,7 +29287,7 @@ window.CATALOG = {
    "key": "pregnant-variants",
    "label": "Pregnancy + mind control — variants and leads",
    "legend_label": "Pregnancy + mind control — variants and leads",
-   "entry_count": 57
+   "entry_count": 58
   },
   {
    "key": "pregnancy-adjacent",
@@ -29291,7 +29305,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 194
+   "entry_count": 197
   },
   {
    "key": "belly-kissed",
@@ -29363,13 +29377,13 @@ window.CATALOG = {
    "key": "index-37",
    "label": "Pregnant woman hypnotized / mind-controlled",
    "legend_label": "Pregnant woman hypnotized / mind-controlled",
-   "entry_count": 22
+   "entry_count": 25
   },
   {
    "key": "pregnant-strict",
    "label": "Pregnant woman hypnotized while pregnant — strict core",
    "legend_label": "Pregnant woman hypnotized while pregnant — strict core",
-   "entry_count": 17
+   "entry_count": 19
   },
   {
    "key": "pregnancy-evil",
@@ -29537,7 +29551,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 241
+   "entry_count": 242
   },
   {
    "key": "therapist-wife",
@@ -767875,6 +767889,309 @@ window.CATALOG = {
      "evidence": "Wikipedia: after learning she is pregnant ... 'a journey of self-discovery, including a love affair with a man named Noel who she meets at an art museum.'"
     }
    }
+  },
+  {
+   "id": 5294,
+   "title": "Ramón y Cajal: Historia de una voluntad — S1E7 \"Descubrimiento final\"",
+   "subtitle": "Season 1, Episode 7 · \"Descubrimiento final\"",
+   "year": "1982",
+   "meta": "TV miniseries episode · Spain · Spanish · TVE · dir. José María Forqué · 1982",
+   "mechanism": "Hypnotic suggestion / hypnotic sleep induced by her husband, the physician Santiago Ramón y Cajal, to ease childbirth pain",
+   "confidence_flag": "Medium · loose fit (visibility not stated)",
+   "summary": "Biographical TVE miniseries about Nobel laureate Santiago Ramón y Cajal. In Season 1, Episode 7, \"Descubrimiento final\", Cajal gives his wife Silveria a hypnotic suggestion before she gives birth, telling her she will have vigorous, rapid contractions and that the pains will be light. He then dictates a scientific account: \"ten days before the birth I again placed the patient under hypnotic sleep\". Later Silveria tells him that if he did for other mothers what he did for her, his consulting room would be full. Why added: A wife in late pregnancy (about ten days before childbirth) is placed under hypnotic sleep by her husband, a doctor, so that childbirth pain is reduced; the suggestion succeeds as a pain-relief treatment (fits Pregnant woman hypnotized while pregnant — strict core, Pregnant woman hypnotized / mind-controlled, Medical / therapeutic hypnosis, Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger), pregnant). Loose fit: the episode shows the hypnotic suggestion to Silveria before the birth, but no source states that her pregnancy is visibly shown on screen.",
+   "character": "Silveria Fañanás (wife of Santiago Ramón y Cajal), late pregnancy, about ten days before giving birth",
+   "provenance": "Deep search: visibly pregnant character hypnotized, 28 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes — birth after the hypnotic suggestion",
+   "pregnancy_note": "Pregnant during hypnosis: Yes, late pregnancy about ten days before childbirth (visibility not stated). Ends pregnant: Yes, gives birth; by whom: husband Santiago Ramón y Cajal. Kids together: Yes — the episode refers to their children. Kids from before: Yes — the episode refers to their children, including a daughter.",
+   "tags": [
+    "Theme: Visibly pregnant character hypnotized",
+    "Added 28 Dec 2026 (pregnant hypnotized search)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Yes — their children are mentioned in the episode",
+   "kids_together": "Yes — their children",
+   "pregnant_end": "Yes — Silveria gives birth",
+   "evidence": "Archive episode map, 11:53: 'The hypnotic suggestion given to Silveria before the birth, in full: you will have vigorous, rapid contractions, the pains will be light...'; 12:24: 'ten days before the birth I again placed the patient under hypnotic sleep'.",
+   "fit_note": "Loose fit: hypnotic suggestion to the pregnant wife is documented in the episode (minute 11:53–12:24), but on-screen visibility of the pregnancy is not stated.",
+   "format": "tv episode",
+   "categories": [
+    "pregnant-strict",
+    "index-37",
+    "medical",
+    "wife-hypnotized",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "Santiago Ramón y Cajal Digital Archive — History of a Will: 7 The Final Discovery (minute-by-minute episode map)",
+     "url": "https://www.santiagoramonycajal.org/en/2024/01/08/historia-de-una-voluntad-7-descubrimiento-final/"
+    },
+    {
+     "label": "Spanish Wikipedia — Ramón y Cajal: Historia de una voluntad (TVE, 1982, dir. José María Forqué)",
+     "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_y_Cajal:_Historia_de_una_voluntad"
+    },
+    {
+     "label": "Instituto Cervantes — Cajal, \"Dolores del parto considerablemente atenuados por la sugestión hipnótica\"",
+     "url": "https://cvc.cervantes.es/ciencia/cajal/cajal_articulos/parto.htm"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-pregnant-hypnotized-dec28"
+   ],
+   "source_records": [
+    "deep-pregnant-hypnotized-dec28:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-pregnant-hypnotized-dec28:1": {
+     "title": "Ramón y Cajal: Historia de una voluntad — S1E7 \"Descubrimiento final\"",
+     "subtitle": "Season 1, Episode 7 · \"Descubrimiento final\"",
+     "year": "1982",
+     "format": "tv episode",
+     "meta": "TV miniseries episode · Spain · Spanish · TVE · dir. José María Forqué · 1982",
+     "categories": [
+      "pregnant-strict",
+      "index-37",
+      "medical",
+      "wife-hypnotized",
+      "pregnant"
+     ],
+     "tags": [
+      "Theme: Visibly pregnant character hypnotized",
+      "Added 28 Dec 2026 (pregnant hypnotized search)",
+      "loose fit"
+     ],
+     "character": "Silveria Fañanás (wife of Santiago Ramón y Cajal), late pregnancy, about ten days before giving birth",
+     "summary": "Biographical TVE miniseries about Nobel laureate Santiago Ramón y Cajal. In Season 1, Episode 7, \"Descubrimiento final\", Cajal gives his wife Silveria a hypnotic suggestion before she gives birth, telling her she will have vigorous, rapid contractions and that the pains will be light. He then dictates a scientific account: \"ten days before the birth I again placed the patient under hypnotic sleep\". Later Silveria tells him that if he did for other mothers what he did for her, his consulting room would be full. Why added: A wife in late pregnancy (about ten days before childbirth) is placed under hypnotic sleep by her husband, a doctor, so that childbirth pain is reduced; the suggestion succeeds as a pain-relief treatment (fits Pregnant woman hypnotized while pregnant — strict core, Pregnant woman hypnotized / mind-controlled, Medical / therapeutic hypnosis, Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger), pregnant). Loose fit: the episode shows the hypnotic suggestion to Silveria before the birth, but no source states that her pregnancy is visibly shown on screen.",
+     "mechanism": "Hypnotic suggestion / hypnotic sleep induced by her husband, the physician Santiago Ramón y Cajal, to ease childbirth pain",
+     "pregnant_during": "Yes — late pregnancy, about ten days before the birth (visibility on screen not stated)",
+     "pregnant_end": "Yes — Silveria gives birth",
+     "pregnancy_outcome": "Yes — birth after the hypnotic suggestion",
+     "pregnancy_note": "Pregnant during hypnosis: Yes, late pregnancy about ten days before childbirth (visibility not stated). Ends pregnant: Yes, gives birth; by whom: husband Santiago Ramón y Cajal. Kids together: Yes — the episode refers to their children. Kids from before: Yes — the episode refers to their children, including a daughter.",
+     "kids_status": "Has kids from before: Yes — their children are mentioned in the episode",
+     "kids_together": "Yes — their children",
+     "season": 1,
+     "episode": 7,
+     "fit_note": "Loose fit: hypnotic suggestion to the pregnant wife is documented in the episode (minute 11:53–12:24), but on-screen visibility of the pregnancy is not stated.",
+     "confidence_flag": "Medium · loose fit (visibility not stated)",
+     "provenance": "Deep search: visibly pregnant character hypnotized, 28 Dec 2026 PT",
+     "sources": [
+      {
+       "label": "Santiago Ramón y Cajal Digital Archive — History of a Will: 7 The Final Discovery (minute-by-minute episode map)",
+       "url": "https://www.santiagoramonycajal.org/en/2024/01/08/historia-de-una-voluntad-7-descubrimiento-final/"
+      },
+      {
+       "label": "Spanish Wikipedia — Ramón y Cajal: Historia de una voluntad (TVE, 1982, dir. José María Forqué)",
+       "url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_y_Cajal:_Historia_de_una_voluntad"
+      },
+      {
+       "label": "Instituto Cervantes — Cajal, \"Dolores del parto considerablemente atenuados por la sugestión hipnótica\"",
+       "url": "https://cvc.cervantes.es/ciencia/cajal/cajal_articulos/parto.htm"
+      }
+     ],
+     "evidence": "Archive episode map, 11:53: 'The hypnotic suggestion given to Silveria before the birth, in full: you will have vigorous, rapid contractions, the pains will be light...'; 12:24: 'ten days before the birth I again placed the patient under hypnotic sleep'."
+    }
+   }
+  },
+  {
+   "id": 5295,
+   "title": "The Edge of Night — Liz Fields hypnotized while pregnant (1973 storyline)",
+   "subtitle": "1973 storyline (February–May 1973) · daily daytime episodes; exact episode numbers not stated",
+   "year": "1973",
+   "meta": "Daytime soap opera storyline · USA · English · CBS · 1973 · Liz Hillyer Fields (Alberta Grant)",
+   "mechanism": "Hypnotherapy sessions by con man Simon Jessup, arranged through Elly Jo Jamison, planting a post-hypnotic suggestion; later counter-hypnosis by her husband Dr. Jim Fields",
+   "confidence_flag": "Medium · loose fit (visibility not stated)",
+   "summary": "In the 1973 storyline of the CBS daytime soap The Edge of Night, con artist Simon Jessup and Elly Jo Jamison plot to kill Liz Fields, who is pregnant, so Elly Jo can inherit from Orin Hillyer. After a staged fall down the stairs fails, Jessup claims he can hypnotize Liz into a fatal car accident. Elly Jo slips Liz pills that keep her awake and plants the idea of hypnotherapy for her insomnia. Jessup hypnotizes Liz and plants a post-hypnotic suggestion that she will see Orin standing in the road at the dangerous cliff-side turn near Claybank; she later sees the image, and while driving with Adam she veers toward the cliff, but Adam grabs the wheel. Jessup hypnotizes her again to make her drive alone. Liz's husband Jim later hypnotizes Liz to remove Jessup's post-hypnotic suggestion. In May 1973 Liz pretends to be under the trance again to trap Elly Jo, who jumps from the car and dies. Liz gives birth to her son Jason in September 1973. Why added: A pregnant woman is hypnotized by a con man posing as a hypnotherapist, who plants a post-hypnotic suggestion meant to cause a fatal crash; the murder attempt fails, and her husband later hypnotizes her to remove the suggestion (fits Pregnant woman hypnotized while pregnant — strict core, Pregnant woman hypnotized / mind-controlled, Hypnotized into crime, pregnant). Loose fit: sources say Liz was pregnant during the 1973 hypnosis plot, but they do not state that her pregnancy is visibly shown; exact daily episode numbers are not stated.",
+   "character": "Liz Hillyer Fields (Alberta Grant), pregnant with husband Dr. Jim Fields's son Jason (born September 1973)",
+   "provenance": "Deep search: visibly pregnant character hypnotized, 28 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes — son Jason born September 1973",
+   "pregnancy_note": "Pregnant during hypnosis: Yes, pregnant during the 1973 plot (visibility not stated). Ends pregnant: Yes, gives birth to son Jason, September 1973; by whom: husband Dr. Jim Fields. Kids together: Yes — son Jason. Kids from before: Not stated.",
+   "tags": [
+    "Theme: Visibly pregnant character hypnotized",
+    "Added 28 Dec 2026 (pregnant hypnotized search)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Not stated",
+   "kids_together": "Yes — son Jason",
+   "pregnant_end": "Yes — gives birth to son Jason in September 1973",
+   "evidence": "1973 synopsis: 'Simon Jessup reminds Elly Jo how advantageous a fatal accident to pregnant Liz would be' ... 'Simon Jessup plants a post hypnotic suggestion in Liz's mind' ... 'Jim hypnotizes Liz and removes Jessup's post-hypnotic suggestion.' September 1973: 'Jim and Liz Fields welcome the birth of their son, whom they christen Jason.'",
+   "fit_note": "Loose fit: pregnancy during the hypnosis is documented (synopsis calls her 'pregnant Liz' as the plot begins; son born September 1973), but visible pregnancy is not stated. Daily soap: season/episode numbers not stated; storyline runs February–May 1973.",
+   "format": "tv",
+   "categories": [
+    "pregnant-strict",
+    "index-37",
+    "crime",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — List of The Edge of Night characters (Liz Hillyer: injured in a car crash while pregnant; hypnotized as part of a murder plot)",
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Edge_of_Night_characters"
+    },
+    {
+     "label": "The Edge of Night Homepage — 1973 story synopses (Jessup hypnotizes pregnant Liz; Jim removes the suggestion; Jason born September 1973)",
+     "url": "https://web.archive.org/web/2019/http://lavender.fortunecity.com/casino/403/s1973.html"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-pregnant-hypnotized-dec28"
+   ],
+   "source_records": [
+    "deep-pregnant-hypnotized-dec28:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-pregnant-hypnotized-dec28:2": {
+     "title": "The Edge of Night — Liz Fields hypnotized while pregnant (1973 storyline)",
+     "subtitle": "1973 storyline (February–May 1973) · daily daytime episodes; exact episode numbers not stated",
+     "year": "1973",
+     "format": "tv",
+     "meta": "Daytime soap opera storyline · USA · English · CBS · 1973 · Liz Hillyer Fields (Alberta Grant)",
+     "categories": [
+      "pregnant-strict",
+      "index-37",
+      "crime",
+      "pregnant"
+     ],
+     "tags": [
+      "Theme: Visibly pregnant character hypnotized",
+      "Added 28 Dec 2026 (pregnant hypnotized search)",
+      "loose fit"
+     ],
+     "character": "Liz Hillyer Fields (Alberta Grant), pregnant with husband Dr. Jim Fields's son Jason (born September 1973)",
+     "summary": "In the 1973 storyline of the CBS daytime soap The Edge of Night, con artist Simon Jessup and Elly Jo Jamison plot to kill Liz Fields, who is pregnant, so Elly Jo can inherit from Orin Hillyer. After a staged fall down the stairs fails, Jessup claims he can hypnotize Liz into a fatal car accident. Elly Jo slips Liz pills that keep her awake and plants the idea of hypnotherapy for her insomnia. Jessup hypnotizes Liz and plants a post-hypnotic suggestion that she will see Orin standing in the road at the dangerous cliff-side turn near Claybank; she later sees the image, and while driving with Adam she veers toward the cliff, but Adam grabs the wheel. Jessup hypnotizes her again to make her drive alone. Liz's husband Jim later hypnotizes Liz to remove Jessup's post-hypnotic suggestion. In May 1973 Liz pretends to be under the trance again to trap Elly Jo, who jumps from the car and dies. Liz gives birth to her son Jason in September 1973. Why added: A pregnant woman is hypnotized by a con man posing as a hypnotherapist, who plants a post-hypnotic suggestion meant to cause a fatal crash; the murder attempt fails, and her husband later hypnotizes her to remove the suggestion (fits Pregnant woman hypnotized while pregnant — strict core, Pregnant woman hypnotized / mind-controlled, Hypnotized into crime, pregnant). Loose fit: sources say Liz was pregnant during the 1973 hypnosis plot, but they do not state that her pregnancy is visibly shown; exact daily episode numbers are not stated.",
+     "mechanism": "Hypnotherapy sessions by con man Simon Jessup, arranged through Elly Jo Jamison, planting a post-hypnotic suggestion; later counter-hypnosis by her husband Dr. Jim Fields",
+     "pregnant_during": "Yes — pregnant during the February–May 1973 hypnosis plot (visibility not stated)",
+     "pregnant_end": "Yes — gives birth to son Jason in September 1973",
+     "pregnancy_outcome": "Yes — son Jason born September 1973",
+     "pregnancy_note": "Pregnant during hypnosis: Yes, pregnant during the 1973 plot (visibility not stated). Ends pregnant: Yes, gives birth to son Jason, September 1973; by whom: husband Dr. Jim Fields. Kids together: Yes — son Jason. Kids from before: Not stated.",
+     "kids_status": "Has kids from before: Not stated",
+     "kids_together": "Yes — son Jason",
+     "fit_note": "Loose fit: pregnancy during the hypnosis is documented (synopsis calls her 'pregnant Liz' as the plot begins; son born September 1973), but visible pregnancy is not stated. Daily soap: season/episode numbers not stated; storyline runs February–May 1973.",
+     "confidence_flag": "Medium · loose fit (visibility not stated)",
+     "provenance": "Deep search: visibly pregnant character hypnotized, 28 Dec 2026 PT",
+     "sources": [
+      {
+       "label": "Wikipedia — List of The Edge of Night characters (Liz Hillyer: injured in a car crash while pregnant; hypnotized as part of a murder plot)",
+       "url": "https://en.wikipedia.org/wiki/List_of_The_Edge_of_Night_characters"
+      },
+      {
+       "label": "The Edge of Night Homepage — 1973 story synopses (Jessup hypnotizes pregnant Liz; Jim removes the suggestion; Jason born September 1973)",
+       "url": "https://web.archive.org/web/2019/http://lavender.fortunecity.com/casino/403/s1973.html"
+      }
+     ],
+     "evidence": "1973 synopsis: 'Simon Jessup reminds Elly Jo how advantageous a fatal accident to pregnant Liz would be' ... 'Simon Jessup plants a post hypnotic suggestion in Liz's mind' ... 'Jim hypnotizes Liz and removes Jessup's post-hypnotic suggestion.' September 1973: 'Jim and Liz Fields welcome the birth of their son, whom they christen Jason.'"
+    }
+   }
+  },
+  {
+   "id": 5296,
+   "title": "Pregnant, Betrayed, and Back for Blood",
+   "subtitle": "Episodes 22, 24, 27, 34 and 40 (hypnosis plot)",
+   "year": "2026",
+   "meta": "Vertical short drama · StardustTV · English subtitles · 2026",
+   "mechanism": "Hypnosis by husband Horcus to erase memory of the pregnancy, combined with hypnotic drugs in milk; a watch induction by a mysterious figure in Episode 40",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Vertical revenge drama. Seven months pregnant, Sylvia wakes to find her baby gone while her husband Horcus, hospital staff and her mother deny she was ever pregnant; she is reborn on her prenatal checkup day and tries to save her child. She later discovers that Horcus reset the home electronics a year back and hypnotized her to forget her pregnancy, and that he spiked her milk with hypnotic drugs (Episodes 22, 24, 27). In Episode 34 she uncovers that Horcus used hypnosis and neurological drugs to make her think she was stuck in the past and deny her pregnancy and childbirth. In Episode 40 a distraught pregnant woman screams that someone tried to steal her baby, and a mysterious figure uses a watch to hypnotize her to probe whether she has uncovered the betrayal. Why added: A pregnant wife is hypnotized by her husband to forget her pregnancy, and a pregnant woman is hypnotized with a watch in Episode 40 (fits Pregnant woman hypnotized / mind-controlled, Pregnancy + mind control — variants and leads, Husband hypnotizes / mind-controls wife, pregnant). Loose fit: only StardustTV episode synopses describe the hypnosis; they say Sylvia was hypnotized to forget her pregnancy but do not clearly say she was still pregnant at that moment, and Episode 40 calls the hypnotized woman 'a distraught pregnant woman' without naming her or stating visibility. The plot also mixes hypnosis with hypnotic drugs.",
+   "character": "Sylvia, seven months pregnant, wife of Horcus",
+   "provenance": "Deep search: visibly pregnant character hypnotized, 28 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes — baby born, stolen, reclaimed",
+   "pregnancy_note": "Pregnant during hypnosis: Partly — pregnant heroine hypnotized to forget her pregnancy; exact timing not clearly stated; Episode 40 pregnant woman hypnotized with a watch. Ends pregnant: Yes, gives birth; by whom: husband Horcus (implied). Kids together: Yes — the baby she reclaims. Kids from before: Not stated.",
+   "tags": [
+    "Theme: Visibly pregnant character hypnotized",
+    "Added 28 Dec 2026 (pregnant hypnotized search)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Not stated",
+   "kids_together": "Yes — the baby",
+   "pregnant_end": "Yes — Sylvia gives birth; the baby is taken and later reclaimed",
+   "evidence": "Episode 22: 'She realizes he hypnotized her to forget her pregnancy, manipulating her into a puppet.' Episode 40: 'A distraught pregnant woman screams that a bad guy tried to steal her baby ... A mysterious figure uses a watch to hypnotize her.'",
+   "fit_note": "Loose fit: single platform source (StardustTV synopses); timing of hypnosis relative to pregnancy and visibility not clearly stated; hypnosis mixed with hypnotic drugs.",
+   "format": "vertical short drama",
+   "categories": [
+    "index-37",
+    "pregnant-variants",
+    "wife",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "StardustTV — Pregnant, Betrayed, and Back for Blood, episode synopses",
+     "url": "https://www.stardusttv.net/full-episodes/pregnant-betrayed-and-back-for-blood-19742"
+    },
+    {
+     "label": "StardustTV — Pregnant, Betrayed, and Back for Blood, episode synopses page 2 (Episodes 22–40)",
+     "url": "http://www.stardusttv.net/full-episodes/pregnant-betrayed-and-back-for-blood-19742/page2"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-pregnant-hypnotized-dec28"
+   ],
+   "source_records": [
+    "deep-pregnant-hypnotized-dec28:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-pregnant-hypnotized-dec28:3": {
+     "title": "Pregnant, Betrayed, and Back for Blood",
+     "subtitle": "Episodes 22, 24, 27, 34 and 40 (hypnosis plot)",
+     "year": "2026",
+     "format": "vertical short drama",
+     "meta": "Vertical short drama · StardustTV · English subtitles · 2026",
+     "categories": [
+      "index-37",
+      "pregnant-variants",
+      "wife",
+      "pregnant"
+     ],
+     "tags": [
+      "Theme: Visibly pregnant character hypnotized",
+      "Added 28 Dec 2026 (pregnant hypnotized search)",
+      "loose fit"
+     ],
+     "character": "Sylvia, seven months pregnant, wife of Horcus",
+     "summary": "Vertical revenge drama. Seven months pregnant, Sylvia wakes to find her baby gone while her husband Horcus, hospital staff and her mother deny she was ever pregnant; she is reborn on her prenatal checkup day and tries to save her child. She later discovers that Horcus reset the home electronics a year back and hypnotized her to forget her pregnancy, and that he spiked her milk with hypnotic drugs (Episodes 22, 24, 27). In Episode 34 she uncovers that Horcus used hypnosis and neurological drugs to make her think she was stuck in the past and deny her pregnancy and childbirth. In Episode 40 a distraught pregnant woman screams that someone tried to steal her baby, and a mysterious figure uses a watch to hypnotize her to probe whether she has uncovered the betrayal. Why added: A pregnant wife is hypnotized by her husband to forget her pregnancy, and a pregnant woman is hypnotized with a watch in Episode 40 (fits Pregnant woman hypnotized / mind-controlled, Pregnancy + mind control — variants and leads, Husband hypnotizes / mind-controls wife, pregnant). Loose fit: only StardustTV episode synopses describe the hypnosis; they say Sylvia was hypnotized to forget her pregnancy but do not clearly say she was still pregnant at that moment, and Episode 40 calls the hypnotized woman 'a distraught pregnant woman' without naming her or stating visibility. The plot also mixes hypnosis with hypnotic drugs.",
+     "mechanism": "Hypnosis by husband Horcus to erase memory of the pregnancy, combined with hypnotic drugs in milk; a watch induction by a mysterious figure in Episode 40",
+     "pregnant_during": "Partly — Sylvia is seven months pregnant in the story; synopses say she was hypnotized to forget her pregnancy, timing relative to the pregnancy not clearly stated; Episode 40 hypnotized woman is described as pregnant",
+     "pregnant_end": "Yes — Sylvia gives birth; the baby is taken and later reclaimed",
+     "pregnancy_outcome": "Yes — baby born, stolen, reclaimed",
+     "pregnancy_note": "Pregnant during hypnosis: Partly — pregnant heroine hypnotized to forget her pregnancy; exact timing not clearly stated; Episode 40 pregnant woman hypnotized with a watch. Ends pregnant: Yes, gives birth; by whom: husband Horcus (implied). Kids together: Yes — the baby she reclaims. Kids from before: Not stated.",
+     "kids_status": "Has kids from before: Not stated",
+     "kids_together": "Yes — the baby",
+     "fit_note": "Loose fit: single platform source (StardustTV synopses); timing of hypnosis relative to pregnancy and visibility not clearly stated; hypnosis mixed with hypnotic drugs.",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep search: visibly pregnant character hypnotized, 28 Dec 2026 PT",
+     "sources": [
+      {
+       "label": "StardustTV — Pregnant, Betrayed, and Back for Blood, episode synopses",
+       "url": "https://www.stardusttv.net/full-episodes/pregnant-betrayed-and-back-for-blood-19742"
+      },
+      {
+       "label": "StardustTV — Pregnant, Betrayed, and Back for Blood, episode synopses page 2 (Episodes 22–40)",
+       "url": "http://www.stardusttv.net/full-episodes/pregnant-betrayed-and-back-for-blood-19742/page2"
+      }
+     ],
+     "evidence": "Episode 22: 'She realizes he hypnotized her to forget her pregnancy, manipulating her into a puppet.' Episode 40: 'A distraught pregnant woman screams that a bad guy tried to steal her baby ... A mysterious figure uses a watch to hypnotize her.'"
+    }
+   }
   }
  ],
  "sections": [
@@ -795132,7 +795449,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "groups": [
     {
@@ -797420,6 +797738,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5296,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ],
    "declared_count_by_source": {
@@ -797477,7 +797806,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-pregnant-hypnotized-dec28": null
    }
   },
   {
@@ -799041,7 +799371,8 @@ window.CATALOG = {
     "deep-cats-dec15",
     "muse-import-dec17",
     "deep-cats-dec23",
-    "deep-cats-dec23b"
+    "deep-cats-dec23b",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "groups": [
     {
@@ -800460,6 +800791,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23b"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5295,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ],
    "declared_count_by_source": {
@@ -800517,7 +800859,8 @@ window.CATALOG = {
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
     "deep-cats-dec23": null,
-    "deep-cats-dec23b": null
+    "deep-cats-dec23b": null,
+    "deep-pregnant-hypnotized-dec28": null
    }
   },
   {
@@ -807322,7 +807665,8 @@ window.CATALOG = {
     "deep-cats-dec15",
     "muse-import-dec17",
     "deep-cats-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "groups": [
     {
@@ -810028,6 +810372,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5294,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ],
    "declared_count_by_source": {
@@ -810105,7 +810460,8 @@ window.CATALOG = {
     "deep-cats-dec15": null,
     "muse-import-dec17": null,
     "deep-cats-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "deep-pregnant-hypnotized-dec28": null
    }
   },
   {
@@ -820466,7 +820822,8 @@ window.CATALOG = {
     "married-marriage-pregnancy-dec07",
     "muse-share-nov30",
     "muse-share-nov30-research",
-    "deep-cats-dec08"
+    "deep-cats-dec08",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "declared_count_by_source": {
     "round3": null,
@@ -820482,7 +820839,8 @@ window.CATALOG = {
     "married-marriage-pregnancy-dec07": null,
     "muse-share-nov30": null,
     "muse-share-nov30-research": null,
-    "deep-cats-dec08": null
+    "deep-cats-dec08": null,
+    "deep-pregnant-hypnotized-dec28": null
    },
    "groups": [
     {
@@ -820708,6 +821066,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec08"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5296,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ]
   },
@@ -820958,7 +821327,8 @@ window.CATALOG = {
     "deep-themes-dec23",
     "deep-themes-dec23b",
     "deep-cats-dec23c",
-    "deep-pregnant-romance-dec28"
+    "deep-pregnant-romance-dec28",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -820989,7 +821359,8 @@ window.CATALOG = {
     "deep-themes-dec23": null,
     "deep-themes-dec23b": null,
     "deep-cats-dec23c": null,
-    "deep-pregnant-romance-dec28": null
+    "deep-pregnant-romance-dec28": null,
+    "deep-pregnant-hypnotized-dec28": null
    },
    "groups": [
     {
@@ -821956,6 +822327,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-pregnant-romance-dec28"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5295,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      },
+      {
+       "id": 5296,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      },
+      {
+       "id": 5294,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ]
   },
@@ -825814,7 +826204,8 @@ window.CATALOG = {
     "muse-share-nov30-research",
     "muse-import-dec06",
     "muse-dec11",
-    "muse-dec13"
+    "muse-dec13",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 15,
@@ -825827,7 +826218,8 @@ window.CATALOG = {
     "muse-share-nov30-research": null,
     "muse-import-dec06": null,
     "muse-dec11": null,
-    "muse-dec13": null
+    "muse-dec13": null,
+    "deep-pregnant-hypnotized-dec28": null
    },
    "groups": [
     {
@@ -826061,6 +826453,25 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-dec13"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5295,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      },
+      {
+       "id": 5296,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      },
+      {
+       "id": 5294,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ]
   },
@@ -827085,7 +827496,8 @@ window.CATALOG = {
     "deep-refresh-nov19-b",
     "deep-refresh-nov19-pregnant-partner",
     "female-hypnosis-nov25",
-    "muse-share-nov30"
+    "muse-share-nov30",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "groups": [
     {
@@ -827547,6 +827959,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "female-hypnosis-nov25"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5295,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      },
+      {
+       "id": 5294,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ],
    "declared_count_by_source": {
@@ -827557,7 +827984,8 @@ window.CATALOG = {
     "deep-refresh-nov19-b": null,
     "deep-refresh-nov19-pregnant-partner": null,
     "female-hypnosis-nov25": null,
-    "muse-share-nov30": null
+    "muse-share-nov30": null,
+    "deep-pregnant-hypnotized-dec28": null
    }
   },
   {
@@ -848798,7 +849226,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "deep-pregnant-hypnotized-dec28"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -848855,7 +849284,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "deep-pregnant-hypnotized-dec28": null
    },
    "groups": [
     {
@@ -850101,6 +850531,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5294,
+       "from_source": "deep-pregnant-hypnotized-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-hypnotized-dec28"
     }
    ]
   },

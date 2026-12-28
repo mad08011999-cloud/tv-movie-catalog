@@ -324,6 +324,7 @@ SOURCES = [
     {"id": "deep-cats-dec23c", "label": "Deep category search (23 Dec 2026, Round 6): parallel sweep across all dropdown categories, worldwide + YouTube/TikTok/IG/AI (excluding Japanese adult per user rule)", "local": "sources/deep-cats-dec23c.json", "required": True},
     {"id": "weekly-dec28", "label": "Weekly sweep (28 Dec 2026)", "local": "sources/weekly-dec28.json", "required": True},
     {"id": "deep-pregnant-romance-dec28", "label": "Deep search (28 Dec 2026): pregnant character sex / lovemaking / romance scenes, worldwide films, TV, verticals & adult", "local": "sources/deep-pregnant-romance-dec28.json", "required": True},
+    {"id": "deep-pregnant-hypnotized-dec28", "label": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult", "local": "sources/deep-pregnant-hypnotized-dec28.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
