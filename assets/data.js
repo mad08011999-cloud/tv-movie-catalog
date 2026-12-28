@@ -28783,6 +28783,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-pregnant-romance-dec28",
+   "label": "Deep search (28 Dec 2026): pregnant character sex / lovemaking / romance scenes, worldwide films, TV, verticals & adult",
+   "kind": "local",
+   "share_url": "sources/deep-pregnant-romance-dec28.json",
+   "description": "Deep worldwide search for scenes where a pregnant character has sex, lovemaking or romance, 28 Dec 2026 PT. Adults only.",
+   "dropped": [],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28956,10 +28969,11 @@ window.CATALOG = {
   "deep-themes-dec23": 12,
   "deep-themes-dec23b": 6,
   "deep-cats-dec23c": 15,
-  "weekly-dec28": 1
+  "weekly-dec28": 1,
+  "deep-pregnant-romance-dec28": 2
  },
- "raw_total": 9803,
- "entry_count": 4784,
+ "raw_total": 9805,
+ "entry_count": 4786,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29277,7 +29291,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 192
+   "entry_count": 194
   },
   {
    "key": "belly-kissed",
@@ -29307,7 +29321,7 @@ window.CATALOG = {
    "key": "pregnant-intimate",
    "label": "Pregnant intimate scenes",
    "legend_label": "Pregnant intimate scenes",
-   "entry_count": 33
+   "entry_count": 34
   },
   {
    "key": "pregnant-lesbian-intimate",
@@ -29421,7 +29435,7 @@ window.CATALOG = {
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 107
+   "entry_count": 109
   },
   {
    "key": "scifi",
@@ -767669,6 +767683,198 @@ window.CATALOG = {
      "note": "Apsara was dropped in earlier weekly sweeps (21 Nov, 26 Nov, 13–14 Dec and 20 Dec 2026) because no woman was shown under control; this is its first card. The 20 Dec episode was listed as dropped in weekly-dec21, but its written update describes Tilottama hypnotising Dhara, so it is included here as Episode 61."
     }
    }
+  },
+  {
+   "id": 5292,
+   "title": "We Live in Time",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Movie · UK · English · 2024 · R · John Crowley · Florence Pugh, Andrew Garfield",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Medium · two independent scene guides",
+   "summary": "Non-linear romance about chef Almut and her partner Tobias, following their relationship through her cancer diagnosis, their pregnancy and the cancer's return. While Almut is very pregnant, the couple share an intimate nude scene in the bathtub: she undresses and steps into the tub and Tobias undresses and climbs in with her, and they sit together eating cookies. Why added: A visibly pregnant woman shares an intimate, romantic nude bath with her partner, a pregnant intimate/romance scene (fits Pregnant intimate scenes, pregnant, Romantic drama / family drama). An earlier sweep (Oct 2025) set this title aside because pregnant-sex timing was not verified; the pregnant bath scene is an intimate/romance scene, which is in scope for this search.",
+   "character": "Almut (Florence Pugh), pregnant with partner Tobias (Andrew Garfield)",
+   "provenance": "Deep search: pregnant sex / lovemaking / romance, 28 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes — baby girl born to Almut and Tobias",
+   "pregnancy_note": "Pregnant during scene: Yes, very pregnant. Ends pregnant: Yes, gives birth to a daughter; by whom: Tobias. Kids together: Yes, one daughter. Kids from before: Not stated.",
+   "tags": [
+    "Theme: Sex / lovemaking or romance while pregnant",
+    "Added 28 Dec 2026 (pregnant romance search)"
+   ],
+   "kids_status": "Has kids from before: Not stated",
+   "kids_together": "Yes — daughter",
+   "pregnant_end": "Yes — Almut gives birth to a baby girl",
+   "evidence": "Kids-In-Mind: 'A very pregnant woman undresses and steps into a bathtub ... and a man undresses ... and climbs into the tub with the woman.' Mr. Skin: 'A very preggers Flo gets her clothes popped off by Garfield, who joins her in the tub.'",
+   "fit_note": "Pregnant intimate bath/romance scene verified by Kids-In-Mind and Mr. Skin.",
+   "format": "Movie",
+   "categories": [
+    "pregnant-intimate",
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Kids-In-Mind parents' guide — We Live in Time (2024)",
+     "url": "https://kids-in-mind.com/w/we-live-in-time-parents-guide-movie-review-rating.htm"
+    },
+    {
+     "label": "Mr. Skin — We Live in Time (2024) nudity",
+     "url": "https://www.mrskin.com/we-live-in-time-nude-scenes-t70409"
+    },
+    {
+     "label": "Wikipedia — We Live in Time",
+     "url": "https://en.wikipedia.org/wiki/We_Live_in_Time"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-pregnant-romance-dec28"
+   ],
+   "source_records": [
+    "deep-pregnant-romance-dec28:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-pregnant-romance-dec28:1": {
+     "title": "We Live in Time",
+     "year": "2024",
+     "format": "Movie",
+     "meta": "Movie · UK · English · 2024 · R · John Crowley · Florence Pugh, Andrew Garfield",
+     "categories": [
+      "pregnant-intimate",
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Sex / lovemaking or romance while pregnant",
+      "Added 28 Dec 2026 (pregnant romance search)"
+     ],
+     "character": "Almut (Florence Pugh), pregnant with partner Tobias (Andrew Garfield)",
+     "summary": "Non-linear romance about chef Almut and her partner Tobias, following their relationship through her cancer diagnosis, their pregnancy and the cancer's return. While Almut is very pregnant, the couple share an intimate nude scene in the bathtub: she undresses and steps into the tub and Tobias undresses and climbs in with her, and they sit together eating cookies. Why added: A visibly pregnant woman shares an intimate, romantic nude bath with her partner, a pregnant intimate/romance scene (fits Pregnant intimate scenes, pregnant, Romantic drama / family drama). An earlier sweep (Oct 2025) set this title aside because pregnant-sex timing was not verified; the pregnant bath scene is an intimate/romance scene, which is in scope for this search.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes — very pregnant (late pregnancy, before she gives birth)",
+     "pregnant_end": "Yes — Almut gives birth to a baby girl",
+     "pregnancy_outcome": "Yes — baby girl born to Almut and Tobias",
+     "pregnancy_note": "Pregnant during scene: Yes, very pregnant. Ends pregnant: Yes, gives birth to a daughter; by whom: Tobias. Kids together: Yes, one daughter. Kids from before: Not stated.",
+     "kids_status": "Has kids from before: Not stated",
+     "kids_together": "Yes — daughter",
+     "fit_note": "Pregnant intimate bath/romance scene verified by Kids-In-Mind and Mr. Skin.",
+     "confidence_flag": "Medium · two independent scene guides",
+     "provenance": "Deep search: pregnant sex / lovemaking / romance, 28 Dec 2026 PT",
+     "sources": [
+      {
+       "label": "Kids-In-Mind parents' guide — We Live in Time (2024)",
+       "url": "https://kids-in-mind.com/w/we-live-in-time-parents-guide-movie-review-rating.htm"
+      },
+      {
+       "label": "Mr. Skin — We Live in Time (2024) nudity",
+       "url": "https://www.mrskin.com/we-live-in-time-nude-scenes-t70409"
+      },
+      {
+       "label": "Wikipedia — We Live in Time",
+       "url": "https://en.wikipedia.org/wiki/We_Live_in_Time"
+      }
+     ],
+     "evidence": "Kids-In-Mind: 'A very pregnant woman undresses and steps into a bathtub ... and a man undresses ... and climbs into the tub with the woman.' Mr. Skin: 'A very preggers Flo gets her clothes popped off by Garfield, who joins her in the tub.'"
+    }
+   }
+  },
+  {
+   "id": 5293,
+   "title": "Angie",
+   "subtitle": "",
+   "year": "1994",
+   "meta": "Movie · USA · English · 1994 · R · Martha Coolidge · Geena Davis, Stephen Rea, James Gandolfini",
+   "mechanism": "Not applicable (no hypnosis)",
+   "confidence_flag": "Low · loose fit",
+   "summary": "Brooklyn office worker Angie learns she is pregnant by her boyfriend Vinnie and decides to have the baby without marrying him. During the pregnancy she begins a love affair with Noel, an Irishman she meets at the Metropolitan Museum of Art, as part of her journey of self-discovery. Why added: A pregnant woman has a romantic love affair while pregnant (fits pregnant, Romantic drama / family drama). Loose fit: the affair and romance are documented, but sources do not confirm an on-screen sex or lovemaking scene between Angie and Noel while she is pregnant.",
+   "character": "Angie Scacciapensieri (Geena Davis), pregnant by boyfriend Vinnie",
+   "provenance": "Deep search: pregnant sex / lovemaking / romance, 28 Dec 2026 PT",
+   "note": "",
+   "pregnancy_outcome": "Yes — pregnant by boyfriend Vinnie",
+   "pregnancy_note": "Pregnant during romance: Yes. Ends pregnant: Yes, gives birth; by whom: boyfriend Vinnie. Kids together: Not stated. Kids from before: Not stated.",
+   "tags": [
+    "Theme: Sex / lovemaking or romance while pregnant",
+    "Added 28 Dec 2026 (pregnant romance search)",
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Not stated",
+   "kids_together": "Not stated",
+   "pregnant_end": "Yes — she has the baby",
+   "evidence": "Wikipedia: after learning she is pregnant ... 'a journey of self-discovery, including a love affair with a man named Noel who she meets at an art museum.'",
+   "fit_note": "Loose fit: love affair while pregnant is documented (Wikipedia, LA Times); on-screen lovemaking while pregnant not confirmed.",
+   "format": "Movie",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia — Angie (1994 film)",
+     "url": "https://en.wikipedia.org/wiki/Angie_(1994_film)"
+    },
+    {
+     "label": "Los Angeles Times review — 'Angie,' Thy Name Is Geena (4 Mar 1994)",
+     "url": "https://www.latimes.com/archives/la-xpm-1994-03-04-ca-29741-story.html"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "deep-pregnant-romance-dec28"
+   ],
+   "source_records": [
+    "deep-pregnant-romance-dec28:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "deep-pregnant-romance-dec28:2": {
+     "title": "Angie",
+     "year": "1994",
+     "format": "Movie",
+     "meta": "Movie · USA · English · 1994 · R · Martha Coolidge · Geena Davis, Stephen Rea, James Gandolfini",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "Theme: Sex / lovemaking or romance while pregnant",
+      "Added 28 Dec 2026 (pregnant romance search)",
+      "loose fit"
+     ],
+     "character": "Angie Scacciapensieri (Geena Davis), pregnant by boyfriend Vinnie",
+     "summary": "Brooklyn office worker Angie learns she is pregnant by her boyfriend Vinnie and decides to have the baby without marrying him. During the pregnancy she begins a love affair with Noel, an Irishman she meets at the Metropolitan Museum of Art, as part of her journey of self-discovery. Why added: A pregnant woman has a romantic love affair while pregnant (fits pregnant, Romantic drama / family drama). Loose fit: the affair and romance are documented, but sources do not confirm an on-screen sex or lovemaking scene between Angie and Noel while she is pregnant.",
+     "mechanism": "Not applicable (no hypnosis)",
+     "pregnant_during": "Yes — pregnant during her love affair with Noel (stage not stated)",
+     "pregnant_end": "Yes — she has the baby",
+     "pregnancy_outcome": "Yes — pregnant by boyfriend Vinnie",
+     "pregnancy_note": "Pregnant during romance: Yes. Ends pregnant: Yes, gives birth; by whom: boyfriend Vinnie. Kids together: Not stated. Kids from before: Not stated.",
+     "kids_status": "Has kids from before: Not stated",
+     "kids_together": "Not stated",
+     "fit_note": "Loose fit: love affair while pregnant is documented (Wikipedia, LA Times); on-screen lovemaking while pregnant not confirmed.",
+     "confidence_flag": "Low · loose fit",
+     "provenance": "Deep search: pregnant sex / lovemaking / romance, 28 Dec 2026 PT",
+     "sources": [
+      {
+       "label": "Wikipedia — Angie (1994 film)",
+       "url": "https://en.wikipedia.org/wiki/Angie_(1994_film)"
+      },
+      {
+       "label": "Los Angeles Times review — 'Angie,' Thy Name Is Geena (4 Mar 1994)",
+       "url": "https://www.latimes.com/archives/la-xpm-1994-03-04-ca-29741-story.html"
+      }
+     ],
+     "evidence": "Wikipedia: after learning she is pregnant ... 'a journey of self-discovery, including a love affair with a man named Noel who she meets at an art museum.'"
+    }
+   }
   }
  ],
  "sections": [
@@ -820751,7 +820957,8 @@ window.CATALOG = {
     "deep-cats-dec23b",
     "deep-themes-dec23",
     "deep-themes-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "deep-pregnant-romance-dec28"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -820781,7 +820988,8 @@ window.CATALOG = {
     "deep-cats-dec23b": null,
     "deep-themes-dec23": null,
     "deep-themes-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "deep-pregnant-romance-dec28": null
    },
    "groups": [
     {
@@ -821733,6 +821941,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): pregnant character sex / lovemaking / romance scenes, worldwide films, TV, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5293,
+       "from_source": "deep-pregnant-romance-dec28"
+      },
+      {
+       "id": 5292,
+       "from_source": "deep-pregnant-romance-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-romance-dec28"
     }
    ]
   },
@@ -823546,7 +823769,8 @@ window.CATALOG = {
     "belly-kiss-nov19",
     "muse-share-nov30",
     "deep-cats-dec08",
-    "deep-themes-loose-dec17"
+    "deep-themes-loose-dec17",
+    "deep-pregnant-romance-dec28"
    ],
    "groups": [
     {
@@ -824005,6 +824229,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-loose-dec17"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): pregnant character sex / lovemaking / romance scenes, worldwide films, TV, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5292,
+       "from_source": "deep-pregnant-romance-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-romance-dec28"
     }
    ],
    "declared_count_by_source": {
@@ -824019,7 +824254,8 @@ window.CATALOG = {
     "belly-kiss-nov19": null,
     "muse-share-nov30": null,
     "deep-cats-dec08": null,
-    "deep-themes-loose-dec17": null
+    "deep-themes-loose-dec17": null,
+    "deep-pregnant-romance-dec28": null
    }
   },
   {
@@ -830563,7 +830799,8 @@ window.CATALOG = {
     "muse-import-dec23",
     "deep-cats-dec23b",
     "deep-themes-dec23",
-    "deep-themes-dec23b"
+    "deep-themes-dec23b",
+    "deep-pregnant-romance-dec28"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
@@ -830577,7 +830814,8 @@ window.CATALOG = {
     "muse-import-dec23": null,
     "deep-cats-dec23b": null,
     "deep-themes-dec23": null,
-    "deep-themes-dec23b": null
+    "deep-themes-dec23b": null,
+    "deep-pregnant-romance-dec28": null
    },
    "groups": [
     {
@@ -831091,6 +831329,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23b"
+    },
+    {
+     "title": "Deep search (28 Dec 2026): pregnant character sex / lovemaking / romance scenes, worldwide films, TV, verticals & adult",
+     "notes": [],
+     "items": [
+      {
+       "id": 5293,
+       "from_source": "deep-pregnant-romance-dec28"
+      },
+      {
+       "id": 5292,
+       "from_source": "deep-pregnant-romance-dec28"
+      }
+     ],
+     "from_source": "deep-pregnant-romance-dec28"
     }
    ]
   },
