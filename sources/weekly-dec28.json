@@ -1,0 +1,152 @@
+{
+ "id": "weekly-dec28",
+ "label": "Weekly sweep (28 Dec 2026)",
+ "group_title": "Weekly sweep — 28 Dec 2026",
+ "description": "Weekly routine sweep, 28 Dec 2026 PT. Adult women hypnotised, under vashikaran, black magic, a love spell, potion or charm, or mind-controlled in titles newly aired or newly listed between about 21 and 28 Dec 2026. Adults only; notes are non-explicit. Each record cites the channel or platform with a direct link. Checked against data.json, adult/entries.json and deleted/data.json.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "Apsara — Episodes 61–66 (20–25 Dec 2026): Tilottama hypnotises Dhara to restore her memories; Dhara later comes out of the hypnosis (Dhara)",
+   "year": "2026",
+   "format": "tv",
+   "meta": "TV serial · India · Hindi · Star Plus / JioHotstar · supernatural fantasy · Season 1, Episodes 61–66, aired 20–25 Dec 2026",
+   "character": "Dhara (Dhaara), Sunheri's twin sister and Shaurya's ex-fiancée, played by Anushka Merchande",
+   "summary": "At the Kapoor family's Christmas party for orphaned children, Sunheri and Shaurya try to bring back Dhara's lost memories of her Apsara identity. Tilottama, disguised as Santa Claus, takes Dhara aside while Shaurya keeps Saira occupied, and hypnotises her (Episode 61, 20 Dec 2026). Under the influence of hypnosis, Dhara sees visions of herself as an Apsara and begins remembering her supernatural identity, until Saira arrives and takes her away. In Episode 65 (24 Dec 2026), Shaurya asks Tilottama whether Dhara is still under hypnosis, and Tilottama explains that a person under hypnosis believes whatever the hypnotist tells them. In Episode 66 (25 Dec 2026), Dhara finally comes out of hypnosis and questions Sunheri about what she has done to her, asking whether Sunheri hypnotised her and whether Shaurya is under her spell; Shaurya pretends to be hypnotised, and Dhara becomes convinced that Sunheri controls him and later calls her a witch. Added because an adult woman is hypnotised, and the hypnosis and its aftermath run through these episodes. It fits 'Female hypnosis / mind control — India', 'Indian-language female hypnotized against her will', 'Fantasy enchantment' and 'Supernatural female control — India & Indonesia'.",
+   "hypnotist": "Tilottama, an Apsara allied with Sunheri (Dhara later believes Sunheri hypnotised her)",
+   "method": "Apsara hypnosis used to awaken Dhara's lost memories",
+   "mechanism": "Hypnosis that brings on visions of Dhara's Apsara identity; she later comes out of it",
+   "gain_motive": [
+    "restore Dhara's lost memories so she learns her true Apsara identity and is freed from Saira's influence"
+   ],
+   "categories": [
+    "india-control",
+    "indian-female-hypnosis",
+    "fantasy",
+    "evil-female"
+   ],
+   "fit": "core",
+   "fit_note": "Core fit: the written updates say Tilottama hypnotises Dhara and that Dhara is under the influence of hypnosis (20 Dec), is still under hypnosis (24 Dec), and comes out of hypnosis (25 Dec). The hypnosis is meant to restore her memories rather than to exploit her.",
+   "tags": [
+    "Hindi serial",
+    "supernatural",
+    "Apsara",
+    "hypnosis",
+    "weekly-dec28"
+   ],
+   "episodes": [
+    {
+     "episode": "S1 E61 (20 Dec 2026)",
+     "gist": "At the Christmas party, Tilottama, disguised as Santa Claus, hypnotises Dhara; under hypnosis Dhara sees herself as an Apsara and starts remembering her identity before Saira arrives."
+    },
+    {
+     "episode": "S1 E62 (21 Dec 2026)",
+     "gist": "Sunheri and Shaurya keep trying to help Dhara recover her memories while Saira works to keep her influence over Dhara."
+    },
+    {
+     "episode": "S1 E63 (22 Dec 2026)",
+     "gist": "Saira plans to take Dhara to a wellness retreat; Sunheri and Tilottama make Dhara unconscious and send a magical illusion of her with Saira."
+    },
+    {
+     "episode": "S1 E64 (23 Dec 2026)",
+     "gist": "Saira traps Dhara inside a mirror; Sunheri tricks Saira into reopening it and rescues Dhara."
+    },
+    {
+     "episode": "S1 E65 (24 Dec 2026)",
+     "gist": "Shaurya asks Tilottama whether Dhara is still under hypnosis; Saira takes Dhara back and summons Kaalmani."
+    },
+    {
+     "episode": "S1 E66 (25 Dec 2026)",
+     "gist": "Dhara comes out of hypnosis and asks Sunheri whether she hypnotised her and whether Shaurya is under her spell; Shaurya pretends to be hypnotised."
+    }
+   ],
+   "pregnant_during": "not stated",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "not stated",
+   "pregnancy_note": "Pregnant during the hypnosis: not stated. Pregnant at the end: not stated (serial still airing).",
+   "kids_status": "Has kids from before: not stated.",
+   "kids_together": "not stated",
+   "kids_note": "Sources do not state whether Dhara has kids.",
+   "sources": [
+    {
+     "label": "JioHotstar — Apsara (Star Plus) show page",
+     "url": "https://www.hotstar.com/in/shows/apsara/1271710860"
+    },
+    {
+     "label": "SerialGossip — Apsara 20th December 2026 written update (Ep 61 (20 Dec 2026): Tilottama, disguised as Santa, hypnotises Dhara)",
+     "url": "https://serialgossip.in/apsara-20th-december-2026-written-update-sunheri-and-shauryas-plan-to-restore-dharas-memories-backfires-as-saira-manipulates-her/"
+    },
+    {
+     "label": "SerialGossip — Apsara 21st December 2026 written update (Ep 62 (21 Dec 2026))",
+     "url": "https://serialgossip.in/apsara-21st-december-2026-written-update-sunheri-confides-in-shaurya-as-sairas-conspiracy-creates-new-trouble/"
+    },
+    {
+     "label": "SerialGossip — Apsara 22nd December 2026 written update (Ep 63 (22 Dec 2026))",
+     "url": "https://serialgossip.in/apsara-22nd-december-2026-written-update-sunheri-tricks-saira-with-a-magical-illusion-to-rescue-dhara/"
+    },
+    {
+     "label": "SerialGossip — Apsara 23rd December 2026 written update (Ep 64 (23 Dec 2026))",
+     "url": "https://serialgossip.in/apsara-23rd-december-2026-written-update-sunheri-rescues-dhara-from-sairas-magical-trap/"
+    },
+    {
+     "label": "SerialGossip — Apsara 24th December 2026 written update (Ep 65 (24 Dec 2026): Shaurya asks whether Dhara is still under hypnosis)",
+     "url": "https://serialgossip.in/apsara-24th-december-2026-written-update-sunheri-and-shaurya-outsmart-saira-as-kaalmani-enters-the-battle/"
+    },
+    {
+     "label": "SerialGossip — Apsara 25th December 2026 written update (Ep 66 (25 Dec 2026): Dhara comes out of hypnosis)",
+     "url": "https://serialgossip.in/apsara-25th-december-2026-written-update-sunheri-battles-kaalnemis-magical-fire-as-dhara-discovers-a-shocking-truth-about-her-sister/"
+    }
+   ],
+   "evidence": "The SerialGossip written update for 20 Dec 2026 says Shaurya 'allow[s] Tilottama to get an opportunity to hypnotise her' and that 'Under the influence of hypnosis, Dhara starts experiencing strange visions. She sees herself as an Apsara'. The 24 Dec 2026 update says 'Shaurya asking Tilottama whether Dhara is still under hypnosis'. The 25 Dec 2026 update says 'Dhara finally comes out of hypnosis and questions Sunheri about what she has done to her. She asks whether Sunheri hypnotised her'. Episode numbers follow the daily schedule from the 21 Oct 2026 premiere (Episode 1): 20 Dec = Ep 61, 25 Dec = Ep 66.",
+   "confidence_flag": "Medium · SerialGossip written updates for 20–25 Dec 2026 + JioHotstar show page (episodes not watched)",
+   "provenance": "Weekly sweep, 28 Dec 2026 PT (adults only; non-explicit notes; no videos watched)",
+   "adult": "no",
+   "note": "Apsara was dropped in earlier weekly sweeps (21 Nov, 26 Nov, 13–14 Dec and 20 Dec 2026) because no woman was shown under control; this is its first card. The 20 Dec episode was listed as dropped in weekly-dec21, but its written update describes Tilottama hypnotising Dhara, so it is included here as Episode 61."
+  }
+ ],
+ "dropped": [
+  {
+   "title": "Apsara Episodes 67–69 (26–28 Dec 2026)",
+   "reason": "Aftermath of the hypnosis arc: magical-fire rescue, Sunheri revealing she and Dhara are twin sisters, and Sunheri revealing herself as the third Apsara. Dhara suspects Sunheri is trying to hypnotise her (27 Dec), but no new hypnosis of a woman is described."
+  },
+  {
+   "title": "Lo Chudail Chali Sasural Episodes 29–35 (21–28 Dec 2026)",
+   "reason": "No new spell controlling a woman confirmed in this week's teasers and listings; the show's earlier spell on Vimla is already covered by card #4934."
+  },
+  {
+   "title": "My Fiancé Hypnotized Me to Love His Uncle (Dailymotion re-upload, 26 Dec 2026)",
+   "reason": "Already in the main catalog (card #5138, added in weekly-dec21)."
+  },
+  {
+   "title": "my childhood friend hypnotized me to love another (Dailymotion, 23 Dec 2026)",
+   "reason": "Already in the main catalog ('Beneath the Hypnosis, My Childhood Friend Hypnotized Me To Love Another')."
+  },
+  {
+   "title": "Savdhaan India — 'Fake Doctor Aur Hypnosis Ka Bada Khel!' (YouTube)",
+   "reason": "Uploaded about 10 days before the sweep, outside the 21–28 Dec window; Savdhaan India hypnotist episodes are already in the catalog."
+  },
+  {
+   "title": "Kaahin Kissii Roz Ep 206 'Kuljeet Gets Hypnotized' (YouTube re-upload)",
+   "reason": "Old episode re-uploaded; not newly aired this week."
+  },
+  {
+   "title": "Perfect Puppet (Dailymotion short drama, 20–21 Dec 2026)",
+   "reason": "Thriller about swaying and controlling people; no hypnosis or mind control of a woman confirmed."
+  },
+  {
+   "title": "Hypnotist (Dailymotion, JuniperScreenBrook, 28 Dec 2026)",
+   "reason": "Held back: an adult short drama in which a woman called Elena is kept under commands, but the listing gives no synopsis confirming the plot, and it was not added in this sweep."
+  },
+  {
+   "title": "The Don's Puppet Wife Queen of the Underworld (Dailymotion short drama, 23 Dec 2026)",
+   "reason": "'Puppet' is figurative; no hypnosis or mind control confirmed."
+  },
+  {
+   "title": "Oops! I Fed My Enemy a Love Spell / The Fake Dating Spell / Married by Spell (Dailymotion short dramas, 24–27 Dec 2026)",
+   "reason": "Held back: spell-themed romance titles, but no synopsis confirms that a woman is put under the spell's control."
+  },
+  {
+   "title": "Naagin 7 (Dec 2026)",
+   "reason": "No new episode with hypnosis or a spell on a woman found this week."
+  }
+ ]
+}
