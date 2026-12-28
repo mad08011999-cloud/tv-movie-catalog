@@ -28809,6 +28809,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "deep-pregnant-hypnotized-dec28b",
+   "label": "Deep search Round 2 (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult",
+   "kind": "local",
+   "share_url": "sources/deep-pregnant-hypnotized-dec28b.json",
+   "description": "Round 2 deep worldwide search for scenes where a visibly pregnant adult character is hypnotized (including attempted/failed hypnosis), 28 Dec 2026 PT. Adults only. Round 2 added no new main-catalog titles; its one new adult title is in adult/entries.json.",
+   "dropped": [],
+   "check": {
+    "raw_count": 0,
+    "ok": false
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28984,7 +28997,8 @@ window.CATALOG = {
   "deep-cats-dec23c": 15,
   "weekly-dec28": 1,
   "deep-pregnant-romance-dec28": 2,
-  "deep-pregnant-hypnotized-dec28": 3
+  "deep-pregnant-hypnotized-dec28": 3,
+  "deep-pregnant-hypnotized-dec28b": 0
  },
  "raw_total": 9808,
  "entry_count": 4789,
