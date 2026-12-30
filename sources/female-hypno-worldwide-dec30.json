@@ -22,14 +22,30 @@
    "kids_status": "not stated",
    "kids_note": "Not stated.",
    "sources": [
-    {"label": "Popeye the Sailorpedia — The 'Hyp-Nut-Tist' (plot)", "url": "https://popeye.fandom.com/wiki/The_%27Hyp-Nut-Tist%27"},
-    {"label": "Paramount Cartoons Wiki — The \"Hyp-Nut-Tist\" (plot)", "url": "https://paramountcartoons.fandom.com/wiki/The_%22Hyp-Nut-Tist%22"},
-    {"label": "IMDb tt0026503 (keyword list 'hypnosis')", "url": "https://www.imdb.com/title/tt0026503/"}
+    {
+     "label": "Popeye the Sailorpedia — The 'Hyp-Nut-Tist' (plot)",
+     "url": "https://popeye.fandom.com/wiki/The_%27Hyp-Nut-Tist%27"
+    },
+    {
+     "label": "Paramount Cartoons Wiki — The \"Hyp-Nut-Tist\" (plot)",
+     "url": "https://paramountcartoons.fandom.com/wiki/The_%22Hyp-Nut-Tist%22"
+    },
+    {
+     "label": "IMDb tt0026503 (keyword list 'hypnosis')",
+     "url": "https://www.imdb.com/title/tt0026503/"
+    }
    ],
    "evidence": "Two cartoon-wiki plot summaries describe Olive being forced onstage and hypnotized; IMDb keyword listing.",
    "confidence_flag": "medium",
-   "tags": ["loose fit", "animation", "short film"],
-   "categories": ["index-62", "forced-obedience"],
+   "tags": [
+    "loose fit",
+    "animation",
+    "short film"
+   ],
+   "categories": [
+    "index-62",
+    "forced-obedience"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   },
@@ -49,14 +65,30 @@
    "kids_status": "not stated",
    "kids_note": "Not stated.",
    "sources": [
-    {"label": "Popeye the Sailorpedia — The Fistic Mystic (plot)", "url": "https://popeye.fandom.com/wiki/The_Fistic_Mystic"},
-    {"label": "IMDb tt0150571 plot summary", "url": "https://www.imdb.com/title/tt0150571/"},
-    {"label": "Toontales — The Fistic Mystic", "url": "https://www.toontales.net/short/the-fistic-mystic/"}
+    {
+     "label": "Popeye the Sailorpedia — The Fistic Mystic (plot)",
+     "url": "https://popeye.fandom.com/wiki/The_Fistic_Mystic"
+    },
+    {
+     "label": "IMDb tt0150571 plot summary",
+     "url": "https://www.imdb.com/title/tt0150571/"
+    },
+    {
+     "label": "Toontales — The Fistic Mystic",
+     "url": "https://www.toontales.net/short/the-fistic-mystic/"
+    }
    ],
    "evidence": "Popeye wiki and IMDb plot both say Bluto hypnotizes Olive; Toontales repeats the IMDb text.",
    "confidence_flag": "medium",
-   "tags": ["loose fit", "animation", "short film"],
-   "categories": ["index-62", "other-control"],
+   "tags": [
+    "loose fit",
+    "animation",
+    "short film"
+   ],
+   "categories": [
+    "index-62",
+    "other-control"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   },
@@ -76,13 +108,26 @@
    "kids_status": "not stated",
    "kids_note": "Not stated.",
    "sources": [
-    {"label": "Popeye the Sailorpedia — A Balmy Swami (plot)", "url": "https://popeye.fandom.com/wiki/A_Balmy_Swami"},
-    {"label": "Plot Explained — A Balmy Swami (1949)", "url": "https://www.plotexplained.com/movie/a-balmyswami-1949"}
+    {
+     "label": "Popeye the Sailorpedia — A Balmy Swami (plot)",
+     "url": "https://popeye.fandom.com/wiki/A_Balmy_Swami"
+    },
+    {
+     "label": "Plot Explained — A Balmy Swami (1949)",
+     "url": "https://www.plotexplained.com/movie/a-balmyswami-1949"
+    }
    ],
    "evidence": "Popeye wiki and Plot Explained both say Bluto hypnotizes Olive.",
    "confidence_flag": "medium",
-   "tags": ["loose fit", "animation", "short film"],
-   "categories": ["index-62", "other-control"],
+   "tags": [
+    "loose fit",
+    "animation",
+    "short film"
+   ],
+   "categories": [
+    "index-62",
+    "other-control"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   },
@@ -96,7 +141,12 @@
    "note": "Hypnotist: Brutus (male), non-consensual. Adult cartoon woman. Loose fit: animated episode.",
    "mechanism": "Hypnosis to induce love",
    "episodes": [
-    {"episode": "S1E73 / “Popeye's Hypnotic Glance” / 2 Oct 1960 — Brutus hypnotizes Olive into falling in love with him, then hypnotizes Alice the Goon into falling in love with Popeye. Characters: Olive Oyl, Brutus, Alice the Goon, Popeye.", "air_date": "1960-10-02", "gist": "Olive hypnotized into love by Brutus.", "number_verified": false}
+    {
+     "episode": "S1E73 / “Popeye's Hypnotic Glance” / 2 Oct 1960 — Brutus hypnotizes Olive into falling in love with him, then hypnotizes Alice the Goon into falling in love with Popeye. Characters: Olive Oyl, Brutus, Alice the Goon, Popeye.",
+     "air_date": "1960-10-02",
+     "gist": "Olive hypnotized into love by Brutus.",
+     "number_verified": false
+    }
    ],
    "married": "not stated",
    "pregnant_end": "not stated",
@@ -105,14 +155,29 @@
    "kids_status": "not stated",
    "kids_note": "Not stated.",
    "sources": [
-    {"label": "Popeye the Sailorpedia — Popeye's Hypnotic Glance (plot)", "url": "https://popeye.fandom.com/wiki/Popeye%27s_Hypnotic_Glance"},
-    {"label": "IMDb tt0990221 plot", "url": "https://www.imdb.com/title/tt0990221/"},
-    {"label": "TheTVDB — Popeye the Sailor (1960), Popeye's Hypnotic Glance", "url": "https://www.thetvdb.com/series/popeye-the-sailor/episodes/9049194"}
+    {
+     "label": "Popeye the Sailorpedia — Popeye's Hypnotic Glance (plot)",
+     "url": "https://popeye.fandom.com/wiki/Popeye%27s_Hypnotic_Glance"
+    },
+    {
+     "label": "IMDb tt0990221 plot",
+     "url": "https://www.imdb.com/title/tt0990221/"
+    },
+    {
+     "label": "TheTVDB — Popeye the Sailor (1960), Popeye's Hypnotic Glance",
+     "url": "https://www.thetvdb.com/series/popeye-the-sailor/episodes/9049194"
+    }
    ],
    "evidence": "Popeye wiki and IMDb plot: Brutus hypnotizes Olive into falling in love with him. TheTVDB repeats the same synopsis.",
    "confidence_flag": "medium",
-   "tags": ["loose fit", "animation"],
-   "categories": ["love", "index-62"],
+   "tags": [
+    "loose fit",
+    "animation"
+   ],
+   "categories": [
+    "love",
+    "index-62"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   },
@@ -133,15 +198,32 @@
    "kids_status": "not stated",
    "kids_note": "Not stated.",
    "sources": [
-    {"label": "Filmový přehled — Případ mrtvého nebožtíka (obsah)", "url": "https://www.filmovyprehled.cz/cs/film/402009/pripad-mrtveho-neboztika"},
-    {"label": "Seznam TV program — synopsis", "url": "https://tv.seznam.cz/clanek/tv-program-nova-cinema-pripad-mrtveho-neboztika-159414990"},
-    {"label": "Program.sk — synopsis", "url": "https://www.program.sk/program/6865872/"},
-    {"label": "Czech Wikipedia — cast (Petra Jungmanová as Kmoníčková)", "url": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADpad_mrtv%C3%A9ho_nebo%C5%BEt%C3%ADka"}
+    {
+     "label": "Filmový přehled — Případ mrtvého nebožtíka (obsah)",
+     "url": "https://www.filmovyprehled.cz/cs/film/402009/pripad-mrtveho-neboztika"
+    },
+    {
+     "label": "Seznam TV program — synopsis",
+     "url": "https://tv.seznam.cz/clanek/tv-program-nova-cinema-pripad-mrtveho-neboztika-159414990"
+    },
+    {
+     "label": "Program.sk — synopsis",
+     "url": "https://www.program.sk/program/6865872/"
+    },
+    {
+     "label": "Czech Wikipedia — cast (Petra Jungmanová as Kmoníčková)",
+     "url": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADpad_mrtv%C3%A9ho_nebo%C5%BEt%C3%ADka"
+    }
    ],
    "evidence": "Filmový přehled: 'Ta je však zhypnotizována točící se spirálou'. TV listings: 'Do hluboké hypnózy pachatel rovněž uvedl policejní psycholožku Kmoníčkovou.'",
    "confidence_flag": "high",
-   "tags": ["crime"],
-   "categories": ["crime", "index-62"],
+   "tags": [
+    "crime"
+   ],
+   "categories": [
+    "crime",
+    "index-62"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   },
@@ -155,7 +237,12 @@
    "note": "Hypnotist: Riù (adult male villain), non-consensual. Esther is an adult woman; Mental Block tags the page 'Hypnotized Adult'. Youth series, but the hypnotized woman is an adult.",
    "mechanism": "Hypnotic gaze turning victims into obedient zombies (forced)",
    "episodes": [
-    {"episode": "S5E37 / “Zombi-zomba” / air date not stated — Riù uses his hypnotic gaze to turn people at the grocery into obedient zombies, including Esther (Paul's aunt), Gina and Greg; Éloi makes Riù release them. Characters: Esther, Gina, Greg, Riù, Éloi, Leif.", "air_date": "", "gist": "Esther hypnotized into an obedient zombie by Riù.", "number_verified": true}
+    {
+     "episode": "S5E37 / “Zombi-zomba” / air date not stated — Riù uses his hypnotic gaze to turn people at the grocery into obedient zombies, including Esther (Paul's aunt), Gina and Greg; Éloi makes Riù release them. Characters: Esther, Gina, Greg, Riù, Éloi, Leif.",
+     "air_date": "",
+     "gist": "Esther hypnotized into an obedient zombie by Riù.",
+     "number_verified": true
+    }
    ],
    "married": "not stated",
    "pregnant_end": "not stated",
@@ -164,13 +251,24 @@
    "kids_status": "not stated",
    "kids_note": "Esther is Paul's aunt; whether she has children of her own is not stated.",
    "sources": [
-    {"label": "Kaboum official YouTube — Saison 5 Épisode 37 - Zombi-zomba (description + transcript)", "url": "https://www.youtube.com/watch?v=r6phMWQmBAs"},
-    {"label": "Mental Block wiki — Kaboum (Zombie-Zomba)", "url": "https://mentalblock.miraheze.org/wiki/Kaboum"}
+    {
+     "label": "Kaboum official YouTube — Saison 5 Épisode 37 - Zombi-zomba (description + transcript)",
+     "url": "https://www.youtube.com/watch?v=r6phMWQmBAs"
+    },
+    {
+     "label": "Mental Block wiki — Kaboum (Zombie-Zomba)",
+     "url": "https://mentalblock.miraheze.org/wiki/Kaboum"
+    }
    ],
    "evidence": "Official episode description: 'libérer ses amis de l'emprise hypnotique de Riù'; transcript: 'Esther est toujours un zombie'. Mental Block: 'Riu uses his hypnotic powers to enslave Esther'.",
    "confidence_flag": "medium",
-   "tags": ["youth series", "adult victim"],
-   "categories": ["forced-obedience"],
+   "tags": [
+    "youth series",
+    "adult victim"
+   ],
+   "categories": [
+    "forced-obedience"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   },
@@ -184,7 +282,12 @@
    "note": "Hypnotist: Rolo (male), the hypnosis is a practice session that Renata does not ask for. Failed attempts on the children are part of the episode. Renata is an adult (the episode 12 description calls her an aunt). Children's series, but the hypnotized woman is an adult.",
    "mechanism": "Traditional hypnosis with a suggested animal identity",
    "episodes": [
-    {"episode": "Cap. 9 / “Hipnotizados” / 2019 (air date not stated) — Rolo fails to hypnotize Sofi, Alex and Felipe, then hypnotizes his maid Renata into believing she is a dog; she cannot snap out of it until the team helps her. Characters: Renata, Rolo, Sofi, Alex, Felipe.", "air_date": "", "gist": "Renata hypnotized to believe she is a dog.", "number_verified": true}
+    {
+     "episode": "Cap. 9 / “Hipnotizados” / 2019 (air date not stated) — Rolo fails to hypnotize Sofi, Alex and Felipe, then hypnotizes his maid Renata into believing she is a dog; she cannot snap out of it until the team helps her. Characters: Renata, Rolo, Sofi, Alex, Felipe.",
+     "air_date": "",
+     "gist": "Renata hypnotized to believe she is a dog.",
+     "number_verified": true
+    }
    ],
    "married": "not stated",
    "pregnant_end": "not stated",
@@ -193,21 +296,148 @@
    "kids_status": "not stated",
    "kids_note": "Not stated.",
    "sources": [
-    {"label": "YouTube — Capítulo 9: Hipnotizados. Los Misterios de Rolo y sus Amigos (description)", "url": "https://www.youtube.com/watch?v=y2R_BpaFaqQ"},
-    {"label": "Mental Block wiki — Los Misterios de Rolo y sus Amigos", "url": "https://mentalblock.miraheze.org/wiki/Los_Misterios_de_Rolo_y_sus_Amigos"}
+    {
+     "label": "YouTube — Capítulo 9: Hipnotizados. Los Misterios de Rolo y sus Amigos (description)",
+     "url": "https://www.youtube.com/watch?v=y2R_BpaFaqQ"
+    },
+    {
+     "label": "Mental Block wiki — Los Misterios de Rolo y sus Amigos",
+     "url": "https://mentalblock.miraheze.org/wiki/Los_Misterios_de_Rolo_y_sus_Amigos"
+    }
    ],
    "evidence": "Episode description and Mental Block both say Rolo hypnotizes Renata into believing she is a dog.",
    "confidence_flag": "medium",
-   "tags": ["children's series", "adult victim", "failed hypnosis attempt"],
-   "categories": ["index-62", "other-control"],
+   "tags": [
+    "children's series",
+    "adult victim",
+    "failed hypnosis attempt"
+   ],
+   "categories": [
+    "index-62",
+    "other-control"
+   ],
+   "adult": "no",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+  },
+  {
+   "title": "Con la muerte en los 2 tacones (Two Deadly Heels / Deadly High Heels)",
+   "year": "2009",
+   "format": "movie",
+   "meta": "Film (comedy horror) · Spain · Spanish · written and directed by David Diaz · sequel to the 2007 short 'Con la muerte en los tacones' (#2333)",
+   "character": "The women at a party (adult party guests; Mental Block tags 'Hypnotized Adult'); Jaime (David Diaz) and Bertucho (Bruno Cuevas), unpopular students; a woman Jaime hypnotizes at the end",
+   "summary": "Jaime and Bertucho crash a party. Using a book called 'The Art of Hypnosis', Jaime plans to hypnotize all the women there while the men are away playing video games. He puts them all into a trance, but a remark from Bertucho makes them believe they are flesh-eating zombies, and they attack the men. The trance ends when Jaime is struck by lightning. Later Jaime hypnotizes a woman and sends her to Bertucho's room with a post-hypnotic suggestion to act like a wild animal.",
+   "note": "Hypnotist: Jaime (male), non-consensual, with a sexual motive that fails. Separate film from the 2007 short #2333 and from #4246 (2025). Loose fit: the hypnotized women are a group, not named individually.",
+   "mechanism": "Hypnosis from a book, induced telepathically (forced), with a post-hypnotic suggestion",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "not mentioned",
+   "kids_together": "not stated",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "sources": [
+    {
+     "label": "Mental Block wiki — Con la muerte en los tacones (plot of 'Con la muerte en los 2 tacones')",
+     "url": "https://mentalblock.miraheze.org/wiki/Con_la_muerte_en_los_tacones"
+    },
+    {
+     "label": "IMDb tt2596914 — Deadly High Heels (2009) plot",
+     "url": "https://www.imdb.com/title/tt2596914/plotsummary/"
+    }
+   ],
+   "evidence": "IMDb plot: they plan to hypnotize every girl at the party. Mental Block: Jaime places all the women into a trance; later he hypnotizes a woman with a post-hypnotic suggestion.",
+   "confidence_flag": "medium",
+   "tags": [
+    "loose fit",
+    "group hypnosis"
+   ],
+   "categories": [
+    "forced-obedience",
+    "index-62"
+   ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   }
  ],
  "dropped": [
-  {"title": "The Red Squirrel / La ardilla roja", "year": "1993", "reason": "Already in catalog as #1695 The Red Squirrel (1993)."},
-  {"title": "The Return of Dracula", "year": "1958", "reason": "Wikipedia describes Rachel as 'teenage Rachel'; age not clearly adult."},
-  {"title": "Becky Speed Entranced Part 1/2; Axa Entranced", "year": "2009–2010", "reason": "Real-person hypnosis sessions (Entrancement UK), not scripted fiction."},
-  {"title": "The Alligator People", "year": "1959", "reason": "Narco-hypnosis with sodium pentothal (drug)."}
+  {
+   "title": "The Red Squirrel / La ardilla roja",
+   "year": "1993",
+   "reason": "Already in catalog as #1695 The Red Squirrel (1993)."
+  },
+  {
+   "title": "The Return of Dracula",
+   "year": "1958",
+   "reason": "Wikipedia describes Rachel as 'teenage Rachel'; age not clearly adult."
+  },
+  {
+   "title": "Becky Speed Entranced Part 1/2; Axa Entranced",
+   "year": "2009–2010",
+   "reason": "Real-person hypnosis sessions (Entrancement UK), not scripted fiction."
+  },
+  {
+   "title": "The Alligator People",
+   "year": "1959",
+   "reason": "Narco-hypnosis with sodium pentothal (drug)."
+  },
+  {
+   "title": "Murderer Report / Murder Report",
+   "year": "2025",
+   "reason": "Already #1566."
+  },
+  {
+   "title": "Star Knight / El caballero del dragón",
+   "year": "1985",
+   "reason": "Already #1810."
+  },
+  {
+   "title": "Elvira's Haunted Hills",
+   "year": "2001",
+   "reason": "Already #2821."
+  },
+  {
+   "title": "Mrs. Brown's Boys S3E1 Mammy's Spell",
+   "year": "2013",
+   "reason": "Already #3102."
+  },
+  {
+   "title": "That Girl S4E5",
+   "year": "1969",
+   "reason": "Already #2958."
+  },
+  {
+   "title": "Floribella (Portugal) — Delfina hypnotizes Flor",
+   "year": "2007",
+   "reason": "Children's telenovela; Flor is a teen character."
+  },
+  {
+   "title": "Intouchable (2015) ep. 7",
+   "year": "2015",
+   "reason": "Tian Na is a high school girl."
+  },
+  {
+   "title": "Dementia 13",
+   "year": "1963",
+   "reason": "The person hypnotized is Billy (male)."
+  },
+  {
+   "title": "The Omega Factor — Powers of Darkness",
+   "year": "1979",
+   "reason": "Jenny is described as one of three youngsters."
+  },
+  {
+   "title": "The Love of Hypnosis / 南烟斋笔录",
+   "year": "2018/2026",
+   "reason": "Synopses describe scent-based emotional help; no hypnosis of a woman confirmed; unaired."
+  },
+  {
+   "title": "Matrimonio al desnudo",
+   "year": "1974",
+   "reason": "No source found confirming the maid is hypnotized."
+  },
+  {
+   "title": "L'appart du 5e S4",
+   "year": "2015",
+   "reason": "Marianne is controlled by an evil ghost; supernatural control, and her age is not confirmed."
+  }
  ]
 }

@@ -28906,10 +28906,70 @@
      "title": "The Alligator People",
      "year": "1959",
      "reason": "Narco-hypnosis with sodium pentothal (drug)."
+    },
+    {
+     "title": "Murderer Report / Murder Report",
+     "year": "2025",
+     "reason": "Already #1566."
+    },
+    {
+     "title": "Star Knight / El caballero del dragón",
+     "year": "1985",
+     "reason": "Already #1810."
+    },
+    {
+     "title": "Elvira's Haunted Hills",
+     "year": "2001",
+     "reason": "Already #2821."
+    },
+    {
+     "title": "Mrs. Brown's Boys S3E1 Mammy's Spell",
+     "year": "2013",
+     "reason": "Already #3102."
+    },
+    {
+     "title": "That Girl S4E5",
+     "year": "1969",
+     "reason": "Already #2958."
+    },
+    {
+     "title": "Floribella (Portugal) — Delfina hypnotizes Flor",
+     "year": "2007",
+     "reason": "Children's telenovela; Flor is a teen character."
+    },
+    {
+     "title": "Intouchable (2015) ep. 7",
+     "year": "2015",
+     "reason": "Tian Na is a high school girl."
+    },
+    {
+     "title": "Dementia 13",
+     "year": "1963",
+     "reason": "The person hypnotized is Billy (male)."
+    },
+    {
+     "title": "The Omega Factor — Powers of Darkness",
+     "year": "1979",
+     "reason": "Jenny is described as one of three youngsters."
+    },
+    {
+     "title": "The Love of Hypnosis / 南烟斋笔录",
+     "year": "2018/2026",
+     "reason": "Synopses describe scent-based emotional help; no hypnosis of a woman confirmed; unaired."
+    },
+    {
+     "title": "Matrimonio al desnudo",
+     "year": "1974",
+     "reason": "No source found confirming the maid is hypnotized."
+    },
+    {
+     "title": "L'appart du 5e S4",
+     "year": "2015",
+     "reason": "Marianne is controlled by an evil ghost; supernatural control, and her age is not confirmed."
     }
    ],
    "check": {
-    "raw_count": 7,
+    "raw_count": 8,
     "ok": true
    },
    "status": "local"
@@ -29092,10 +29152,10 @@
   "deep-pregnant-hypnotized-dec28b": 0,
   "muse-import-dec30": 2,
   "deep-refresh-dec30": 9,
-  "female-hypno-worldwide-dec30": 7
+  "female-hypno-worldwide-dec30": 8
  },
- "raw_total": 9826,
- "entry_count": 4807,
+ "raw_total": 9827,
+ "entry_count": 4808,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29131,7 +29191,7 @@
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 95
+   "entry_count": 96
   },
   {
    "key": "index-61",
@@ -29203,7 +29263,7 @@
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 487
+   "entry_count": 488
   },
   {
    "key": "index-56",
@@ -769959,6 +770019,98 @@
      "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
     }
    }
+  },
+  {
+   "id": 5315,
+   "title": "Con la muerte en los 2 tacones (Two Deadly Heels / Deadly High Heels)",
+   "subtitle": "",
+   "year": "2009",
+   "meta": "Film (comedy horror) · Spain · Spanish · written and directed by David Diaz · sequel to the 2007 short 'Con la muerte en los tacones' (#2333)",
+   "mechanism": "Hypnosis from a book, induced telepathically (forced), with a post-hypnotic suggestion",
+   "confidence_flag": "medium",
+   "summary": "Jaime and Bertucho crash a party. Using a book called 'The Art of Hypnosis', Jaime plans to hypnotize all the women there while the men are away playing video games. He puts them all into a trance, but a remark from Bertucho makes them believe they are flesh-eating zombies, and they attack the men. The trance ends when Jaime is struck by lightning. Later Jaime hypnotizes a woman and sends her to Bertucho's room with a post-hypnotic suggestion to act like a wild animal.",
+   "character": "The women at a party (adult party guests; Mental Block tags 'Hypnotized Adult'); Jaime (David Diaz) and Bertucho (Bruno Cuevas), unpopular students; a woman Jaime hypnotizes at the end",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Jaime (male), non-consensual, with a sexual motive that fails. Separate film from the 2007 short #2333 and from #4246 (2025). Loose fit: the hypnotized women are a group, not named individually.",
+   "pregnancy_outcome": "not mentioned",
+   "tags": [
+    "loose fit",
+    "group hypnosis"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "IMDb plot: they plan to hypnotize every girl at the party. Mental Block: Jaime places all the women into a trance; later he hypnotizes a woman with a post-hypnotic suggestion.",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "forced-obedience",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "Mental Block wiki — Con la muerte en los tacones (plot of 'Con la muerte en los 2 tacones')",
+     "url": "https://mentalblock.miraheze.org/wiki/Con_la_muerte_en_los_tacones"
+    },
+    {
+     "label": "IMDb tt2596914 — Deadly High Heels (2009) plot",
+     "url": "https://www.imdb.com/title/tt2596914/plotsummary/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:8": {
+     "title": "Con la muerte en los 2 tacones (Two Deadly Heels / Deadly High Heels)",
+     "year": "2009",
+     "format": "movie",
+     "meta": "Film (comedy horror) · Spain · Spanish · written and directed by David Diaz · sequel to the 2007 short 'Con la muerte en los tacones' (#2333)",
+     "character": "The women at a party (adult party guests; Mental Block tags 'Hypnotized Adult'); Jaime (David Diaz) and Bertucho (Bruno Cuevas), unpopular students; a woman Jaime hypnotizes at the end",
+     "summary": "Jaime and Bertucho crash a party. Using a book called 'The Art of Hypnosis', Jaime plans to hypnotize all the women there while the men are away playing video games. He puts them all into a trance, but a remark from Bertucho makes them believe they are flesh-eating zombies, and they attack the men. The trance ends when Jaime is struck by lightning. Later Jaime hypnotizes a woman and sends her to Bertucho's room with a post-hypnotic suggestion to act like a wild animal.",
+     "note": "Hypnotist: Jaime (male), non-consensual, with a sexual motive that fails. Separate film from the 2007 short #2333 and from #4246 (2025). Loose fit: the hypnotized women are a group, not named individually.",
+     "mechanism": "Hypnosis from a book, induced telepathically (forced), with a post-hypnotic suggestion",
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Mental Block wiki — Con la muerte en los tacones (plot of 'Con la muerte en los 2 tacones')",
+       "url": "https://mentalblock.miraheze.org/wiki/Con_la_muerte_en_los_tacones"
+      },
+      {
+       "label": "IMDb tt2596914 — Deadly High Heels (2009) plot",
+       "url": "https://www.imdb.com/title/tt2596914/plotsummary/"
+      }
+     ],
+     "evidence": "IMDb plot: they plan to hypnotize every girl at the party. Mental Block: Jaime places all the women into a trance; later he hypnotizes a woman with a post-hypnotic suggestion.",
+     "confidence_flag": "medium",
+     "tags": [
+      "loose fit",
+      "group hypnosis"
+     ],
+     "categories": [
+      "forced-obedience",
+      "index-62"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
   }
  ],
  "sections": [
@@ -777722,6 +777874,10 @@
      "items": [
       {
        "id": 5310,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5315,
        "from_source": "female-hypno-worldwide-dec30"
       },
       {
@@ -850196,6 +850352,10 @@
       {
        "id": 4237,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5315,
+       "from_source": "female-hypno-worldwide-dec30"
       },
       {
        "id": 4235,
