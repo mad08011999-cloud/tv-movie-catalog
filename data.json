@@ -29097,6 +29097,19 @@
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "rerun-dec30-hypnosis2",
+   "label": "Rerun of all research (30 Dec 2026): female hypnosis, spells and control — second batch",
+   "kind": "local",
+   "share_url": "sources/rerun-dec30-hypnosis2.json",
+   "description": "Rerun on 30 Dec 2026 PT of past searches about adult women under hypnosis, spells, vampire control and brainwashing.",
+   "dropped": [],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -29280,10 +29293,11 @@
   "female-hypno-worldwide-dec30b": 1,
   "rerun-dec30-verticals": 1,
   "rerun-dec30-pregnancy": 23,
-  "rerun-dec30-hypnosis": 4
+  "rerun-dec30-hypnosis": 4,
+  "rerun-dec30-hypnosis2": 2
  },
- "raw_total": 9857,
- "entry_count": 4774,
+ "raw_total": 9859,
+ "entry_count": 4776,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29361,7 +29375,7 @@
    "key": "fantasy",
    "label": "Fantasy enchantment",
    "legend_label": "Fantasy enchantment",
-   "entry_count": 351
+   "entry_count": 352
   },
   {
    "key": "child-controller",
@@ -29529,7 +29543,7 @@
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 539
+   "entry_count": 541
   },
   {
    "key": "parents-sleeping",
@@ -29835,7 +29849,7 @@
    "key": "widow-divorcee",
    "label": "Widowed / divorced woman hypnotised or mind-controlled",
    "legend_label": "Widowed / divorced woman hypnotised or mind-controlled",
-   "entry_count": 50
+   "entry_count": 51
   },
   {
    "key": "exwife-control",
@@ -765520,6 +765534,180 @@
      "note": "Loose fit: The synopses confirm that Diego uses black magic to win Clarissa, but do not describe her entering a trance."
     }
    }
+  },
+  {
+   "id": 5346,
+   "title": "No Tail to Tell (S01E11–E12)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "TV series · romantic comedy / fantasy · South Korea · Korean · SBS",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 2 sources",
+   "summary": "In the final two episodes, Do-cheol bewitches the fox Palmiho and turns her body into a puppet. Puppet Palmiho knocks Eun-ho, a centuries-old nine-tailed fox, unconscious and enters her subconscious to hypnotize her into giving up a fox bead. Palmiho's spirit frees Eun-ho from the hypnosis. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult woman is hypnotized to reveal a hidden object, and another character frees her from the hypnosis. Loose fit: Only Dramabeans confirms the hypnosis scene; Wikipedia confirms the series and character details. The recap covers episodes 11–12 without identifying the exact episode. It fits 'Other female hypnosis / mind control' and 'Fantasy enchantment'.",
+   "character": "Eun-ho (Kim Hye-yoon)",
+   "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+   "note": "Loose fit: Only Dramabeans confirms the hypnosis scene; Wikipedia confirms the series and character details. The recap covers episodes 11–12 without identifying the exact episode.",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Puppet Palmiho, controlled by Do-cheol",
+   "method": "Hypnosis and sorcery",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Plot described by Dramabeans, Wikipedia",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "TV episode",
+   "categories": [
+    "other-control",
+    "fantasy"
+   ],
+   "sources": [
+    {
+     "label": "Dramabeans",
+     "url": "https://dramabeans.com/2026/03/no-tail-to-tell-episodes-11-12-final/"
+    },
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/No_Tail_to_Tell"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-hypnosis2"
+   ],
+   "source_records": [
+    "rerun-dec30-hypnosis2:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-hypnosis2:1": {
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "No Tail to Tell (S01E11–E12)",
+     "year": "2026",
+     "format": "TV episode",
+     "meta": "TV series · romantic comedy / fantasy · South Korea · Korean · SBS",
+     "character": "Eun-ho (Kim Hye-yoon)",
+     "summary": "In the final two episodes, Do-cheol bewitches the fox Palmiho and turns her body into a puppet. Puppet Palmiho knocks Eun-ho, a centuries-old nine-tailed fox, unconscious and enters her subconscious to hypnotize her into giving up a fox bead. Palmiho's spirit frees Eun-ho from the hypnosis. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult woman is hypnotized to reveal a hidden object, and another character frees her from the hypnosis. Loose fit: Only Dramabeans confirms the hypnosis scene; Wikipedia confirms the series and character details. The recap covers episodes 11–12 without identifying the exact episode. It fits 'Other female hypnosis / mind control' and 'Fantasy enchantment'.",
+     "hypnotist": "Puppet Palmiho, controlled by Do-cheol",
+     "method": "Hypnosis and sorcery",
+     "categories": [
+      "other-control",
+      "fantasy"
+     ],
+     "sources": [
+      {
+       "label": "Dramabeans",
+       "url": "https://dramabeans.com/2026/03/no-tail-to-tell-episodes-11-12-final/"
+      },
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/No_Tail_to_Tell"
+      }
+     ],
+     "evidence": "Plot described by Dramabeans, Wikipedia",
+     "confidence_flag": "Loose fit · 2 sources",
+     "tags": [
+      "loose fit"
+     ],
+     "note": "Loose fit: Only Dramabeans confirms the hypnosis scene; Wikipedia confirms the series and character details. The recap covers episodes 11–12 without identifying the exact episode."
+    }
+   }
+  },
+  {
+   "id": 5347,
+   "title": "Sweet, Sweet Rachel",
+   "subtitle": "",
+   "year": "1971",
+   "meta": "TV movie · horror / thriller · USA · English · dir. Sutton Roley · Stefanie Powers",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 2 sources",
+   "summary": "After her husband dies in a mysterious fall, the frightened widow Rachel Stanton seeks help from ESP researcher Dr. Lucas Darrow. Meanwhile, she falls under the influence of her aunt Lilian, who is gifted in hypnosis and wants to keep Rachel away from Darrow. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult widow falls under the hypnotic influence of her aunt after her husband's death. Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected. It fits 'Other female hypnosis / mind control' and 'Widowed / divorced woman hypnotised or mind-controlled'.",
+   "character": "Rachel Stanton (Stefanie Powers)",
+   "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+   "note": "Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected.",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Lilian Piper (Louise Latham)",
+   "method": "Hypnotic influence",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Plot described by OFDb, Noirish",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "TV movie",
+   "categories": [
+    "other-control",
+    "widow-divorcee"
+   ],
+   "sources": [
+    {
+     "label": "OFDb",
+     "url": "https://www.ofdb.de/film/292853,840767,Sweet-Sweet-Rachel/plot/"
+    },
+    {
+     "label": "Noirish",
+     "url": "https://noirencyclopedia.wordpress.com/2019/04/10/sweet-sweet-rachel-1971-tvm/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-hypnosis2"
+   ],
+   "source_records": [
+    "rerun-dec30-hypnosis2:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-hypnosis2:2": {
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Sweet, Sweet Rachel",
+     "year": "1971",
+     "format": "TV movie",
+     "meta": "TV movie · horror / thriller · USA · English · dir. Sutton Roley · Stefanie Powers",
+     "character": "Rachel Stanton (Stefanie Powers)",
+     "summary": "After her husband dies in a mysterious fall, the frightened widow Rachel Stanton seeks help from ESP researcher Dr. Lucas Darrow. Meanwhile, she falls under the influence of her aunt Lilian, who is gifted in hypnosis and wants to keep Rachel away from Darrow. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult widow falls under the hypnotic influence of her aunt after her husband's death. Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected. It fits 'Other female hypnosis / mind control' and 'Widowed / divorced woman hypnotised or mind-controlled'.",
+     "hypnotist": "Lilian Piper (Louise Latham)",
+     "method": "Hypnotic influence",
+     "categories": [
+      "other-control",
+      "widow-divorcee"
+     ],
+     "sources": [
+      {
+       "label": "OFDb",
+       "url": "https://www.ofdb.de/film/292853,840767,Sweet-Sweet-Rachel/plot/"
+      },
+      {
+       "label": "Noirish",
+       "url": "https://noirencyclopedia.wordpress.com/2019/04/10/sweet-sweet-rachel-1971-tvm/"
+      }
+     ],
+     "evidence": "Plot described by OFDb, Noirish",
+     "confidence_flag": "Loose fit · 2 sources",
+     "tags": [
+      "loose fit"
+     ],
+     "note": "Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected."
+    }
+   }
   }
  ],
  "sections": [
@@ -777434,7 +777622,8 @@
     "deep-themes-dec23",
     "deep-themes-dec23b",
     "deep-cats-dec23c",
-    "weekly-dec28"
+    "weekly-dec28",
+    "rerun-dec30-hypnosis2"
    ],
    "groups": [
     {
@@ -780231,6 +780420,17 @@
       }
      ],
      "from_source": "weekly-dec28"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026 (second batch)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5346,
+       "from_source": "rerun-dec30-hypnosis2"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis2"
     }
    ],
    "declared_count_by_source": {
@@ -780299,7 +780499,8 @@
     "deep-themes-dec23": null,
     "deep-themes-dec23b": null,
     "deep-cats-dec23c": null,
-    "weekly-dec28": null
+    "weekly-dec28": null,
+    "rerun-dec30-hypnosis2": null
    }
   },
   {
@@ -811410,7 +811611,8 @@
     "deep-cats-dec23b",
     "deep-cats-dec23c",
     "female-hypno-worldwide-dec30",
-    "rerun-dec30-hypnosis"
+    "rerun-dec30-hypnosis",
+    "rerun-dec30-hypnosis2"
    ],
    "groups": [
     {
@@ -815101,6 +815303,21 @@
       }
      ],
      "from_source": "rerun-dec30-hypnosis"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026 (second batch)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5346,
+       "from_source": "rerun-dec30-hypnosis2"
+      },
+      {
+       "id": 5347,
+       "from_source": "rerun-dec30-hypnosis2"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis2"
     }
    ],
    "declared_count_by_source": {
@@ -815162,7 +815379,8 @@
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
     "female-hypno-worldwide-dec30": null,
-    "rerun-dec30-hypnosis": null
+    "rerun-dec30-hypnosis": null,
+    "rerun-dec30-hypnosis2": null
    }
   },
   {
@@ -841807,7 +842025,8 @@
     "muse-import-dec17",
     "deep-cats-dec23b",
     "deep-cats-dec23c",
-    "rerun-dec30-hypnosis"
+    "rerun-dec30-hypnosis",
+    "rerun-dec30-hypnosis2"
    ],
    "declared_count_by_source": {
     "widow-divorcee-oct14": null,
@@ -841828,7 +842047,8 @@
     "muse-import-dec17": null,
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
-    "rerun-dec30-hypnosis": null
+    "rerun-dec30-hypnosis": null,
+    "rerun-dec30-hypnosis2": null
    },
    "groups": [
     {
@@ -842121,6 +842341,17 @@
       }
      ],
      "from_source": "rerun-dec30-hypnosis"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026 (second batch)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5347,
+       "from_source": "rerun-dec30-hypnosis2"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis2"
     }
    ]
   },

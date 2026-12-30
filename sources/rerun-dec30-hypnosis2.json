@@ -1,0 +1,80 @@
+{
+  "id": "rerun-dec30-hypnosis2",
+  "label": "Rerun of all research (30 Dec 2026): female hypnosis, spells and control — second batch",
+  "group_title": "Female hypnosis and control — rerun 30 Dec 2026 (second batch)",
+  "description": "Rerun on 30 Dec 2026 PT of past searches about adult women under hypnosis, spells, vampire control and brainwashing.",
+  "category_labels": {},
+  "records": [
+    {
+      "pregnant_end": "not stated",
+      "kids_status": "not stated",
+      "kids_together": "not stated",
+      "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+      "adult": "yes (adult characters; non-explicit note)",
+      "title": "No Tail to Tell (S01E11–E12)",
+      "year": "2026",
+      "format": "TV episode",
+      "meta": "TV series · romantic comedy / fantasy · South Korea · Korean · SBS",
+      "character": "Eun-ho (Kim Hye-yoon)",
+      "summary": "In the final two episodes, Do-cheol bewitches the fox Palmiho and turns her body into a puppet. Puppet Palmiho knocks Eun-ho, a centuries-old nine-tailed fox, unconscious and enters her subconscious to hypnotize her into giving up a fox bead. Palmiho's spirit frees Eun-ho from the hypnosis. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult woman is hypnotized to reveal a hidden object, and another character frees her from the hypnosis. Loose fit: Only Dramabeans confirms the hypnosis scene; Wikipedia confirms the series and character details. The recap covers episodes 11–12 without identifying the exact episode. It fits 'Other female hypnosis / mind control' and 'Fantasy enchantment'.",
+      "hypnotist": "Puppet Palmiho, controlled by Do-cheol",
+      "method": "Hypnosis and sorcery",
+      "categories": [
+        "other-control",
+        "fantasy"
+      ],
+      "sources": [
+        {
+          "label": "Dramabeans",
+          "url": "https://dramabeans.com/2026/03/no-tail-to-tell-episodes-11-12-final/"
+        },
+        {
+          "label": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/No_Tail_to_Tell"
+        }
+      ],
+      "evidence": "Plot described by Dramabeans, Wikipedia",
+      "confidence_flag": "Loose fit · 2 sources",
+      "tags": [
+        "loose fit"
+      ],
+      "note": "Loose fit: Only Dramabeans confirms the hypnosis scene; Wikipedia confirms the series and character details. The recap covers episodes 11–12 without identifying the exact episode."
+    },
+    {
+      "pregnant_end": "not stated",
+      "kids_status": "not stated",
+      "kids_together": "not stated",
+      "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+      "adult": "yes (adult characters; non-explicit note)",
+      "title": "Sweet, Sweet Rachel",
+      "year": "1971",
+      "format": "TV movie",
+      "meta": "TV movie · horror / thriller · USA · English · dir. Sutton Roley · Stefanie Powers",
+      "character": "Rachel Stanton (Stefanie Powers)",
+      "summary": "After her husband dies in a mysterious fall, the frightened widow Rachel Stanton seeks help from ESP researcher Dr. Lucas Darrow. Meanwhile, she falls under the influence of her aunt Lilian, who is gifted in hypnosis and wants to keep Rachel away from Darrow. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult widow falls under the hypnotic influence of her aunt after her husband's death. Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected. It fits 'Other female hypnosis / mind control' and 'Widowed / divorced woman hypnotised or mind-controlled'.",
+      "hypnotist": "Lilian Piper (Louise Latham)",
+      "method": "Hypnotic influence",
+      "categories": [
+        "other-control",
+        "widow-divorcee"
+      ],
+      "sources": [
+        {
+          "label": "OFDb",
+          "url": "https://www.ofdb.de/film/292853,840767,Sweet-Sweet-Rachel/plot/"
+        },
+        {
+          "label": "Noirish",
+          "url": "https://noirencyclopedia.wordpress.com/2019/04/10/sweet-sweet-rachel-1971-tvm/"
+        }
+      ],
+      "evidence": "Plot described by OFDb, Noirish",
+      "confidence_flag": "Loose fit · 2 sources",
+      "tags": [
+        "loose fit"
+      ],
+      "note": "Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected."
+    }
+  ],
+  "dropped": []
+}
