@@ -1,0 +1,52 @@
+{
+ "id": "female-hypno-worldwide-dec30b",
+ "label": "Adult female hypnotized worldwide (30 Dec 2026): second pass across film databases and adult catalogs",
+ "group_title": "Adult woman hypnotized (by a partner, villain, criminal, doctor, sorceress or charm), including forced hypnosis",
+ "description": "Second pass on 30 Dec 2026 PT. Adult female characters who are hypnotized.",
+ "category_labels": {},
+ "records": [
+  {
+   "title": "The Demon of Kolno (Der Dämon von Kolno)",
+   "year": "1921",
+   "format": "movie",
+   "meta": "Silent feature film · Germany · German intertitles",
+   "character": "Serafine Alexandrowna (Stroganoff's wife, hypnotized; Sadjah Gezza); Landrat/Landgraf Stroganoff (her husband; Max Ruhbeck); Kolokotronski (smuggler leader, hypnotist; Ernst Dernburg); Lieutenant Juri Durnowo (Kurt Ehrle)",
+   "summary": "Low confidence: the plot is known from only one independent source, filmportal.de. District administrator Stroganoff is sent to a Russian border town to break up a smuggling gang led by the Polish nobleman Kolokotronski. At a party, Kolokotronski hypnotizes Stroganoff's wife Serafine. Forced to submit to his will, she secretly meets him; he shoots the police chief who watches the meeting. When Serafine confesses everything to her husband, he takes his own life. Why added: an adult married woman is forcibly hypnotized by a stranger and made to obey him. Year conflict: filmportal.de lists 1920, while the film is also dated 1921.",
+   "note": "Low confidence: single independent source (filmportal.de; its German and English pages give the same summary). Wikipedia lists the cast only. Year conflict: 1920 vs. 1921. Hypnotist: Kolokotronski. No streaming listing found.",
+   "mechanism": "Forced hypnosis",
+   "married": "yes (Serafine is married to Stroganoff)",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "not mentioned",
+   "kids_together": "not stated",
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "sources": [
+    {
+     "label": "filmportal.de — Der Dämon von Kolno (German)",
+     "url": "https://www.filmportal.de/film/der-daemon-von-kolno_20858e0667cd4b3598e3b3acd0ed74e9"
+    },
+    {
+     "label": "filmportal.de — The Demon of Kolno (English; same summary)",
+     "url": "https://www.filmportal.de/en/movie/der-damon-von-kolno_ea43d4a73df95006e03053d50b37753d"
+    },
+    {
+     "label": "Wikipedia — The Demon of Kolno (cast only)",
+     "url": "https://en.wikipedia.org/wiki/The_Demon_of_Kolno"
+    }
+   ],
+   "evidence": "filmportal.de summary: Kolokotronski hypnotizes Serafine, Stroganoff's wife, and forces her to submit to his will.",
+   "confidence_flag": "low",
+   "tags": [
+    "low confidence",
+    "silent film"
+   ],
+   "categories": [
+    "wife-hypnotized",
+    "forced-obedience"
+   ],
+   "adult": "no",
+   "provenance": "Adult female hypnotized worldwide, second pass, 30 Dec 2026 PT"
+  }
+ ],
+ "dropped": []
+}

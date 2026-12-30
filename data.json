@@ -28983,6 +28983,19 @@
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "female-hypno-worldwide-dec30b",
+   "label": "Adult female hypnotized worldwide (30 Dec 2026): second pass across film databases and adult catalogs",
+   "kind": "local",
+   "share_url": "sources/female-hypno-worldwide-dec30b.json",
+   "description": "Second pass on 30 Dec 2026 PT. Adult female characters who are hypnotized.",
+   "dropped": [],
+   "check": {
+    "raw_count": 1,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -29162,10 +29175,11 @@
   "deep-pregnant-hypnotized-dec28b": 0,
   "muse-import-dec30": 2,
   "deep-refresh-dec30": 9,
-  "female-hypno-worldwide-dec30": 9
+  "female-hypno-worldwide-dec30": 9,
+  "female-hypno-worldwide-dec30b": 1
  },
- "raw_total": 9828,
- "entry_count": 4809,
+ "raw_total": 9829,
+ "entry_count": 4810,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29273,7 +29287,7 @@
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 488
+   "entry_count": 489
   },
   {
    "key": "index-56",
@@ -29729,7 +29743,7 @@
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 244
+   "entry_count": 245
   },
   {
    "key": "therapist-wife",
@@ -770251,6 +770265,106 @@
      "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
     }
    }
+  },
+  {
+   "id": 5317,
+   "title": "The Demon of Kolno (Der Dämon von Kolno)",
+   "subtitle": "",
+   "year": "1921",
+   "meta": "Silent feature film · Germany · German intertitles",
+   "mechanism": "Forced hypnosis",
+   "confidence_flag": "low",
+   "summary": "Low confidence: the plot is known from only one independent source, filmportal.de. District administrator Stroganoff is sent to a Russian border town to break up a smuggling gang led by the Polish nobleman Kolokotronski. At a party, Kolokotronski hypnotizes Stroganoff's wife Serafine. Forced to submit to his will, she secretly meets him; he shoots the police chief who watches the meeting. When Serafine confesses everything to her husband, he takes his own life. Why added: an adult married woman is forcibly hypnotized by a stranger and made to obey him. Year conflict: filmportal.de lists 1920, while the film is also dated 1921.",
+   "character": "Serafine Alexandrowna (Stroganoff's wife, hypnotized; Sadjah Gezza); Landrat/Landgraf Stroganoff (her husband; Max Ruhbeck); Kolokotronski (smuggler leader, hypnotist; Ernst Dernburg); Lieutenant Juri Durnowo (Kurt Ehrle)",
+   "provenance": "Adult female hypnotized worldwide, second pass, 30 Dec 2026 PT",
+   "note": "Low confidence: single independent source (filmportal.de; its German and English pages give the same summary). Wikipedia lists the cast only. Year conflict: 1920 vs. 1921. Hypnotist: Kolokotronski. No streaming listing found.",
+   "pregnancy_outcome": "not mentioned",
+   "tags": [
+    "low confidence",
+    "silent film"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "yes (Serafine is married to Stroganoff)",
+   "pregnant_end": "not stated",
+   "evidence": "filmportal.de summary: Kolokotronski hypnotizes Serafine, Stroganoff's wife, and forces her to submit to his will.",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "wife-hypnotized",
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "filmportal.de — Der Dämon von Kolno (German)",
+     "url": "https://www.filmportal.de/film/der-daemon-von-kolno_20858e0667cd4b3598e3b3acd0ed74e9"
+    },
+    {
+     "label": "filmportal.de — The Demon of Kolno (English; same summary)",
+     "url": "https://www.filmportal.de/en/movie/der-damon-von-kolno_ea43d4a73df95006e03053d50b37753d"
+    },
+    {
+     "label": "Wikipedia — The Demon of Kolno (cast only)",
+     "url": "https://en.wikipedia.org/wiki/The_Demon_of_Kolno"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30b"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30b:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30b:1": {
+     "title": "The Demon of Kolno (Der Dämon von Kolno)",
+     "year": "1921",
+     "format": "movie",
+     "meta": "Silent feature film · Germany · German intertitles",
+     "character": "Serafine Alexandrowna (Stroganoff's wife, hypnotized; Sadjah Gezza); Landrat/Landgraf Stroganoff (her husband; Max Ruhbeck); Kolokotronski (smuggler leader, hypnotist; Ernst Dernburg); Lieutenant Juri Durnowo (Kurt Ehrle)",
+     "summary": "Low confidence: the plot is known from only one independent source, filmportal.de. District administrator Stroganoff is sent to a Russian border town to break up a smuggling gang led by the Polish nobleman Kolokotronski. At a party, Kolokotronski hypnotizes Stroganoff's wife Serafine. Forced to submit to his will, she secretly meets him; he shoots the police chief who watches the meeting. When Serafine confesses everything to her husband, he takes his own life. Why added: an adult married woman is forcibly hypnotized by a stranger and made to obey him. Year conflict: filmportal.de lists 1920, while the film is also dated 1921.",
+     "note": "Low confidence: single independent source (filmportal.de; its German and English pages give the same summary). Wikipedia lists the cast only. Year conflict: 1920 vs. 1921. Hypnotist: Kolokotronski. No streaming listing found.",
+     "mechanism": "Forced hypnosis",
+     "married": "yes (Serafine is married to Stroganoff)",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "filmportal.de — Der Dämon von Kolno (German)",
+       "url": "https://www.filmportal.de/film/der-daemon-von-kolno_20858e0667cd4b3598e3b3acd0ed74e9"
+      },
+      {
+       "label": "filmportal.de — The Demon of Kolno (English; same summary)",
+       "url": "https://www.filmportal.de/en/movie/der-damon-von-kolno_ea43d4a73df95006e03053d50b37753d"
+      },
+      {
+       "label": "Wikipedia — The Demon of Kolno (cast only)",
+       "url": "https://en.wikipedia.org/wiki/The_Demon_of_Kolno"
+      }
+     ],
+     "evidence": "filmportal.de summary: Kolokotronski hypnotizes Serafine, Stroganoff's wife, and forces her to submit to his will.",
+     "confidence_flag": "low",
+     "tags": [
+      "low confidence",
+      "silent film"
+     ],
+     "categories": [
+      "wife-hypnotized",
+      "forced-obedience"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, second pass, 30 Dec 2026 PT"
+    }
+   }
   }
  ],
  "sections": [
@@ -847500,7 +847614,8 @@
     "deep-cats-dec23",
     "deep-cats-dec23b",
     "deep-cats-dec23c",
-    "female-hypno-worldwide-dec30"
+    "female-hypno-worldwide-dec30",
+    "female-hypno-worldwide-dec30b"
    ],
    "groups": [
     {
@@ -850504,6 +850619,10 @@
        "from_source": "female-hypno-worldwide-dec30"
       },
       {
+       "id": 5317,
+       "from_source": "female-hypno-worldwide-dec30b"
+      },
+      {
        "id": 4235,
        "from_source": "female-hypno-nov26"
       },
@@ -851395,7 +851514,8 @@
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
-    "female-hypno-worldwide-dec30": null
+    "female-hypno-worldwide-dec30": null,
+    "female-hypno-worldwide-dec30b": null
    }
   },
   {
@@ -851461,7 +851581,8 @@
     "deep-themes-dec23",
     "deep-pregnant-hypnotized-dec28",
     "muse-import-dec30",
-    "female-hypno-worldwide-dec30"
+    "female-hypno-worldwide-dec30",
+    "female-hypno-worldwide-dec30b"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -851521,7 +851642,8 @@
     "deep-themes-dec23": null,
     "deep-pregnant-hypnotized-dec28": null,
     "muse-import-dec30": null,
-    "female-hypno-worldwide-dec30": null
+    "female-hypno-worldwide-dec30": null,
+    "female-hypno-worldwide-dec30b": null
    },
    "groups": [
     {
@@ -852450,6 +852572,10 @@
      "title": "Adult woman hypnotized (by a partner, villain, criminal, doctor, sorceress or charm), including forced hypnosis",
      "notes": [],
      "items": [
+      {
+       "id": 5317,
+       "from_source": "female-hypno-worldwide-dec30b"
+      },
       {
        "id": 4236,
        "from_source": "female-hypno-nov26"
