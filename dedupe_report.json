@@ -62186,12 +62186,13 @@
   "deep-pregnant-hypnotized-dec28": 3,
   "deep-pregnant-hypnotized-dec28b": 0,
   "muse-import-dec30": 2,
-  "deep-refresh-dec30": 9
+  "deep-refresh-dec30": 9,
+  "female-hypno-worldwide-dec30": 7
  },
- "entry_count_after_dedupe": 4800,
+ "entry_count_after_dedupe": 4807,
  "within_source_groups": 3,
  "cross_source_groups": 2117,
  "index_only_records": 2,
- "local_only_records": 2683,
+ "local_only_records": 2690,
  "deleted_count": 365
 }

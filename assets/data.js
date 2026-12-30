@@ -28879,6 +28879,40 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "female-hypno-worldwide-dec30",
+   "label": "Adult female hypnotized worldwide (30 Dec 2026): gap-list screening and PH/ID, Malay, Thai, Korean, Chinese, Japanese adult and vertical/AI passes",
+   "kind": "local",
+   "share_url": "sources/female-hypno-worldwide-dec30.json",
+   "description": "Sweep on 30 Dec 2026 PT (user requests pt97u + pt98u: very deep search, all countries worldwide except Nigeria). Adult female characters only who are hypnotized or put in a trance by anyone, including forced and failed attempts. Excluded: mere mind manipulation, drugs or serums, spells, possession, minors or ambiguous ages, games, Nigerian titles, real-person clips or sessions, live show recordings, hentai doujinshi, and anything on the Deleted list or in exclusions.json. Married, pregnant-by-end, kids together and prior kids are recorded from the cited sources, or 'not stated'. Existing categories reused.",
+   "dropped": [
+    {
+     "title": "The Red Squirrel / La ardilla roja",
+     "year": "1993",
+     "reason": "Already in catalog as #1695 The Red Squirrel (1993)."
+    },
+    {
+     "title": "The Return of Dracula",
+     "year": "1958",
+     "reason": "Wikipedia describes Rachel as 'teenage Rachel'; age not clearly adult."
+    },
+    {
+     "title": "Becky Speed Entranced Part 1/2; Axa Entranced",
+     "year": "2009–2010",
+     "reason": "Real-person hypnosis sessions (Entrancement UK), not scripted fiction."
+    },
+    {
+     "title": "The Alligator People",
+     "year": "1959",
+     "reason": "Narco-hypnosis with sodium pentothal (drug)."
+    }
+   ],
+   "check": {
+    "raw_count": 7,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -29057,10 +29091,11 @@ window.CATALOG = {
   "deep-pregnant-hypnotized-dec28": 3,
   "deep-pregnant-hypnotized-dec28b": 0,
   "muse-import-dec30": 2,
-  "deep-refresh-dec30": 9
+  "deep-refresh-dec30": 9,
+  "female-hypno-worldwide-dec30": 7
  },
- "raw_total": 9819,
- "entry_count": 4800,
+ "raw_total": 9826,
+ "entry_count": 4807,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29096,7 +29131,7 @@ window.CATALOG = {
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 89
+   "entry_count": 95
   },
   {
    "key": "index-61",
@@ -29168,7 +29203,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 485
+   "entry_count": 487
   },
   {
    "key": "index-56",
@@ -29234,7 +29269,7 @@ window.CATALOG = {
    "key": "crime",
    "label": "Hypnotized into crime",
    "legend_label": "Hypnotized into crime",
-   "entry_count": 222
+   "entry_count": 223
   },
   {
    "key": "royal-hypnosis",
@@ -29246,7 +29281,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 279
+   "entry_count": 280
   },
   {
    "key": "hypno-intimacy",
@@ -29306,7 +29341,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 538
+   "entry_count": 541
   },
   {
    "key": "parents-sleeping",
@@ -769181,6 +769216,749 @@ window.CATALOG = {
      "confidence_flag": "Medium · 2 sources"
     }
    }
+  },
+  {
+   "id": 5308,
+   "title": "The 'Hyp-Nut-Tist'",
+   "subtitle": "",
+   "year": "1935",
+   "meta": "Animated short (Popeye the Sailor, Fleischer Studios) · United States · English · released 26 Apr 1935",
+   "mechanism": "Stage hypnosis (forced)",
+   "confidence_flag": "medium",
+   "summary": "At a stage hypnotist's show, Olive declines to volunteer, but the hypnotist uses his powers to pull her onstage against her will and makes her behave like a chicken. Popeye fights the hypnotist and eventually breaks the trance.",
+   "character": "Olive Oyl (voice: Mae Questel), adult cartoon woman; the stage hypnotist (Bluto-like, voice: Gus Wickie); Popeye",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: stage hypnotist (male), non-consensual; Olive refuses to volunteer and is drawn onstage. Adult cartoon woman, same treatment as the catalogued Popeye short 'Nix on Hypnotricks' (#2715). Loose fit: animated short.",
+   "pregnancy_outcome": "not mentioned",
+   "tags": [
+    "loose fit",
+    "animation",
+    "short film"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "married_note": "Olive and Popeye are a couple in the series; marriage is not stated.",
+   "pregnant_end": "not stated",
+   "evidence": "Two cartoon-wiki plot summaries describe Olive being forced onstage and hypnotized; IMDb keyword listing.",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "index-62",
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "Popeye the Sailorpedia — The 'Hyp-Nut-Tist' (plot)",
+     "url": "https://popeye.fandom.com/wiki/The_%27Hyp-Nut-Tist%27"
+    },
+    {
+     "label": "Paramount Cartoons Wiki — The \"Hyp-Nut-Tist\" (plot)",
+     "url": "https://paramountcartoons.fandom.com/wiki/The_%22Hyp-Nut-Tist%22"
+    },
+    {
+     "label": "IMDb tt0026503 (keyword list 'hypnosis')",
+     "url": "https://www.imdb.com/title/tt0026503/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:1": {
+     "title": "The 'Hyp-Nut-Tist'",
+     "year": "1935",
+     "format": "movie",
+     "meta": "Animated short (Popeye the Sailor, Fleischer Studios) · United States · English · released 26 Apr 1935",
+     "character": "Olive Oyl (voice: Mae Questel), adult cartoon woman; the stage hypnotist (Bluto-like, voice: Gus Wickie); Popeye",
+     "summary": "At a stage hypnotist's show, Olive declines to volunteer, but the hypnotist uses his powers to pull her onstage against her will and makes her behave like a chicken. Popeye fights the hypnotist and eventually breaks the trance.",
+     "note": "Hypnotist: stage hypnotist (male), non-consensual; Olive refuses to volunteer and is drawn onstage. Adult cartoon woman, same treatment as the catalogued Popeye short 'Nix on Hypnotricks' (#2715). Loose fit: animated short.",
+     "mechanism": "Stage hypnosis (forced)",
+     "married": "not stated",
+     "married_note": "Olive and Popeye are a couple in the series; marriage is not stated.",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Popeye the Sailorpedia — The 'Hyp-Nut-Tist' (plot)",
+       "url": "https://popeye.fandom.com/wiki/The_%27Hyp-Nut-Tist%27"
+      },
+      {
+       "label": "Paramount Cartoons Wiki — The \"Hyp-Nut-Tist\" (plot)",
+       "url": "https://paramountcartoons.fandom.com/wiki/The_%22Hyp-Nut-Tist%22"
+      },
+      {
+       "label": "IMDb tt0026503 (keyword list 'hypnosis')",
+       "url": "https://www.imdb.com/title/tt0026503/"
+      }
+     ],
+     "evidence": "Two cartoon-wiki plot summaries describe Olive being forced onstage and hypnotized; IMDb keyword listing.",
+     "confidence_flag": "medium",
+     "tags": [
+      "loose fit",
+      "animation",
+      "short film"
+     ],
+     "categories": [
+      "index-62",
+      "forced-obedience"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
+  },
+  {
+   "id": 5309,
+   "title": "The Fistic Mystic",
+   "subtitle": "",
+   "year": "1946",
+   "meta": "Animated short (Popeye the Sailor, Famous Studios) · United States · English · released 29 Nov 1946",
+   "mechanism": "Hypnosis by a magician (snake-charmer style)",
+   "confidence_flag": "medium",
+   "summary": "In the city of Badgag, Bluto, posing as a magician, hypnotizes Olive 'like a snake charmer'; she moves her body in stages and walks toward him, and he gives her a fancy dress. Olive later escapes from his basket trick and helps Popeye recover.",
+   "character": "Olive Oyl, adult cartoon woman; Bluto as the Great Bourgeois; Popeye",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Bluto (male), non-consensual. Adult cartoon woman. Loose fit: animated short; the hypnosis is presented as a magic/snake-charmer act.",
+   "pregnancy_outcome": "not mentioned",
+   "tags": [
+    "loose fit",
+    "animation",
+    "short film"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Popeye wiki and IMDb plot both say Bluto hypnotizes Olive; Toontales repeats the IMDb text.",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "index-62",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "Popeye the Sailorpedia — The Fistic Mystic (plot)",
+     "url": "https://popeye.fandom.com/wiki/The_Fistic_Mystic"
+    },
+    {
+     "label": "IMDb tt0150571 plot summary",
+     "url": "https://www.imdb.com/title/tt0150571/"
+    },
+    {
+     "label": "Toontales — The Fistic Mystic",
+     "url": "https://www.toontales.net/short/the-fistic-mystic/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:2": {
+     "title": "The Fistic Mystic",
+     "year": "1946",
+     "format": "movie",
+     "meta": "Animated short (Popeye the Sailor, Famous Studios) · United States · English · released 29 Nov 1946",
+     "character": "Olive Oyl, adult cartoon woman; Bluto as the Great Bourgeois; Popeye",
+     "summary": "In the city of Badgag, Bluto, posing as a magician, hypnotizes Olive 'like a snake charmer'; she moves her body in stages and walks toward him, and he gives her a fancy dress. Olive later escapes from his basket trick and helps Popeye recover.",
+     "note": "Hypnotist: Bluto (male), non-consensual. Adult cartoon woman. Loose fit: animated short; the hypnosis is presented as a magic/snake-charmer act.",
+     "mechanism": "Hypnosis by a magician (snake-charmer style)",
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Popeye the Sailorpedia — The Fistic Mystic (plot)",
+       "url": "https://popeye.fandom.com/wiki/The_Fistic_Mystic"
+      },
+      {
+       "label": "IMDb tt0150571 plot summary",
+       "url": "https://www.imdb.com/title/tt0150571/"
+      },
+      {
+       "label": "Toontales — The Fistic Mystic",
+       "url": "https://www.toontales.net/short/the-fistic-mystic/"
+      }
+     ],
+     "evidence": "Popeye wiki and IMDb plot both say Bluto hypnotizes Olive; Toontales repeats the IMDb text.",
+     "confidence_flag": "medium",
+     "tags": [
+      "loose fit",
+      "animation",
+      "short film"
+     ],
+     "categories": [
+      "index-62",
+      "other-control"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
+  },
+  {
+   "id": 5310,
+   "title": "A Balmy Swami",
+   "subtitle": "",
+   "year": "1949",
+   "meta": "Animated short (Popeye the Sailor, Famous Studios) · United States · English · 1949",
+   "mechanism": "Stage hypnosis by a magician",
+   "confidence_flag": "medium",
+   "summary": "At a variety show, magician/hypnotist Bluto humiliates Popeye with tricks, then hypnotizes Olive and lures her onto a construction site. Popeye races to rescue her.",
+   "character": "Olive Oyl, adult cartoon woman; Bluto as magician/hypnotist; Popeye",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Bluto (male), non-consensual. Remake of 'The 'Hyp-Nut-Tist'' (1935). Adult cartoon woman. Loose fit: animated short.",
+   "pregnancy_outcome": "not mentioned",
+   "tags": [
+    "loose fit",
+    "animation",
+    "short film"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Popeye wiki and Plot Explained both say Bluto hypnotizes Olive.",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "index-62",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "Popeye the Sailorpedia — A Balmy Swami (plot)",
+     "url": "https://popeye.fandom.com/wiki/A_Balmy_Swami"
+    },
+    {
+     "label": "Plot Explained — A Balmy Swami (1949)",
+     "url": "https://www.plotexplained.com/movie/a-balmyswami-1949"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:3": {
+     "title": "A Balmy Swami",
+     "year": "1949",
+     "format": "movie",
+     "meta": "Animated short (Popeye the Sailor, Famous Studios) · United States · English · 1949",
+     "character": "Olive Oyl, adult cartoon woman; Bluto as magician/hypnotist; Popeye",
+     "summary": "At a variety show, magician/hypnotist Bluto humiliates Popeye with tricks, then hypnotizes Olive and lures her onto a construction site. Popeye races to rescue her.",
+     "note": "Hypnotist: Bluto (male), non-consensual. Remake of 'The 'Hyp-Nut-Tist'' (1935). Adult cartoon woman. Loose fit: animated short.",
+     "mechanism": "Stage hypnosis by a magician",
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Popeye the Sailorpedia — A Balmy Swami (plot)",
+       "url": "https://popeye.fandom.com/wiki/A_Balmy_Swami"
+      },
+      {
+       "label": "Plot Explained — A Balmy Swami (1949)",
+       "url": "https://www.plotexplained.com/movie/a-balmyswami-1949"
+      }
+     ],
+     "evidence": "Popeye wiki and Plot Explained both say Bluto hypnotizes Olive.",
+     "confidence_flag": "medium",
+     "tags": [
+      "loose fit",
+      "animation",
+      "short film"
+     ],
+     "categories": [
+      "index-62",
+      "other-control"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
+  },
+  {
+   "id": 5311,
+   "title": "Popeye the Sailor (1960) — \"Popeye's Hypnotic Glance\"",
+   "subtitle": "",
+   "year": "1960",
+   "meta": "Animated TV episode (Popeye the Sailor, King Features) · United States · English · aired 2 Oct 1960",
+   "mechanism": "Hypnosis to induce love",
+   "confidence_flag": "medium",
+   "summary": "Brutus reads a book on how to hypnotize, then hypnotizes Olive into falling in love with him. He then hypnotizes Alice the Goon into falling in love with Popeye.",
+   "character": "Olive Oyl (voice: Mae Questel), adult cartoon woman; Brutus (voice: Jackson Beck); Alice the Goon; Popeye",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Brutus (male), non-consensual. Adult cartoon woman. Loose fit: animated episode.",
+   "pregnancy_outcome": "not mentioned",
+   "episodes": [
+    {
+     "episode": "S1E73 / “Popeye's Hypnotic Glance” / 2 Oct 1960 — Brutus hypnotizes Olive into falling in love with him, then hypnotizes Alice the Goon into falling in love with Popeye. Characters: Olive Oyl, Brutus, Alice the Goon, Popeye.",
+     "air_date": "1960-10-02",
+     "gist": "Olive hypnotized into love by Brutus.",
+     "number_verified": false
+    }
+   ],
+   "tags": [
+    "loose fit",
+    "animation"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Popeye wiki and IMDb plot: Brutus hypnotizes Olive into falling in love with him. TheTVDB repeats the same synopsis.",
+   "adult": "no",
+   "format": "tv",
+   "categories": [
+    "love",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "Popeye the Sailorpedia — Popeye's Hypnotic Glance (plot)",
+     "url": "https://popeye.fandom.com/wiki/Popeye%27s_Hypnotic_Glance"
+    },
+    {
+     "label": "IMDb tt0990221 plot",
+     "url": "https://www.imdb.com/title/tt0990221/"
+    },
+    {
+     "label": "TheTVDB — Popeye the Sailor (1960), Popeye's Hypnotic Glance",
+     "url": "https://www.thetvdb.com/series/popeye-the-sailor/episodes/9049194"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:4": {
+     "title": "Popeye the Sailor (1960) — \"Popeye's Hypnotic Glance\"",
+     "year": "1960",
+     "format": "tv",
+     "meta": "Animated TV episode (Popeye the Sailor, King Features) · United States · English · aired 2 Oct 1960",
+     "character": "Olive Oyl (voice: Mae Questel), adult cartoon woman; Brutus (voice: Jackson Beck); Alice the Goon; Popeye",
+     "summary": "Brutus reads a book on how to hypnotize, then hypnotizes Olive into falling in love with him. He then hypnotizes Alice the Goon into falling in love with Popeye.",
+     "note": "Hypnotist: Brutus (male), non-consensual. Adult cartoon woman. Loose fit: animated episode.",
+     "mechanism": "Hypnosis to induce love",
+     "episodes": [
+      {
+       "episode": "S1E73 / “Popeye's Hypnotic Glance” / 2 Oct 1960 — Brutus hypnotizes Olive into falling in love with him, then hypnotizes Alice the Goon into falling in love with Popeye. Characters: Olive Oyl, Brutus, Alice the Goon, Popeye.",
+       "air_date": "1960-10-02",
+       "gist": "Olive hypnotized into love by Brutus.",
+       "number_verified": false
+      }
+     ],
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Popeye the Sailorpedia — Popeye's Hypnotic Glance (plot)",
+       "url": "https://popeye.fandom.com/wiki/Popeye%27s_Hypnotic_Glance"
+      },
+      {
+       "label": "IMDb tt0990221 plot",
+       "url": "https://www.imdb.com/title/tt0990221/"
+      },
+      {
+       "label": "TheTVDB — Popeye the Sailor (1960), Popeye's Hypnotic Glance",
+       "url": "https://www.thetvdb.com/series/popeye-the-sailor/episodes/9049194"
+      }
+     ],
+     "evidence": "Popeye wiki and IMDb plot: Brutus hypnotizes Olive into falling in love with him. TheTVDB repeats the same synopsis.",
+     "confidence_flag": "medium",
+     "tags": [
+      "loose fit",
+      "animation"
+     ],
+     "categories": [
+      "love",
+      "index-62"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
+  },
+  {
+   "id": 5312,
+   "title": "Případ mrtvého nebožtíka (The Case of the Dead Deadman)",
+   "subtitle": "",
+   "year": "2020",
+   "meta": "Film (crime comedy parody) · Czech Republic · Czech · directed by Miloslav Šmídmajer · premiered 16 Jan 2020",
+   "mechanism": "Hypnosis induced with a spinning spiral (forced)",
+   "confidence_flag": "high",
+   "summary": "During a murder investigation marked by the inscription ATSMOP, the perpetrator puts the police psychologist Kmoníčková into a deep hypnosis with a spinning spiral. The team tries to wake her with the spiral played in reverse; she wakes from the hypnosis the next morning.",
+   "character": "Police psychologist Linda Kmoníčková (Petra Jungmanová), adult; major Jan Prubner (David Novotný); the perpetrator",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: the perpetrator, non-consensual. Adult professional woman. Conflict: FDb.cz says Prubner finds Kmoníčková dead, while Filmový přehled says she is hypnotized and wakes the next morning.",
+   "pregnancy_outcome": "not mentioned",
+   "tags": [
+    "crime"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Filmový přehled: 'Ta je však zhypnotizována točící se spirálou'. TV listings: 'Do hluboké hypnózy pachatel rovněž uvedl policejní psycholožku Kmoníčkovou.'",
+   "adult": "no",
+   "format": "movie",
+   "categories": [
+    "crime",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "Filmový přehled — Případ mrtvého nebožtíka (obsah)",
+     "url": "https://www.filmovyprehled.cz/cs/film/402009/pripad-mrtveho-neboztika"
+    },
+    {
+     "label": "Seznam TV program — synopsis",
+     "url": "https://tv.seznam.cz/clanek/tv-program-nova-cinema-pripad-mrtveho-neboztika-159414990"
+    },
+    {
+     "label": "Program.sk — synopsis",
+     "url": "https://www.program.sk/program/6865872/"
+    },
+    {
+     "label": "Czech Wikipedia — cast (Petra Jungmanová as Kmoníčková)",
+     "url": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADpad_mrtv%C3%A9ho_nebo%C5%BEt%C3%ADka"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:5": {
+     "title": "Případ mrtvého nebožtíka (The Case of the Dead Deadman)",
+     "year": "2020",
+     "format": "movie",
+     "meta": "Film (crime comedy parody) · Czech Republic · Czech · directed by Miloslav Šmídmajer · premiered 16 Jan 2020",
+     "character": "Police psychologist Linda Kmoníčková (Petra Jungmanová), adult; major Jan Prubner (David Novotný); the perpetrator",
+     "summary": "During a murder investigation marked by the inscription ATSMOP, the perpetrator puts the police psychologist Kmoníčková into a deep hypnosis with a spinning spiral. The team tries to wake her with the spiral played in reverse; she wakes from the hypnosis the next morning.",
+     "note": "Hypnotist: the perpetrator, non-consensual. Adult professional woman. Conflict: FDb.cz says Prubner finds Kmoníčková dead, while Filmový přehled says she is hypnotized and wakes the next morning.",
+     "mechanism": "Hypnosis induced with a spinning spiral (forced)",
+     "conflicts": "FDb.cz: Kmoníčková is found dead. Filmový přehled and the TV listings: she is put into deep hypnosis and later wakes.",
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "Filmový přehled — Případ mrtvého nebožtíka (obsah)",
+       "url": "https://www.filmovyprehled.cz/cs/film/402009/pripad-mrtveho-neboztika"
+      },
+      {
+       "label": "Seznam TV program — synopsis",
+       "url": "https://tv.seznam.cz/clanek/tv-program-nova-cinema-pripad-mrtveho-neboztika-159414990"
+      },
+      {
+       "label": "Program.sk — synopsis",
+       "url": "https://www.program.sk/program/6865872/"
+      },
+      {
+       "label": "Czech Wikipedia — cast (Petra Jungmanová as Kmoníčková)",
+       "url": "https://cs.wikipedia.org/wiki/P%C5%99%C3%ADpad_mrtv%C3%A9ho_nebo%C5%BEt%C3%ADka"
+      }
+     ],
+     "evidence": "Filmový přehled: 'Ta je však zhypnotizována točící se spirálou'. TV listings: 'Do hluboké hypnózy pachatel rovněž uvedl policejní psycholožku Kmoníčkovou.'",
+     "confidence_flag": "high",
+     "tags": [
+      "crime"
+     ],
+     "categories": [
+      "crime",
+      "index-62"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
+  },
+  {
+   "id": 5313,
+   "title": "Kaboum",
+   "subtitle": "",
+   "year": "2007–2012",
+   "meta": "TV series (youth) · Canada (Québec) · French · Pixcom / Télé-Québec",
+   "mechanism": "Hypnotic gaze turning victims into obedient zombies (forced)",
+   "confidence_flag": "medium",
+   "summary": "Riù decides to build an army of obedient zombies with his 'super hypnotic gaze' and hypnotizes everyone at the grocery, including Esther, Gina and Greg. Éloi turns Riù's control against him and has him release Esther and the others from his hypnotic hold.",
+   "character": "Esther, Paul's aunt and leader of the Karmadors (adult woman); Gina; Greg; Riù (Éloi Cousineau), a Krashmal; Éloi",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Riù (adult male villain), non-consensual. Esther is an adult woman; Mental Block tags the page 'Hypnotized Adult'. Youth series, but the hypnotized woman is an adult.",
+   "pregnancy_outcome": "not mentioned",
+   "episodes": [
+    {
+     "episode": "S5E37 / “Zombi-zomba” / air date not stated — Riù uses his hypnotic gaze to turn people at the grocery into obedient zombies, including Esther (Paul's aunt), Gina and Greg; Éloi makes Riù release them. Characters: Esther, Gina, Greg, Riù, Éloi, Leif.",
+     "air_date": "",
+     "gist": "Esther hypnotized into an obedient zombie by Riù.",
+     "number_verified": true
+    }
+   ],
+   "tags": [
+    "youth series",
+    "adult victim"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Esther is Paul's aunt; whether she has children of her own is not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Official episode description: 'libérer ses amis de l'emprise hypnotique de Riù'; transcript: 'Esther est toujours un zombie'. Mental Block: 'Riu uses his hypnotic powers to enslave Esther'.",
+   "adult": "no",
+   "format": "tv",
+   "categories": [
+    "forced-obedience"
+   ],
+   "sources": [
+    {
+     "label": "Kaboum official YouTube — Saison 5 Épisode 37 - Zombi-zomba (description + transcript)",
+     "url": "https://www.youtube.com/watch?v=r6phMWQmBAs"
+    },
+    {
+     "label": "Mental Block wiki — Kaboum (Zombie-Zomba)",
+     "url": "https://mentalblock.miraheze.org/wiki/Kaboum"
+    }
+   ],
+   "youtube_ids": [
+    "r6phMWQmBAs"
+   ],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/r6phMWQmBAs.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:6": {
+     "title": "Kaboum",
+     "year": "2007–2012",
+     "format": "tv",
+     "meta": "TV series (youth) · Canada (Québec) · French · Pixcom / Télé-Québec",
+     "character": "Esther, Paul's aunt and leader of the Karmadors (adult woman); Gina; Greg; Riù (Éloi Cousineau), a Krashmal; Éloi",
+     "summary": "Riù decides to build an army of obedient zombies with his 'super hypnotic gaze' and hypnotizes everyone at the grocery, including Esther, Gina and Greg. Éloi turns Riù's control against him and has him release Esther and the others from his hypnotic hold.",
+     "note": "Hypnotist: Riù (adult male villain), non-consensual. Esther is an adult woman; Mental Block tags the page 'Hypnotized Adult'. Youth series, but the hypnotized woman is an adult.",
+     "mechanism": "Hypnotic gaze turning victims into obedient zombies (forced)",
+     "episodes": [
+      {
+       "episode": "S5E37 / “Zombi-zomba” / air date not stated — Riù uses his hypnotic gaze to turn people at the grocery into obedient zombies, including Esther (Paul's aunt), Gina and Greg; Éloi makes Riù release them. Characters: Esther, Gina, Greg, Riù, Éloi, Leif.",
+       "air_date": "",
+       "gist": "Esther hypnotized into an obedient zombie by Riù.",
+       "number_verified": true
+      }
+     ],
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Esther is Paul's aunt; whether she has children of her own is not stated.",
+     "sources": [
+      {
+       "label": "Kaboum official YouTube — Saison 5 Épisode 37 - Zombi-zomba (description + transcript)",
+       "url": "https://www.youtube.com/watch?v=r6phMWQmBAs"
+      },
+      {
+       "label": "Mental Block wiki — Kaboum (Zombie-Zomba)",
+       "url": "https://mentalblock.miraheze.org/wiki/Kaboum"
+      }
+     ],
+     "evidence": "Official episode description: 'libérer ses amis de l'emprise hypnotique de Riù'; transcript: 'Esther est toujours un zombie'. Mental Block: 'Riu uses his hypnotic powers to enslave Esther'.",
+     "confidence_flag": "medium",
+     "tags": [
+      "youth series",
+      "adult victim"
+     ],
+     "categories": [
+      "forced-obedience"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
+  },
+  {
+   "id": 5314,
+   "title": "Los Misterios de Rolo y sus Amigos",
+   "subtitle": "",
+   "year": "2019",
+   "meta": "TV series (children's sitcom) · Argentina · Spanish · Pakapaka",
+   "mechanism": "Traditional hypnosis with a suggested animal identity",
+   "confidence_flag": "medium",
+   "summary": "Rolo practises a new hypnosis technique. He fails to hypnotize Sofi, Alex and Felipe, then succeeds with Renata and makes her believe she has turned into a dog. Renata cannot return to herself until the group works out what she needs.",
+   "character": "Renata, Rolo's maid (adult woman); Rolo (Alfonso Tort), private detective; Sofi (his daughter), Alex and Felipe",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Rolo (male), the hypnosis is a practice session that Renata does not ask for. Failed attempts on the children are part of the episode. Renata is an adult (the episode 12 description calls her an aunt). Children's series, but the hypnotized woman is an adult.",
+   "pregnancy_outcome": "not mentioned",
+   "episodes": [
+    {
+     "episode": "Cap. 9 / “Hipnotizados” / 2019 (air date not stated) — Rolo fails to hypnotize Sofi, Alex and Felipe, then hypnotizes his maid Renata into believing she is a dog; she cannot snap out of it until the team helps her. Characters: Renata, Rolo, Sofi, Alex, Felipe.",
+     "air_date": "",
+     "gist": "Renata hypnotized to believe she is a dog.",
+     "number_verified": true
+    }
+   ],
+   "tags": [
+    "children's series",
+    "adult victim",
+    "failed hypnosis attempt"
+   ],
+   "kids_status": "not stated",
+   "kids_note": "Not stated.",
+   "kids_together": "not stated",
+   "married": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Episode description and Mental Block both say Rolo hypnotizes Renata into believing she is a dog.",
+   "adult": "no",
+   "format": "tv",
+   "categories": [
+    "index-62",
+    "other-control"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Capítulo 9: Hipnotizados. Los Misterios de Rolo y sus Amigos (description)",
+     "url": "https://www.youtube.com/watch?v=y2R_BpaFaqQ"
+    },
+    {
+     "label": "Mental Block wiki — Los Misterios de Rolo y sus Amigos",
+     "url": "https://mentalblock.miraheze.org/wiki/Los_Misterios_de_Rolo_y_sus_Amigos"
+    }
+   ],
+   "youtube_ids": [
+    "y2R_BpaFaqQ"
+   ],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/y2R_BpaFaqQ.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:7": {
+     "title": "Los Misterios de Rolo y sus Amigos",
+     "year": "2019",
+     "format": "tv",
+     "meta": "TV series (children's sitcom) · Argentina · Spanish · Pakapaka",
+     "character": "Renata, Rolo's maid (adult woman); Rolo (Alfonso Tort), private detective; Sofi (his daughter), Alex and Felipe",
+     "summary": "Rolo practises a new hypnosis technique. He fails to hypnotize Sofi, Alex and Felipe, then succeeds with Renata and makes her believe she has turned into a dog. Renata cannot return to herself until the group works out what she needs.",
+     "note": "Hypnotist: Rolo (male), the hypnosis is a practice session that Renata does not ask for. Failed attempts on the children are part of the episode. Renata is an adult (the episode 12 description calls her an aunt). Children's series, but the hypnotized woman is an adult.",
+     "mechanism": "Traditional hypnosis with a suggested animal identity",
+     "episodes": [
+      {
+       "episode": "Cap. 9 / “Hipnotizados” / 2019 (air date not stated) — Rolo fails to hypnotize Sofi, Alex and Felipe, then hypnotizes his maid Renata into believing she is a dog; she cannot snap out of it until the team helps her. Characters: Renata, Rolo, Sofi, Alex, Felipe.",
+       "air_date": "",
+       "gist": "Renata hypnotized to believe she is a dog.",
+       "number_verified": true
+      }
+     ],
+     "married": "not stated",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "not stated",
+     "kids_status": "not stated",
+     "kids_note": "Not stated.",
+     "sources": [
+      {
+       "label": "YouTube — Capítulo 9: Hipnotizados. Los Misterios de Rolo y sus Amigos (description)",
+       "url": "https://www.youtube.com/watch?v=y2R_BpaFaqQ"
+      },
+      {
+       "label": "Mental Block wiki — Los Misterios de Rolo y sus Amigos",
+       "url": "https://mentalblock.miraheze.org/wiki/Los_Misterios_de_Rolo_y_sus_Amigos"
+      }
+     ],
+     "evidence": "Episode description and Mental Block both say Rolo hypnotizes Renata into believing she is a dog.",
+     "confidence_flag": "medium",
+     "tags": [
+      "children's series",
+      "adult victim",
+      "failed hypnosis attempt"
+     ],
+     "categories": [
+      "index-62",
+      "other-control"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
   }
  ],
  "sections": [
@@ -776415,7 +777193,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec22",
     "deep-cats-dec23",
-    "deep-themes-dec23"
+    "deep-themes-dec23",
+    "female-hypno-worldwide-dec30"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 8,
@@ -776437,7 +777216,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
-    "deep-themes-dec23": null
+    "deep-themes-dec23": null,
+    "female-hypno-worldwide-dec30": null
    },
    "groups": [
     {
@@ -776935,6 +777715,37 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23"
+    },
+    {
+     "title": "Adult woman hypnotized (by a partner, villain, criminal, doctor, sorceress or charm), including forced hypnosis",
+     "notes": [],
+     "items": [
+      {
+       "id": 5310,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5309,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5308,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5314,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5311,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5312,
+       "from_source": "female-hypno-worldwide-dec30"
+      }
+     ],
+     "from_source": "female-hypno-worldwide-dec30"
     }
    ]
   },
@@ -800407,7 +801218,8 @@ window.CATALOG = {
     "muse-import-dec17",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-pregnant-hypnotized-dec28"
+    "deep-pregnant-hypnotized-dec28",
+    "female-hypno-worldwide-dec30"
    ],
    "groups": [
     {
@@ -801622,6 +802434,10 @@ window.CATALOG = {
       {
        "id": 4234,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5312,
+       "from_source": "female-hypno-worldwide-dec30"
       }
      ],
      "from_source": "female-hypno-nov26"
@@ -801895,7 +802711,8 @@ window.CATALOG = {
     "muse-import-dec17": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-pregnant-hypnotized-dec28": null
+    "deep-pregnant-hypnotized-dec28": null,
+    "female-hypno-worldwide-dec30": null
    }
   },
   {
@@ -802380,7 +803197,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "deep-cats-dec23b",
     "deep-themes-dec23",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "female-hypno-worldwide-dec30"
    ],
    "groups": [
     {
@@ -805141,6 +805959,10 @@ window.CATALOG = {
       {
        "id": 4231,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5311,
+       "from_source": "female-hypno-worldwide-dec30"
       }
      ],
      "from_source": "female-hypno-nov26"
@@ -805479,7 +806301,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
     "deep-themes-dec23": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "female-hypno-worldwide-dec30": null
    }
   },
   {
@@ -815608,7 +816431,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "female-hypno-worldwide-dec30"
    ],
    "groups": [
     {
@@ -818906,8 +819730,16 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
+       "id": 5310,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
        "id": 4237,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5309,
+       "from_source": "female-hypno-worldwide-dec30"
       },
       {
        "id": 4239,
@@ -818916,6 +819748,10 @@ window.CATALOG = {
       {
        "id": 4243,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5314,
+       "from_source": "female-hypno-worldwide-dec30"
       },
       {
        "id": 4238,
@@ -819347,7 +820183,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "female-hypno-worldwide-dec30": null
    }
   },
   {
@@ -846360,7 +847197,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "female-hypno-worldwide-dec30"
    ],
    "groups": [
     {
@@ -849364,6 +850202,14 @@ window.CATALOG = {
        "from_source": "female-hypno-nov26"
       },
       {
+       "id": 5308,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
+       "id": 5313,
+       "from_source": "female-hypno-worldwide-dec30"
+      },
+      {
        "id": 4236,
        "from_source": "female-hypno-nov26"
       },
@@ -850242,7 +851088,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "female-hypno-worldwide-dec30": null
    }
   },
   {
