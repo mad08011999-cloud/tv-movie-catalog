@@ -29084,6 +29084,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "rerun-dec30-hypnosis",
+   "label": "Rerun of all research (30 Dec 2026): female hypnosis, spells and control",
+   "kind": "local",
+   "share_url": "sources/rerun-dec30-hypnosis.json",
+   "description": "Rerun on 30 Dec 2026 PT of past searches about adult women under hypnosis, spells, vampire control and brainwashing.",
+   "dropped": [],
+   "check": {
+    "raw_count": 4,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -29266,10 +29279,11 @@ window.CATALOG = {
   "female-hypno-worldwide-dec30": 9,
   "female-hypno-worldwide-dec30b": 1,
   "rerun-dec30-verticals": 1,
-  "rerun-dec30-pregnancy": 23
+  "rerun-dec30-pregnancy": 23,
+  "rerun-dec30-hypnosis": 4
  },
- "raw_total": 9853,
- "entry_count": 4770,
+ "raw_total": 9857,
+ "entry_count": 4774,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29305,7 +29319,7 @@ window.CATALOG = {
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 104
+   "entry_count": 106
   },
   {
    "key": "index-61",
@@ -29377,7 +29391,7 @@ window.CATALOG = {
    "key": "forced-obedience",
    "label": "Forcibly hypnotized to obey",
    "legend_label": "Forcibly hypnotized to obey",
-   "entry_count": 446
+   "entry_count": 447
   },
   {
    "key": "index-56",
@@ -29401,7 +29415,7 @@ window.CATALOG = {
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 765
+   "entry_count": 766
   },
   {
    "key": "wife",
@@ -29455,7 +29469,7 @@ window.CATALOG = {
    "key": "love",
    "label": "Hypnotized to love",
    "legend_label": "Hypnotized to love",
-   "entry_count": 280
+   "entry_count": 281
   },
   {
    "key": "hypno-intimacy",
@@ -29485,7 +29499,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 375
+   "entry_count": 376
   },
   {
    "key": "mom-partner-control",
@@ -29515,7 +29529,7 @@ window.CATALOG = {
    "key": "other-control",
    "label": "Other female hypnosis / mind control",
    "legend_label": "Other female hypnosis / mind control",
-   "entry_count": 538
+   "entry_count": 539
   },
   {
    "key": "parents-sleeping",
@@ -29797,7 +29811,7 @@ window.CATALOG = {
    "key": "tantrik",
    "label": "Tantrik / black-magic control",
    "legend_label": "Tantrik / black-magic control",
-   "entry_count": 100
+   "entry_count": 101
   },
   {
    "key": "vampire",
@@ -29821,7 +29835,7 @@ window.CATALOG = {
    "key": "widow-divorcee",
    "label": "Widowed / divorced woman hypnotised or mind-controlled",
    "legend_label": "Widowed / divorced woman hypnotised or mind-controlled",
-   "entry_count": 49
+   "entry_count": 50
   },
   {
    "key": "exwife-control",
@@ -765148,6 +765162,364 @@ window.CATALOG = {
      "confidence_flag": "Loose fit · single source"
     }
    }
+  },
+  {
+   "id": 5342,
+   "title": "Scatterbrain",
+   "subtitle": "",
+   "year": "1940",
+   "meta": "Film · comedy · USA · English · dir. Gus Meins · Judy Canova, Eddie Foy Jr.",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 3 sources",
+   "summary": "A Hollywood studio accidentally signs the wrong woman, Judy Hull, and needs her to leave acting. Press agent Eddie hires Professor DeLemma, a specialist in mind control, to convince Judy that she does not want to be a movie star and wants to return home; Judy still wants to be a star. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: A studio press agent hires a specialist in mind control to change an adult woman's own wish to become a movie star. Loose fit: The sources describe Eddie hiring a mind-control specialist to change Judy's mind, but do not detail an actual hypnosis session. It fits 'Other female hypnosis / mind control' and 'Comedy'.",
+   "character": "Judy Hull (Judy Canova)",
+   "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+   "note": "Loose fit: The sources describe Eddie hiring a mind-control specialist to change Judy's mind, but do not detail an actual hypnosis session.",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Professor DeLemma (hired by Eddie MacIntyre)",
+   "method": "Mind transference / mind control (attempted)",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Plot described by Wikipedia, AFI Catalog, IMDb",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "film",
+   "categories": [
+    "other-control",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Scatterbrain_(film)"
+    },
+    {
+     "label": "AFI Catalog",
+     "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/8061"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0033027/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-hypnosis"
+   ],
+   "source_records": [
+    "rerun-dec30-hypnosis:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-hypnosis:1": {
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Scatterbrain",
+     "year": "1940",
+     "format": "film",
+     "meta": "Film · comedy · USA · English · dir. Gus Meins · Judy Canova, Eddie Foy Jr.",
+     "character": "Judy Hull (Judy Canova)",
+     "summary": "A Hollywood studio accidentally signs the wrong woman, Judy Hull, and needs her to leave acting. Press agent Eddie hires Professor DeLemma, a specialist in mind control, to convince Judy that she does not want to be a movie star and wants to return home; Judy still wants to be a star. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: A studio press agent hires a specialist in mind control to change an adult woman's own wish to become a movie star. Loose fit: The sources describe Eddie hiring a mind-control specialist to change Judy's mind, but do not detail an actual hypnosis session. It fits 'Other female hypnosis / mind control' and 'Comedy'.",
+     "hypnotist": "Professor DeLemma (hired by Eddie MacIntyre)",
+     "method": "Mind transference / mind control (attempted)",
+     "categories": [
+      "other-control",
+      "index-62"
+     ],
+     "sources": [
+      {
+       "label": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Scatterbrain_(film)"
+      },
+      {
+       "label": "AFI Catalog",
+       "url": "https://catalog.afi.com/Catalog/MovieDetailsPrintView/8061"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0033027/"
+      }
+     ],
+     "evidence": "Plot described by Wikipedia, AFI Catalog, IMDb",
+     "confidence_flag": "Loose fit · 3 sources",
+     "tags": [
+      "loose fit"
+     ],
+     "note": "Loose fit: The sources describe Eddie hiring a mind-control specialist to change Judy's mind, but do not detail an actual hypnosis session."
+    }
+   }
+  },
+  {
+   "id": 5343,
+   "title": "Hungry for Love",
+   "subtitle": "",
+   "year": "2009",
+   "meta": "Short film · comedy · USA · English · dir. Ruckus Skye · 17 min",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 1 source",
+   "summary": "Rhoda, a 72-year-old widow, cannot stop her late-night food cravings and seeks help from a quack hypnotherapist. The treatment accidentally brings up a startling secret from her past. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult widow undergoes hypnotherapy to deal with her late-night eating. Loose fit: Only one independent source confirms the plot. It fits 'Medical / therapeutic hypnosis' and 'Widowed / divorced woman hypnotised or mind-controlled' and 'Comedy'.",
+   "character": "Rhoda",
+   "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+   "note": "Loose fit: Only one independent source confirms the plot.",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Unnamed quack hypnotherapist",
+   "method": "Hypnotherapy",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Plot described by IMDb",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "short film",
+   "categories": [
+    "medical",
+    "widow-divorcee",
+    "index-62"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt1378264/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-hypnosis"
+   ],
+   "source_records": [
+    "rerun-dec30-hypnosis:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-hypnosis:2": {
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Hungry for Love",
+     "year": "2009",
+     "format": "short film",
+     "meta": "Short film · comedy · USA · English · dir. Ruckus Skye · 17 min",
+     "character": "Rhoda",
+     "summary": "Rhoda, a 72-year-old widow, cannot stop her late-night food cravings and seeks help from a quack hypnotherapist. The treatment accidentally brings up a startling secret from her past. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: An adult widow undergoes hypnotherapy to deal with her late-night eating. Loose fit: Only one independent source confirms the plot. It fits 'Medical / therapeutic hypnosis' and 'Widowed / divorced woman hypnotised or mind-controlled' and 'Comedy'.",
+     "hypnotist": "Unnamed quack hypnotherapist",
+     "method": "Hypnotherapy",
+     "categories": [
+      "medical",
+      "widow-divorcee",
+      "index-62"
+     ],
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt1378264/"
+      }
+     ],
+     "evidence": "Plot described by IMDb",
+     "confidence_flag": "Loose fit · 1 source",
+     "tags": [
+      "loose fit"
+     ],
+     "note": "Loose fit: Only one independent source confirms the plot."
+    }
+   }
+  },
+  {
+   "id": 5344,
+   "title": "Tromba",
+   "subtitle": "",
+   "year": "1949",
+   "meta": "Film · circus thriller · West Germany · German · dir. Helmut Weiss · René Deltgen, Angelika Hauff",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 3 sources",
+   "summary": "Widow Therese Kronbeck runs the circus she built with her late husband. Seven years after a fatal accident, the tiger trainer Kurt Tromba returns to the circus. IMDb describes him as a tiger trainer who uses hypnotism to make his circus cats and women do his bidding. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: A circus tiger trainer uses hypnosis to make adult women obey him. Loose fit: The hypnosis of the women is stated by IMDb; the other sources corroborate the general circus plot. The hypnotized women are not individually named. It fits 'Forcibly hypnotized to obey' and 'Human-villain control'.",
+   "character": "Unnamed circus women",
+   "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+   "note": "Loose fit: The hypnosis of the women is stated by IMDb; the other sources corroborate the general circus plot. The hypnotized women are not individually named.",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Kurt Tromba (tiger trainer)",
+   "method": "Hypnosis",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Plot described by IMDb, filmportal.de, Wikipedia (German)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "film",
+   "categories": [
+    "forced-obedience",
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt0041988/"
+    },
+    {
+     "label": "filmportal.de",
+     "url": "https://www.filmportal.de/film/tromba_066ea935c4a94d3f8ea839e0c5627477"
+    },
+    {
+     "label": "Wikipedia (German)",
+     "url": "https://de.wikipedia.org/wiki/Tromba_(Film)"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-hypnosis"
+   ],
+   "source_records": [
+    "rerun-dec30-hypnosis:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-hypnosis:3": {
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Tromba",
+     "year": "1949",
+     "format": "film",
+     "meta": "Film · circus thriller · West Germany · German · dir. Helmut Weiss · René Deltgen, Angelika Hauff",
+     "character": "Unnamed circus women",
+     "summary": "Widow Therese Kronbeck runs the circus she built with her late husband. Seven years after a fatal accident, the tiger trainer Kurt Tromba returns to the circus. IMDb describes him as a tiger trainer who uses hypnotism to make his circus cats and women do his bidding. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: A circus tiger trainer uses hypnosis to make adult women obey him. Loose fit: The hypnosis of the women is stated by IMDb; the other sources corroborate the general circus plot. The hypnotized women are not individually named. It fits 'Forcibly hypnotized to obey' and 'Human-villain control'.",
+     "hypnotist": "Kurt Tromba (tiger trainer)",
+     "method": "Hypnosis",
+     "categories": [
+      "forced-obedience",
+      "human"
+     ],
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt0041988/"
+      },
+      {
+       "label": "filmportal.de",
+       "url": "https://www.filmportal.de/film/tromba_066ea935c4a94d3f8ea839e0c5627477"
+      },
+      {
+       "label": "Wikipedia (German)",
+       "url": "https://de.wikipedia.org/wiki/Tromba_(Film)"
+      }
+     ],
+     "evidence": "Plot described by IMDb, filmportal.de, Wikipedia (German)",
+     "confidence_flag": "Loose fit · 3 sources",
+     "tags": [
+      "loose fit"
+     ],
+     "note": "Loose fit: The hypnosis of the women is stated by IMDb; the other sources corroborate the general circus plot. The hypnotized women are not individually named."
+    }
+   }
+  },
+  {
+   "id": 5345,
+   "title": "Karelasyon — “Gayuma” (S01E28)",
+   "subtitle": "",
+   "year": "2015",
+   "meta": "TV anthology episode · Philippines · Filipino · GMA Network · season 1, episode 28 · aired 17 Oct 2015",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 2 sources",
+   "summary": "Diego is deeply in love with Clarissa, who has made clear that she cannot return his feelings. Diego turns to black magic to win her instead. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: A man resorts to black magic to win an adult woman who has rejected him. Loose fit: The synopses confirm that Diego uses black magic to win Clarissa, but do not describe her entering a trance. It fits 'Tantrik / black-magic control' and 'Hypnotized to love'.",
+   "character": "Clarissa (Karen delos Reyes)",
+   "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+   "note": "Loose fit: The synopses confirm that Diego uses black magic to win Clarissa, but do not describe her entering a trance.",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "Diego",
+   "method": "Black magic love charm",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "not stated",
+   "evidence": "Plot described by GMA Network, Plex",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "TV episode",
+   "categories": [
+    "tantrik",
+    "love"
+   ],
+   "sources": [
+    {
+     "label": "GMA Network",
+     "url": "https://www.gmanetwork.com/entertainment/videos/karelasyon-when-black-magic-works-full-episode-with-english-subtitles/99608/"
+    },
+    {
+     "label": "Plex",
+     "url": "https://watch.plex.tv/en-GB/show/karelasyon/season/1/episode/28"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-hypnosis"
+   ],
+   "source_records": [
+    "rerun-dec30-hypnosis:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-hypnosis:4": {
+     "pregnant_end": "not stated",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun of all research, 30 Dec 2026 PT — hypnosis and control (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Karelasyon — “Gayuma” (S01E28)",
+     "year": "2015",
+     "format": "TV episode",
+     "meta": "TV anthology episode · Philippines · Filipino · GMA Network · season 1, episode 28 · aired 17 Oct 2015",
+     "character": "Clarissa (Karen delos Reyes)",
+     "summary": "Diego is deeply in love with Clarissa, who has made clear that she cannot return his feelings. Diego turns to black magic to win her instead. Pregnant during the event: Not stated. Ends up pregnant: Not stated. Kids: Not stated. Why added: A man resorts to black magic to win an adult woman who has rejected him. Loose fit: The synopses confirm that Diego uses black magic to win Clarissa, but do not describe her entering a trance. It fits 'Tantrik / black-magic control' and 'Hypnotized to love'.",
+     "hypnotist": "Diego",
+     "method": "Black magic love charm",
+     "categories": [
+      "tantrik",
+      "love"
+     ],
+     "sources": [
+      {
+       "label": "GMA Network",
+       "url": "https://www.gmanetwork.com/entertainment/videos/karelasyon-when-black-magic-works-full-episode-with-english-subtitles/99608/"
+      },
+      {
+       "label": "Plex",
+       "url": "https://watch.plex.tv/en-GB/show/karelasyon/season/1/episode/28"
+      }
+     ],
+     "evidence": "Plot described by GMA Network, Plex",
+     "confidence_flag": "Loose fit · 2 sources",
+     "tags": [
+      "loose fit"
+     ],
+     "note": "Loose fit: The synopses confirm that Diego uses black magic to win Clarissa, but do not describe her entering a trance."
+    }
+   }
   }
  ],
  "sections": [
@@ -772231,7 +772603,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "deep-themes-dec23",
     "female-hypno-worldwide-dec30",
-    "rerun-dec30-pregnancy"
+    "rerun-dec30-pregnancy",
+    "rerun-dec30-hypnosis"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 8,
@@ -772255,7 +772628,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "deep-themes-dec23": null,
     "female-hypno-worldwide-dec30": null,
-    "rerun-dec30-pregnancy": null
+    "rerun-dec30-pregnancy": null,
+    "rerun-dec30-hypnosis": null
    },
    "groups": [
     {
@@ -772827,6 +773201,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "rerun-dec30-pregnancy"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5343,
+       "from_source": "rerun-dec30-hypnosis"
+      },
+      {
+       "id": 5342,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ]
   },
@@ -785848,7 +786237,8 @@ window.CATALOG = {
     "deep-cats-dec23b",
     "deep-cats-dec23c",
     "deep-refresh-dec30",
-    "rerun-dec30-verticals"
+    "rerun-dec30-verticals",
+    "rerun-dec30-hypnosis"
    ],
    "groups": [
     {
@@ -791428,6 +791818,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-refresh-dec30"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5344,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ],
    "declared_count_by_source": {
@@ -791495,7 +791896,8 @@ window.CATALOG = {
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
     "deep-refresh-dec30": null,
-    "rerun-dec30-verticals": null
+    "rerun-dec30-verticals": null,
+    "rerun-dec30-hypnosis": null
    }
   },
   {
@@ -797845,7 +798247,8 @@ window.CATALOG = {
     "deep-cats-dec23b",
     "deep-themes-dec23",
     "deep-cats-dec23c",
-    "female-hypno-worldwide-dec30"
+    "female-hypno-worldwide-dec30",
+    "rerun-dec30-hypnosis"
    ],
    "groups": [
     {
@@ -800889,6 +801292,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5345,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ],
    "declared_count_by_source": {
@@ -800949,7 +801363,8 @@ window.CATALOG = {
     "deep-cats-dec23b": null,
     "deep-themes-dec23": null,
     "deep-cats-dec23c": null,
-    "female-hypno-worldwide-dec30": null
+    "female-hypno-worldwide-dec30": null,
+    "rerun-dec30-hypnosis": null
    }
   },
   {
@@ -804090,7 +804505,8 @@ window.CATALOG = {
     "deep-cats-dec23b",
     "deep-cats-dec23c",
     "deep-pregnant-hypnotized-dec28",
-    "muse-import-dec30"
+    "muse-import-dec30",
+    "rerun-dec30-hypnosis"
    ],
    "groups": [
     {
@@ -806806,6 +807222,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec30"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5343,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ],
    "declared_count_by_source": {
@@ -806885,7 +807312,8 @@ window.CATALOG = {
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
     "deep-pregnant-hypnotized-dec28": null,
-    "muse-import-dec30": null
+    "muse-import-dec30": null,
+    "rerun-dec30-hypnosis": null
    }
   },
   {
@@ -810981,7 +811409,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "deep-cats-dec23b",
     "deep-cats-dec23c",
-    "female-hypno-worldwide-dec30"
+    "female-hypno-worldwide-dec30",
+    "rerun-dec30-hypnosis"
    ],
    "groups": [
     {
@@ -814661,6 +815090,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5342,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ],
    "declared_count_by_source": {
@@ -814721,7 +815161,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
-    "female-hypno-worldwide-dec30": null
+    "female-hypno-worldwide-dec30": null,
+    "rerun-dec30-hypnosis": null
    }
   },
   {
@@ -836353,7 +836794,8 @@ window.CATALOG = {
     "deep-cats-dec22",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "rerun-dec30-hypnosis"
    ],
    "groups": [
     {
@@ -837235,6 +837677,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5345,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ],
    "declared_count_by_source": {
@@ -837268,7 +837721,8 @@ window.CATALOG = {
     "deep-cats-dec22": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "rerun-dec30-hypnosis": null
    }
   },
   {
@@ -841352,7 +841806,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-import-dec17",
     "deep-cats-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "rerun-dec30-hypnosis"
    ],
    "declared_count_by_source": {
     "widow-divorcee-oct14": null,
@@ -841372,7 +841827,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-import-dec17": null,
     "deep-cats-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "rerun-dec30-hypnosis": null
    },
    "groups": [
     {
@@ -841654,6 +842110,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5343,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ]
   },
@@ -841736,7 +842203,8 @@ window.CATALOG = {
     "deep-cats-dec23b",
     "deep-cats-dec23c",
     "female-hypno-worldwide-dec30",
-    "female-hypno-worldwide-dec30b"
+    "female-hypno-worldwide-dec30b",
+    "rerun-dec30-hypnosis"
    ],
    "groups": [
     {
@@ -845381,6 +845849,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Female hypnosis and control — rerun 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5344,
+       "from_source": "rerun-dec30-hypnosis"
+      }
+     ],
+     "from_source": "rerun-dec30-hypnosis"
     }
    ],
    "declared_count_by_source": {
@@ -845450,7 +845929,8 @@ window.CATALOG = {
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
     "female-hypno-worldwide-dec30": null,
-    "female-hypno-worldwide-dec30b": null
+    "female-hypno-worldwide-dec30b": null,
+    "rerun-dec30-hypnosis": null
    }
   },
   {
