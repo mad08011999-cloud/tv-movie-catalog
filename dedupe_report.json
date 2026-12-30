@@ -62121,13 +62121,14 @@
   "muse-import-dec30": 2,
   "deep-refresh-dec30": 9,
   "female-hypno-worldwide-dec30": 9,
-  "female-hypno-worldwide-dec30b": 1
+  "female-hypno-worldwide-dec30b": 1,
+  "rerun-dec30-verticals": 1
  },
- "entry_count_after_dedupe": 4746,
+ "entry_count_after_dedupe": 4747,
  "within_source_groups": 3,
  "cross_source_groups": 2114,
  "index_only_records": 2,
- "local_only_records": 2629,
+ "local_only_records": 2630,
  "deleted_count": 365,
  "japanese_adult_moved_count": 64
 }

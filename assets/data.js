@@ -28996,6 +28996,64 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "rerun-dec30-verticals",
+   "label": "Rerun of all past research (30 Dec 2026): verticals, streaming scans, cults, memory loss, forced marriage/polygamy, non-English, Muse, adult page",
+   "kind": "local",
+   "share_url": "sources/rerun-dec30-verticals.json",
+   "description": "Rerun of earlier catalog searches across vertical dramas, streaming services, cults, amnesia, forced marriage/polygamy, non-English titles, Muse.ai items and adult-page categories, 30 Dec 2026. Adults only; non-explicit notes; every entry sourced.",
+   "dropped": [
+    {
+     "title": "The Forgotten Concubine's Revenge / 贵妃欺人太甚 (2026)",
+     "reason": "Held: episode 1 synopsis calls Fu Rong '少女' (girl/young woman) when her parents force her into the palace; adult age not confirmed."
+    },
+    {
+     "title": "Amnesia Wife Leaves Cold Billionaire (NetShort)",
+     "reason": "Amnesia and divorce after a cold marriage; no control or deception angle matching a catalog tag."
+    },
+    {
+     "title": "Samakdo (2026)",
+     "reason": "Cult investigation thriller; no sourced adult woman controlled/brainwashed by the cult."
+    },
+    {
+     "title": "La desconocida (2025)",
+     "reason": "Amnesia crime mystery; no control/deception/marriage angle."
+    },
+    {
+     "title": "Our Sticky Love / Acaramelados (2026)",
+     "reason": "Amnesia romance; the man claiming to be her boyfriend protects her; no control angle confirmed."
+    },
+    {
+     "title": "I faked amnesia. They erased me (ReelShort)",
+     "reason": "Heroine fakes amnesia herself; betrayal/identity theft, no control angle."
+    },
+    {
+     "title": "The Love I Don't Remember (2026)",
+     "reason": "Already dropped this morning: amnesia romance only."
+    },
+    {
+     "title": "Sathyavan Savithiri (2026)",
+     "reason": "Already dropped this morning: no matching tag."
+    },
+    {
+     "title": "The Demonatrix (2026)",
+     "reason": "Demon-summoning film per hypnosis worker; skipped."
+    },
+    {
+     "title": "Visitation (2027)",
+     "reason": "Held for minors: the girl sent to the convent is a teenager."
+    },
+    {
+     "title": "Die Welle / La Vague (2008)",
+     "reason": "Held for minors: school students."
+    }
+   ],
+   "check": {
+    "raw_count": 1,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -29176,10 +29234,11 @@ window.CATALOG = {
   "muse-import-dec30": 2,
   "deep-refresh-dec30": 9,
   "female-hypno-worldwide-dec30": 9,
-  "female-hypno-worldwide-dec30b": 1
+  "female-hypno-worldwide-dec30b": 1,
+  "rerun-dec30-verticals": 1
  },
- "raw_total": 9829,
- "entry_count": 4746,
+ "raw_total": 9830,
+ "entry_count": 4747,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29311,7 +29370,7 @@ window.CATALOG = {
    "key": "human",
    "label": "Human-villain control",
    "legend_label": "Human-villain control",
-   "entry_count": 764
+   "entry_count": 765
   },
   {
    "key": "wife",
@@ -763170,6 +763229,92 @@ window.CATALOG = {
      "provenance": "Adult female hypnotized worldwide, second pass, 30 Dec 2026 PT"
     }
    }
+  },
+  {
+   "id": 5318,
+   "title": "The Life I Can't Remember",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "TV movie · USA · English · Lifetime · dir. Amy Barrett · Morgan Bradley, Gabriel Pranter, Tryphena Wade · TV-14 · 1h 26m · premiered 19 Oct 2024",
+   "mechanism": "",
+   "confidence_flag": "Medium · 3 sources",
+   "summary": "After a hit-and-run, Emma wakes up in hospital with no memory of who she is. A man claiming to be her husband, Dr. Dean Johnson, takes her to an isolated vacation home, coaches her answers when a detective questions her, and gives her sleeping pills. He turns out to be Chris, one of Dean's patients, who was stalking Emma, killed her real husband and took his identity while she could not remember. When Emma starts piecing things together, he ties her to a chair. Three months later her memory is back and she starts a new life. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: A stalker exploits an adult wife's amnesia to pose as her husband, keeps her isolated and controls what she is told, which is more than gaslighting alone. It fits 'Human-villain control'.",
+   "character": "Emma (Morgan Bradley)",
+   "provenance": "Rerun-all-research deep search, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "hypnotist": "Chris, a patient posing as her husband Dean",
+   "method": "Impersonating her husband / exploiting amnesia / isolation",
+   "kids_status": "not stated",
+   "kids_together": "not stated",
+   "pregnant_end": "no",
+   "evidence": "Lifetime and IMDb synopsis; full plot recap (Lifetime Uncorked)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "TV movie",
+   "categories": [
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "Lifetime",
+     "url": "https://www.mylifetime.com/movies/the-life-i-cant-remember"
+    },
+    {
+     "label": "IMDb — tt33113532",
+     "url": "https://www.imdb.com/title/tt33113532/"
+    },
+    {
+     "label": "Lifetime Uncorked recap",
+     "url": "https://lifetimeuncorked.com/2024/10/21/the-life-i-cant-remember-2024-lifetime/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-verticals"
+   ],
+   "source_records": [
+    "rerun-dec30-verticals:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-verticals:1": {
+     "pregnant_end": "no",
+     "kids_status": "not stated",
+     "kids_together": "not stated",
+     "provenance": "Rerun-all-research deep search, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "The Life I Can't Remember",
+     "year": "2024",
+     "format": "TV movie",
+     "meta": "TV movie · USA · English · Lifetime · dir. Amy Barrett · Morgan Bradley, Gabriel Pranter, Tryphena Wade · TV-14 · 1h 26m · premiered 19 Oct 2024",
+     "character": "Emma (Morgan Bradley)",
+     "summary": "After a hit-and-run, Emma wakes up in hospital with no memory of who she is. A man claiming to be her husband, Dr. Dean Johnson, takes her to an isolated vacation home, coaches her answers when a detective questions her, and gives her sleeping pills. He turns out to be Chris, one of Dean's patients, who was stalking Emma, killed her real husband and took his identity while she could not remember. When Emma starts piecing things together, he ties her to a chair. Three months later her memory is back and she starts a new life. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: A stalker exploits an adult wife's amnesia to pose as her husband, keeps her isolated and controls what she is told, which is more than gaslighting alone. It fits 'Human-villain control'.",
+     "hypnotist": "Chris, a patient posing as her husband Dean",
+     "method": "Impersonating her husband / exploiting amnesia / isolation",
+     "categories": [
+      "human"
+     ],
+     "sources": [
+      {
+       "label": "Lifetime",
+       "url": "https://www.mylifetime.com/movies/the-life-i-cant-remember"
+      },
+      {
+       "label": "IMDb — tt33113532",
+       "url": "https://www.imdb.com/title/tt33113532/"
+      },
+      {
+       "label": "Lifetime Uncorked recap",
+       "url": "https://lifetimeuncorked.com/2024/10/21/the-life-i-cant-remember-2024-lifetime/"
+      }
+     ],
+     "evidence": "Lifetime and IMDb synopsis; full plot recap (Lifetime Uncorked)",
+     "confidence_flag": "Medium · 3 sources"
+    }
+   }
   }
  ],
  "sections": [
@@ -783769,7 +783914,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "deep-cats-dec23b",
     "deep-cats-dec23c",
-    "deep-refresh-dec30"
+    "deep-refresh-dec30",
+    "rerun-dec30-verticals"
    ],
    "groups": [
     {
@@ -789342,6 +789488,10 @@ window.CATALOG = {
       {
        "id": 5302,
        "from_source": "deep-refresh-dec30"
+      },
+      {
+       "id": 5318,
+       "from_source": "rerun-dec30-verticals"
       }
      ],
      "from_source": "deep-refresh-dec30"
@@ -789411,7 +789561,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
-    "deep-refresh-dec30": null
+    "deep-refresh-dec30": null,
+    "rerun-dec30-verticals": null
    }
   },
   {

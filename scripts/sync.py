@@ -330,6 +330,7 @@ SOURCES = [
     {"id": "deep-refresh-dec30", "label": "Deep refresh across all criteria (30 Dec 2026): amnesia/deception, polygamy, rich-husband marriages", "local": "sources/deep-refresh-dec30.json", "required": True},
     {"id": "female-hypno-worldwide-dec30", "label": "Adult female hypnotized worldwide (30 Dec 2026): gap-list screening and PH/ID, Malay, Thai, Korean, Chinese, Japanese adult and vertical/AI passes", "local": "sources/female-hypno-worldwide-dec30.json", "required": True},
     {"id": "female-hypno-worldwide-dec30b", "label": "Adult female hypnotized worldwide (30 Dec 2026): second pass across film databases and adult catalogs", "local": "sources/female-hypno-worldwide-dec30b.json", "required": True},
+    {"id": "rerun-dec30-verticals", "label": "Rerun of all past research (30 Dec 2026): verticals, streaming scans, cults, memory loss, forced marriage/polygamy, non-English, Muse, adult page", "local": "sources/rerun-dec30-verticals.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
