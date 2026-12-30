@@ -28966,10 +28966,20 @@ window.CATALOG = {
      "title": "L'appart du 5e S4",
      "year": "2015",
      "reason": "Marianne is controlled by an evil ghost; supernatural control, and her age is not confirmed."
+    },
+    {
+     "title": "Popeye the Sailor — Seer-ring Is Believer-ring",
+     "year": "1961",
+     "reason": "Skipped: only one source says Evil-Eye hypnotizes Olive."
+    },
+    {
+     "title": "Attack of the Mayan Mummy",
+     "year": "1964",
+     "reason": "Skipped: re-edit of La momia azteca (1957), already #759."
     }
    ],
    "check": {
-    "raw_count": 8,
+    "raw_count": 9,
     "ok": true
    },
    "status": "local"
@@ -29152,10 +29162,10 @@ window.CATALOG = {
   "deep-pregnant-hypnotized-dec28b": 0,
   "muse-import-dec30": 2,
   "deep-refresh-dec30": 9,
-  "female-hypno-worldwide-dec30": 8
+  "female-hypno-worldwide-dec30": 9
  },
- "raw_total": 9827,
- "entry_count": 4808,
+ "raw_total": 9828,
+ "entry_count": 4809,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29623,7 +29633,7 @@ window.CATALOG = {
    "key": "scifi",
    "label": "Sci-fi / alien / technological control",
    "legend_label": "Sci-fi / alien / technological control",
-   "entry_count": 391
+   "entry_count": 392
   },
   {
    "key": "scifi-tech",
@@ -29719,7 +29729,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 243
+   "entry_count": 244
   },
   {
    "key": "therapist-wife",
@@ -770111,6 +770121,136 @@ window.CATALOG = {
      "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
     }
    }
+  },
+  {
+   "id": 5316,
+   "title": "Resident Alien",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "TV series (science fiction comedy) · United States · English · Syfy",
+   "mechanism": "Hypnosis with a post-hypnotic command to restore erased memories",
+   "confidence_flag": "high",
+   "summary": "When Kate comes to Harry's office and he realizes she knows more about the Greys than he thought, he hypnotizes her to get information. During the hypnosis he gives her the post-hypnotic command to remember everything, and when she wakes she regains the memories the Greys had made her forget, including those of her baby. Why added: an adult married woman is hypnotized by Harry (sci-fi alien hypnosis; wife hypnotized).",
+   "character": "Kate Hawthorne (Meredith Garretson), adult woman, wife of Mayor Ben Hawthorne; Harry Vanderspeigle (Alan Tudyk), an alien; Ben Hawthorne (Levi Fiehler)",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)",
+   "note": "Hypnotist: Harry Vanderspeigle (male). Kate is an adult married woman and mother.",
+   "pregnancy_outcome": "not mentioned",
+   "episodes": [
+    {
+     "episode": "S3E7 / “Here Comes My Baby” / 27 Mar 2024 — Harry hypnotizes Kate Hawthorne to learn about the Greys and gives her a post-hypnotic command to remember everything; she wakes remembering the Greys' abductions and her baby. Characters: Kate Hawthorne, Harry Vanderspeigle, Ben Hawthorne.",
+     "air_date": "2024-03-27",
+     "gist": "Harry hypnotizes Kate and restores her memories of the Greys and her baby.",
+     "number_verified": true
+    }
+   ],
+   "tags": [
+    "science fiction"
+   ],
+   "kids_status": "yes (Sophie, born before this episode)",
+   "kids_note": "Kate and Ben's daughter Sophie was born before this episode. Ben is Kate's husband; Harry is not her partner.",
+   "kids_together": "yes (daughter Sophie)",
+   "married": "yes (Ben)",
+   "pregnant_end": "not stated",
+   "evidence": "TV Tropes: Harry 'uses hypnotism to give Kate back all of the memories the Greys caused her to forget, including those of her baby.' FanFare: Harry 'hypnotizes the mayor's wife in order to get information on the Greys' and gives her 'the post hypnotic command to \"remember everything\"'.",
+   "adult": "no",
+   "format": "tv",
+   "categories": [
+    "scifi",
+    "wife-hypnotized"
+   ],
+   "sources": [
+    {
+     "label": "TV Tropes — Resident Alien S3E7 Here Comes My Baby recap",
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/ResidentAlienS3E7HereComesMyBaby"
+    },
+    {
+     "label": "MetaFilter FanFare — Resident Alien: Here Comes My Baby synopsis",
+     "url": "https://fanfare.metafilter.com/23844/Resident-Alien-Here-Comes-My-Baby"
+    },
+    {
+     "label": "TVmaze — Resident Alien season 3 episode list (air date)",
+     "url": "https://www.tvmaze.com/seasons/145007/resident-alien-season-3/episodes"
+    },
+    {
+     "label": "ScreenRant — Kate's abductions and daughter",
+     "url": "https://screenrant.com/resident-alien-season-4-episode-3-kate-greys-abduction-remember-reason/"
+    },
+    {
+     "label": "IMDb tt21340358 — Here Comes My Baby",
+     "url": "https://www.imdb.com/title/tt21340358/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "female-hypno-worldwide-dec30"
+   ],
+   "source_records": [
+    "female-hypno-worldwide-dec30:9"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "female-hypno-worldwide-dec30:9": {
+     "title": "Resident Alien",
+     "year": "2024",
+     "format": "tv",
+     "meta": "TV series (science fiction comedy) · United States · English · Syfy",
+     "character": "Kate Hawthorne (Meredith Garretson), adult woman, wife of Mayor Ben Hawthorne; Harry Vanderspeigle (Alan Tudyk), an alien; Ben Hawthorne (Levi Fiehler)",
+     "summary": "When Kate comes to Harry's office and he realizes she knows more about the Greys than he thought, he hypnotizes her to get information. During the hypnosis he gives her the post-hypnotic command to remember everything, and when she wakes she regains the memories the Greys had made her forget, including those of her baby. Why added: an adult married woman is hypnotized by Harry (sci-fi alien hypnosis; wife hypnotized).",
+     "note": "Hypnotist: Harry Vanderspeigle (male). Kate is an adult married woman and mother.",
+     "mechanism": "Hypnosis with a post-hypnotic command to restore erased memories",
+     "episodes": [
+      {
+       "episode": "S3E7 / “Here Comes My Baby” / 27 Mar 2024 — Harry hypnotizes Kate Hawthorne to learn about the Greys and gives her a post-hypnotic command to remember everything; she wakes remembering the Greys' abductions and her baby. Characters: Kate Hawthorne, Harry Vanderspeigle, Ben Hawthorne.",
+       "air_date": "2024-03-27",
+       "gist": "Harry hypnotizes Kate and restores her memories of the Greys and her baby.",
+       "number_verified": true
+      }
+     ],
+     "married": "yes (Ben)",
+     "pregnant_end": "not stated",
+     "pregnancy_outcome": "not mentioned",
+     "kids_together": "yes (daughter Sophie)",
+     "kids_status": "yes (Sophie, born before this episode)",
+     "kids_note": "Kate and Ben's daughter Sophie was born before this episode. Ben is Kate's husband; Harry is not her partner.",
+     "sources": [
+      {
+       "label": "TV Tropes — Resident Alien S3E7 Here Comes My Baby recap",
+       "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/ResidentAlienS3E7HereComesMyBaby"
+      },
+      {
+       "label": "MetaFilter FanFare — Resident Alien: Here Comes My Baby synopsis",
+       "url": "https://fanfare.metafilter.com/23844/Resident-Alien-Here-Comes-My-Baby"
+      },
+      {
+       "label": "TVmaze — Resident Alien season 3 episode list (air date)",
+       "url": "https://www.tvmaze.com/seasons/145007/resident-alien-season-3/episodes"
+      },
+      {
+       "label": "ScreenRant — Kate's abductions and daughter",
+       "url": "https://screenrant.com/resident-alien-season-4-episode-3-kate-greys-abduction-remember-reason/"
+      },
+      {
+       "label": "IMDb tt21340358 — Here Comes My Baby",
+       "url": "https://www.imdb.com/title/tt21340358/"
+      }
+     ],
+     "evidence": "TV Tropes: Harry 'uses hypnotism to give Kate back all of the memories the Greys caused her to forget, including those of her baby.' FanFare: Harry 'hypnotizes the mayor's wife in order to get information on the Greys' and gives her 'the post hypnotic command to \"remember everything\"'.",
+     "confidence_flag": "high",
+     "tags": [
+      "science fiction"
+     ],
+     "categories": [
+      "scifi",
+      "wife-hypnotized"
+     ],
+     "adult": "no",
+     "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+    }
+   }
   }
  ],
  "sections": [
@@ -833877,7 +834017,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec23",
     "deep-cats-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "female-hypno-worldwide-dec30"
    ],
    "groups": [
     {
@@ -837823,6 +837964,10 @@ window.CATALOG = {
       {
        "id": 4205,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5316,
+       "from_source": "female-hypno-worldwide-dec30"
       }
      ],
      "from_source": "female-hypno-nov26"
@@ -838062,7 +838207,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "female-hypno-worldwide-dec30": null
    }
   },
   {
@@ -851314,7 +851460,8 @@ window.CATALOG = {
     "deep-cats-dec23b",
     "deep-themes-dec23",
     "deep-pregnant-hypnotized-dec28",
-    "muse-import-dec30"
+    "muse-import-dec30",
+    "female-hypno-worldwide-dec30"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -851373,7 +851520,8 @@ window.CATALOG = {
     "deep-cats-dec23b": null,
     "deep-themes-dec23": null,
     "deep-pregnant-hypnotized-dec28": null,
-    "muse-import-dec30": null
+    "muse-import-dec30": null,
+    "female-hypno-worldwide-dec30": null
    },
    "groups": [
     {
@@ -852309,6 +852457,10 @@ window.CATALOG = {
       {
        "id": 4231,
        "from_source": "female-hypno-nov26"
+      },
+      {
+       "id": 5316,
+       "from_source": "female-hypno-worldwide-dec30"
       },
       {
        "id": 1928,

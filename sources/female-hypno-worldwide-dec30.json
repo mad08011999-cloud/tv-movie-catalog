@@ -356,6 +356,63 @@
    ],
    "adult": "no",
    "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
+  },
+  {
+   "title": "Resident Alien",
+   "year": "2024",
+   "format": "tv",
+   "meta": "TV series (science fiction comedy) · United States · English · Syfy",
+   "character": "Kate Hawthorne (Meredith Garretson), adult woman, wife of Mayor Ben Hawthorne; Harry Vanderspeigle (Alan Tudyk), an alien; Ben Hawthorne (Levi Fiehler)",
+   "summary": "When Kate comes to Harry's office and he realizes she knows more about the Greys than he thought, he hypnotizes her to get information. During the hypnosis he gives her the post-hypnotic command to remember everything, and when she wakes she regains the memories the Greys had made her forget, including those of her baby. Why added: an adult married woman is hypnotized by Harry (sci-fi alien hypnosis; wife hypnotized).",
+   "note": "Hypnotist: Harry Vanderspeigle (male). Kate is an adult married woman and mother.",
+   "mechanism": "Hypnosis with a post-hypnotic command to restore erased memories",
+   "episodes": [
+    {
+     "episode": "S3E7 / “Here Comes My Baby” / 27 Mar 2024 — Harry hypnotizes Kate Hawthorne to learn about the Greys and gives her a post-hypnotic command to remember everything; she wakes remembering the Greys' abductions and her baby. Characters: Kate Hawthorne, Harry Vanderspeigle, Ben Hawthorne.",
+     "air_date": "2024-03-27",
+     "gist": "Harry hypnotizes Kate and restores her memories of the Greys and her baby.",
+     "number_verified": true
+    }
+   ],
+   "married": "yes (Ben)",
+   "pregnant_end": "not stated",
+   "pregnancy_outcome": "not mentioned",
+   "kids_together": "yes (daughter Sophie)",
+   "kids_status": "yes (Sophie, born before this episode)",
+   "kids_note": "Kate and Ben's daughter Sophie was born before this episode. Ben is Kate's husband; Harry is not her partner.",
+   "sources": [
+    {
+     "label": "TV Tropes — Resident Alien S3E7 Here Comes My Baby recap",
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/ResidentAlienS3E7HereComesMyBaby"
+    },
+    {
+     "label": "MetaFilter FanFare — Resident Alien: Here Comes My Baby synopsis",
+     "url": "https://fanfare.metafilter.com/23844/Resident-Alien-Here-Comes-My-Baby"
+    },
+    {
+     "label": "TVmaze — Resident Alien season 3 episode list (air date)",
+     "url": "https://www.tvmaze.com/seasons/145007/resident-alien-season-3/episodes"
+    },
+    {
+     "label": "ScreenRant — Kate's abductions and daughter",
+     "url": "https://screenrant.com/resident-alien-season-4-episode-3-kate-greys-abduction-remember-reason/"
+    },
+    {
+     "label": "IMDb tt21340358 — Here Comes My Baby",
+     "url": "https://www.imdb.com/title/tt21340358/"
+    }
+   ],
+   "evidence": "TV Tropes: Harry 'uses hypnotism to give Kate back all of the memories the Greys caused her to forget, including those of her baby.' FanFare: Harry 'hypnotizes the mayor's wife in order to get information on the Greys' and gives her 'the post hypnotic command to \"remember everything\"'.",
+   "confidence_flag": "high",
+   "tags": [
+    "science fiction"
+   ],
+   "categories": [
+    "scifi",
+    "wife-hypnotized"
+   ],
+   "adult": "no",
+   "provenance": "Adult female hypnotized worldwide, 30 Dec 2026 PT (pt97u, pt98u)"
   }
  ],
  "dropped": [
@@ -438,6 +495,16 @@
    "title": "L'appart du 5e S4",
    "year": "2015",
    "reason": "Marianne is controlled by an evil ghost; supernatural control, and her age is not confirmed."
+  },
+  {
+   "title": "Popeye the Sailor — Seer-ring Is Believer-ring",
+   "year": "1961",
+   "reason": "Skipped: only one source says Evil-Eye hypnotizes Olive."
+  },
+  {
+   "title": "Attack of the Mayan Mummy",
+   "year": "1964",
+   "reason": "Skipped: re-edit of La momia azteca (1957), already #759."
   }
  ]
 }
