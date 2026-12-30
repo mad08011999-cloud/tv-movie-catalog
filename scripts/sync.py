@@ -334,6 +334,7 @@ SOURCES = [
     {"id": "rerun-dec30-pregnancy", "label": "Rerun-all-research deep search (30 Dec 2026), pregnancy slice: pregnancy comedy, surrogacy/IVF, fake pregnancy exposed, gender reveal, high-risk pregnancy, rich-husband pregnancies and pregnancy verticals", "local": "sources/rerun-dec30-pregnancy.json", "required": True},
     {"id": "rerun-dec30-hypnosis", "label": "Rerun of all research (30 Dec 2026): female hypnosis, spells and control", "local": "sources/rerun-dec30-hypnosis.json", "required": True},
     {"id": "rerun-dec30-hypnosis2", "label": "Rerun of all research (30 Dec 2026): female hypnosis, spells and control — second batch", "local": "sources/rerun-dec30-hypnosis2.json", "required": True},
+    {"id": "rerun-dec30-pregnancy2", "label": "Rerun-all-research deep search (30 Dec 2026), pregnancy slice part 2: remarriage, rich wives, rich husbands and paid pregnancies", "local": "sources/rerun-dec30-pregnancy2.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

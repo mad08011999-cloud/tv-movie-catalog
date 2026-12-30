@@ -62125,13 +62125,14 @@
   "rerun-dec30-verticals": 1,
   "rerun-dec30-pregnancy": 23,
   "rerun-dec30-hypnosis": 4,
-  "rerun-dec30-hypnosis2": 2
+  "rerun-dec30-hypnosis2": 2,
+  "rerun-dec30-pregnancy2": 8
  },
- "entry_count_after_dedupe": 4776,
+ "entry_count_after_dedupe": 4784,
  "within_source_groups": 3,
  "cross_source_groups": 2114,
  "index_only_records": 2,
- "local_only_records": 2659,
+ "local_only_records": 2667,
  "deleted_count": 365,
  "japanese_adult_moved_count": 64
 }

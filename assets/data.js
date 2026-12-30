@@ -29110,6 +29110,19 @@ window.CATALOG = {
     "ok": true
    },
    "status": "local"
+  },
+  {
+   "id": "rerun-dec30-pregnancy2",
+   "label": "Rerun-all-research deep search (30 Dec 2026), pregnancy slice part 2: remarriage, rich wives, rich husbands and paid pregnancies",
+   "kind": "local",
+   "share_url": "sources/rerun-dec30-pregnancy2.json",
+   "description": "Second part of the fresh rerun of pregnancy, marriage and rich-wife topics, 30 Dec 2026. Adults only; non-explicit notes.",
+   "dropped": [],
+   "check": {
+    "raw_count": 8,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -29294,10 +29307,11 @@ window.CATALOG = {
   "rerun-dec30-verticals": 1,
   "rerun-dec30-pregnancy": 23,
   "rerun-dec30-hypnosis": 4,
-  "rerun-dec30-hypnosis2": 2
+  "rerun-dec30-hypnosis2": 2,
+  "rerun-dec30-pregnancy2": 8
  },
- "raw_total": 9859,
- "entry_count": 4776,
+ "raw_total": 9867,
+ "entry_count": 4784,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29333,7 +29347,7 @@ window.CATALOG = {
    "key": "index-62",
    "label": "Comedy",
    "legend_label": "Comedy",
-   "entry_count": 106
+   "entry_count": 107
   },
   {
    "key": "index-61",
@@ -29573,7 +29587,7 @@ window.CATALOG = {
    "key": "index-57",
    "label": "Paternity / infidelity mystery",
    "legend_label": "Paternity / infidelity mystery",
-   "entry_count": 53
+   "entry_count": 57
   },
   {
    "key": "polygamy",
@@ -29615,7 +29629,7 @@ window.CATALOG = {
    "key": "pregnant",
    "label": "pregnant",
    "legend_label": "pregnant",
-   "entry_count": 197
+   "entry_count": 201
   },
   {
    "key": "belly-kissed",
@@ -29759,7 +29773,7 @@ window.CATALOG = {
    "key": "index-63",
    "label": "Romantic drama / family drama",
    "legend_label": "Romantic drama / family drama",
-   "entry_count": 114
+   "entry_count": 119
   },
   {
    "key": "scifi",
@@ -29807,7 +29821,7 @@ window.CATALOG = {
    "key": "index-59",
    "label": "Surrogacy / IVF / fertility drama",
    "legend_label": "Surrogacy / IVF / fertility drama",
-   "entry_count": 143
+   "entry_count": 145
   },
   {
    "key": "surrogacy-ivf-adopt",
@@ -29843,7 +29857,7 @@ window.CATALOG = {
    "key": "widow-divorcee-remarry-pregnant",
    "label": "widow-divorcee-remarry-pregnant",
    "legend_label": "widow-divorcee-remarry-pregnant",
-   "entry_count": 77
+   "entry_count": 78
   },
   {
    "key": "widow-divorcee",
@@ -29885,7 +29899,7 @@ window.CATALOG = {
    "key": "agegap-marriage",
    "label": "Young wife, older / rich husband",
    "legend_label": "Young wife, older / rich husband",
-   "entry_count": 99
+   "entry_count": 101
   }
  ],
  "formats": [
@@ -765708,6 +765722,624 @@ window.CATALOG = {
      "note": "Loose fit: The description of Rachel falling under her aunt's hypnotic influence comes from a single user-contributed OFDb synopsis; the second source only confirms that psychic hypnosis is suspected."
     }
    }
+  },
+  {
+   "id": 5348,
+   "title": "Pregnant Heiress Pampered by Five Uncles",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical drama · NetShort · 2025",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 2 sources",
+   "summary": "Pregnant Victoria is betrayed and abandoned by Robert, her partner. She is a billionaire heiress, and her five uncles seek revenge against her ex and his new partner while she finds true love. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A wealthy heiress is pregnant when her partner betrays her. Loose fit: the rich-wife categories require hypnosis or magic, so this uses the general pregnancy categories. Fits 'pregnant' and 'Romantic drama / family drama'.",
+   "character": "Victoria, a billionaire heiress",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "IMDb; NetShort",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt37211479/"
+    },
+    {
+     "label": "NetShort",
+     "url": "https://netshort.com/full-episodes/pregnant-heiresspampered-by-five-uncles-1936012790981795841"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:1": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Pregnant Heiress Pampered by Five Uncles",
+     "year": "2025",
+     "format": "vertical drama",
+     "meta": "Vertical drama · NetShort · 2025",
+     "character": "Victoria, a billionaire heiress",
+     "summary": "Pregnant Victoria is betrayed and abandoned by Robert, her partner. She is a billionaire heiress, and her five uncles seek revenge against her ex and his new partner while she finds true love. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A wealthy heiress is pregnant when her partner betrays her. Loose fit: the rich-wife categories require hypnosis or magic, so this uses the general pregnancy categories. Fits 'pregnant' and 'Romantic drama / family drama'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt37211479/"
+      },
+      {
+       "label": "NetShort",
+       "url": "https://netshort.com/full-episodes/pregnant-heiresspampered-by-five-uncles-1936012790981795841"
+      }
+     ],
+     "evidence": "IMDb; NetShort",
+     "confidence_flag": "Loose fit · 2 sources"
+    }
+   }
+  },
+  {
+   "id": 5349,
+   "title": "The Wife You Dumped Is the True Heiress",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical drama · 2026",
+   "mechanism": "",
+   "confidence_flag": "2 sources",
+   "summary": "Sophia, an heiress, gives up her former life to elope with Noah. Five years later, while pregnant, she discovers on their anniversary that he is cheating with Lily. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A rich wife discovers her husband's infidelity while pregnant. Fits 'Paternity / infidelity mystery' and 'Romantic drama / family drama'.",
+   "character": "Sophia, a hidden heiress, and Noah",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "IMDb; MD Eksperiment plot",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "index-57",
+    "index-63",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt41978485/"
+    },
+    {
+     "label": "MD Eksperiment plot",
+     "url": "https://md-eksperiment.org/en/post/20260421-the-wife-you-dumped-is-the-true-heiress-plot-2026"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:2": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "The Wife You Dumped Is the True Heiress",
+     "year": "2026",
+     "format": "vertical drama",
+     "meta": "Vertical drama · 2026",
+     "character": "Sophia, a hidden heiress, and Noah",
+     "summary": "Sophia, an heiress, gives up her former life to elope with Noah. Five years later, while pregnant, she discovers on their anniversary that he is cheating with Lily. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A rich wife discovers her husband's infidelity while pregnant. Fits 'Paternity / infidelity mystery' and 'Romantic drama / family drama'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "index-57",
+      "index-63",
+      "pregnant"
+     ],
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt41978485/"
+      },
+      {
+       "label": "MD Eksperiment plot",
+       "url": "https://md-eksperiment.org/en/post/20260421-the-wife-you-dumped-is-the-true-heiress-plot-2026"
+      }
+     ],
+     "evidence": "IMDb; MD Eksperiment plot",
+     "confidence_flag": "2 sources"
+    }
+   }
+  },
+  {
+   "id": 5350,
+   "title": "The Pregnant Heiress Takes It All",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical drama · ReelShort · 66 episodes · 2026",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · single source",
+   "summary": "As Cecilia, the daughter of the wealthiest family, prepares to give birth, she announces that her husband Nathan will succeed her as CEO. She does not know that Nathan has been unfaithful and is expecting a child with his lover. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A rich wife is about to give birth while her husband has another woman pregnant. Loose fit: single source, and the rich-wife categories require hypnosis or magic. Fits 'Paternity / infidelity mystery' and 'pregnant'.",
+   "character": "Cecilia, daughter of the wealthiest family, and Nathan",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "ReelShort",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "index-57",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "ReelShort",
+     "url": "https://www.reelshort.com/movie/the-pregnant-heiress-takes-it-all-695df81e7b6daf462601de1b"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:3"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:3": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "The Pregnant Heiress Takes It All",
+     "year": "2026",
+     "format": "vertical drama",
+     "meta": "Vertical drama · ReelShort · 66 episodes · 2026",
+     "character": "Cecilia, daughter of the wealthiest family, and Nathan",
+     "summary": "As Cecilia, the daughter of the wealthiest family, prepares to give birth, she announces that her husband Nathan will succeed her as CEO. She does not know that Nathan has been unfaithful and is expecting a child with his lover. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A rich wife is about to give birth while her husband has another woman pregnant. Loose fit: single source, and the rich-wife categories require hypnosis or magic. Fits 'Paternity / infidelity mystery' and 'pregnant'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "index-57",
+      "pregnant"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "ReelShort",
+       "url": "https://www.reelshort.com/movie/the-pregnant-heiress-takes-it-all-695df81e7b6daf462601de1b"
+      }
+     ],
+     "evidence": "ReelShort",
+     "confidence_flag": "Loose fit · single source"
+    }
+   }
+  },
+  {
+   "id": 5351,
+   "title": "Breaking: Your Ex-Wife Is a Billionaire Heiress (Breaking! Your Ex-Wife Is a Billionaire Heiress)",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical drama · DramaBox · 2026",
+   "mechanism": "",
+   "confidence_flag": "2 sources",
+   "summary": "Victoria, a tycoon's daughter, is disowned for marrying Ethan. After 33 failed IVF attempts, the 34th succeeds. Ethan believes she is carrying another man's child and abandons her after a crash for another woman, so she files for divorce. At the tycoon's birthday the truth comes out. Pregnant during the event: Yes (through IVF). Ends up pregnant: Yes (by Ethan). Kids: Not stated. Why added: A rich heiress conceives through IVF and her husband wrongly questions the baby's paternity. Fits 'Surrogacy / IVF / fertility drama' and 'Paternity / infidelity mystery'.",
+   "character": "Victoria, a tycoon's heiress, and Ethan",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "DramaBox; IMDb",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "index-59",
+    "index-57",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaBox",
+     "url": "https://www.dramaboxapp.com/film/42000014633"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt43617425/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:4"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:4": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Breaking: Your Ex-Wife Is a Billionaire Heiress (Breaking! Your Ex-Wife Is a Billionaire Heiress)",
+     "year": "2026",
+     "format": "vertical drama",
+     "meta": "Vertical drama · DramaBox · 2026",
+     "character": "Victoria, a tycoon's heiress, and Ethan",
+     "summary": "Victoria, a tycoon's daughter, is disowned for marrying Ethan. After 33 failed IVF attempts, the 34th succeeds. Ethan believes she is carrying another man's child and abandons her after a crash for another woman, so she files for divorce. At the tycoon's birthday the truth comes out. Pregnant during the event: Yes (through IVF). Ends up pregnant: Yes (by Ethan). Kids: Not stated. Why added: A rich heiress conceives through IVF and her husband wrongly questions the baby's paternity. Fits 'Surrogacy / IVF / fertility drama' and 'Paternity / infidelity mystery'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "index-59",
+      "index-57",
+      "index-63"
+     ],
+     "sources": [
+      {
+       "label": "DramaBox",
+       "url": "https://www.dramaboxapp.com/film/42000014633"
+      },
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt43617425/"
+      }
+     ],
+     "evidence": "DramaBox; IMDb",
+     "confidence_flag": "2 sources"
+    }
+   }
+  },
+  {
+   "id": 5352,
+   "title": "The Top Heiress Won't Be Your Wife",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical drama · 2026",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · single source",
+   "summary": "Heiress Kylie Clayton leaves her wealth for love and marries Ethan Reynolds. After three years she survives a crash and finds him with Isla Lancaster, who is pregnant. Kylie reclaims her Clayton legacy as his empire falls. Pregnant during the event: Kylie: Not stated; Isla: Yes. Ends up pregnant: Not stated. Kids: Not stated. Why added: A rich wife learns that her husband is having a child with another woman. Loose fit: only IMDb, and the pregnant woman is the husband's other partner. Fits 'Paternity / infidelity mystery' and 'Romantic drama / family drama'.",
+   "character": "Kylie Clayton, an heiress, and Ethan Reynolds",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "IMDb plot",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "index-57",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "IMDb plot",
+     "url": "https://www.imdb.com/title/tt39147815/plotsummary/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:5"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:5": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "The Top Heiress Won't Be Your Wife",
+     "year": "2026",
+     "format": "vertical drama",
+     "meta": "Vertical drama · 2026",
+     "character": "Kylie Clayton, an heiress, and Ethan Reynolds",
+     "summary": "Heiress Kylie Clayton leaves her wealth for love and marries Ethan Reynolds. After three years she survives a crash and finds him with Isla Lancaster, who is pregnant. Kylie reclaims her Clayton legacy as his empire falls. Pregnant during the event: Kylie: Not stated; Isla: Yes. Ends up pregnant: Not stated. Kids: Not stated. Why added: A rich wife learns that her husband is having a child with another woman. Loose fit: only IMDb, and the pregnant woman is the husband's other partner. Fits 'Paternity / infidelity mystery' and 'Romantic drama / family drama'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "index-57",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "IMDb plot",
+       "url": "https://www.imdb.com/title/tt39147815/plotsummary/"
+      }
+     ],
+     "evidence": "IMDb plot",
+     "confidence_flag": "Loose fit · single source"
+    }
+   }
+  },
+  {
+   "id": 5353,
+   "title": "Remarried With Twins, My Ex Begs for Me Back",
+   "subtitle": "",
+   "year": "2026",
+   "meta": "Vertical drama · VibeShort / ShortMax · 25 episodes · 2026",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · single source",
+   "summary": "Dumped by her former partner for being supposedly infertile, Elena marries a mafia heir who is also thought unable to father children. For the first time she feels loved, then discovers she is pregnant with twins. His family accuses her of cheating. Pregnant during the event: Yes (after remarriage). Ends up pregnant: Yes (twins by her new husband). Kids: Not stated. Why added: A woman whose previous relationship ended remarries and becomes pregnant with her new husband's twins. Loose fit: single source; it does not say explicitly that the previous relationship was a marriage. Fits 'widow-divorcee-remarry-pregnant'.",
+   "character": "Elena",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "DramaGlow synopsis; ShortMax episode listing",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "widow-divorcee-remarry-pregnant",
+    "index-63"
+   ],
+   "sources": [
+    {
+     "label": "DramaGlow synopsis",
+     "url": "https://dramaglow.cc/drama/remarried-with-twins-my-ex-begs-for-me-back-vb6bha"
+    },
+    {
+     "label": "ShortMax episode listing",
+     "url": "https://www.shorttv.live/episode/remarried-with-twins-my-ex-begs-for-me-back-52334-1"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:6"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:6": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Remarried With Twins, My Ex Begs for Me Back",
+     "year": "2026",
+     "format": "vertical drama",
+     "meta": "Vertical drama · VibeShort / ShortMax · 25 episodes · 2026",
+     "character": "Elena",
+     "summary": "Dumped by her former partner for being supposedly infertile, Elena marries a mafia heir who is also thought unable to father children. For the first time she feels loved, then discovers she is pregnant with twins. His family accuses her of cheating. Pregnant during the event: Yes (after remarriage). Ends up pregnant: Yes (twins by her new husband). Kids: Not stated. Why added: A woman whose previous relationship ended remarries and becomes pregnant with her new husband's twins. Loose fit: single source; it does not say explicitly that the previous relationship was a marriage. Fits 'widow-divorcee-remarry-pregnant'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "widow-divorcee-remarry-pregnant",
+      "index-63"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "DramaGlow synopsis",
+       "url": "https://dramaglow.cc/drama/remarried-with-twins-my-ex-begs-for-me-back-vb6bha"
+      },
+      {
+       "label": "ShortMax episode listing",
+       "url": "https://www.shorttv.live/episode/remarried-with-twins-my-ex-begs-for-me-back-52334-1"
+      }
+     ],
+     "evidence": "DramaGlow synopsis; ShortMax episode listing",
+     "confidence_flag": "Loose fit · single source"
+    }
+   }
+  },
+  {
+   "id": 5354,
+   "title": "Baby Trapped by the Billionaire",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Vertical drama · 2025",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 2 sources",
+   "summary": "When Katie's younger sister's cancer worsens, Katie signs a contract to have a mysterious billionaire's heir. While they fake a relationship for his grandfather, Katie and Mr. Brandt fall in love despite the contract's rule against it. Pregnant during the event: No (the contract comes first). Ends up pregnant: Yes. Kids: Not stated. Why added: A young woman agrees to bear a rich man's child in exchange for money to help her sister. Loose fit: the billionaire's age is not stated. Fits 'Surrogacy / IVF / fertility drama' and 'Young wife, older / rich husband'.",
+   "character": "Katie and Mr. Brandt (Evan), a billionaire",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "IMDb; my-drama fandom",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "index-59",
+    "agegap-marriage"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt35537388/"
+    },
+    {
+     "label": "my-drama fandom",
+     "url": "https://fandom.my-drama.com/baby-trapped-by-the-billionaire/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:7"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:7": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Baby Trapped by the Billionaire",
+     "year": "2025",
+     "format": "vertical drama",
+     "meta": "Vertical drama · 2025",
+     "character": "Katie and Mr. Brandt (Evan), a billionaire",
+     "summary": "When Katie's younger sister's cancer worsens, Katie signs a contract to have a mysterious billionaire's heir. While they fake a relationship for his grandfather, Katie and Mr. Brandt fall in love despite the contract's rule against it. Pregnant during the event: No (the contract comes first). Ends up pregnant: Yes. Kids: Not stated. Why added: A young woman agrees to bear a rich man's child in exchange for money to help her sister. Loose fit: the billionaire's age is not stated. Fits 'Surrogacy / IVF / fertility drama' and 'Young wife, older / rich husband'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "index-59",
+      "agegap-marriage"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "IMDb",
+       "url": "https://www.imdb.com/title/tt35537388/"
+      },
+      {
+       "label": "my-drama fandom",
+       "url": "https://fandom.my-drama.com/baby-trapped-by-the-billionaire/"
+      }
+     ],
+     "evidence": "IMDb; my-drama fandom",
+     "confidence_flag": "Loose fit · 2 sources"
+    }
+   }
+  },
+  {
+   "id": 5355,
+   "title": "Pregnant and Married to a Movie Star",
+   "subtitle": "",
+   "year": "2024",
+   "meta": "Vertical drama · ReelShort · 71 episodes · 2024 · comedy",
+   "mechanism": "",
+   "confidence_flag": "Loose fit · 2 sources",
+   "summary": "Lacey, a pregnant and broke bartender, is offered a chance to pose as the fiancée of Chris Powell, a noncommittal movie star. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A pregnant woman enters an arrangement with a wealthy movie star. Loose fit: the initial arrangement is a posed engagement. Fits 'Young wife, older / rich husband' and 'Comedy'.",
+   "character": "Lacey, a bartender, and Chris Powell, a movie star",
+   "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "note": "",
+   "tags": [
+    "loose fit"
+   ],
+   "hypnotist": "None (no hypnosis)",
+   "method": "Not applicable (no hypnosis)",
+   "evidence": "IMDb plot; ReelShort Fandom",
+   "adult": "yes (adult characters; non-explicit note)",
+   "format": "vertical drama",
+   "categories": [
+    "agegap-marriage",
+    "index-62",
+    "pregnant"
+   ],
+   "sources": [
+    {
+     "label": "IMDb plot",
+     "url": "https://www.imdb.com/title/tt35217166/plotsummary/"
+    },
+    {
+     "label": "ReelShort Fandom",
+     "url": "https://www.reelshort.com/fandom/pregnant-and-married-to-a-movie-star-cast-01-2/"
+    }
+   ],
+   "youtube_ids": [],
+   "from_sources": [
+    "rerun-dec30-pregnancy2"
+   ],
+   "source_records": [
+    "rerun-dec30-pregnancy2:8"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": null,
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "rerun-dec30-pregnancy2:8": {
+     "provenance": "Rerun-all-research deep search, pregnancy slice part 2, 30 Dec 2026 PT (adults only; non-explicit notes)",
+     "adult": "yes (adult characters; non-explicit note)",
+     "title": "Pregnant and Married to a Movie Star",
+     "year": "2024",
+     "format": "vertical drama",
+     "meta": "Vertical drama · ReelShort · 71 episodes · 2024 · comedy",
+     "character": "Lacey, a bartender, and Chris Powell, a movie star",
+     "summary": "Lacey, a pregnant and broke bartender, is offered a chance to pose as the fiancée of Chris Powell, a noncommittal movie star. Pregnant during the event: Yes. Ends up pregnant: Yes. Kids: Not stated. Why added: A pregnant woman enters an arrangement with a wealthy movie star. Loose fit: the initial arrangement is a posed engagement. Fits 'Young wife, older / rich husband' and 'Comedy'.",
+     "hypnotist": "None (no hypnosis)",
+     "method": "Not applicable (no hypnosis)",
+     "categories": [
+      "agegap-marriage",
+      "index-62",
+      "pregnant"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "sources": [
+      {
+       "label": "IMDb plot",
+       "url": "https://www.imdb.com/title/tt35217166/plotsummary/"
+      },
+      {
+       "label": "ReelShort Fandom",
+       "url": "https://www.reelshort.com/fandom/pregnant-and-married-to-a-movie-star-cast-01-2/"
+      }
+     ],
+     "evidence": "IMDb plot; ReelShort Fandom",
+     "confidence_flag": "Loose fit · 2 sources"
+    }
+   }
   }
  ],
  "sections": [
@@ -772792,7 +773424,8 @@ window.CATALOG = {
     "deep-themes-dec23",
     "female-hypno-worldwide-dec30",
     "rerun-dec30-pregnancy",
-    "rerun-dec30-hypnosis"
+    "rerun-dec30-hypnosis",
+    "rerun-dec30-pregnancy2"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 8,
@@ -772817,7 +773450,8 @@ window.CATALOG = {
     "deep-themes-dec23": null,
     "female-hypno-worldwide-dec30": null,
     "rerun-dec30-pregnancy": null,
-    "rerun-dec30-hypnosis": null
+    "rerun-dec30-hypnosis": null,
+    "rerun-dec30-pregnancy2": null
    },
    "groups": [
     {
@@ -773378,6 +774012,10 @@ window.CATALOG = {
       {
        "id": 5327,
        "from_source": "rerun-dec30-pregnancy"
+      },
+      {
+       "id": 5355,
+       "from_source": "rerun-dec30-pregnancy2"
       },
       {
        "id": 5333,
@@ -815888,7 +816526,8 @@ window.CATALOG = {
     "muse-import-dec23",
     "deep-themes-dec23",
     "deep-themes-dec23b",
-    "deep-cats-dec23c"
+    "deep-cats-dec23c",
+    "rerun-dec30-pregnancy2"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 3,
@@ -815905,7 +816544,8 @@ window.CATALOG = {
     "muse-import-dec23": null,
     "deep-themes-dec23": null,
     "deep-themes-dec23b": null,
-    "deep-cats-dec23c": null
+    "deep-cats-dec23c": null,
+    "rerun-dec30-pregnancy2": null
    },
    "groups": [
     {
@@ -816224,6 +816864,29 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec23c"
+    },
+    {
+     "title": "Deep gap-check (missed titles)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5351,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5350,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5352,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5349,
+       "from_source": "rerun-dec30-pregnancy2"
+      }
+     ],
+     "from_source": "rerun-dec30-pregnancy2"
     }
    ]
   },
@@ -818404,7 +819067,8 @@ window.CATALOG = {
     "deep-themes-dec23b",
     "deep-cats-dec23c",
     "deep-pregnant-romance-dec28",
-    "deep-pregnant-hypnotized-dec28"
+    "deep-pregnant-hypnotized-dec28",
+    "rerun-dec30-pregnancy2"
    ],
    "declared_count_by_source": {
     "worldwide-hypnosis": null,
@@ -818436,7 +819100,8 @@ window.CATALOG = {
     "deep-themes-dec23b": null,
     "deep-cats-dec23c": null,
     "deep-pregnant-romance-dec28": null,
-    "deep-pregnant-hypnotized-dec28": null
+    "deep-pregnant-hypnotized-dec28": null,
+    "rerun-dec30-pregnancy2": null
    },
    "groups": [
     {
@@ -818750,8 +819415,24 @@ window.CATALOG = {
        "from_source": "deep-refresh-nov04"
       },
       {
+       "id": 5355,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5348,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5350,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
        "id": 3856,
        "from_source": "deep-refresh-nov04"
+      },
+      {
+       "id": 5349,
+       "from_source": "rerun-dec30-pregnancy2"
       }
      ],
      "from_source": "deep-refresh-nov04"
@@ -828275,7 +828956,8 @@ window.CATALOG = {
     "deep-themes-dec23",
     "deep-themes-dec23b",
     "deep-pregnant-romance-dec28",
-    "rerun-dec30-pregnancy"
+    "rerun-dec30-pregnancy",
+    "rerun-dec30-pregnancy2"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 28,
@@ -828291,7 +828973,8 @@ window.CATALOG = {
     "deep-themes-dec23": null,
     "deep-themes-dec23b": null,
     "deep-pregnant-romance-dec28": null,
-    "rerun-dec30-pregnancy": null
+    "rerun-dec30-pregnancy": null,
+    "rerun-dec30-pregnancy2": null
    },
    "groups": [
     {
@@ -828830,6 +829513,10 @@ window.CATALOG = {
        "from_source": "rerun-dec30-pregnancy"
       },
       {
+       "id": 5351,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
        "id": 5340,
        "from_source": "rerun-dec30-pregnancy"
       },
@@ -828844,6 +829531,22 @@ window.CATALOG = {
       {
        "id": 5337,
        "from_source": "rerun-dec30-pregnancy"
+      },
+      {
+       "id": 5348,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5353,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5352,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
+       "id": 5349,
+       "from_source": "rerun-dec30-pregnancy2"
       }
      ],
      "from_source": "rerun-dec30-pregnancy"
@@ -835929,7 +836632,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "deep-cats-dec23b",
     "deep-cats-dec23c",
-    "rerun-dec30-pregnancy"
+    "rerun-dec30-pregnancy",
+    "rerun-dec30-pregnancy2"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 4,
@@ -835948,7 +836652,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
-    "rerun-dec30-pregnancy": null
+    "rerun-dec30-pregnancy": null,
+    "rerun-dec30-pregnancy2": null
    },
    "groups": [
     {
@@ -836006,12 +836711,20 @@ window.CATALOG = {
        "from_source": "deep-refresh-oct18"
       },
       {
+       "id": 5354,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
        "id": 3321,
        "from_source": "deep-refresh-oct18"
       },
       {
        "id": 3293,
        "from_source": "deep-refresh-oct18"
+      },
+      {
+       "id": 5351,
+       "from_source": "rerun-dec30-pregnancy2"
       },
       {
        "id": 5325,
@@ -841599,7 +842312,8 @@ window.CATALOG = {
     "deep-cats-dec08",
     "muse-dec11",
     "muse-dec13",
-    "muse-import-dec17"
+    "muse-import-dec17",
+    "rerun-dec30-pregnancy2"
    ],
    "declared_count_by_source": {
     "stepfamily-pregnancy-nov7": null,
@@ -841611,7 +842325,8 @@ window.CATALOG = {
     "deep-cats-dec08": null,
     "muse-dec11": null,
     "muse-dec13": null,
-    "muse-import-dec17": null
+    "muse-import-dec17": null,
+    "rerun-dec30-pregnancy2": null
    },
    "groups": [
     {
@@ -841998,6 +842713,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "muse-import-dec17"
+    },
+    {
+     "title": "Deep gap-check (missed titles)",
+     "notes": [],
+     "items": [
+      {
+       "id": 5353,
+       "from_source": "rerun-dec30-pregnancy2"
+      }
+     ],
+     "from_source": "rerun-dec30-pregnancy2"
     }
    ]
   },
@@ -849903,7 +850629,8 @@ window.CATALOG = {
     "deep-themes-dec23",
     "deep-themes-dec23b",
     "deep-refresh-dec30",
-    "rerun-dec30-pregnancy"
+    "rerun-dec30-pregnancy",
+    "rerun-dec30-pregnancy2"
    ],
    "groups": [
     {
@@ -850270,12 +850997,20 @@ window.CATALOG = {
        "from_source": "rerun-dec30-pregnancy"
       },
       {
+       "id": 5354,
+       "from_source": "rerun-dec30-pregnancy2"
+      },
+      {
        "id": 5341,
        "from_source": "rerun-dec30-pregnancy"
       },
       {
        "id": 3304,
        "from_source": "deep-refresh-oct18"
+      },
+      {
+       "id": 5355,
+       "from_source": "rerun-dec30-pregnancy2"
       },
       {
        "id": 3272,
@@ -850647,7 +851382,8 @@ window.CATALOG = {
     "deep-themes-dec23": null,
     "deep-themes-dec23b": null,
     "deep-refresh-dec30": null,
-    "rerun-dec30-pregnancy": null
+    "rerun-dec30-pregnancy": null,
+    "rerun-dec30-pregnancy2": null
    }
   }
  ],
