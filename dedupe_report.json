@@ -62184,12 +62184,13 @@
   "weekly-dec28": 1,
   "deep-pregnant-romance-dec28": 2,
   "deep-pregnant-hypnotized-dec28": 3,
-  "deep-pregnant-hypnotized-dec28b": 0
+  "deep-pregnant-hypnotized-dec28b": 0,
+  "muse-import-dec30": 2
  },
- "entry_count_after_dedupe": 4789,
+ "entry_count_after_dedupe": 4791,
  "within_source_groups": 3,
  "cross_source_groups": 2117,
  "index_only_records": 2,
- "local_only_records": 2672,
+ "local_only_records": 2674,
  "deleted_count": 365
 }

@@ -326,6 +326,7 @@ SOURCES = [
     {"id": "deep-pregnant-romance-dec28", "label": "Deep search (28 Dec 2026): pregnant character sex / lovemaking / romance scenes, worldwide films, TV, verticals & adult", "local": "sources/deep-pregnant-romance-dec28.json", "required": True},
     {"id": "deep-pregnant-hypnotized-dec28", "label": "Deep search (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult", "local": "sources/deep-pregnant-hypnotized-dec28.json", "required": True},
     {"id": "deep-pregnant-hypnotized-dec28b", "label": "Deep search Round 2 (28 Dec 2026): visibly pregnant character hypnotized, worldwide films, TV, serials, verticals & adult", "local": "sources/deep-pregnant-hypnotized-dec28b.json", "required": True},
+    {"id": "muse-import-dec30", "label": "Muse.ai ig6qlxqxoxvcxla share import (30 Dec 2026): titles dropped by mistake as already in catalog, added because they are not duplicates", "local": "sources/muse-import-dec30.json", "required": True},
 ]
 CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

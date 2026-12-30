@@ -16235,17 +16235,17 @@ window.CATALOG = {
     {
      "title": "The Case of Bridey Murphy",
      "year": "2014",
-     "reason": "Dropped on fresh dedupe after pull: already in main (shared source url)."
+     "reason": "Dropped on fresh dedupe after pull: already in main (shared source url). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the main page."
     },
     {
      "title": "The Other Within",
      "year": "2025",
-     "reason": "Dropped on fresh dedupe after pull: already in main (shared source url)."
+     "reason": "Dropped on fresh dedupe after pull: already in main (shared source url). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the main page."
     },
     {
      "title": "SORA-606",
      "year": "2025",
-     "reason": "Dropped on fresh dedupe after pull: already in main (shared source url)."
+     "reason": "Dropped on fresh dedupe after pull: already in main (shared source url). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the adult page."
     },
     {
      "title": "Days of Our Lives — Ciara Brady / Dr Marlena Evans",
@@ -25692,7 +25692,7 @@ window.CATALOG = {
     {
      "title": "The Case of Bridey Murphy",
      "year": "2014",
-     "reason": "Previously decided (muse-import-dec06): Dropped on fresh dedupe after pull: already in main (shared source url)."
+     "reason": "Previously decided (muse-import-dec06): Dropped on fresh dedupe after pull: already in main (shared source url). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the main page."
     },
     {
      "title": "The Hypnotist Beside the Pillow / 枕边催眠师",
@@ -25702,7 +25702,7 @@ window.CATALOG = {
     {
      "title": "The Other Within",
      "year": "2025",
-     "reason": "Previously decided (muse-import-dec06): Dropped on fresh dedupe after pull: already in main (shared source url)."
+     "reason": "Previously decided (muse-import-dec06): Dropped on fresh dedupe after pull: already in main (shared source url). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the main page."
     },
     {
      "title": "催眠眼镜 / Hypnosis Glasses",
@@ -25722,7 +25722,7 @@ window.CATALOG = {
     {
      "title": "SORA-606",
      "year": "2025",
-     "reason": "Previously decided (muse-import-dec06): Dropped on fresh dedupe after pull: already in main (shared source url)."
+     "reason": "Previously decided (muse-import-dec06): Dropped on fresh dedupe after pull: already in main (shared source url). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the adult page."
     },
     {
      "title": "Unexpected",
@@ -26160,7 +26160,7 @@ window.CATALOG = {
     {
      "title": "The Case of Bridey Murphy",
      "year": "2014",
-     "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+     "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the main page."
     },
     {
      "title": "The Hypnotist Beside the Pillow / 枕边催眠师",
@@ -26170,7 +26170,7 @@ window.CATALOG = {
     {
      "title": "The Other Within",
      "year": "2025",
-     "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+     "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the main page."
     },
     {
      "title": "催眠眼镜 / Hypnosis Glasses",
@@ -26190,7 +26190,7 @@ window.CATALOG = {
     {
      "title": "SORA-606",
      "year": "2025",
-     "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL)."
+     "reason": "Already in catalog: covered by an existing series/episode/film card (same title+year or shared source URL). -> Corrected 30 Dec 2026: dropped by mistake; not in main, adult, reads or Deleted. Added to the adult page."
     },
     {
      "title": "The All-New Super Friends Hour",
@@ -28822,6 +28822,25 @@ window.CATALOG = {
     "ok": false
    },
    "status": "local"
+  },
+  {
+   "id": "muse-import-dec30",
+   "label": "Muse.ai ig6qlxqxoxvcxla share import (30 Dec 2026): titles dropped by mistake as already in catalog, added because they are not duplicates",
+   "kind": "local",
+   "share_url": "sources/muse-import-dec30.json",
+   "description": "The 30 Dec 2026 re-scrape of the live Muse.ai share is identical to the 23 Dec 2026 snapshot (1,551 titles). Three titles previously dropped as 'already in catalog' were not found in main, adult, reads or Deleted; the two main-page titles are added here and SORA-606 is added to the adult page.",
+   "dropped": [
+    {
+     "muse_index": 541,
+     "title": "SORA-606",
+     "reason": "Added to the adult page on 30 Dec 2026 (dropped by mistake as 'already in catalog' in earlier imports)."
+    }
+   ],
+   "check": {
+    "raw_count": 2,
+    "ok": true
+   },
+   "status": "local"
   }
  ],
  "raw_counts": {
@@ -28998,10 +29017,11 @@ window.CATALOG = {
   "weekly-dec28": 1,
   "deep-pregnant-romance-dec28": 2,
   "deep-pregnant-hypnotized-dec28": 3,
-  "deep-pregnant-hypnotized-dec28b": 0
+  "deep-pregnant-hypnotized-dec28b": 0,
+  "muse-import-dec30": 2
  },
- "raw_total": 9808,
- "entry_count": 4789,
+ "raw_total": 9810,
+ "entry_count": 4791,
  "categories": [
   {
    "key": "adopt-pregnancy",
@@ -29055,7 +29075,7 @@ window.CATALOG = {
    "key": "occult",
    "label": "Demonic / occult control",
    "legend_label": "Demonic / occult control",
-   "entry_count": 166
+   "entry_count": 167
   },
   {
    "key": "devil-deal-pregnancy-hypnosis",
@@ -29217,7 +29237,7 @@ window.CATALOG = {
    "key": "medical",
    "label": "Medical / therapeutic hypnosis",
    "legend_label": "Medical / therapeutic hypnosis",
-   "entry_count": 377
+   "entry_count": 379
   },
   {
    "key": "mom-partner-control",
@@ -29499,7 +29519,7 @@ window.CATALOG = {
    "key": "index-60",
    "label": "Supernatural / horror / thriller reveal",
    "legend_label": "Supernatural / horror / thriller reveal",
-   "entry_count": 12
+   "entry_count": 13
   },
   {
    "key": "evil-female",
@@ -29565,7 +29585,7 @@ window.CATALOG = {
    "key": "wife-hypnotized",
    "label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
    "legend_label": "Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)",
-   "entry_count": 242
+   "entry_count": 243
   },
   {
    "key": "therapist-wife",
@@ -768206,6 +768226,202 @@ window.CATALOG = {
      "evidence": "Episode 22: 'She realizes he hypnotized her to forget her pregnancy, manipulating her into a puppet.' Episode 40: 'A distraught pregnant woman screams that a bad guy tried to steal her baby ... A mysterious figure uses a watch to hypnotize her.'"
     }
    }
+  },
+  {
+   "id": 5297,
+   "title": "The Other Within",
+   "subtitle": "",
+   "year": "2025",
+   "meta": "Short horror film · United States · English · Grave Lake Media (YouTube) · 6 min · written and directed by James Williams · Oct 2025",
+   "mechanism": "Guided hypnosis in a therapy session with her hypnotist (Mary Faktor)",
+   "confidence_flag": "Loose fit · single outside source + Muse",
+   "summary": "In a guided-hypnosis therapy session, Eliza is taken back to a barn where a child is trapped, and the hypnotist urges her to free him despite a frightening presence she senses there. After the session she feels reinvigorated, but the hypnosis has accidentally released an evil entity buried in her mind; when her mother arrives, the entity takes over and Eliza kills the hypnotist. The hypnosis itself is genuinely depicted on screen (induction, the guided barn scene, and the return to the room); the later violence is driven by the released entity. Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated. Why added: an adult woman undergoes genuine guided hypnosis in therapy, which accidentally releases an evil entity from her mind and leads her to kill the hypnotist. Note: the IMDb entry tt33784643 cited on the Muse card is a different 2025 short of the same title (Other Vision Studios), so it is not used as a source. Fits the category tag(s) “Medical / therapeutic hypnosis”, “Demonic / occult control”, “Supernatural / horror / thriller reveal”. Loose fit: only one independent source (the filmmaker's own YouTube upload) could be verified; the Muse card's IMDb link points to a different film, and no review or festival listing for this short was found.",
+   "character": "Eliza (Tara O. Horvath)",
+   "provenance": "Muse.ai share import, 30 Dec 2026 PT (title dropped by mistake as 'already in catalog' in earlier imports; added because it is not a duplicate)",
+   "note": "",
+   "pregnancy_outcome": "No (by N/A)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Not stated",
+   "kids_together": "Not stated",
+   "pregnant_end": "No",
+   "evidence": "1 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: only one independent source (the filmmaker's own YouTube upload) could be verified; the Muse card's IMDb link points to a different film, and no review or festival listing for this short was found.",
+   "format": "short film",
+   "categories": [
+    "medical",
+    "occult",
+    "index-60"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — Grave Lake Media, The Other Within (Short Horror Film), 21 Oct 2025",
+     "url": "https://www.youtube.com/watch?v=OLVNMMjvgrA"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), re-checked 30 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [
+    "OLVNMMjvgrA"
+   ],
+   "from_sources": [
+    "muse-import-dec30"
+   ],
+   "source_records": [
+    "muse-import-dec30:1"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/OLVNMMjvgrA.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec30:1": {
+     "title": "The Other Within",
+     "year": "2025",
+     "format": "short film",
+     "meta": "Short horror film · United States · English · Grave Lake Media (YouTube) · 6 min · written and directed by James Williams · Oct 2025",
+     "categories": [
+      "medical",
+      "occult",
+      "index-60"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Eliza (Tara O. Horvath)",
+     "summary": "In a guided-hypnosis therapy session, Eliza is taken back to a barn where a child is trapped, and the hypnotist urges her to free him despite a frightening presence she senses there. After the session she feels reinvigorated, but the hypnosis has accidentally released an evil entity buried in her mind; when her mother arrives, the entity takes over and Eliza kills the hypnotist. The hypnosis itself is genuinely depicted on screen (induction, the guided barn scene, and the return to the room); the later violence is driven by the released entity. Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated. Why added: an adult woman undergoes genuine guided hypnosis in therapy, which accidentally releases an evil entity from her mind and leads her to kill the hypnotist. Note: the IMDb entry tt33784643 cited on the Muse card is a different 2025 short of the same title (Other Vision Studios), so it is not used as a source. Fits the category tag(s) “Medical / therapeutic hypnosis”, “Demonic / occult control”, “Supernatural / horror / thriller reveal”. Loose fit: only one independent source (the filmmaker's own YouTube upload) could be verified; the Muse card's IMDb link points to a different film, and no review or festival listing for this short was found.",
+     "mechanism": "Guided hypnosis in a therapy session with her hypnotist (Mary Faktor)",
+     "pregnant_during": "No",
+     "pregnant_end": "No",
+     "pregnancy_outcome": "No (by N/A)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated.",
+     "kids_status": "Has kids from before: Not stated",
+     "kids_together": "Not stated",
+     "sources": [
+      {
+       "label": "YouTube — Grave Lake Media, The Other Within (Short Horror Film), 21 Oct 2025",
+       "url": "https://www.youtube.com/watch?v=OLVNMMjvgrA"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), re-checked 30 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "1 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · single outside source + Muse",
+     "fit_note": "Loose fit: only one independent source (the filmmaker's own YouTube upload) could be verified; the Muse card's IMDb link points to a different film, and no review or festival listing for this short was found.",
+     "provenance": "Muse.ai share import, 30 Dec 2026 PT (title dropped by mistake as 'already in catalog' in earlier imports; added because it is not a duplicate)",
+     "muse_index": 512,
+     "season": "N/A (short film)",
+     "episode": "N/A (short film)"
+    }
+   }
+  },
+  {
+   "id": 5298,
+   "title": "The Case of Bridey Murphy (2014 short)",
+   "subtitle": "",
+   "year": "2014",
+   "meta": "Short film · United States · English · TimePsyc Entertainment · 21 min · originally released Fall 2014 · scripted dramatization",
+   "mechanism": "Repeated hypnotic regression sessions by amateur hypnotist Morey Bernstein (watch / medallion induction)",
+   "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+   "summary": "Based on the true Bridey Murphy case: amateur hypnotist Morey Bernstein, fascinated by hypnotism and Edgar Cayce's past-life ideas, first hypnotizes his wife Hazel and a party guest, then regresses Ruth Simmons, the wife of his friend Rex, further and further into her subconscious over repeated tape-recorded sessions, despite Rex's objections, until she speaks as a past life, Bridget Kathleen 'Bridey' Murphy of Cork, Ireland. The on-screen inductions and regression sessions are shown. Distinct from the 1956 film The Search for Bridey Murphy (main #2711). Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated. Why added: a married woman, the wife of the hypnotist's friend, is repeatedly hypnotized and regressed to an apparent past life (fits Medical / therapeutic hypnosis and Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)). Fits the category tag(s) “Medical / therapeutic hypnosis”, “Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)”. Loose fit: both verified sources are the producer itself (its YouTube upload and its own studio site); no independent review or listing of the short was found.",
+   "character": "Ruth Simmons (friend's wife)",
+   "provenance": "Muse.ai share import, 30 Dec 2026 PT (title dropped by mistake as 'already in catalog' in earlier imports; added because it is not a duplicate)",
+   "note": "",
+   "pregnancy_outcome": "No (by N/A)",
+   "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated.",
+   "tags": [
+    "loose fit"
+   ],
+   "kids_status": "Has kids from before: Not stated",
+   "kids_together": "Not stated",
+   "pregnant_end": "No",
+   "evidence": "2 outside source link(s) + Muse.ai share.",
+   "fit_note": "Loose fit: both verified sources are the producer itself (its YouTube upload and its own studio site); no independent review or listing of the short was found.",
+   "format": "short film",
+   "categories": [
+    "medical",
+    "wife-hypnotized"
+   ],
+   "sources": [
+    {
+     "label": "YouTube — TimePsyc Entertainment, The Case of Bridey Murphy (2014)",
+     "url": "https://www.youtube.com/watch?v=-5PeBAO5nXI"
+    },
+    {
+     "label": "TimePsyc Studios — Short Films",
+     "url": "https://timepsyc.com/short-films"
+    },
+    {
+     "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), re-checked 30 Dec 2026",
+     "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+    }
+   ],
+   "youtube_ids": [
+    "-5PeBAO5nXI"
+   ],
+   "from_sources": [
+    "muse-import-dec30"
+   ],
+   "source_records": [
+    "muse-import-dec30:2"
+   ],
+   "index_only": false,
+   "local_only": true,
+   "thumbnail": "thumbs/-5PeBAO5nXI.jpg",
+   "primary_copy": null,
+   "merged_from": [],
+   "raw": {
+    "muse-import-dec30:2": {
+     "title": "The Case of Bridey Murphy (2014 short)",
+     "year": "2014",
+     "format": "short film",
+     "meta": "Short film · United States · English · TimePsyc Entertainment · 21 min · originally released Fall 2014 · scripted dramatization",
+     "categories": [
+      "medical",
+      "wife-hypnotized"
+     ],
+     "tags": [
+      "loose fit"
+     ],
+     "character": "Ruth Simmons (friend's wife)",
+     "summary": "Based on the true Bridey Murphy case: amateur hypnotist Morey Bernstein, fascinated by hypnotism and Edgar Cayce's past-life ideas, first hypnotizes his wife Hazel and a party guest, then regresses Ruth Simmons, the wife of his friend Rex, further and further into her subconscious over repeated tape-recorded sessions, despite Rex's objections, until she speaks as a past life, Bridget Kathleen 'Bridey' Murphy of Cork, Ireland. The on-screen inductions and regression sessions are shown. Distinct from the 1956 film The Search for Bridey Murphy (main #2711). Pregnant during hypnosis/event: No. Ends up pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated. Why added: a married woman, the wife of the hypnotist's friend, is repeatedly hypnotized and regressed to an apparent past life (fits Medical / therapeutic hypnosis and Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)). Fits the category tag(s) “Medical / therapeutic hypnosis”, “Wife hypnotized (by anyone — husband, therapist, villain, vampire, stranger)”. Loose fit: both verified sources are the producer itself (its YouTube upload and its own studio site); no independent review or listing of the short was found.",
+     "mechanism": "Repeated hypnotic regression sessions by amateur hypnotist Morey Bernstein (watch / medallion induction)",
+     "pregnant_during": "No",
+     "pregnant_end": "No",
+     "pregnancy_outcome": "No (by N/A)",
+     "pregnancy_note": "Pregnant during: No. Ends pregnant: No; by whom: N/A. Kids together: Not stated. Kids from before: Not stated.",
+     "kids_status": "Has kids from before: Not stated",
+     "kids_together": "Not stated",
+     "sources": [
+      {
+       "label": "YouTube — TimePsyc Entertainment, The Case of Bridey Murphy (2014)",
+       "url": "https://www.youtube.com/watch?v=-5PeBAO5nXI"
+      },
+      {
+       "label": "TimePsyc Studios — Short Films",
+       "url": "https://timepsyc.com/short-films"
+      },
+      {
+       "label": "Muse.ai TV and movie research catalog share (ig6qlxqxoxvcxla), re-checked 30 Dec 2026",
+       "url": "https://muse.ai/s/tv-and-movie-research-catalog-ig6qlxqxoxvcxla/P7ODh6NQtBm8_w5tfwNEMN7asSXIHW6H83hHvPbADM4"
+      }
+     ],
+     "evidence": "2 outside source link(s) + Muse.ai share.",
+     "confidence_flag": "Loose fit · 2+ outside sources + Muse",
+     "fit_note": "Loose fit: both verified sources are the producer itself (its YouTube upload and its own studio site); no independent review or listing of the short was found.",
+     "provenance": "Muse.ai share import, 30 Dec 2026 PT (title dropped by mistake as 'already in catalog' in earlier imports; added because it is not a duplicate)",
+     "muse_index": 506,
+     "season": "N/A (short film)",
+     "episode": "N/A (short film)"
+    }
+   }
   }
  ],
  "sections": [
@@ -777302,7 +777518,8 @@ window.CATALOG = {
     "muse-dec11",
     "deep-cats-dec15",
     "deep-cats-dec23",
-    "deep-themes-dec23b"
+    "deep-themes-dec23b",
+    "muse-import-dec30"
    ],
    "groups": [
     {
@@ -778470,6 +778687,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-themes-dec23b"
+    },
+    {
+     "title": "Muse share import 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5297,
+       "from_source": "muse-import-dec30"
+      }
+     ],
+     "from_source": "muse-import-dec30"
     }
    ],
    "declared_count_by_source": {
@@ -778507,7 +778735,8 @@ window.CATALOG = {
     "muse-dec11": null,
     "deep-cats-dec15": null,
     "deep-cats-dec23": null,
-    "deep-themes-dec23b": null
+    "deep-themes-dec23b": null,
+    "muse-import-dec30": null
    }
   },
   {
@@ -807680,7 +807909,8 @@ window.CATALOG = {
     "muse-import-dec17",
     "deep-cats-dec23b",
     "deep-cats-dec23c",
-    "deep-pregnant-hypnotized-dec28"
+    "deep-pregnant-hypnotized-dec28",
+    "muse-import-dec30"
    ],
    "groups": [
     {
@@ -810397,6 +810627,21 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-pregnant-hypnotized-dec28"
+    },
+    {
+     "title": "Muse share import 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5298,
+       "from_source": "muse-import-dec30"
+      },
+      {
+       "id": 5297,
+       "from_source": "muse-import-dec30"
+      }
+     ],
+     "from_source": "muse-import-dec30"
     }
    ],
    "declared_count_by_source": {
@@ -810475,7 +810720,8 @@ window.CATALOG = {
     "muse-import-dec17": null,
     "deep-cats-dec23b": null,
     "deep-cats-dec23c": null,
-    "deep-pregnant-hypnotized-dec28": null
+    "deep-pregnant-hypnotized-dec28": null,
+    "muse-import-dec30": null
    }
   },
   {
@@ -837929,7 +838175,8 @@ window.CATALOG = {
     "pregnancy-yt-oct15",
     "muse-share-nov30",
     "deep-cats-dec08",
-    "deep-cats-dec15"
+    "deep-cats-dec15",
+    "muse-import-dec30"
    ],
    "declared_count_by_source": {
     "ig6qlxqxoxvcxla": 4,
@@ -837937,7 +838184,8 @@ window.CATALOG = {
     "pregnancy-yt-oct15": null,
     "muse-share-nov30": null,
     "deep-cats-dec08": null,
-    "deep-cats-dec15": null
+    "deep-cats-dec15": null,
+    "muse-import-dec30": null
    },
    "groups": [
     {
@@ -838033,6 +838281,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-cats-dec15"
+    },
+    {
+     "title": "Muse share import 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5297,
+       "from_source": "muse-import-dec30"
+      }
+     ],
+     "from_source": "muse-import-dec30"
     }
    ]
   },
@@ -849241,7 +849500,8 @@ window.CATALOG = {
     "deep-cats-dec23",
     "deep-cats-dec23b",
     "deep-themes-dec23",
-    "deep-pregnant-hypnotized-dec28"
+    "deep-pregnant-hypnotized-dec28",
+    "muse-import-dec30"
    ],
    "declared_count_by_source": {
     "wife-hypnosis-oct15": null,
@@ -849299,7 +849559,8 @@ window.CATALOG = {
     "deep-cats-dec23": null,
     "deep-cats-dec23b": null,
     "deep-themes-dec23": null,
-    "deep-pregnant-hypnotized-dec28": null
+    "deep-pregnant-hypnotized-dec28": null,
+    "muse-import-dec30": null
    },
    "groups": [
     {
@@ -850556,6 +850817,17 @@ window.CATALOG = {
       }
      ],
      "from_source": "deep-pregnant-hypnotized-dec28"
+    },
+    {
+     "title": "Muse share import 30 Dec 2026",
+     "notes": [],
+     "items": [
+      {
+       "id": 5298,
+       "from_source": "muse-import-dec30"
+      }
+     ],
+     "from_source": "muse-import-dec30"
     }
    ]
   },
