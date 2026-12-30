@@ -1,0 +1,314 @@
+{
+ "id": "deep-refresh-dec30",
+ "label": "Deep refresh across all criteria (30 Dec 2026)",
+ "group_title": "Deep gap-check (missed titles)",
+ "description": "Multi-language sweep across every catalog topic, 30 Dec 2026. Adults only; non-explicit notes; every entry sourced with a confidence label.",
+ "category_labels": {},
+ "records": [
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "The Wedding Hustlers (Si te he visto no me acuerdo)",
+   "year": "2026",
+   "format": "film",
+   "meta": "Film · Spain · Spanish · dir. Mar Olid · Filmax · Silvia Alonso, Álex González, Maxi Iglesias · in post-production (2026), premiered to buyers at TIFF 2026; completion Q1 2027",
+   "character": "Bea (Silvia Alonso)",
+   "summary": "Bea wakes up in hospital with amnesia and finds she is engaged to Julen, a handsome, loving multimillionaire. She tries to settle into her new life and the coming wedding, but she can't remember ever loving him. Then her partner in crime, Edu, turns up and tells her the truth: she is a con artist who targets rich, gullible men, and now she has to choose between the luxury and her old life of crime. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: An adult woman with amnesia is steered into a marriage with a multimillionaire, while the people around her hide who she really is. It fits 'Young wife, older / rich husband'.",
+   "hypnotist": "None (amnesia; deception by the people around her)",
+   "method": "Amnesia / concealed identity",
+   "categories": [
+    "agegap-marriage"
+   ],
+   "sources": [
+    {
+     "label": "Spanish Kaleidoscope (Ministerio de Cultura)",
+     "url": "https://www.cultura.gob.es/cultura/areas/cine/mc/spanish-kaleidoscope/films/fall-26/the-wedding-hustlers.html"
+    },
+    {
+     "label": "Filmax",
+     "url": "https://filmax.com/distribucion/si-te-he-visto-no-me-acuerdo/347"
+    },
+    {
+     "label": "Variety",
+     "url": "https://variety.com/2026/film/markets-festivals/filmax-wedding-hustlers-mar-olid-tiff-1236858500/"
+    }
+   ],
+   "evidence": "Official synopsis (Spanish Ministry of Culture), distributor page, trade report",
+   "confidence_flag": "Loose fit · 3 sources"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "Ek Din",
+   "year": "2026",
+   "format": "film",
+   "meta": "Film · India · Hindi · dir. Sunil Pandey · Junaid Khan, Sai Pallavi · theatrical release May 2026",
+   "character": "Meera (Sai Pallavi)",
+   "summary": "Shy IT specialist Dinesh 'Dino' secretly loves his co-worker Meera and wishes at a fortune bell for one day as her boyfriend. After a shocking discovery about her CEO boyfriend, Meera has an accident and wakes up with transient global amnesia. Dino uses her memory loss to pretend that he is her boyfriend. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: A man takes advantage of an adult woman's amnesia and passes himself off as her boyfriend. It fits 'Female controlled by husband / boyfriend / ex-partner'.",
+   "hypnotist": "Dinesh 'Dino' Shrivastava (pretend boyfriend)",
+   "method": "Exploiting transient global amnesia / false relationship",
+   "categories": [
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "Culture Mix review",
+     "url": "https://culturemixonline.com/review-ek-din-2026-starring-sai-pallavi-and-junaid-khan/"
+    },
+    {
+     "label": "Nu Metro synopsis",
+     "url": "https://content.numetro.co.za/basic_movie_info.php?movieid=7024"
+    },
+    {
+     "label": "India Today review",
+     "url": "https://www.indiatoday.in/movies/reviews/story/ek-din-movie-review-sai-pallavi-junaid-khan-film-is-scenic-sweet-and-strangely-lifeless-2904111-2026-05-01"
+    }
+   ],
+   "evidence": "Reviews and a cinema synopsis",
+   "confidence_flag": "Medium · 3 sources"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "The Secret Woman",
+   "year": "2026",
+   "format": "film",
+   "meta": "Film · Denmark · Danish/Norwegian · Netflix · dir. Barbara Topsøe-Rothenborg · Natalie Wolfsberg Madueño, Claes Bang · from Anna Ekberg's 2017 novel",
+   "character": "Louise / Helene Söderberg (Natalie Wolfsberg Madueño)",
+   "summary": "Louise has amnesia and runs a café in rural Norway. Shortly before she is due to marry, a DNA test shows she is Helene Söderberg, a Danish shipping heiress who was presumed dead and who has a husband and son. When she goes back to reclaim her identity, her former partner Edmund, a company executive, gaslights her. Pregnant during the event: No. Ends up pregnant: No. Kids: Yes, a son from before. Why added: An adult heiress with amnesia is gaslit and manipulated by her former partner. It fits 'Female controlled by husband / boyfriend / ex-partner'.",
+   "hypnotist": "Edmund (Claes Bang), her former partner",
+   "method": "Gaslighting of an amnesiac",
+   "categories": [
+    "partner-control"
+   ],
+   "sources": [
+    {
+     "label": "The Guardian review",
+     "url": "https://www.theguardian.com/film/2026/aug/28/the-secret-woman-review-claes-bang-is-dastardly-gaslighter-in-danish-amnesia-thriller"
+    }
+   ],
+   "evidence": "Review with detailed synopsis",
+   "confidence_flag": "Medium · 1 detailed source"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "The Leaching",
+   "year": "2026",
+   "format": "film",
+   "meta": "Horror film · USA · English · written and directed by Evan Showalter · TV-MA · 1h 16m",
+   "character": "Vivian",
+   "summary": "After an accident, Vivian wakes up with amnesia on an isolated forest property owned by a man who says he is her father. As she tries to put her memory back together, she starts to doubt what he tells her, while visions suggest that a leech monster is after her. The 'father' turns out to be the villain Ellis Greene. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: An adult woman with amnesia is held and manipulated by a villain who pretends to be her father. It fits 'Human-villain control'.",
+   "hypnotist": "Ellis Greene, posing as her father",
+   "method": "False identity / exploiting amnesia",
+   "categories": [
+    "human"
+   ],
+   "sources": [
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt30516208/"
+    },
+    {
+     "label": "Bloody Disgusting",
+     "url": "https://bloody-disgusting.com/movie/3957928/family-is-draining-in-new-trailer-for-creature-feature-the-leaching/"
+    }
+   ],
+   "evidence": "IMDb plot, user review and trivia; trailer report",
+   "confidence_flag": "Medium · 2 sources"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "Berbagi Suami 2.0",
+   "year": "2027",
+   "format": "film",
+   "meta": "Film · Indonesia · Indonesian · written and directed by Nia Dinata · cinema release scheduled for 21 Jan 2027 · follow-up to Berbagi Suami (2006, main #2099)",
+   "character": "Wives in polygamous households",
+   "summary": "Twenty years after Berbagi Suami (Love for Share), Nia Dinata returns to polygamy and its effect on families, now in the social-media era. The film has new characters and also deals with absent fathers. This is a separate film from the 2006 original (#2099). Pregnant during the event: No. Ends up pregnant: No. Kids: Yes (the families include children; absent fathers are a theme). Why added: The film centres on adult women who share a husband in polygamous marriages. It fits 'polygamy'.",
+   "hypnotist": "None (polygamous husband)",
+   "method": "Polygamy",
+   "categories": [
+    "polygamy"
+   ],
+   "sources": [
+    {
+     "label": "Kompas",
+     "url": "https://www.kompas.com/hype/read/2026/12/11/230616666/film-berbagi-suami-20-angkat-isu-poligami-hingga-ayah-yang-absen"
+    },
+    {
+     "label": "MAD TV Indonesia",
+     "url": "https://mad.tv/indonesia/berita/berbagi-suami-2-0-bawa-drama-poligami-ke-era-internet-tayang-21-januari-2027/"
+    },
+    {
+     "label": "Kompas (production start)",
+     "url": "https://www.kompas.com/hype/read/2026/05/22/113122866/nia-dinata-mulai-produksi-film-berbagi-suami-20"
+    }
+   ],
+   "evidence": "News reports on production and release",
+   "confidence_flag": "Medium · 3 sources (pre-release)"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "Secretly Married to the Billionaire",
+   "year": "2026",
+   "format": "vertical drama",
+   "meta": "Vertical short drama · ReelShort · 68 episodes",
+   "character": "Elisa Dávila",
+   "summary": "To pay for her half-sister's wedding, Elisa's father tries to sell her into a marriage with a man she despises. When she goes to sign the papers, the registry clerk tells her she is already married, to Caio Medeiros, the billionaire CEO who runs the city and the older brother of the ex who dumped her. Caio thinks she is after his money, but his grandmother wants her as his wife. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: Her father pushes an adult woman toward a marriage for money, and she ends up married to a billionaire. It fits 'Young wife, older / rich husband'.",
+   "hypnotist": "None (her father arranges the marriage)",
+   "method": "Forced / accidental marriage",
+   "categories": [
+    "agegap-marriage"
+   ],
+   "sources": [
+    {
+     "label": "ReelShort",
+     "url": "https://www.reelshort.com/full-episodes/secretly-married-to-the-billionaire-6b29217ec224974e8f00093b"
+    },
+    {
+     "label": "Dailymotion (ReelShort)",
+     "url": "https://www.dailymotion.com/video/xc9mfme"
+    }
+   ],
+   "evidence": "Official episode synopsis",
+   "confidence_flag": "Medium · 2 sources"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "Mariés à une polygame",
+   "year": "2026",
+   "format": "tv movie",
+   "meta": "TV movie · USA · English (French broadcast title) · dir. Brittany Goodwin · suspense · 1h35 · French TV premiere 7 Sep 2026",
+   "character": "Larissa and Natalie",
+   "summary": "Natalie visits her brother Marcus on an isolated ranch to tell him their father has died and finds that Marcus shares his wife, Larissa, with two other husbands, Jack and Nico. After Jack is found dead in what looks like an accident, Natalie suspects Nico, uncovers lies and manipulation, and becomes the next target. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: The film is about an adult woman in a plural (polyandrous) marriage with three husbands. It fits 'polygamy'.",
+   "hypnotist": "Nico (manipulator)",
+   "method": "Plural marriage / manipulation",
+   "categories": [
+    "polygamy"
+   ],
+   "sources": [
+    {
+     "label": "Télé-Loisirs",
+     "url": "https://www.programme-tv.net/programme/telefilm/31455543-maries-a-une-polygame/"
+    },
+    {
+     "label": "CinéSérie",
+     "url": "https://www.cineserie.com/movies/8731797/"
+    }
+   ],
+   "evidence": "French TV-guide synopses",
+   "confidence_flag": "Medium · 2 sources"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "Her Husband's Double Life",
+   "year": "2026",
+   "format": "tv movie",
+   "meta": "TV movie · thriller · 85 min · 5 Jun 2026 · Tanisha Thammavongsa, Sarah Cleveland, Ash Catherwood",
+   "character": "Carrie Morgan",
+   "summary": "Carrie's husband is badly hurt in a car crash, and the woman found beside him says she is also his wife. Carrie learns that someone will stop at nothing to get rid of her. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: A bigamous husband is secretly married to two adult women. It fits 'polygamy'.",
+   "hypnotist": "None (bigamous husband)",
+   "method": "Bigamy / secret second marriage",
+   "categories": [
+    "polygamy"
+   ],
+   "sources": [
+    {
+     "label": "FanBolt",
+     "url": "https://www.fanbolt.com/title/movie/1708839/her-husbands-double-life/"
+    },
+    {
+     "label": "IMDb",
+     "url": "https://www.imdb.com/title/tt37360327/"
+    }
+   ],
+   "evidence": "Listing synopsis",
+   "confidence_flag": "Medium · 2 sources"
+  },
+  {
+   "pregnant_end": "no",
+   "kids_status": "no",
+   "kids_together": "no",
+   "provenance": "Deep refresh, 30 Dec 2026 PT (adults only; non-explicit notes)",
+   "adult": "yes (adult characters; non-explicit note)",
+   "title": "The Memory Remains",
+   "year": "2026",
+   "format": "short film",
+   "meta": "Short film · sci-fi thriller · 23 min · dir. Bartek Podkowa · Díana Bermudez, Eric James Gravolin",
+   "character": "Laura",
+   "summary": "Alex, a grieving scientist, uses an experimental machine to rebuild his partner Laura's mind from his own memories. As she wakes up, fragments of her real memories start to contradict the version of their life he built, and she discovers the truth he has been hiding. Pregnant during the event: No. Ends up pregnant: No. Kids: Not stated. Why added: A man uses technology to rebuild his partner's mind to fit his own version of their life. It fits 'Female controlled by husband / boyfriend / ex-partner' and 'Drugs / science / technology control'.",
+   "hypnotist": "Alex (her partner, a scientist)",
+   "method": "Experimental memory-reconstruction machine",
+   "categories": [
+    "partner-control",
+    "tech"
+   ],
+   "sources": [
+    {
+     "label": "Movie-Trailer.co.uk",
+     "url": "https://www.movie-trailer.co.uk/trailers/2026/the-memory-remains/"
+    },
+    {
+     "label": "FilmFlow",
+     "url": "https://filmflow.tv/movie/1790261-the-memory-remains"
+    }
+   ],
+   "evidence": "Trailer page and synopsis listings",
+   "confidence_flag": "Medium · 2 sources"
+  }
+ ],
+ "dropped": [
+  {
+   "title": "The Love I Don't Remember (2026, KR vertical)",
+   "reason": "Amnesia romance only; no control/marriage/pregnancy angle matching a catalog tag"
+  },
+  {
+   "title": "Have We Met This Christmas? (2025)",
+   "reason": "Amnesia holiday romance only; no matching tag"
+  },
+  {
+   "title": "Sathyavan Savithiri (2026)",
+   "reason": "Parent-arranged reluctant marriage + courtroom drama; no matching tag (not age-gap/rich, no control)"
+  },
+  {
+   "title": "Forgotten Holiday (2026)",
+   "reason": "Male amnesia; holiday romance"
+  },
+  {
+   "title": "Mind Toxin (2026)",
+   "reason": "Chip/virtual-paradise addiction plot; no confirmed adult female controlled"
+  },
+  {
+   "title": "Love Spell (2026)",
+   "reason": "Curse on a film set; loose fit and name-clash with main #4180 (2021)"
+  }
+ ]
+}
