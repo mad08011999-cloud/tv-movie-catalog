@@ -56325,33 +56325,6 @@
    ]
   },
   {
-   "kept_id": 3093,
-   "kept": "Extreme Lust! Doing a Married Wife (2009)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "wife-hypnosis-oct15:108",
-     "title": "Extreme Lust! Doing a Married Wife",
-     "subtitle": "",
-     "year": "2009"
-    },
-    {
-     "rid": "vertical-hypnosis-nov6-r7:4",
-     "title": "Extreme Lust! Doing a Married Wife",
-     "subtitle": "",
-     "year": "2009",
-     "matched_by": "match_title"
-    },
-    {
-     "rid": "therapist-hypnosis-nov12:38",
-     "title": "Extreme Lust! Doing a Married Wife",
-     "subtitle": "",
-     "year": "2009",
-     "matched_by": "match_title"
-    }
-   ]
-  },
-  {
    "kept_id": 3096,
    "kept": "August Bride (8월의 신부) (1996)",
    "scope": "cross-source",
@@ -58109,46 +58082,6 @@
     {
      "rid": "partner-hypnosis-nov11:7",
      "title": "窃梦令：她自深海携光归",
-     "subtitle": "",
-     "year": "2026",
-     "matched_by": "match_title"
-    }
-   ]
-  },
-  {
-   "kept_id": 4017,
-   "kept": "VAGU-246 催眠人妻洗脳NTR中出し ムカつく隣り妻を催眠術で性奴隷にした俺 夫の前で見知らぬ他人の男根に欲情した私 (織田真子) (2022)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "saimin-sweep-nov11:12",
-     "title": "VAGU-246 催眠人妻洗脳NTR中出し ムカつく隣り妻を催眠術で性奴隷にした俺 夫の前で見知らぬ他人の男根に欲情した私 (織田真子)",
-     "subtitle": "",
-     "year": "2022"
-    },
-    {
-     "rid": "hypno-sex-nov12:9",
-     "title": "VAGU-246 催眠人妻洗脳NTR中出し ムカつく隣り妻を催眠術で性奴隷にした俺 夫の前で見知らぬ他人の男根に欲情した私 (織田真子)",
-     "subtitle": "",
-     "year": "2022",
-     "matched_by": "match_title"
-    }
-   ]
-  },
-  {
-   "kept_id": 4023,
-   "kept": "SNOS-440 豊乳マダムな眠り姫 ～不眠治療中に受けた…えげつないワイセツ行為～ (奥田咲) (2026)",
-   "scope": "cross-source",
-   "members": [
-    {
-     "rid": "saimin-sweep-nov11:18",
-     "title": "SNOS-440 豊乳マダムな眠り姫 ～不眠治療中に受けた…えげつないワイセツ行為～ (奥田咲)",
-     "subtitle": "",
-     "year": "2026"
-    },
-    {
-     "rid": "therapist-hypnosis-nov12:39",
-     "title": "SNOS-440 豊乳マダムな眠り姫 ～不眠治療中に受けた…えげつないワイセツ行為～ (奥田咲)",
      "subtitle": "",
      "year": "2026",
      "matched_by": "match_title"
@@ -62190,10 +62123,11 @@
   "female-hypno-worldwide-dec30": 9,
   "female-hypno-worldwide-dec30b": 1
  },
- "entry_count_after_dedupe": 4810,
+ "entry_count_after_dedupe": 4746,
  "within_source_groups": 3,
- "cross_source_groups": 2117,
+ "cross_source_groups": 2114,
  "index_only_records": 2,
- "local_only_records": 2693,
- "deleted_count": 365
+ "local_only_records": 2629,
+ "deleted_count": 365,
+ "japanese_adult_moved_count": 64
 }

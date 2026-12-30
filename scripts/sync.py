@@ -335,6 +335,9 @@ CONTENT_HOST = "metaaiusercontent.com"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
 HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+from japanese_adult import is_japanese_adult_main, write_japanese_adult_catalog
 YT = re.compile(r"(?:youtube\.com/watch\?v=|youtu\.be/|youtube\.com/embed/|youtube\.com/shorts/)([\w-]{11})")
 
 # Section headings on the full catalog whose text differs from the category label.
@@ -1307,7 +1310,7 @@ def build(parsed):
     groups = dedupe(records)
     # deterministic ordering: groups with full-catalog records by their first full record, then index-only
     groups.sort(key=lambda g: min((m["source_rank"], m["order"]) for m in g["members"]))
-    entries, deleted_entries, rid_to_id, n_full = [], [], {}, 0
+    entries, deleted_entries, jav_main_entries, rid_to_id, n_full = [], [], [], {}, 0
     for g in groups:
         g["_has_full"] = any(m["kind"] == "full" for m in g["members"])
     merge_log = apply_merge_rules(groups, load_merge_rules())
@@ -1340,6 +1343,9 @@ def build(parsed):
             note = rule.get("conflict_note")
             if note and note not in (rec.get("source_conflict") or ""):
                 rec["source_conflict"] = (rec["source_conflict"] + " · " if rec.get("source_conflict") else "") + note
+        if is_japanese_adult_main(rec):
+            jav_main_entries.append(rec)
+            continue      # moved to japanese-adult/ page; ID is retired from main and does not shift
         entries.append(rec)
         for m in g["members"]:
             rid_to_id[m["rid"]] = new_id
@@ -1352,7 +1358,7 @@ def build(parsed):
                              "year": m["year"], **({"matched_by": g["via"][m["rid"]]} if m["rid"] in g["via"] else {})}
                             for m in sorted(g["members"], key=lambda m: (m["source_rank"], m["order"]))]})
     entries.sort(key=lambda e: e["id"])
-    by_id = {e["id"]: e for e in entries + deleted_entries}
+    by_id = {e["id"]: e for e in entries + deleted_entries + jav_main_entries}
     for x in merge_log:
         if "_a" in x:
             kept = by_id[x["_a"]["_id"]]
@@ -1497,7 +1503,8 @@ def build(parsed):
     report["index_only_records"] = sum(1 for e in entries if e["index_only"])
     report["local_only_records"] = sum(1 for e in entries if e["local_only"])
     report["deleted_count"] = len(deleted_entries)
-    return data, report, full["css"], deleted_entries
+    report["japanese_adult_moved_count"] = len(jav_main_entries)
+    return data, report, full["css"], deleted_entries, jav_main_entries
 
 
 # --------------------------------------------------------------------------- output
@@ -1782,9 +1789,14 @@ def main():
     for p in problems:
         log("WARNING", p)
 
-    data, report, css, deleted_entries = build(parsed)
+    data, report, css, deleted_entries, jav_main_entries = build(parsed)
     apply_watch_links(data, out)
     write_deleted_catalog(deleted_entries, out)
+    jav_total, jav_m, jav_a = write_japanese_adult_catalog(
+        jav_main_entries, out,
+        cat_label_map={c["key"]: c["label"] for c in data["categories"]}
+    )
+    log(f"wrote japanese-adult/data.json ({jav_total} entries: {jav_m} from main, {jav_a} from adult)")
     log(f"raw_counts={data['raw_counts']} after_dedupe={data['entry_count']} "
         f"merged_groups={len(report['merged_groups'])} (within={report['within_source_groups']}, "
         f"cross={report['cross_source_groups']}) index_only={report['index_only_records']} "
